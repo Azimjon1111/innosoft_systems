@@ -7,7 +7,6 @@
     "services": "Xizmatlar",
     "industries": "Sohalar",
     "caseStudies": "Loyihalar",
-    "company": "Kompaniya",
     "contact": "Aloqa",
     "cta": "Bepul konsultatsiya",
     "menuOpen": "Menyuni ochish",
@@ -21,10 +20,6 @@
     "featuredTitle": "Loyihangiz bormi?",
     "featuredDesc": "Bepul konsultatsiyada narx va muddatni hisoblab beramiz.",
     "featuredCta": "Sayt buyurtma berish",
-    "companyAbout": "Biz haqimizda",
-    "companyTeam": "Jamoa",
-    "companyCareers": "Vakansiyalar",
-    "companyBlog": "Blog",
     "svc": {
       "korporativ-saytlar": {
         "title": "Korporativ saytlar",
@@ -86,10 +81,6 @@
         "title": "Kontekst reklama",
         "desc": "Google Ads bilan tezkor lidlar"
       },
-      "smm-marketing": {
-        "title": "SMM marketing",
-        "desc": "Ijtimoiy tarmoqlarda brend o'sishi"
-      },
       "ux-ui-dizayn": {
         "title": "UX/UI dizayn",
         "desc": "Foydalanuvchi tajribasi va interfeys"
@@ -114,7 +105,8 @@
         "title": "Sayt buyurtma",
         "desc": "Loyihani bugun boshlang"
       }
-    }
+    },
+    "blog": "Blog"
   },
   "hero": {
     "badge": "Ishonchli dasturiy ta'minot kompaniyasi",
@@ -232,6 +224,10 @@
     "title": "Qaysi sohalarda ishlaymiz",
     "subhead": "Turli sohalardagi biznes-jarayonlarni tushunamiz va ularga mos raqamli yechimlar taklif qilamiz.",
     "items": {
+      "restaurants": {
+        "title": "Restoranlar",
+        "desc": "Mobil ilova, bron va loyalty"
+      },
       "healthcare": {
         "title": "Sog'liqni saqlash",
         "desc": "Klinika va booking tizimlari"
@@ -418,7 +414,8 @@
     "title": "So'nggi maqolalar",
     "subhead": "IT, SEO va biznes avtomatlashtirish bo'yicha foydali materiallar.",
     "viewAll": "Barcha maqolalar",
-    "readTime": "daqiqa o'qish"
+    "readTime": "daqiqa o'qish",
+    "readMore": "Maqolani o'qish"
   },
   "cta": {
     "title": "Biznesingizni yangi bosqichga olib chiqishga tayyormisiz?",
@@ -429,18 +426,14 @@
     "tagline": "O'zbekistondagi ishonchli dasturiy ta'minot kompaniyasi. Korporativ saytlar, CRM/ERP tizimlar, AI yechimlar va mobil ilovalar.",
     "colServices": "Xizmatlar",
     "colSolutions": "Yechimlar",
-    "colCompany": "Kompaniya",
     "colResources": "Resurslar",
     "colContact": "Aloqa",
-    "about": "Biz haqimizda",
-    "team": "Jamoa",
-    "careers": "Vakansiyalar",
     "contact": "Bog'lanish",
     "blog": "Blog",
     "projects": "Loyihalar",
     "faq": "Savol-javob",
     "allServices": "Barcha xizmatlar",
-    "workHours": "Du–Sha: 09:00–18:00",
+    "workHours": "Du–Sha: 09:00–21:00",
     "rights": "Barcha huquqlar himoyalangan.",
     "privacy": "Maxfiylik siyosati",
     "terms": "Foydalanish shartlari",

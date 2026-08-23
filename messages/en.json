@@ -7,7 +7,6 @@
     "services": "Services",
     "industries": "Industries",
     "caseStudies": "Case Studies",
-    "company": "Company",
     "contact": "Contact",
     "cta": "Book Free Consultation",
     "menuOpen": "Open menu",
@@ -21,10 +20,6 @@
     "featuredTitle": "Have a project?",
     "featuredDesc": "Get a free consultation with exact pricing and timeline.",
     "featuredCta": "Order a Website",
-    "companyAbout": "About Us",
-    "companyTeam": "Team",
-    "companyCareers": "Careers",
-    "companyBlog": "Blog",
     "svc": {
       "korporativ-saytlar": {
         "title": "Corporate Websites",
@@ -86,10 +81,6 @@
         "title": "Google Ads",
         "desc": "Fast leads with paid search"
       },
-      "smm-marketing": {
-        "title": "SMM Marketing",
-        "desc": "Brand growth on social media"
-      },
       "ux-ui-dizayn": {
         "title": "UX/UI Design",
         "desc": "User experience and interfaces"
@@ -114,7 +105,8 @@
         "title": "Order a Website",
         "desc": "Start your project today"
       }
-    }
+    },
+    "blog": "Blog"
   },
   "hero": {
     "badge": "Trusted Software Development Company",
@@ -232,6 +224,10 @@
     "title": "Industries we serve",
     "subhead": "We understand the business processes of different industries and offer digital solutions that fit.",
     "items": {
+      "restaurants": {
+        "title": "Restaurants",
+        "desc": "App, bookings and loyalty"
+      },
       "healthcare": {
         "title": "Healthcare",
         "desc": "Clinics and booking systems"
@@ -418,7 +414,8 @@
     "title": "Latest articles",
     "subhead": "Useful reads on IT, SEO and business automation.",
     "viewAll": "View all articles",
-    "readTime": "min read"
+    "readTime": "min read",
+    "readMore": "Read the article"
   },
   "cta": {
     "title": "Ready to Transform Your Business?",
@@ -429,18 +426,14 @@
     "tagline": "A trusted software development company in Uzbekistan. Corporate websites, CRM/ERP systems, AI solutions and mobile apps.",
     "colServices": "Services",
     "colSolutions": "Solutions",
-    "colCompany": "Company",
     "colResources": "Resources",
     "colContact": "Contact",
-    "about": "About Us",
-    "team": "Team",
-    "careers": "Careers",
     "contact": "Contact Us",
     "blog": "Blog",
     "projects": "Projects",
     "faq": "FAQ",
     "allServices": "All services",
-    "workHours": "Mon–Sat: 09:00–18:00",
+    "workHours": "Mon–Sat: 09:00–21:00",
     "rights": "All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",

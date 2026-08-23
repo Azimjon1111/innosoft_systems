@@ -9,11 +9,13 @@ import { cn } from "@/lib/utils";
  */
 export function Reveal({
   as: Tag = "div",
+  id,
   index = 0,
   className,
   children,
 }: {
   as?: "div" | "li" | "article";
+  id?: string;
   index?: number;
   className?: string;
   children: React.ReactNode;
@@ -41,6 +43,7 @@ export function Reveal({
     <Tag
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       ref={ref as any}
+      id={id}
       data-visible={visible}
       style={{ "--reveal-delay": `${Math.min(index * 60, 240)}ms` } as React.CSSProperties}
       className={cn("reveal", className)}

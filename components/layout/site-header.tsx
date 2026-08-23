@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { ChevronDown, ArrowRight, Sun, Moon } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { servicePath, servicesHubPath, projectsPath } from "@/lib/routes";
+import { servicePath, servicesHubPath, projectsPath, industryPath, localizePath } from "@/lib/routes";
 import { serviceGroups } from "@/lib/nav";
 import type { Locale } from "@/i18n/routing";
 
@@ -18,9 +18,36 @@ const LOCALE_LABELS: Record<Locale, string> = {
   en: "English (EN)",
 };
 
-type MenuId = "services" | "industries" | "company" | null;
+type MenuId = "services" | "industries" | null;
+
+// Alohida sahifasi bor sohalar → industryRoutes kaliti; qolganlari bosh sahifadagi bo'limga
+const INDUSTRY_LINKS: Partial<
+  Record<
+    string,
+    | "restoranlar"
+    | "klinikalar"
+    | "ishlab-chiqarish"
+    | "savdo"
+    | "talim"
+    | "logistika"
+    | "qurilish"
+    | "moliya"
+    | "kochmas-mulk"
+  >
+> = {
+  restaurants: "restoranlar",
+  healthcare: "klinikalar",
+  manufacturing: "ishlab-chiqarish",
+  retail: "savdo",
+  education: "talim",
+  logistics: "logistika",
+  construction: "qurilish",
+  finance: "moliya",
+  realestate: "kochmas-mulk",
+};
 
 const INDUSTRY_KEYS = [
+  "restaurants",
   "healthcare",
   "construction",
   "manufacturing",
@@ -159,10 +186,8 @@ export function SiteHeader({ locale }: { locale: Locale }) {
     };
   }, [closeAll]);
 
-  const switchLocalePath = (target: Locale) => {
-    const rest = pathname.replace(/^\/(uz|ru|en)(?=\/|$)/, "") || "/";
-    return `/${target}${rest === "/" ? "" : rest}`;
-  };
+  // Til almashtirilganda manzil segmentlari ham tarjima qilinadi
+  const switchLocalePath = (target: Locale) => localizePath(pathname, target);
 
   const topLink =
     "relative flex h-full items-center gap-1 text-[15px] font-medium text-secondary transition-colors duration-200 hover:text-foreground after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-200 hover:after:scale-x-100";
@@ -277,20 +302,9 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             {t("caseStudies")}
           </Link>
 
-          <button
-            type="button"
-            onMouseEnter={() => scheduleOpen("company")}
-            onClick={() => setOpen(open === "company" ? null : "company")}
-            aria-expanded={open === "company"}
-            aria-controls="mega-company"
-            className={cn(topLink, open === "company" && "text-foreground after:scale-x-100")}
-          >
-            {t("company")}
-            <ChevronDown
-              className={cn("size-4 transition-transform duration-200", open === "company" && "rotate-180")}
-              aria-hidden
-            />
-          </button>
+          <Link href={`/${locale}/blog`} className={topLink}>
+            {t("blog")}
+          </Link>
         </nav>
 
         {/* O'ng blok: tema + til + CTA */}
@@ -414,43 +428,38 @@ export function SiteHeader({ locale }: { locale: Locale }) {
 
           {open === "industries" && (
             <div id="mega-industries" className="grid grid-cols-3 gap-x-10 gap-y-1 py-10">
-              {INDUSTRY_KEYS.map((key) => (
-                <a
-                  key={key}
-                  href="#industries"
-                  onClick={closeAll}
-                  className="group/item rounded-md px-3 py-2.5 -mx-3 transition-colors duration-150 hover:bg-white/[0.04]"
-                >
-                  <span className="block text-[15px] font-medium text-foreground/90 group-hover/item:text-foreground">
-                    {tInd(`items.${key}.title`)}
-                  </span>
-                  <span className="mt-0.5 block text-[13px] text-tertiary">
-                    {tInd(`items.${key}.desc`)}
-                  </span>
-                </a>
-              ))}
+              {INDUSTRY_KEYS.map((key) => {
+                const inner = (
+                  <>
+                    <span className="block text-[15px] font-medium text-foreground/90 group-hover/item:text-foreground">
+                      {tInd(`items.${key}.title`)}
+                    </span>
+                    <span className="mt-0.5 block text-[13px] text-tertiary">
+                      {tInd(`items.${key}.desc`)}
+                    </span>
+                  </>
+                );
+                const cls =
+                  "group/item rounded-md px-3 py-2.5 -mx-3 transition-colors duration-150 hover:bg-white/[0.04]";
+                const linkKey = INDUSTRY_LINKS[key];
+                return linkKey ? (
+                  <Link
+                    key={key}
+                    href={industryPath(locale, linkKey)}
+                    onClick={closeAll}
+                    className={cls}
+                  >
+                    {inner}
+                  </Link>
+                ) : (
+                  <a key={key} href="#industries" onClick={closeAll} className={cls}>
+                    {inner}
+                  </a>
+                );
+              })}
             </div>
           )}
 
-          {open === "company" && (
-            <div id="mega-company" className="flex gap-10 py-10">
-              {[
-                { label: t("companyAbout"), href: `/${locale}/about` },
-                { label: t("companyTeam"), href: `/${locale}/team` },
-                { label: t("companyCareers"), href: `/${locale}/careers` },
-                { label: t("companyBlog"), href: `/${locale}/blog` },
-              ].map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={closeAll}
-                  className="text-[15px] font-medium text-foreground/90 transition-colors hover:text-accent"
-                >
-                  {item.label}
-                </Link>
-              ))}
-            </div>
-          )}
         </div>
       </div>
 
@@ -520,13 +529,23 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   <ul className="grid grid-cols-1 gap-x-10 pb-6 sm:grid-cols-2 lg:grid-cols-3">
                     {INDUSTRY_KEYS.map((key) => (
                       <li key={key}>
-                        <a
-                          href="#industries"
-                          onClick={() => setMenuOpen(false)}
-                          className="block py-1.5 text-[15px] text-secondary transition-colors hover:text-foreground"
-                        >
-                          {tInd(`items.${key}.title`)}
-                        </a>
+                        {INDUSTRY_LINKS[key] ? (
+                          <Link
+                            href={industryPath(locale, INDUSTRY_LINKS[key])}
+                            onClick={() => setMenuOpen(false)}
+                            className="block py-1.5 text-[15px] text-secondary transition-colors hover:text-foreground"
+                          >
+                            {tInd(`items.${key}.title`)}
+                          </Link>
+                        ) : (
+                          <a
+                            href="#industries"
+                            onClick={() => setMenuOpen(false)}
+                            className="block py-1.5 text-[15px] text-secondary transition-colors hover:text-foreground"
+                          >
+                            {tInd(`items.${key}.title`)}
+                          </a>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -542,32 +561,15 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
                 </Link>
 
-                <MenuAccordion
-                  id="company"
-                  label={t("company")}
-                  delay={180}
-                  open={acc === "company"}
-                  onToggle={() => setAcc(acc === "company" ? null : "company")}
+                <Link
+                  href={`/${locale}/blog`}
+                  onClick={() => setMenuOpen(false)}
+                  style={{ "--d": "180ms" } as React.CSSProperties}
+                  className="menu-item flex items-center justify-between border-b border-line py-5 text-xl font-semibold tracking-[-0.02em] transition-colors hover:text-accent lg:text-3xl"
                 >
-                  <ul className="pb-6">
-                    {[
-                      { label: t("companyAbout"), href: `/${locale}/about` },
-                      { label: t("companyTeam"), href: `/${locale}/team` },
-                      { label: t("companyCareers"), href: `/${locale}/careers` },
-                      { label: t("companyBlog"), href: `/${locale}/blog` },
-                    ].map((item) => (
-                      <li key={item.href}>
-                        <Link
-                          href={item.href}
-                          onClick={() => setMenuOpen(false)}
-                          className="block py-1.5 text-[15px] text-secondary transition-colors hover:text-foreground"
-                        >
-                          {item.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </MenuAccordion>
+                  {t("blog")}
+                  <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
+                </Link>
 
                 <a
                   href="#contact"

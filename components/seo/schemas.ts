@@ -20,6 +20,15 @@ export function organizationSchema(locale: Locale) {
       addressCountry: "UZ",
     },
     areaServed: "UZ",
+    // Ish vaqti — footerdagi yozuv bilan bir xil bo'lishi shart
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "09:00",
+        closes: "21:00",
+      },
+    ],
     sameAs: [CONTACT.telegram, CONTACT.instagram, CONTACT.linkedin],
     contactPoint: {
       "@type": "ContactPoint",

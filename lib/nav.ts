@@ -22,10 +22,10 @@ export const serviceGroups = {
     "mobile-ilovlar",
     "ux-ui-dizayn",
   ],
+  // SMM xizmati ko'rsatilmaydi (2026-08-22, mijoz qarori) — menyudan olib tashlangan
   groupGrowth: [
     "seo-xizmatlar",
     "kontekst-reklama",
-    "smm-marketing",
     "sayt-texnik-xizmat",
     "it-konsalting",
   ],

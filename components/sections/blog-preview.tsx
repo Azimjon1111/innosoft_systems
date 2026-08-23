@@ -1,31 +1,21 @@
 import { getTranslations } from "next-intl/server";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Clock } from "lucide-react";
 import { Section } from "@/components/ui/section";
 import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Reveal } from "@/components/ui/reveal";
-import { getBlogs, mediaUrl } from "@/lib/api";
+import { BLOG_POSTS } from "@/content/blog";
+import { blogPath, blogPostPath } from "@/lib/routes";
+import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
 
 export async function BlogPreview({ locale }: { locale: Locale }) {
-  const [t, posts] = await Promise.all([getTranslations("blog"), getBlogs(3)]);
+  const t = await getTranslations("blog");
+  const posts = BLOG_POSTS.slice(0, 3);
 
   if (posts.length === 0) return null;
-
-  const formatDate = (iso?: string) => {
-    if (!iso) return null;
-    try {
-      return new Intl.DateTimeFormat(locale === "uz" ? "uz-UZ" : locale, {
-        day: "numeric",
-        month: "long",
-        year: "numeric",
-      }).format(new Date(iso));
-    } catch {
-      return null;
-    }
-  };
 
   return (
     <Section id="blog" labelledBy="blog-title" density="mid">
@@ -39,37 +29,36 @@ export async function BlogPreview({ locale }: { locale: Locale }) {
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {posts.map((post, i) => {
-            const img = mediaUrl(post.image);
-            const date = formatDate(post.createdAt);
-            const slug =
-              typeof post.slug === "string"
-                ? post.slug
-                : post.slug?.[locale] ?? post.slug?.uz;
-            const href = `/${locale}/blog/${slug ?? post._id}`;
+            const c = post.content[locale];
             return (
-              <Reveal as="article" key={post._id} index={i}>
+              <Reveal as="article" key={post.slug} index={i}>
                 <Link
-                  href={href}
-                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line bg-surface transition-colors duration-200 hover:border-line-strong"
+                  href={blogPostPath(locale, post.slug)}
+                  className="group flex h-full flex-col overflow-hidden border border-line bg-surface transition-colors duration-200 hover:border-line-strong"
                 >
-                  {img && (
+                  <div className="relative aspect-video overflow-hidden">
                     <Image
-                      src={img}
-                      alt=""
-                      width={480}
-                      height={270}
+                      src={post.cover}
+                      alt={c.coverAlt}
+                      fill
                       sizes="(min-width: 768px) 400px, 100vw"
-                      className="aspect-video w-full object-cover"
+                      className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                  )}
+                  </div>
                   <div className="flex flex-1 flex-col p-6">
                     <h3 className="text-lg font-semibold leading-snug tracking-[-0.01em] transition-colors group-hover:text-accent">
-                      {post.title[locale] ?? post.title.uz}
+                      {c.title}
                     </h3>
                     <p className="mt-2.5 line-clamp-3 flex-1 text-[15px] leading-relaxed text-secondary">
-                      {post.excerpt?.[locale] ?? post.excerpt?.uz}
+                      {c.excerpt}
                     </p>
-                    {date && <p className="mt-4 text-[13px] text-tertiary">{date}</p>}
+                    <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-tertiary">
+                      <span>{formatBlogDate(post.date, locale)}</span>
+                      <span className="inline-flex items-center gap-1.5">
+                        <Clock className="size-3.5" aria-hidden />
+                        {post.readingMinutes} {t("readTime")}
+                      </span>
+                    </div>
                   </div>
                 </Link>
               </Reveal>
@@ -79,7 +68,7 @@ export async function BlogPreview({ locale }: { locale: Locale }) {
 
         <Reveal className="mt-12 text-center">
           <Link
-            href={`/${locale}/blog`}
+            href={blogPath(locale)}
             className="group inline-flex items-center gap-2 text-[15px] font-semibold text-accent transition-colors hover:text-foreground"
           >
             {t("viewAll")}

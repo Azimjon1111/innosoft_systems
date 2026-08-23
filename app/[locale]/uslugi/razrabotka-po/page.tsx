@@ -1,0 +1,69 @@
+import { setRequestLocale } from "next-intl/server";
+import { hasLocale } from "next-intl";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { routing, type Locale } from "@/i18n/routing";
+import { ServicePage } from "@/components/pages/service-page";
+import { MvpSprints } from "@/components/sections/mvp-sprints";
+import { CUSTOM_SOFTWARE } from "@/content/services/custom-software";
+import { servicePath } from "@/lib/routes";
+import { SITE_URL } from "@/lib/constants";
+
+/** ru: /ru/uslugi/razrabotka-po — razrabotka PO */
+const PAGE_LOCALE = "ru" as const;
+
+export function generateStaticParams() {
+  return [{ locale: PAGE_LOCALE }];
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (locale !== PAGE_LOCALE) return {};
+  setRequestLocale(locale);
+  const c = CUSTOM_SOFTWARE[PAGE_LOCALE];
+  const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "dasturiy-taminot")}`;
+  return {
+    title: c.meta.title,
+    description: c.meta.description,
+    alternates: {
+      canonical: url,
+      languages: {
+        uz: `${SITE_URL}${servicePath("uz", "dasturiy-taminot")}`,
+        ru: `${SITE_URL}${servicePath("ru", "dasturiy-taminot")}`,
+        en: `${SITE_URL}${servicePath("en", "dasturiy-taminot")}`,
+        "x-default": `${SITE_URL}${servicePath("uz", "dasturiy-taminot")}`,
+      },
+    },
+    openGraph: {
+      title: c.meta.title,
+      description: c.meta.description,
+      url,
+      type: "website",
+      locale: PAGE_LOCALE,
+    },
+    robots: { index: true, follow: true },
+  };
+}
+
+export default async function Page({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  // Bu manzil faqat o'z tilida ochiladi (boshqa tilda 404)
+  if (!hasLocale(routing.locales, locale) || locale !== PAGE_LOCALE) notFound();
+  setRequestLocale(locale);
+  return (
+    <ServicePage
+      locale={locale as Locale}
+      content={CUSTOM_SOFTWARE}
+      serviceKey="dasturiy-taminot"
+      visual={<MvpSprints locale={PAGE_LOCALE} />}
+    />
+  );
+}
