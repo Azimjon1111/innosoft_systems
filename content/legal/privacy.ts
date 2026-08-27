@@ -5,9 +5,9 @@ import type { LegalDoc } from "./types";
 export const PRIVACY: Record<Locale, LegalDoc> = {
   uz: {
     meta: {
-      title: "Maxfiylik siyosati — Innosoft Systems",
+      title: "Maxfiylik siyosati",
       description:
-        "Innosoft Systems shaxsiy ma'lumotlarni qanday to'plashi, ishlatishi va himoya qilishi. O'zbekiston Respublikasining shaxsiy ma'lumotlar to'g'risidagi qonunchiligiga muvofiq.",
+        "Innosoft Systems shaxsiy ma'lumotlarni qanday to'plashi, ishlatishi va himoya qilishi — O'zbekiston qonunchiligiga muvofiq.",
     },
     hero: {
       eyebrow: "Huquqiy hujjatlar",
@@ -202,7 +202,7 @@ export const PRIVACY: Record<Locale, LegalDoc> = {
 
   ru: {
     meta: {
-      title: "Политика конфиденциальности — Innosoft Systems",
+      title: "Политика конфиденциальности",
       description:
         "Как Innosoft Systems собирает, использует и защищает персональные данные. В соответствии с законодательством Республики Узбекистан о персональных данных.",
     },
@@ -399,7 +399,7 @@ export const PRIVACY: Record<Locale, LegalDoc> = {
 
   en: {
     meta: {
-      title: "Privacy Policy — Innosoft Systems",
+      title: "Privacy Policy",
       description:
         "How Innosoft Systems collects, uses and protects personal data, in line with the personal data legislation of the Republic of Uzbekistan.",
     },

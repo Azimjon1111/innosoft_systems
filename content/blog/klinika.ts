@@ -11,7 +11,7 @@ export const KLINIKA_POST: BlogPost = {
       title: "Klinika va tibbiy muassasalar uchun veb sayt — nima uchun bu zarurat?",
       excerpt:
         "Klinikangiz uchun veb sayt nima beradi? Onlayn navbat, shifokorlar haqida ma'lumot, ishonch va yangi bemorlar. 2026 yilda tibbiy muassasangizni onlayn olib boring.",
-      metaTitle: "Klinika uchun veb sayt — onlayn navbat va yangi bemorlar | Innosoft Systems",
+      metaTitle: "Klinika uchun veb sayt — onlayn navbat va yangi bemorlar",
       metaDescription:
         "Klinika sayti nima beradi: onlayn navbat, shifokorlar profili, aniq narxlar, SEO va korporativ mijozlar. Toshkentda tibbiy muassasa uchun sayt yaratish.",
       category: "Soha uchun sayt",
@@ -105,6 +105,16 @@ export const KLINIKA_POST: BlogPost = {
             { v: "90%", l: "bosishlar qidiruvning birinchi sahifasiga tegishli" },
           ],
         },
+        
+        {
+          k: "links",
+          h: "Aloqador xizmatlar",
+          items: [
+            { label: "Klinikalar uchun raqamli tizim", href: "/uz/sohalar/klinikalar" },
+            { label: "Korporativ sayt yaratish", href: "/uz/xizmatlar/korporativ-saytlar" },
+            { label: "Mobil ilova yaratish", href: "/uz/xizmatlar/mobile-ilovlar" },
+          ],
+        },
         { k: "h2", text: "Korporativ mijozlar va sug'urta kompaniyalari" },
         {
           k: "p",
@@ -126,7 +136,7 @@ export const KLINIKA_POST: BlogPost = {
       title: "Сайт для клиники и медицинского центра — зачем он нужен?",
       excerpt:
         "Что даёт сайт вашей клинике: онлайн-запись, профили врачей, доверие и новые пациенты. Выводим медицинское учреждение в онлайн в 2026 году.",
-      metaTitle: "Сайт для клиники — онлайн-запись и новые пациенты | Innosoft Systems",
+      metaTitle: "Сайт для клиники — онлайн-запись и новые пациенты",
       metaDescription:
         "Что даёт сайт клинике: онлайн-запись, профили врачей, прозрачные цены, SEO и корпоративные клиенты. Разработка сайта для медцентра в Ташкенте.",
       category: "Сайт для отрасли",
@@ -220,6 +230,16 @@ export const KLINIKA_POST: BlogPost = {
             { v: "90%", l: "кликов приходится на первую страницу выдачи" },
           ],
         },
+        
+        {
+          k: "links",
+          h: "Связанные услуги",
+          items: [
+            { label: "Цифровая система для клиник", href: "/ru/otrasli/kliniki" },
+            { label: "Корпоративные сайты", href: "/ru/uslugi/korporativnye-sayty" },
+            { label: "Мобильные приложения", href: "/ru/uslugi/mobilnye-prilojenie" },
+          ],
+        },
         { k: "h2", text: "Корпоративные клиенты и страховые компании" },
         {
           k: "p",
@@ -241,7 +261,7 @@ export const KLINIKA_POST: BlogPost = {
       title: "A Website for Clinics and Medical Centres — Why It Is Essential",
       excerpt:
         "What a website gives your clinic: online booking, doctor profiles, trust and new patients. Take your medical practice online in 2026.",
-      metaTitle: "Website for a clinic — online booking and new patients | Innosoft Systems",
+      metaTitle: "Website for a clinic — online booking and new patients",
       metaDescription:
         "What a clinic website delivers: online booking, doctor profiles, transparent pricing, SEO and corporate clients. Medical website development in Tashkent.",
       category: "Industry guide",
@@ -333,6 +353,16 @@ export const KLINIKA_POST: BlogPost = {
             { v: "77%", l: "of patients search for a clinic online first" },
             { v: "+40%", l: "more new patients at clinics with online booking" },
             { v: "90%", l: "of clicks go to the first page of results" },
+          ],
+        },
+        
+        {
+          k: "links",
+          h: "Related services",
+          items: [
+            { label: "A digital system for clinics", href: "/en/industries/clinics" },
+            { label: "Corporate websites", href: "/en/services/corporate-websites" },
+            { label: "Mobile app development", href: "/en/services/mobile-apps" },
           ],
         },
         { k: "h2", text: "Corporate clients and insurers" },

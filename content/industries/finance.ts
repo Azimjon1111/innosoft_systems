@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const FINANCE: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Moliya tashkilotlari uchun raqamli tizim — onlayn ariza, portfel, mijoz kabineti | Innosoft Systems",
+      title: "Moliya tashkilotlari uchun raqamli tizim",
       description:
-        "MFO, lizing, sug'urta va lombardlar uchun: onlayn ariza va skoring, mijoz kabineti, to'lov eslatmalari, portfel monitoringi, tasdiqlash zanjiri va rahbar analitikasi. 14 ta g'oya — har biri samarasi bilan.",
+        "MFO va lizing uchun: onlayn ariza, skoring, mijoz kabineti, to'lov eslatmalari, portfel monitoringi. 14 ta g'oya — samarasi bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Moliya",
@@ -271,6 +271,27 @@ export const FINANCE: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Hisobot tayyorlash vaqti" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["veb-ilovalar", "dasturiy-taminot", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Regulator talablariga mos keladimi?',
+          a: "Ha — audit izi, kirish nazorati va hisobot shablonlari boshidan qonun talablariga moslab quriladi; hisobotlar bir tugmada yig'iladi.",
+        },
+        {
+          q: "Mavjud bazadagi ma'lumotlar ko'chadimi?",
+          a: "Ha — Excel yoki eski dasturdagi shartnomalar va mijozlar bazasini yangi tizimga biz ko'chirib beramiz.",
+        },
+        {
+          q: 'Tizim qancha vaqtda joriy etiladi?',
+          a: 'Onlayn ariza va mijoz kabineti bilan birinchi bosqich 2–3 oy; skoring va portfel monitoringi keyingi bosqichda.',
+        },
+      ],
+    },
     cta: {
       h: "Tashkilotingiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada moliya tashkilotingiz uchun qaysi modullar eng katta samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +301,9 @@ export const FINANCE: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Цифровая система для финансовых организаций — онлайн-заявка, портфель, кабинет клиента | Innosoft Systems",
+      title: "Цифровая система для финансовых организаций",
       description:
-        "Для МФО, лизинга, страхования и ломбардов: онлайн-заявка и скоринг, кабинет клиента, напоминания об оплате, мониторинг портфеля, цепочка согласования и аналитика руководителя. 14 идей с эффектом.",
+        "Для МФО и лизинга: онлайн-заявка, скоринг, кабинет клиента, напоминания об оплате, мониторинг портфеля. 14 идей с эффектом.",
     },
     hero: {
       eyebrow: "Отрасли · Финансы",
@@ -546,6 +567,27 @@ export const FINANCE: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Времени на отчётность" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["veb-ilovalar", "dasturiy-taminot", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Соответствует ли это требованиям регулятора?',
+          a: 'Да — аудиторский след, контроль доступа и шаблоны отчётности строятся под требования закона с самого начала; отчёты собираются одной кнопкой.',
+        },
+        {
+          q: 'Перенесутся ли данные из текущей базы?',
+          a: 'Да — договоры и базу клиентов из Excel или старой программы переносим в новую систему мы.',
+        },
+        {
+          q: 'Сколько занимает внедрение?',
+          a: 'Первый этап с онлайн-заявкой и кабинетом клиента — 2–3 месяца; скоринг и мониторинг портфеля — следующим этапом.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашей организации",
       p: "На бесплатной консультации определим, какие модули дадут вашей организации наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +597,9 @@ export const FINANCE: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "A Digital System for Financial Organisations — Online Applications, Portfolio, Client Portal | Innosoft Systems",
+      title: "A Digital System for Financial Organisations",
       description:
-        "For MFIs, leasing, insurance and pawnshops: online applications with scoring, a client portal, payment reminders, portfolio monitoring, approval chains and executive analytics. 14 ideas with their effects.",
+        "For MFIs and leasing: online applications, scoring, a client portal, reminders and portfolio monitoring. 14 ideas with effects.",
     },
     hero: {
       eyebrow: "Industries · Finance",
@@ -819,6 +861,27 @@ export const FINANCE: Record<Locale, IndustryContent> = {
         { v: "×3", l: "Application review speed" },
         { v: "−50%", l: "Calls to operators" },
         { v: "−80%", l: "Reporting time" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["veb-ilovalar", "dasturiy-taminot", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'Does it meet regulatory requirements?',
+          a: 'Yes — the audit trail, access control and report templates are built to legal requirements from day one; reports assemble in one click.',
+        },
+        {
+          q: 'Will data migrate from our current base?',
+          a: 'Yes — we migrate contracts and the client base from Excel or your old software ourselves.',
+        },
+        {
+          q: 'How long does implementation take?',
+          a: 'The first stage with online applications and the client portal takes 2–3 months; scoring and portfolio monitoring follow.',
+        },
       ],
     },
     cta: {

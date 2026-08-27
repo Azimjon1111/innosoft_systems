@@ -12,7 +12,7 @@ const uz: ServiceContent = {
   meta: {
     title: "ERP tizim yaratish va joriy qilish — 45 mln so'mdan",
     description:
-      "Korxona uchun individual ERP tizim yaratish 45 mln so'mdan. Ombor, ishlab chiqarish, moliya, xaridlar va HR bitta bazada. To'liq versiya — 90 mln so'm. Toshkent, 1C bilan integratsiya.",
+      "Korxona uchun individual ERP tizim yaratish 45 mln so'mdan. Ombor, ishlab chiqarish, moliya, xaridlar va HR bitta bazada. To'liq versiya — 90 mln so'm.",
   },
   hero: {
     eyebrow: "ERP tizim / Korxona boshqaruvi",
@@ -305,7 +305,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка и внедрение ERP — от 45 млн сум",
     description:
-      "Разработка индивидуальной ERP-системы для предприятия от 45 млн сум. Склад, производство, финансы, закупки и HR в одной базе. Полная версия — 90 млн сум. Ташкент, интеграция с 1С.",
+      "Разработка индивидуальной ERP-системы для предприятия от 45 млн сум. Склад, производство, финансы, закупки и HR в одной базе. Полная версия — 90 млн сум.",
   },
   hero: {
     eyebrow: "ERP-система / Управление предприятием",
@@ -598,7 +598,7 @@ const en: ServiceContent = {
   meta: {
     title: "ERP system development — from 45M UZS",
     description:
-      "Custom ERP system development for your enterprise from 45M UZS. Warehouse, production, finance, purchasing and HR in one database. Full version — 90M UZS. Tashkent, 1C integration.",
+      "Custom ERP system development for your enterprise from 45M UZS. Warehouse, production, finance, purchasing and HR in one database. Full version — 90M UZS.",
   },
   hero: {
     eyebrow: "ERP system / Enterprise management",

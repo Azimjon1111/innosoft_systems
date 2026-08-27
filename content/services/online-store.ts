@@ -15,7 +15,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Internet do'kon yaratish — narxi 15 mln so'mdan",
     description:
-      "Internet do'kon (onlayn magazin) yaratish 15 mln so'mdan. Admin panel, Payme va Click to'lovlari, yetkazib berish va ombor hisobi. To'liq variant — 30 mln so'm. Toshkent, uch tilda.",
+      "Internet do'kon (onlayn magazin) yaratish 15 mln so'mdan. Admin panel, Payme va Click to'lovlari, yetkazib berish va ombor hisobi. To'liq variant — 30 mln so'm.",
   },
   hero: {
     eyebrow: "Internet do'kon / Onlayn magazin",
@@ -611,7 +611,7 @@ const en: ServiceContent = {
   meta: {
     title: "Online store development — from 15M UZS",
     description:
-      "Online store (e-commerce) development from 15M UZS. Admin panel, Payme and Click payments, delivery and stock control. Full version — 30M UZS. Tashkent, in three languages.",
+      "Online store (e-commerce) development from 15M UZS. Admin panel, Payme and Click payments, delivery and stock control. Full version — 30M UZS.",
   },
   hero: {
     eyebrow: "Online store / E-commerce",

@@ -6,7 +6,6 @@ export const serviceGroups = {
     "lending-saytlar",
     "vizitka-saytlar",
     "startap-saytlar",
-    "sayt-redizayn",
   ],
   groupBusiness: [
     "crm-tizimlar",

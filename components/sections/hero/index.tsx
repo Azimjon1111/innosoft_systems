@@ -22,7 +22,7 @@ export async function Hero({ locale }: { locale: Locale }) {
       desc: t("subhead"),
       ctaLabel: t("ctaPrimary"),
       ctaHref: "#contact",
-      media: { type: "video", src: "/assets/video/hero-1.mp4" },
+      media: { type: "video", src: "/assets/video/hero-1.mp4", poster: "/assets/img/hero-1-poster.webp" },
     },
     {
       key: "ai",
@@ -31,7 +31,7 @@ export async function Hero({ locale }: { locale: Locale }) {
       desc: t("slides.ai.desc"),
       ctaLabel: t("slides.ai.cta"),
       ctaHref: servicePath(locale, "ai-chatbotlar"),
-      media: { type: "video", src: "/assets/video/hero-2.mp4" },
+      media: { type: "video", src: "/assets/video/hero-2.mp4", poster: "/assets/img/hero-2-poster.webp" },
     },
     {
       key: "cases",

@@ -16,7 +16,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Bir sahifali sayt yaratish — landing page narxi",
     description:
-      "Bir sahifali sayt (landing page) yaratish 4 mln so'mdan. Adminka va animatsiyali variant — 12 mln so'm. Mobilga moslashgan, tez yuklanadigan, SEO'ga tayyor sayt. Toshkent, 5–10 kunda topshiramiz.",
+      "Bir sahifali sayt (landing page) yaratish 4 mln so'mdan. Adminka va animatsiyali variant — 12 mln so'm.",
   },
   hero: {
     eyebrow: "Bir sahifali sayt / Landing page",
@@ -303,7 +303,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Создание одностраничного сайта — цена лендинга",
     description:
-      "Создание одностраничного сайта (landing page) от 4 млн сум. Вариант с админкой и анимацией — 12 млн сум. Адаптив под мобильные, быстрая загрузка, готовность к SEO. Ташкент, срок 5–10 дней.",
+      "Создание одностраничного сайта (landing page) от 4 млн сум. Вариант с админкой и анимацией — 12 млн сум.",
   },
   hero: {
     eyebrow: "Одностраничный сайт / Landing page",
@@ -590,7 +590,7 @@ const en: ServiceContent = {
   meta: {
     title: "One-page website development — landing page price",
     description:
-      "One-page website (landing page) development from 4M UZS. Version with an admin panel and animation — 12M UZS. Mobile-first, fast-loading and SEO-ready. Tashkent, delivered in 5–10 days.",
+      "One-page website (landing page) development from 4M UZS. Version with an admin panel and animation — 12M UZS. Mobile-first, fast-loading and SEO-ready.",
   },
   hero: {
     eyebrow: "One-page website / Landing page",

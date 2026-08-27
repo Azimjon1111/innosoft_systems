@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const LOGISTICS: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Logistika uchun raqamli tizim — yuk kuzatuvi, marshrut, TMS | Innosoft Systems",
+      title: "Logistika uchun raqamli tizim",
       description:
-        "Logistika kompaniyalari uchun: yuk kuzatuvi real vaqtda, marshrut optimallashuvi, haydovchi ilovasi, dispetcher paneli, reys rentabelligi va rahbar analitikasi. 14 ta g'oya — har biri samarasi bilan.",
+        "Logistika uchun: yuk kuzatuvi, marshrut optimallashuvi, haydovchi ilovasi, dispetcher paneli. 14 ta g'oya — samarasi bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Logistika",
@@ -271,6 +271,31 @@ export const LOGISTICS: Record<Locale, IndustryContent> = {
         { v: "−90%", l: "Qog'oz hujjatlar" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["dasturiy-taminot", "mobile-ilovlar", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["logistatrans", "logistatrans-app", "grandpharm"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Tizim qancha vaqtda joriy etiladi?',
+          a: 'Kuzatuv, haydovchi ilovasi va dispetcher paneli bilan birinchi bosqich odatda 2–3 oyda ishga tushadi.',
+        },
+        {
+          q: 'Mavjud GPS trekerlarimiz bilan ishlaydimi?',
+          a: 'Ha — Wialon va boshqa mashhur GPS provayderlar bilan ulanamiz; qurilmalarni almashtirish shart emas.',
+        },
+        {
+          q: 'Haydovchilar ilovani qabul qiladimi?',
+          a: "Ilova 3 ta tugmali soddalikda: reys, navigatsiya, tasdiq. Telegram-bot varianti ham bor — ilova o'rnatishni istamaganlar uchun.",
+        },
+      ],
+    },
     cta: {
       h: "Kompaniyangiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada logistikangiz uchun qaysi modullar eng katta samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const LOGISTICS: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Цифровая система для логистики — трекинг грузов, маршруты, TMS | Innosoft Systems",
+      title: "Цифровая система для логистики",
       description:
-        "Для логистических компаний: трекинг грузов в реальном времени, оптимизация маршрутов, приложение водителя, панель диспетчера, рентабельность рейсов и аналитика руководителя. 14 идей с эффектом.",
+        "Для логистики: трекинг грузов, оптимизация маршрутов, приложение водителя, панель диспетчера. 14 идей с расчётом эффекта.",
     },
     hero: {
       eyebrow: "Отрасли · Логистика",
@@ -546,6 +571,31 @@ export const LOGISTICS: Record<Locale, IndustryContent> = {
         { v: "−90%", l: "Бумажных документов" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["dasturiy-taminot", "mobile-ilovlar", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["logistatrans", "logistatrans-app", "grandpharm"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Сколько занимает внедрение?',
+          a: 'Первый этап с трекингом, приложением водителя и панелью диспетчера обычно запускается за 2–3 месяца.',
+        },
+        {
+          q: 'Работает ли это с нашими GPS-трекерами?',
+          a: 'Да — подключаемся к Wialon и другим популярным GPS-провайдерам; менять оборудование не нужно.',
+        },
+        {
+          q: 'Примут ли водители приложение?',
+          a: 'Приложение просто как три кнопки: рейс, навигация, подтверждение. Есть и вариант с Telegram-ботом для тех, кто не ставит приложения.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашей компании",
       p: "На бесплатной консультации определим, какие модули дадут вашей логистике наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const LOGISTICS: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "A Digital System for Logistics — Cargo Tracking, Routing, TMS | Innosoft Systems",
+      title: "A Digital System for Logistics",
       description:
-        "For logistics companies: real-time cargo tracking, route optimisation, a driver app, a dispatcher panel, per-trip profitability and executive analytics. 14 ideas with their effects.",
+        "For logistics: cargo tracking, route optimisation, a driver app and a dispatcher panel. 14 ideas — each with its effect.",
     },
     hero: {
       eyebrow: "Industries · Logistics",
@@ -819,6 +869,31 @@ export const LOGISTICS: Record<Locale, IndustryContent> = {
         { v: "±2%", l: "Trip profit accuracy" },
         { v: "−30%", l: "Overdue receivables" },
         { v: "−90%", l: "Paper documents" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["dasturiy-taminot", "mobile-ilovlar", "telegram-botlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["logistatrans", "logistatrans-app", "grandpharm"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'How long does implementation take?',
+          a: 'The first stage with tracking, the driver app and the dispatcher panel usually launches in 2–3 months.',
+        },
+        {
+          q: 'Does it work with our existing GPS trackers?',
+          a: 'Yes — we connect to Wialon and other popular GPS providers; no need to replace hardware.',
+        },
+        {
+          q: 'Will drivers accept the app?',
+          a: "It's as simple as three buttons: trip, navigation, confirmation. There's also a Telegram-bot option for those who won't install apps.",
+        },
       ],
     },
     cta: {

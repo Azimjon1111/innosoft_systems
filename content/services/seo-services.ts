@@ -304,7 +304,7 @@ const ru: ServiceContent = {
   meta: {
     title: "SEO-услуги — продвижение сайта в Google",
     description:
-      "SEO-оптимизация: технический аудит, ключевые слова, контент и ссылки. Постоянный бесплатный поток клиентов из Google. Цена индивидуальная — факторы и процесс на странице.",
+      "SEO-оптимизация: технический аудит, ключевые слова, контент и ссылки. Постоянный бесплатный поток клиентов из Google.",
   },
   hero: {
     eyebrow: "SEO / Поисковая оптимизация",
@@ -595,7 +595,7 @@ const en: ServiceContent = {
   meta: {
     title: "SEO services — ranking your website in Google",
     description:
-      "SEO optimisation: technical audit, keywords, content and links. A steady stream of free customers from Google. Pricing is individual — the factors and process are on this page.",
+      "SEO optimisation: technical audit, keywords, content and links. A steady stream of free customers from Google.",
   },
   hero: {
     eyebrow: "SEO / Search optimisation",

@@ -7,7 +7,9 @@ export type BlogBlock =
   | { k: "list"; items: { t: string; d?: string }[] }
   | { k: "img"; src: string; alt: string; caption?: string }
   | { k: "quote"; text: string }
-  | { k: "stats"; items: { v: string; l: string }[] };
+  | { k: "stats"; items: { v: string; l: string }[] }
+  // Kontent ichidan xizmat/sahifalarga o'tish — ichki bog'lanish uchun
+  | { k: "links"; h: string; items: { label: string; href: string }[] };
 
 export interface BlogLocaleContent {
   title: string;

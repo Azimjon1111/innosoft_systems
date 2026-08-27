@@ -11,7 +11,7 @@ const uz: ServiceContent = {
   meta: {
     title: "UX/UI dizayn xizmati — narxi 15 mln so'mdan",
     description:
-      "Sayt va mobil ilova uchun UX/UI dizayn 15 mln so'mdan: tadqiqot, prototip, Figma maketi va dizayn tizimi. To'liq loyiha — 35 mln so'm. Faqat chiroyli emas, sotadigan interfeys.",
+      "Sayt va mobil ilova uchun UX/UI dizayn 15 mln so'mdan: tadqiqot, prototip, Figma maketi va dizayn tizimi. To'liq loyiha — 35 mln so'm.",
   },
   hero: {
     eyebrow: "UX/UI dizayn",
@@ -297,7 +297,7 @@ const ru: ServiceContent = {
   meta: {
     title: "UX/UI дизайн — цена от 15 млн сум",
     description:
-      "UX/UI дизайн сайта и мобильного приложения от 15 млн сум: исследование, прототип, макет в Figma и дизайн-система. Полный проект — 35 млн сум. Не просто красиво, а продающе.",
+      "UX/UI дизайн сайта и мобильного приложения от 15 млн сум: исследование, прототип, макет в Figma и дизайн-система. Полный проект — 35 млн сум.",
   },
   hero: {
     eyebrow: "UX/UI дизайн",
@@ -583,7 +583,7 @@ const en: ServiceContent = {
   meta: {
     title: "UX/UI design services — from 15M UZS",
     description:
-      "UX/UI design for websites and mobile apps from 15M UZS: research, prototype, Figma mockups and a design system. Full product — 35M UZS. Not just attractive, but built to convert.",
+      "UX/UI design for websites and mobile apps from 15M UZS: research, prototype, Figma mockups and a design system. Full product — 35M UZS.",
   },
   hero: {
     eyebrow: "UX/UI design",

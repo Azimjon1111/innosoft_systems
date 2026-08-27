@@ -13,7 +13,7 @@ const uz: ServiceContent = {
   meta: {
     title: "IT autsorsing — dasturchi va jamoa oyiga 15 mln so'mdan",
     description:
-      "IT autsorsing: tajribali dasturchi yoki to'liq jamoa oyiga 15 mln so'mdan. Ishga qabul, soliq va ta'til tashvishisiz. Kichik jamoa — oyiga 45 mln so'mdan. Toshkent va masofadan.",
+      "IT autsorsing: tajribali dasturchi yoki to'liq jamoa oyiga 15 mln so'mdan. Ishga qabul, soliq va ta'til tashvishisiz. Kichik jamoa — oyiga 45 mln so'mdan.",
   },
   hero: {
     eyebrow: "IT autsorsing / Masofaviy jamoa",
@@ -300,7 +300,7 @@ const ru: ServiceContent = {
   meta: {
     title: "IT-аутсорсинг — разработчик и команда от 15 млн сум в месяц",
     description:
-      "IT-аутсорсинг: опытный разработчик или полноценная команда от 15 млн сум в месяц. Без найма, налогов и отпусков. Небольшая команда — от 45 млн сум в месяц. Ташкент и удалённо.",
+      "IT-аутсорсинг: опытный разработчик или полноценная команда от 15 млн сум в месяц. Без найма, налогов и отпусков. Небольшая команда — от 45 млн сум в месяц.",
   },
   hero: {
     eyebrow: "IT-аутсорсинг / Удалённая команда",
@@ -587,7 +587,7 @@ const en: ServiceContent = {
   meta: {
     title: "IT outsourcing — developers and teams from 15M UZS per month",
     description:
-      "IT outsourcing: an experienced developer or a full team from 15M UZS per month. No hiring, taxes or holiday admin. A small team — from 45M UZS per month. Tashkent and remote.",
+      "IT outsourcing: an experienced developer or a full team from 15M UZS per month. No hiring, taxes or holiday admin. A small team — from 45M UZS per month.",
   },
   hero: {
     eyebrow: "IT outsourcing / Remote team",

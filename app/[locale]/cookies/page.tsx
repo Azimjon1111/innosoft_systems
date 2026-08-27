@@ -6,7 +6,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { LegalPage } from "@/components/pages/legal-page";
 import { COOKIES } from "@/content/legal/cookies";
 import { legalPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** Cookie siyosati — uchala tilda ham bir xil manzil: /{locale}/cookies */
 export function generateStaticParams() {
@@ -32,9 +32,10 @@ export async function generateMetadata({
         uz: `${SITE_URL}${legalPath("uz", "cookies")}`,
         ru: `${SITE_URL}${legalPath("ru", "cookies")}`,
         en: `${SITE_URL}${legalPath("en", "cookies")}`,
+        "x-default": `${SITE_URL}${legalPath("uz", "cookies")}`,
       },
     },
-    openGraph: { title: c.meta.title, description: c.meta.description, url, type: "article" },
+    openGraph: { title: c.meta.title, description: c.meta.description, url, type: "article", siteName: "Innosoft Systems", locale: OG_LOCALE[locale as Locale], images: [OG_IMAGE] },
   };
 }
 

@@ -16,7 +16,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Korporativ sayt yaratish — narxi 8 mln so'mdan",
     description:
-      "Kompaniyangiz uchun korporativ sayt yaratish 8 mln so'mdan. Admin panel va individual dizayn bilan — 18 mln so'm. Uch tilli, tez yuklanadigan, SEO'ga tayyor ko'p sahifali sayt. Toshkent.",
+      "Kompaniyangiz uchun korporativ sayt yaratish 8 mln so'mdan. Admin panel va individual dizayn bilan — 18 mln so'm.",
   },
   hero: {
     eyebrow: "Korporativ sayt / Kompaniya sayti",
@@ -313,7 +313,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Создание корпоративного сайта — цена от 8 млн сум",
     description:
-      "Создание корпоративного сайта для компании от 8 млн сум. С админ-панелью и индивидуальным дизайном — 18 млн сум. Трёхъязычный, быстрый, готовый к SEO многостраничный сайт. Ташкент.",
+      "Создание корпоративного сайта для компании от 8 млн сум. С админ-панелью и индивидуальным дизайном — 18 млн сум.",
   },
   hero: {
     eyebrow: "Корпоративный сайт / Сайт компании",
@@ -610,7 +610,7 @@ const en: ServiceContent = {
   meta: {
     title: "Corporate website development — from 8M UZS",
     description:
-      "Corporate website development for your company from 8M UZS. With an admin panel and bespoke design — 18M UZS. Trilingual, fast and SEO-ready multi-page site. Tashkent.",
+      "Corporate website development for your company from 8M UZS. With an admin panel and bespoke design — 18M UZS. Trilingual, fast and SEO-ready multi-page site.",
   },
   hero: {
     eyebrow: "Corporate website / Company site",

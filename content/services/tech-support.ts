@@ -15,7 +15,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Sayt va tizimlarni texnik qo'llab-quvvatlash",
     description:
-      "Sayt, ilova va ichki tizimlarni oylik texnik qo'llab-quvvatlash: monitoring, zaxira nusxa, yangilanish, xavfsizlik va kontent o'zgarishlari. Narx individual — omillar sahifada.",
+      "Sayt, ilova va ichki tizimlarni oylik texnik qo'llab-quvvatlash: monitoring, zaxira nusxa, yangilanish, xavfsizlik va kontent o'zgarishlari.",
   },
   hero: {
     eyebrow: "Texnik qo'llab-quvvatlash",
@@ -300,7 +300,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Техническая поддержка сайтов и систем",
     description:
-      "Ежемесячная техническая поддержка сайтов, приложений и внутренних систем: мониторинг, резервные копии, обновления, безопасность и правки контента. Цена индивидуальная.",
+      "Ежемесячная техническая поддержка сайтов, приложений и внутренних систем: мониторинг, резервные копии, обновления, безопасность и правки контента.",
   },
   hero: {
     eyebrow: "Техническая поддержка",
@@ -585,7 +585,7 @@ const en: ServiceContent = {
   meta: {
     title: "Technical support for websites and systems",
     description:
-      "Monthly technical support for websites, apps and internal systems: monitoring, backups, updates, security and content changes. Pricing is individual — the factors are on this page.",
+      "Monthly technical support for websites, apps and internal systems: monitoring, backups, updates, security and content changes.",
   },
   hero: {
     eyebrow: "Technical support",

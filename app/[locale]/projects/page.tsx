@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { routing, type Locale } from "@/i18n/routing";
 import { PortfolioPage } from "@/components/pages/portfolio-page";
 import { projectsPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** en-tilidagi portfolio sahifasi: /en/projects */
 const PAGE_LOCALE = "en" as const;
@@ -33,9 +33,10 @@ export async function generateMetadata({
         uz: `${SITE_URL}${projectsPath("uz")}`,
         ru: `${SITE_URL}${projectsPath("ru")}`,
         en: `${SITE_URL}${projectsPath("en")}`,
+        "x-default": `${SITE_URL}${projectsPath("uz")}`,
       },
     },
-    openGraph: { title: t("title"), description: t("subhead"), url, type: "website" },
+    openGraph: { title: t("title"), description: t("subhead"), url, type: "website", siteName: "Innosoft Systems", locale: OG_LOCALE[PAGE_LOCALE], images: [OG_IMAGE] },
   };
 }
 

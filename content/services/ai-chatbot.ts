@@ -12,7 +12,7 @@ const uz: ServiceContent = {
   meta: {
     title: "AI chatbot yaratish — narxi 20 mln so'mdan",
     description:
-      "Biznesingiz uchun sun'iy intellektli chatbot yaratish 20 mln so'mdan. Mijoz savollariga 24/7 javob beradi, ariza qabul qiladi va CRM'ga yozadi. To'liq versiya — 45 mln so'm.",
+      "Biznesingiz uchun sun'iy intellektli chatbot yaratish 20 mln so'mdan. Mijoz savollariga 24/7 javob beradi, ariza qabul qiladi va CRM'ga yozadi.",
   },
   hero: {
     eyebrow: "AI chatbot / Sun'iy intellekt yordamchisi",

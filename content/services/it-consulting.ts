@@ -15,7 +15,7 @@ const uz: ServiceContent = {
   meta: {
     title: "IT konsalting — Toshkentda $200, viloyatlarda $400",
     description:
-      "Offlayn IT konsalting: texnik topshiriq (TZ), raqobatchilar tahlili, qaysi tizim kerakligi va biznesga foydasi. Toshkentda $200, viloyatlarda $400. Yozma hisobot bilan.",
+      "Offlayn IT konsalting: texnik topshiriq (TZ), raqobatchilar tahlili, qaysi tizim kerakligi va biznesga foydasi. Toshkentda $200, viloyatlarda $400.",
   },
   hero: {
     eyebrow: "IT konsalting / Offlayn uchrashuv",
@@ -297,7 +297,7 @@ const ru: ServiceContent = {
   meta: {
     title: "IT-консалтинг — $200 в Ташкенте, $400 в регионах",
     description:
-      "Офлайн IT-консалтинг: техническое задание (ТЗ), анализ конкурентов, какая система нужна и какую выгоду она даст. $200 в Ташкенте, $400 в регионах. С письменным отчётом.",
+      "Офлайн IT-консалтинг: техническое задание (ТЗ), анализ конкурентов, какая система нужна и какую выгоду она даст. $200 в Ташкенте, $400 в регионах.",
   },
   hero: {
     eyebrow: "IT-консалтинг / Офлайн-встреча",
@@ -579,7 +579,7 @@ const en: ServiceContent = {
   meta: {
     title: "IT consulting — $200 in Tashkent, $400 in the regions",
     description:
-      "On-site IT consulting: technical specification, competitor analysis, which system you need and what it will deliver. $200 in Tashkent, $400 in the regions. With a written report.",
+      "On-site IT consulting: technical specification, competitor analysis, which system you need and what it will deliver. $200 in Tashkent, $400 in the regions.",
   },
   hero: {
     eyebrow: "IT consulting / On-site meeting",

@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const REALESTATE: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Ko'chmas mulk uchun raqamli tizim — katalog, CRM, shaxmatka | Innosoft Systems",
+      title: "Ko'chmas mulk uchun raqamli tizim",
       description:
-        "Agentlik va quruvchilar uchun: obyektlar katalogi, lead CRM, ko'rsatuvlar kalendari, uy-joy shaxmatkasi, ipoteka kalkulyatori va rahbar analitikasi. 14 ta g'oya — har biri samarasi bilan.",
+        "Ko'chmas mulk uchun: katalog, lead CRM, ko'rsatuvlar, shaxmatka, ipoteka kalkulyatori. 14 ta g'oya — daromad effekti bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Ko'chmas mulk",
@@ -271,6 +271,27 @@ export const REALESTATE: Record<Locale, IndustryContent> = {
         { v: "−25%", l: "Reklama xarajati" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "telegram-botlar", "seo-xizmatlar"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Agentlik uchun ham, quruvchi uchun ham bormi?',
+          a: "Ha — agentlikka katalog + lead CRM, quruvchiga shaxmatka + to'lov grafigi. Ikkalasi bitta tizimda ham ishlaydi.",
+        },
+        {
+          q: "OLX va Instagram'dagi e'lonlarimiz nima bo'ladi?",
+          a: "Ular qoladi — tizim barcha kanallardan kelgan so'rovlarni bitta panelga yig'adi va qaysi kanal bitim berayotganini ko'rsatadi.",
+        },
+        {
+          q: 'Qancha vaqtda ishga tushadi?',
+          a: 'Katalog va CRM bilan birinchi bosqich odatda 1,5–2 oyda tayyor; shaxmatka va kalkulyatorlar keyingi bosqichda.',
+        },
+      ],
+    },
     cta: {
       h: "Biznesingiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada agentlik yoki qurilish loyihangiz uchun qaysi modullar eng katta samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +301,9 @@ export const REALESTATE: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Цифровая система для недвижимости — каталог, CRM, шахматка | Innosoft Systems",
+      title: "Цифровая система для недвижимости",
       description:
-        "Для агентств и застройщиков: каталог объектов, CRM лидов, календарь показов, шахматка квартир, ипотечный калькулятор и аналитика руководителя. 14 идей с эффектом.",
+        "Для недвижимости: каталог, CRM лидов, показы, шахматка, ипотечный калькулятор. 14 идей — каждая с эффектом на доход.",
     },
     hero: {
       eyebrow: "Отрасли · Недвижимость",
@@ -546,6 +567,27 @@ export const REALESTATE: Record<Locale, IndustryContent> = {
         { v: "−25%", l: "Рекламных затрат" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "telegram-botlar", "seo-xizmatlar"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Подходит ли это и агентству, и застройщику?',
+          a: 'Да — агентству каталог + CRM лидов, застройщику шахматка + графики оплат. Работает и вместе в одной системе.',
+        },
+        {
+          q: 'Что будет с нашими объявлениями на OLX и в Instagram?',
+          a: 'Они остаются — система собирает обращения со всех каналов в одну панель и показывает, какой канал даёт сделки.',
+        },
+        {
+          q: 'Сколько занимает запуск?',
+          a: 'Первый этап с каталогом и CRM обычно готов за 1,5–2 месяца; шахматка и калькуляторы — следующим этапом.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашего бизнеса",
       p: "На бесплатной консультации определим, какие модули дадут вашему агентству или проекту застройки наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +597,9 @@ export const REALESTATE: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "A Digital System for Real Estate — Catalogue, CRM, Sales Board | Innosoft Systems",
+      title: "A Digital System for Real Estate",
       description:
-        "For agencies and developers: a property catalogue, lead CRM, viewing calendar, an apartment sales board, a mortgage calculator and executive analytics. 14 ideas with their effects.",
+        "For real estate: a catalogue, lead CRM, viewings, a sales board and a mortgage calculator. 14 ideas with revenue effects.",
     },
     hero: {
       eyebrow: "Industries · Real Estate",
@@ -819,6 +861,27 @@ export const REALESTATE: Record<Locale, IndustryContent> = {
         { v: "−30%", l: "Late payments" },
         { v: "−80%", l: "Document and commission time" },
         { v: "−25%", l: "Advertising spend" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "telegram-botlar", "seo-xizmatlar"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'Does it fit both agencies and developers?',
+          a: 'Yes — a catalogue plus lead CRM for agencies, a sales board plus payment schedules for developers. They also work together in one system.',
+        },
+        {
+          q: 'What happens to our OLX and Instagram listings?',
+          a: 'They stay — the system gathers enquiries from every channel into one panel and shows which channel produces deals.',
+        },
+        {
+          q: 'How long does launch take?',
+          a: 'The first stage with the catalogue and CRM is usually ready in 1.5–2 months; the sales board and calculators follow.',
+        },
       ],
     },
     cta: {

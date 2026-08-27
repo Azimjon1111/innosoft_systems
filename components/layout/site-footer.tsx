@@ -24,7 +24,7 @@ function LinkedinIcon({ className }: { className?: string }) {
 }
 import { Container } from "@/components/ui/container";
 import { CONTACT } from "@/lib/constants";
-import { servicePath, servicesHubPath, projectsPath } from "@/lib/routes";
+import { servicePath, projectsPath, pricingPath, aboutPath, contactPath } from "@/lib/routes";
 import type { Locale } from "@/i18n/routing";
 
 const FOOTER_SERVICES = [
@@ -118,7 +118,7 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                   </li>
                 ))}
                 <li>
-                  <Link href={servicesHubPath(locale)} className="text-[15px] font-medium text-accent hover:text-foreground">
+                  <Link href={`/${locale}#services`} className="text-[15px] font-medium text-accent hover:text-foreground">
                     {t("allServices")}
                   </Link>
                 </li>
@@ -146,8 +146,10 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
               </p>
               <ul className="mt-5 space-y-3">
                 <li><Link href={projectsPath(locale)} className={linkCls}>{t("projects")}</Link></li>
+                <li><Link href={pricingPath(locale)} className={linkCls}>{t("pricing")}</Link></li>
+                <li><Link href={aboutPath(locale)} className={linkCls}>{t("about")}</Link></li>
+                <li><Link href={contactPath(locale)} className={linkCls}>{t("contactPage")}</Link></li>
                 <li><Link href={`/${locale}/blog`} className={linkCls}>{t("blog")}</Link></li>
-                <li><a href="#faq" className={linkCls}>{t("faq")}</a></li>
               </ul>
             </div>
 

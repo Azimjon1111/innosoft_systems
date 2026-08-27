@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const MANUFACTURING: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Ishlab chiqarish uchun ERP va avtomatlashtirish — ombor, reja, tannarx | Innosoft Systems",
+      title: "Ishlab chiqarish uchun ERP va avtomatlashtirish",
       description:
-        "Zavod va sexlar uchun raqamli tizim: ombor hisobi, ishlab chiqarish rejasi, sifat nazorati, tannarx kalkulyatsiyasi, uskuna TX va rahbar paneli. 14 ta g'oya — har biri qanday tejashi bilan.",
+        "Zavod uchun raqamli tizim: ombor hisobi, ishlab chiqarish rejasi, sifat nazorati, tannarx va rahbar paneli. 14 ta g'oya samarasi bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Ishlab chiqarish",
@@ -271,6 +271,31 @@ export const MANUFACTURING: Record<Locale, IndustryContent> = {
         { v: "−15%", l: "Yashirin xarajatlar" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["erp-tizimlar", "biznes-avtomatlashtirish", "dasturiy-taminot", "veb-ilovalar"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["serkon-east", "suvmash-jsc", "grandpharm"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: "Joriy etish ishlab chiqarishni to'xtatib qo'ymaydimi?",
+          a: "Yo'q — tizim modul bo'yicha, mavjud jarayon bilan parallel joriy etiladi. Avval ombor, keyin reja, so'ng qolganlari.",
+        },
+        {
+          q: '1C bilan integratsiya bormi?',
+          a: "Ha, kirim-chiqim hujjatlari va to'lovlar 1C bilan avtomatik almashinadi, elektron faktura (didox) ham ulanadi.",
+        },
+        {
+          q: "Ishchilar tizimga o'rganisha oladimi?",
+          a: "Interfeys skaner va bir tugmali amallarga qurilgan. Ombor xodimi yarim kunda, sex boshlig'i bir kunda o'rganadi — o'qitish bizdan.",
+        },
+      ],
+    },
     cta: {
       h: "Korxonangiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada ishlab chiqarishingiz uchun qaysi modullar eng katta samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const MANUFACTURING: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "ERP и автоматизация производства — склад, план, себестоимость | Innosoft Systems",
+      title: "ERP и автоматизация производства",
       description:
-        "Цифровая система для заводов и цехов: складской учёт, производственный план, контроль качества, расчёт себестоимости, ТО оборудования и панель руководителя. 14 идей с эффектом.",
+        "Цифровая система для завода: склад, план производства, контроль качества, себестоимость и панель руководителя. 14 идей с эффектом.",
     },
     hero: {
       eyebrow: "Отрасли · Производство",
@@ -546,6 +571,31 @@ export const MANUFACTURING: Record<Locale, IndustryContent> = {
         { v: "−15%", l: "Скрытых расходов" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["erp-tizimlar", "biznes-avtomatlashtirish", "dasturiy-taminot", "veb-ilovalar"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["serkon-east", "suvmash-jsc", "grandpharm"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Не остановит ли внедрение производство?',
+          a: 'Нет — система внедряется помодульно, параллельно текущим процессам. Сначала склад, затем план, потом остальное.',
+        },
+        {
+          q: 'Есть ли интеграция с 1С?',
+          a: 'Да, приходно-расходные документы и платежи обмениваются с 1С автоматически, подключаются и электронные фактуры (didox).',
+        },
+        {
+          q: 'Освоят ли систему рабочие?',
+          a: 'Интерфейс построен на сканере и действиях в одну кнопку. Кладовщик осваивается за полдня, начальник цеха — за день; обучение с нас.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашего предприятия",
       p: "На бесплатной консультации определим, какие модули дадут вашему производству наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const MANUFACTURING: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "ERP and Manufacturing Automation — Inventory, Planning, Costing | Innosoft Systems",
+      title: "ERP and Manufacturing Automation",
       description:
-        "A digital system for factories and workshops: real-time inventory, production planning, quality control, automated costing, equipment maintenance and an executive panel. 14 ideas with their effects.",
+        "A digital system for factories: inventory, production planning, QC, costing and an executive panel. 14 ideas with their effects.",
     },
     hero: {
       eyebrow: "Industries · Manufacturing",
@@ -819,6 +869,31 @@ export const MANUFACTURING: Record<Locale, IndustryContent> = {
         { v: "±2%", l: "Costing accuracy" },
         { v: "−80%", l: "Payroll calculation time" },
         { v: "−15%", l: "Hidden costs" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["erp-tizimlar", "biznes-avtomatlashtirish", "dasturiy-taminot", "veb-ilovalar"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["serkon-east", "suvmash-jsc", "grandpharm"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'Will implementation stop production?',
+          a: 'No — the system rolls out module by module alongside current processes. Inventory first, then planning, then the rest.',
+        },
+        {
+          q: 'Is there 1C integration?',
+          a: 'Yes — receipts, issues and payments exchange with 1C automatically, and e-invoicing (didox) connects too.',
+        },
+        {
+          q: 'Will shop-floor workers manage it?',
+          a: 'The interface is built around scanners and one-tap actions. A storekeeper learns it in half a day, a shop chief in a day — training is on us.',
+        },
       ],
     },
     cta: {

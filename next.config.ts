@@ -5,6 +5,37 @@ const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Eski (innobek) saytda indekslangan URL'lar uchun 301 xaritasi —
+  // GSC'dagi signal yangi sahifalarga o'tsin, 404 to'planmasin
+  async redirects() {
+    return [
+      // Eski geo-sahifalar (126 ta hudud) → korporativ saytlar xizmati
+      { source: "/uz/hududlar/:slug*", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
+      { source: "/ru/regiony/:slug*", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
+      { source: "/en/regions/:slug*", destination: "/en/services/corporate-websites", permanent: true },
+      // Eski blog manzillari
+      { source: "/:locale(uz|ru|en)/blog-details/:slug*", destination: "/:locale/blog", permanent: true },
+      // O'chirilgan SMM xizmati → kontekst reklama
+      { source: "/uz/xizmatlar/smm-marketing", destination: "/uz/xizmatlar/kontekst-reklama", permanent: true },
+      { source: "/ru/uslugi/smm-marketing", destination: "/ru/uslugi/kontekstnaya-reklama", permanent: true },
+      { source: "/en/services/smm-marketing", destination: "/en/services/google-ads", permanent: true },
+      // Hali qurilmagan sayt-redizayn → korporativ saytlar
+      { source: "/uz/xizmatlar/sayt-redizayn", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
+      { source: "/ru/uslugi/redizayn-sayta", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
+      { source: "/en/services/website-redesign", destination: "/en/services/corporate-websites", permanent: true },
+      // Eski statik sahifalar → bosh sahifa
+      { source: "/:locale(uz|ru|en)/team", destination: "/:locale", permanent: true },
+      { source: "/:locale(uz|ru|en)/careers", destination: "/:locale", permanent: true },
+      { source: "/:locale(uz|ru|en)/faq", destination: "/:locale", permanent: true },
+      // Eski pricing → yangi narxlar sahifasi (en o'z joyida qoladi)
+      { source: "/uz/pricing", destination: "/uz/narxlar", permanent: true },
+      { source: "/ru/pricing", destination: "/ru/tseny", permanent: true },
+      // Xizmatlar hub sahifalari (yangi saytda alohida sahifa yo'q)
+      { source: "/uz/xizmatlar", destination: "/uz", permanent: true },
+      { source: "/ru/uslugi", destination: "/ru", permanent: true },
+      { source: "/en/services", destination: "/en", permanent: true },
+    ];
+  },
   images: {
     minimumCacheTTL: 2678400,
     formats: ["image/avif", "image/webp"],

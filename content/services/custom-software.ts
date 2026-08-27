@@ -12,7 +12,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Dasturiy ta'minot ishlab chiqish — 30 mln so'mdan",
     description:
-      "Buyurtma asosida individual dasturiy ta'minot ishlab chiqish 30 mln so'mdan. Tayyor dasturga sig'mayotgan jarayonlar uchun. To'liq yechim — 60 mln so'm. Kod va huquqlar to'liq sizniki.",
+      "Buyurtma asosida individual dasturiy ta'minot ishlab chiqish 30 mln so'mdan. Tayyor dasturga sig'mayotgan jarayonlar uchun. To'liq yechim — 60 mln so'm.",
   },
   hero: {
     eyebrow: "Maxsus dasturiy ta'minot",
@@ -304,7 +304,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка программного обеспечения — от 30 млн сум",
     description:
-      "Разработка индивидуального программного обеспечения на заказ от 30 млн сум. Для процессов, которые не помещаются в готовые продукты. Полное решение — 60 млн сум. Код полностью ваш.",
+      "Разработка индивидуального программного обеспечения на заказ от 30 млн сум. Для процессов, которые не помещаются в готовые продукты.",
   },
   hero: {
     eyebrow: "Индивидуальное ПО",

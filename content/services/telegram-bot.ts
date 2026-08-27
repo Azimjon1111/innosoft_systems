@@ -11,7 +11,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Telegram bot yaratish — narxi 10 mln so'mdan",
     description:
-      "Biznes uchun Telegram bot yaratish 10 mln so'mdan: buyurtma qabul qilish, katalog, to'lov va bildirishnomalar. To'liq versiya — 25 mln so'm. O'zbekistonda eng arzon avtomatlashtirish yo'li.",
+      "Biznes uchun Telegram bot yaratish 10 mln so'mdan: buyurtma qabul qilish, katalog, to'lov va bildirishnomalar. To'liq versiya — 25 mln so'm.",
   },
   hero: {
     eyebrow: "Telegram bot",
@@ -292,7 +292,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка Telegram-бота — цена от 10 млн сум",
     description:
-      "Разработка Telegram-бота для бизнеса от 10 млн сум: приём заказов, каталог, оплата и уведомления. Полная версия — 25 млн сум. Самый доступный способ автоматизации в Узбекистане.",
+      "Разработка Telegram-бота для бизнеса от 10 млн сум: приём заказов, каталог, оплата и уведомления. Полная версия — 25 млн сум.",
   },
   hero: {
     eyebrow: "Telegram-бот",
@@ -573,7 +573,7 @@ const en: ServiceContent = {
   meta: {
     title: "Telegram bot development — from 10M UZS",
     description:
-      "Telegram bot development for business from 10M UZS: order taking, catalogue, payments and notifications. Full version — 25M UZS. The most affordable route to automation in Uzbekistan.",
+      "Telegram bot development for business from 10M UZS: order taking, catalogue, payments and notifications. Full version — 25M UZS.",
   },
   hero: {
     eyebrow: "Telegram bot",

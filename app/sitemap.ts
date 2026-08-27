@@ -3,6 +3,9 @@ import { SITE_URL } from "@/lib/constants";
 import { routing } from "@/i18n/routing";
 import {
   projectsPath,
+  pricingPath,
+  aboutPath,
+  contactPath,
   servicePath,
   legalPath,
   blogPath,
@@ -12,10 +15,14 @@ import {
 } from "@/lib/routes";
 import { BLOG_POSTS } from "@/content/blog";
 
+// Kontent oxirgi marta jiddiy yangilangan sana — har deploy'da emas,
+// haqiqiy yangilanishda qo'lda ko'tariladi
+const CONTENT_UPDATED = new Date("2026-08-24");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const home = routing.locales.map((locale) => ({
     url: `${SITE_URL}/${locale}`,
-    lastModified: new Date(),
+    lastModified: CONTENT_UPDATED,
     changeFrequency: "weekly" as const,
     priority: locale === routing.defaultLocale ? 1 : 0.9,
     alternates: {
@@ -25,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const portfolio = routing.locales.map((locale) => ({
     url: `${SITE_URL}${projectsPath(locale)}`,
-    lastModified: new Date(),
+    lastModified: CONTENT_UPDATED,
     changeFrequency: "monthly" as const,
     priority: 0.8,
     alternates: {
@@ -57,18 +64,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "kontekst-reklama",
     "sayt-texnik-xizmat",
     "it-konsalting",
+    "sayt-buyurtma",
   ] as const;
 
   const services = BUILT_SERVICES.flatMap((key) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${servicePath(locale, key)}`,
-      lastModified: new Date(),
+      lastModified: CONTENT_UPDATED,
       changeFrequency: "monthly" as const,
       priority: 0.9,
       alternates: {
         languages: Object.fromEntries(
           routing.locales.map((l) => [l, `${SITE_URL}${servicePath(l, key)}`])
         ),
+      },
+    }))
+  );
+
+  // Kompaniya sahifalari: narxlar, biz haqimizda, aloqa
+  const companyPages = [pricingPath, aboutPath, contactPath].flatMap((fn) =>
+    routing.locales.map((locale) => ({
+      url: `${SITE_URL}${fn(locale)}`,
+      lastModified: CONTENT_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      alternates: {
+        languages: Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}${fn(l)}`])),
       },
     }))
   );
@@ -88,7 +109,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const industries = BUILT_INDUSTRIES.flatMap((key) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${industryPath(locale, key)}`,
-      lastModified: new Date(),
+      lastModified: CONTENT_UPDATED,
       changeFrequency: "monthly" as const,
       priority: 0.8,
       alternates: {
@@ -102,7 +123,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog ro'yxati va maqolalar
   const blogIndex = routing.locales.map((locale) => ({
     url: `${SITE_URL}${blogPath(locale)}`,
-    lastModified: new Date(),
+    lastModified: CONTENT_UPDATED,
     changeFrequency: "weekly" as const,
     priority: 0.7,
     alternates: {
@@ -128,7 +149,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const legal = LEGAL_KEYS.flatMap((key) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${legalPath(locale, key)}`,
-      lastModified: new Date(),
+      lastModified: CONTENT_UPDATED,
       changeFrequency: "yearly" as const,
       priority: 0.3,
       alternates: {
@@ -139,5 +160,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  return [...home, ...portfolio, ...services, ...industries, ...blogIndex, ...blogPosts, ...legal];
+  return [...home, ...portfolio, ...services, ...companyPages, ...industries, ...blogIndex, ...blogPosts, ...legal];
 }

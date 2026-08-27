@@ -14,7 +14,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Startap uchun sayt va MVP yaratish — 25 mln so'mdan",
     description:
-      "Startap uchun sayt va MVP yaratish 25 mln so'mdan. Investorga tayyor taqdimot, ishlaydigan mahsulot prototipi, foydalanuvchi ro'yxatdan o'tishi va analitika. To'liq MVP — 45 mln so'm.",
+      "Startap uchun sayt va MVP yaratish 25 mln so'mdan. Investorga tayyor taqdimot, ishlaydigan mahsulot prototipi, foydalanuvchi ro'yxatdan o'tishi va analitika.",
   },
   hero: {
     eyebrow: "Startap sayti / MVP",
@@ -311,7 +311,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Сайт для стартапа и разработка MVP — от 25 млн сум",
     description:
-      "Сайт для стартапа и разработка MVP от 25 млн сум. Презентация для инвестора, работающий прототип продукта, регистрация пользователей и аналитика. Полный MVP — 45 млн сум.",
+      "Сайт для стартапа и разработка MVP от 25 млн сум. Презентация для инвестора, работающий прототип продукта, регистрация пользователей и аналитика.",
   },
   hero: {
     eyebrow: "Сайт для стартапа / MVP",

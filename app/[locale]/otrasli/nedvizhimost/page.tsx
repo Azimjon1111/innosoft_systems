@@ -5,7 +5,7 @@ import type { Locale } from "@/i18n/routing";
 import { IndustryPage } from "@/components/pages/industry-page";
 import { REALESTATE } from "@/content/industries/realestate";
 import { industryPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** ru: /ru/otrasli/nedvizhimost — soha sahifasi */
 const PAGE_LOCALE = "ru" as const;
@@ -41,7 +41,9 @@ export async function generateMetadata({
       description: c.meta.description,
       url,
       type: "website",
-      locale: PAGE_LOCALE,
+      siteName: "Innosoft Systems",
+      images: [OG_IMAGE],
+      locale: OG_LOCALE[PAGE_LOCALE],
     },
     robots: { index: true, follow: true },
   };

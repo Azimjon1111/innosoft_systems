@@ -6,7 +6,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { LegalPage } from "@/components/pages/legal-page";
 import { PRIVACY } from "@/content/legal/privacy";
 import { legalPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** Maxfiylik siyosati — uchala tilda ham bir xil manzil: /{locale}/privacy */
 export function generateStaticParams() {
@@ -32,9 +32,10 @@ export async function generateMetadata({
         uz: `${SITE_URL}${legalPath("uz", "privacy")}`,
         ru: `${SITE_URL}${legalPath("ru", "privacy")}`,
         en: `${SITE_URL}${legalPath("en", "privacy")}`,
+        "x-default": `${SITE_URL}${legalPath("uz", "privacy")}`,
       },
     },
-    openGraph: { title: c.meta.title, description: c.meta.description, url, type: "article" },
+    openGraph: { title: c.meta.title, description: c.meta.description, url, type: "article", siteName: "Innosoft Systems", locale: OG_LOCALE[locale as Locale], images: [OG_IMAGE] },
   };
 }
 

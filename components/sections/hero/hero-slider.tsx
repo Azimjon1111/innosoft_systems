@@ -13,7 +13,7 @@ export interface HeroSlide {
   desc: string;
   ctaLabel: string;
   ctaHref: string;
-  media: { type: "video"; src: string } | { type: "image"; src: string };
+  media: { type: "video"; src: string; poster: string } | { type: "image"; src: string };
 }
 
 /**
@@ -24,6 +24,8 @@ export interface HeroSlide {
 export function HeroSlider({ slides, proof }: { slides: HeroSlide[]; proof?: string }) {
   const [active, setActive] = useState(0);
   const [reduced, setReduced] = useState(false);
+  // Mobilda video umuman yuklanmaydi — poster rasm ko'rsatiladi (LCP/trafik)
+  const [mobile, setMobile] = useState(false);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -32,7 +34,14 @@ export function HeroSlider({ slides, proof }: { slides: HeroSlide[]; proof?: str
     setReduced(mq.matches);
     const onChange = () => setReduced(mq.matches);
     mq.addEventListener("change", onChange);
-    return () => mq.removeEventListener("change", onChange);
+    const mqM = window.matchMedia("(max-width: 767px)");
+    setMobile(mqM.matches);
+    const onM = () => setMobile(mqM.matches);
+    mqM.addEventListener("change", onM);
+    return () => {
+      mq.removeEventListener("change", onChange);
+      mqM.removeEventListener("change", onM);
+    };
   }, []);
 
   // Avto-aylanish
@@ -78,22 +87,38 @@ export function HeroSlider({ slides, proof }: { slides: HeroSlide[]; proof?: str
         />
         {slides.map((slide, i) =>
           slide.media.type === "video" ? (
-            <video
-              key={slide.key}
-              ref={(el) => {
-                videoRefs.current[i] = el;
-              }}
-              src={slide.media.src}
-              muted
-              loop
-              playsInline
-              preload={i === 0 ? "auto" : "metadata"}
-              autoPlay={i === 0 && !reduced}
-              className={cn(
-                "absolute inset-0 size-full object-cover transition-opacity duration-700 ease-out",
-                i === active ? "opacity-100" : "opacity-0"
-              )}
-            />
+            mobile || reduced ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                key={slide.key}
+                src={slide.media.poster}
+                alt=""
+                loading={i === 0 ? "eager" : "lazy"}
+                fetchPriority={i === 0 ? "high" : undefined}
+                className={cn(
+                  "absolute inset-0 size-full object-cover transition-opacity duration-700 ease-out",
+                  i === active ? "opacity-100" : "opacity-0"
+                )}
+              />
+            ) : (
+              <video
+                key={slide.key}
+                ref={(el) => {
+                  videoRefs.current[i] = el;
+                }}
+                src={slide.media.src}
+                poster={slide.media.poster}
+                muted
+                loop
+                playsInline
+                preload="none"
+                autoPlay={i === 0}
+                className={cn(
+                  "absolute inset-0 size-full object-cover transition-opacity duration-700 ease-out",
+                  i === active ? "opacity-100" : "opacity-0"
+                )}
+              />
+            )
           ) : (
             // eslint-disable-next-line @next/next/no-img-element
             <img

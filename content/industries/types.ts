@@ -38,5 +38,11 @@ export interface IndustryContent {
     sub: string;
     stats: { v: string; l: string }[];
   };
+  /** Aloqador xizmatlar — kalitlar serviceRoutes'dan, sarlavhalar nav.svc i18n'dan */
+  related?: { h: string; keys: string[] };
+  /** Namuna loyihalar — PROJECTS slug'lari */
+  samples?: { h: string; slugs: string[] };
+  /** FAQ — FAQPage schema bilan chiqadi */
+  faq?: { h: string; items: { q: string; a: string }[] };
   cta: { h: string; p: string; call: string };
 }

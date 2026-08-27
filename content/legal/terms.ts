@@ -5,7 +5,7 @@ import type { LegalDoc } from "./types";
 export const TERMS: Record<Locale, LegalDoc> = {
   uz: {
     meta: {
-      title: "Foydalanish shartlari — Innosoft Systems",
+      title: "Foydalanish shartlari",
       description:
         "Innosoft Systems saytidan va xizmatlaridan foydalanish shartlari: murojaat tartibi, narxlar, intellektual mulk, javobgarlik chegaralari va nizolarni hal etish.",
     },
@@ -150,7 +150,7 @@ export const TERMS: Record<Locale, LegalDoc> = {
 
   ru: {
     meta: {
-      title: "Условия использования — Innosoft Systems",
+      title: "Условия использования",
       description:
         "Условия использования сайта и услуг Innosoft Systems: порядок обращения, цены, интеллектуальная собственность, ограничение ответственности и разрешение споров.",
     },
@@ -295,7 +295,7 @@ export const TERMS: Record<Locale, LegalDoc> = {
 
   en: {
     meta: {
-      title: "Terms of Service — Innosoft Systems",
+      title: "Terms of Service",
       description:
         "Terms for using the Innosoft Systems website and services: how enquiries work, pricing, intellectual property, limitation of liability and dispute resolution.",
     },

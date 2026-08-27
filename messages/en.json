@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Innosoft Systems — Software That Drives Business Growth",
+    "title": "Website, CRM and Mobile App Development — Innosoft Systems",
     "description": "Enterprise websites, AI solutions, CRM and ERP systems, mobile apps and digital transformation — from Uzbekistan's trusted software development company."
   },
   "nav": {
@@ -106,7 +106,8 @@
         "desc": "Start your project today"
       }
     },
-    "blog": "Blog"
+    "blog": "Blog",
+    "pricing": "Pricing"
   },
   "hero": {
     "badge": "Trusted Software Development Company",
@@ -415,7 +416,12 @@
     "subhead": "Useful reads on IT, SEO and business automation.",
     "viewAll": "View all articles",
     "readTime": "min read",
-    "readMore": "Read the article"
+    "readMore": "Read the article",
+    "searchLabel": "Search articles",
+    "searchPlaceholder": "Search articles… (e.g. SEO, CRM)",
+    "searchBtn": "Search",
+    "searchResults": "{count} results for “{query}”",
+    "searchEmpty": "Nothing found — try another word."
   },
   "cta": {
     "title": "Ready to Transform Your Business?",
@@ -438,7 +444,10 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Policy",
-    "footerNav": "Footer navigation"
+    "footerNav": "Footer navigation",
+    "pricing": "Pricing",
+    "about": "About us",
+    "contactPage": "Contact"
   },
   "a11y": {
     "skipToContent": "Skip to main content",
@@ -460,5 +469,33 @@
     "ctaDesc": "Let's discuss your idea in a free consultation and map out a clear plan.",
     "ctaAction": "Start a project",
     "industries": "industries"
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "Page not found",
+    "desc": "The page you are looking for has moved or does not exist. You can find what you need in the sections below.",
+    "home": "Home",
+    "popular": "Popular sections"
+  },
+  "leadForm": {
+    "name": "Your name",
+    "namePh": "Name",
+    "phone": "Your phone",
+    "service": "Which service do you need?",
+    "servicePh": "Select a service (optional)",
+    "submit": "Send request",
+    "doneTitle": "Request received!",
+    "doneDesc": "We'll get back to you shortly (within 30 minutes during working hours).",
+    "error": "Could not send — try again or call us.",
+    "privacy": "By submitting you agree to the privacy policy. Your data is used for contact only.",
+    "services": {
+      "landing": "Landing / business-card site",
+      "corporate": "Corporate website",
+      "store": "Online store",
+      "crm": "CRM / ERP system",
+      "mobile": "Mobile app",
+      "bot": "Telegram bot",
+      "other": "Other"
+    }
   }
 }

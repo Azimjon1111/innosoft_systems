@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const CONSTRUCTION: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Qurilish kompaniyalari uchun raqamli tizim — portfolio, smeta, obyekt nazorati | Innosoft Systems",
+      title: "Qurilish kompaniyalari uchun raqamli tizim",
       description:
-        "Qurilish biznesi uchun: portfolio sayti, narx kalkulyatori, lead CRM, smeta, obyekt bosqichlari kuzatuvi, materiallar hisobi va rahbar paneli. 14 ta g'oya — har biri samarasi bilan.",
+        "Qurilish uchun: portfolio sayti, narx kalkulyatori, lead CRM, smeta, obyekt nazorati. 14 ta g'oya — samarasi bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Qurilish",
@@ -271,6 +271,31 @@ export const CONSTRUCTION: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Tabel va hisob-kitob vaqti" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "seo-xizmatlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["suvmash-jsc", "mesmer", "oikos"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Sayt va ichki tizimni birga qilish shartmi?',
+          a: "Yo'q — ko'pchilik ariza keltiradigan sayt + CRM'dan boshlaydi; smeta va obyekt nazorati keyingi bosqichda ulanadi.",
+        },
+        {
+          q: "Prorablar tizimga o'rganisha oladimi?",
+          a: "Prorab uchun butun ish — telefondan foto yuklash va bosqichni belgilash. Yarim soatlik o'rgatish yetadi.",
+        },
+        {
+          q: 'Smeta bazasini kim kiritadi?',
+          a: "Boshlang'ich ish turlari va narxlar bazasini birga to'ldiramiz; keyin narxlar o'zgarganda o'zingiz bir joydan yangilaysiz.",
+        },
+      ],
+    },
     cta: {
       h: "Kompaniyangiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada qurilish biznesingiz uchun qaysi modullar eng katta samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const CONSTRUCTION: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Цифровая система для строительных компаний — портфолио, смета, контроль объектов | Innosoft Systems",
+      title: "Цифровая система для строительных компаний",
       description:
-        "Для строительного бизнеса: сайт-портфолио, калькулятор цены, CRM лидов, сметы, контроль этапов объекта, учёт материалов и панель руководителя. 14 идей с эффектом.",
+        "Для стройки: сайт-портфолио, калькулятор цены, CRM лидов, сметы, контроль объектов. 14 идей с расчётом эффекта.",
     },
     hero: {
       eyebrow: "Отрасли · Строительство",
@@ -546,6 +571,31 @@ export const CONSTRUCTION: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Времени на табель и расчёты" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "seo-xizmatlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["suvmash-jsc", "mesmer", "oikos"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Обязательно ли делать сайт и внутреннюю систему вместе?',
+          a: 'Нет — большинство начинает с сайта, приводящего заявки, и CRM; сметы и контроль объектов подключаются следующим этапом.',
+        },
+        {
+          q: 'Освоят ли прорабы систему?',
+          a: 'Вся работа прораба — загрузить фото с телефона и отметить этап. Получаса обучения достаточно.',
+        },
+        {
+          q: 'Кто заполняет базу смет?',
+          a: 'Стартовую базу видов работ и расценок заполняем вместе; дальше при изменении цен обновляете сами в одном месте.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашей компании",
       p: "На бесплатной консультации определим, какие модули дадут вашему строительному бизнесу наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const CONSTRUCTION: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "A Digital System for Construction Companies — Portfolio, Estimates, Site Control | Innosoft Systems",
+      title: "A Digital System for Construction Companies",
       description:
-        "For construction businesses: a portfolio site, a price calculator, lead CRM, estimates, stage tracking, materials accounting and an executive panel. 14 ideas with their effects.",
+        "For construction: a portfolio site, price calculator, lead CRM, estimates and site control. 14 ideas with their effects.",
     },
     hero: {
       eyebrow: "Industries · Construction",
@@ -819,6 +869,31 @@ export const CONSTRUCTION: Record<Locale, IndustryContent> = {
         { v: "−15%", l: "Material losses" },
         { v: "−50%", l: "Client disputes" },
         { v: "−80%", l: "Timesheet and payroll time" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["korporativ-saytlar", "crm-tizimlar", "seo-xizmatlar", "biznes-avtomatlashtirish"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["suvmash-jsc", "mesmer", "oikos"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'Do the site and internal system have to be built together?',
+          a: 'No — most start with a lead-generating site plus CRM; estimates and site control connect at the next stage.',
+        },
+        {
+          q: 'Will foremen manage the system?',
+          a: "A foreman's whole job is uploading photos from a phone and marking stages. Half an hour of training is enough.",
+        },
+        {
+          q: 'Who fills in the estimate base?',
+          a: 'We fill the initial base of work types and rates together; afterwards you update prices yourself in one place.',
+        },
       ],
     },
     cta: {

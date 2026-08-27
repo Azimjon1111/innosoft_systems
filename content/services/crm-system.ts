@@ -17,7 +17,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Individual CRM tizim yaratish — narxi 25 mln so'mdan",
     description:
-      "Biznesingiz jarayoni ostida individual CRM tizim yaratish 25 mln so'mdan. Shablon emas — noldan. Oylik abonent to'lovi yo'q, kod sizniki. To'liq versiya — 45 mln so'm. Toshkent.",
+      "Biznesingiz jarayoni ostida individual CRM tizim yaratish 25 mln so'mdan. Shablon emas — noldan. Oylik abonent to'lovi yo'q, kod sizniki.",
   },
   hero: {
     eyebrow: "Individual CRM tizim",
@@ -314,7 +314,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка индивидуальной CRM — цена от 25 млн сум",
     description:
-      "Разработка индивидуальной CRM под процессы вашего бизнеса от 25 млн сум. Не шаблон — с нуля. Без ежемесячной абонплаты, код принадлежит вам. Полная версия — 45 млн сум. Ташкент.",
+      "Разработка индивидуальной CRM под процессы вашего бизнеса от 25 млн сум. Не шаблон — с нуля. Без ежемесячной абонплаты, код принадлежит вам.",
   },
   hero: {
     eyebrow: "Индивидуальная CRM-система",
@@ -611,7 +611,7 @@ const en: ServiceContent = {
   meta: {
     title: "Custom CRM development — from 25M UZS",
     description:
-      "Custom CRM development built around your business processes from 25M UZS. Not a template — from scratch. No monthly subscription, the code is yours. Full version — 45M UZS. Tashkent.",
+      "Custom CRM development built around your business processes from 25M UZS. Not a template — from scratch. No monthly subscription, the code is yours.",
   },
   hero: {
     eyebrow: "Custom CRM system",

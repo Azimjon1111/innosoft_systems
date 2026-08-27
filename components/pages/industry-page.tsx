@@ -1,5 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, Phone, Send } from "lucide-react";
+import { getTranslations } from "next-intl/server";
+import { ArrowRight, ArrowUpRight, Check, Phone, Send } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { Section } from "@/components/ui/section";
@@ -7,8 +9,11 @@ import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
+import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { JsonLd } from "@/components/seo/json-ld";
-import { industryPath, industryRoutes } from "@/lib/routes";
+import { faqSchema } from "@/components/seo/schemas";
+import { PROJECTS } from "@/content/projects";
+import { industryPath, industryRoutes, servicePath, projectsPath, serviceRoutes } from "@/lib/routes";
 import { CONTACT, SITE_URL } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 
@@ -21,7 +26,7 @@ const CRUMB: Record<Locale, { home: string; industries: string }> = {
 import type { IndustryContent } from "@/content/industries/types";
 
 /** Barcha soha sahifalari uchun umumiy UI — "14 g'oya + daromad effekti" qolipida */
-export function IndustryPage({
+export async function IndustryPage({
   locale,
   content,
   industryKey,
@@ -33,8 +38,12 @@ export function IndustryPage({
   const c = content[locale];
   const crumb = CRUMB[locale];
   const url = `${SITE_URL}${industryPath(locale, industryKey)}`;
+  const tNav = await getTranslations({ locale, namespace: "nav" });
+  const samples = (c.samples?.slugs ?? [])
+    .map((slug) => PROJECTS.find((p) => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
-  const schema = [
+  const schema: object[] = [
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -51,8 +60,7 @@ export function IndustryPage({
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: crumb.home, item: `${SITE_URL}/${locale}` },
-        { "@type": "ListItem", position: 2, name: crumb.industries, item: `${SITE_URL}/${locale}#industries` },
-        { "@type": "ListItem", position: 3, name: c.hero.h1, item: url },
+        { "@type": "ListItem", position: 2, name: c.hero.h1, item: url },
       ],
     },
     {
@@ -68,6 +76,8 @@ export function IndustryPage({
       })),
     },
   ];
+
+  if (c.faq) schema.push(faqSchema(c.faq.items) as (typeof schema)[number]);
 
   return (
     <>
@@ -225,6 +235,101 @@ export function IndustryPage({
             </Reveal>
           </Container>
         </Section>
+
+        {/* ── Aloqador xizmatlar — kontent ichki bog'lanishi ── */}
+        {c.related && (
+          <Section density="mid" labelledBy="rest-related">
+            <Container>
+              <SectionHeader
+                id="rest-related"
+                eyebrow={c.hero.eyebrow}
+                title={c.related.h}
+                align="center"
+              />
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                {c.related.keys.map((key, i) => (
+                  <Reveal key={key} index={i}>
+                    <Link
+                      href={servicePath(locale, key as keyof typeof serviceRoutes)}
+                      className="group flex h-full flex-col justify-between border border-line bg-surface p-6 transition-colors hover:border-line-brand"
+                    >
+                      <div>
+                        <p className="text-[17px] font-semibold leading-snug tracking-[-0.01em] transition-colors group-hover:text-accent">
+                          {tNav(`svc.${key}.title`)}
+                        </p>
+                        <p className="mt-2 text-[14px] leading-relaxed text-tertiary">
+                          {tNav(`svc.${key}.desc`)}
+                        </p>
+                      </div>
+                      <ArrowUpRight
+                        className="mt-5 size-4 text-tertiary transition-colors group-hover:text-accent"
+                        aria-hidden
+                      />
+                    </Link>
+                  </Reveal>
+                ))}
+              </div>
+            </Container>
+          </Section>
+        )}
+
+        {/* ── Namuna loyihalar ── */}
+        {samples.length > 0 && c.samples && (
+          <Section density="mid" surface="elevated" labelledBy="rest-samples">
+            <Container>
+              <SectionHeader
+                id="rest-samples"
+                eyebrow={c.hero.eyebrow}
+                title={c.samples.h}
+                align="center"
+              />
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+                {samples.map((project, i) => (
+                  <Reveal key={project.slug} as="article" index={i}>
+                    <Link
+                      href={projectsPath(locale)}
+                      className="sample-tile bento-tile group relative block overflow-hidden border border-line bg-surface"
+                    >
+                      <span className="relative block aspect-[16/10] overflow-hidden">
+                        <Image
+                          src={project.image}
+                          alt={project.title[locale]}
+                          fill
+                          sizes="(min-width: 768px) 33vw, 100vw"
+                          className="object-cover"
+                        />
+                        <span className="sample-sweep" aria-hidden />
+                      </span>
+                      <span className="block p-6">
+                        <span className="text-[13px] font-medium uppercase tracking-[0.14em] text-tertiary">
+                          {project.category?.title[locale]}
+                        </span>
+                        <span className="mt-2 block text-lg font-semibold tracking-[-0.01em] transition-colors group-hover:text-accent">
+                          {project.title[locale]}
+                        </span>
+                      </span>
+                    </Link>
+                  </Reveal>
+                ))}
+              </div>
+            </Container>
+          </Section>
+        )}
+
+        {/* ── FAQ ── */}
+        {c.faq && (
+          <Section density="mid" labelledBy="rest-faq">
+            <Container>
+              <SectionHeader
+                id="rest-faq"
+                eyebrow={c.hero.eyebrow}
+                title={c.faq.h}
+                align="center"
+              />
+              <FaqAccordion items={c.faq.items} />
+            </Container>
+          </Section>
+        )}
 
         {/* ── CTA ── */}
         <Section density="mid" labelledBy="rest-cta">

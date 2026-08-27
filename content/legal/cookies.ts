@@ -5,7 +5,7 @@ import type { LegalDoc } from "./types";
 export const COOKIES: Record<Locale, LegalDoc> = {
   uz: {
     meta: {
-      title: "Cookie siyosati — Innosoft Systems",
+      title: "Cookie siyosati",
       description:
         "Innosoft Systems saytida cookie fayllar nima uchun ishlatiladi, qanday turlari bor, qancha saqlanadi va ularni qanday boshqarish mumkin.",
     },
@@ -140,7 +140,7 @@ export const COOKIES: Record<Locale, LegalDoc> = {
 
   ru: {
     meta: {
-      title: "Политика cookie — Innosoft Systems",
+      title: "Политика cookie",
       description:
         "Зачем на сайте Innosoft Systems используются файлы cookie, какие бывают типы, сколько они хранятся и как ими управлять.",
     },
@@ -275,7 +275,7 @@ export const COOKIES: Record<Locale, LegalDoc> = {
 
   en: {
     meta: {
-      title: "Cookie Policy — Innosoft Systems",
+      title: "Cookie Policy",
       description:
         "Why the Innosoft Systems website uses cookies, which types exist, how long they are stored and how you can manage them.",
     },

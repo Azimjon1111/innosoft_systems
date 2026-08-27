@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { ParticleNetwork } from "@/components/ui/particle-network";
+import { LeadForm } from "@/components/sections/lead-form";
 import { CONTACT } from "@/lib/constants";
 
 export async function FinalCta() {
@@ -33,8 +34,11 @@ export async function FinalCta() {
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-secondary md:text-[22px] md:leading-[1.55]">
               {t("subhead")}
             </p>
-            <div className="pointer-events-auto mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Button href={CONTACT.telegram} external>
+            <div className="pointer-events-auto mx-auto mt-10 max-w-2xl text-left">
+              <LeadForm />
+            </div>
+            <div className="pointer-events-auto mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Button href={CONTACT.telegram} external variant="secondary">
                 {t("primary")}
               </Button>
               <Button href={CONTACT.phoneHref} variant="secondary">

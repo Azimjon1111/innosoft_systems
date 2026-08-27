@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -10,6 +11,8 @@ export interface IndustryItem {
   title: string;
   desc: string;
   image: string;
+  /** Soha sahifasi — bo'lsa qator bosilganda o'tiladi */
+  href?: string;
 }
 
 /**
@@ -27,13 +30,10 @@ export function IndustriesShowcase({ items }: { items: IndustryItem[] }) {
       <ul>
         {items.map((item, i) => (
           <li key={item.key} className="border-t border-line last:border-b">
-            <button
-              type="button"
-              onMouseEnter={() => setActive(i)}
-              onFocus={() => setActive(i)}
-              onClick={() => setActive(i)}
-              aria-expanded={i === active}
-              className="group flex w-full items-baseline gap-5 py-5 text-left md:py-6"
+            <RowWrapper
+              href={item.href}
+              onActivate={() => setActive(i)}
+              active={i === active}
             >
               <span
                 className={cn(
@@ -75,15 +75,15 @@ export function IndustriesShowcase({ items }: { items: IndustryItem[] }) {
                 )}
                 aria-hidden
               />
-            </button>
+            </RowWrapper>
           </li>
         ))}
       </ul>
 
-      {/* O'ng: surat paneli (faqat lg+) */}
+      {/* O'ng: surat paneli (faqat lg+) — bosilsa aktiv soha sahifasiga o'tadi */}
       <div className="relative hidden lg:block">
         <div className="sticky top-28">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg border border-line bg-surface">
+          <PanelWrapper href={items[active]?.href} className="relative block aspect-[4/3] overflow-hidden rounded-lg border border-line bg-surface">
             {items.map((item, i) => (
               <Image
                 key={item.key}
@@ -109,9 +109,62 @@ export function IndustriesShowcase({ items }: { items: IndustryItem[] }) {
                 {String(active + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
               </span>
             </div>
-          </div>
+          </PanelWrapper>
         </div>
       </div>
     </div>
   );
+}
+
+/** Qator: sahifasi bor sohada Link, yo'g'ida oddiy button */
+function RowWrapper({
+  href,
+  onActivate,
+  active,
+  children,
+}: {
+  href?: string;
+  onActivate: () => void;
+  active: boolean;
+  children: React.ReactNode;
+}) {
+  const cls = "group flex w-full items-baseline gap-5 py-5 text-left md:py-6";
+  if (href) {
+    return (
+      <Link href={href} onMouseEnter={onActivate} onFocus={onActivate} className={cls}>
+        {children}
+      </Link>
+    );
+  }
+  return (
+    <button
+      type="button"
+      onMouseEnter={onActivate}
+      onFocus={onActivate}
+      onClick={onActivate}
+      aria-expanded={active}
+      className={cls}
+    >
+      {children}
+    </button>
+  );
+}
+
+function PanelWrapper({
+  href,
+  className,
+  children,
+}: {
+  href?: string;
+  className: string;
+  children: React.ReactNode;
+}) {
+  if (href) {
+    return (
+      <Link href={href} className={className} aria-label="Soha sahifasiga o'tish">
+        {children}
+      </Link>
+    );
+  }
+  return <div className={className}>{children}</div>;
 }

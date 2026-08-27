@@ -12,7 +12,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Biznes jarayonlarini avtomatlashtirish — 15 mln so'mdan",
     description:
-      "Qo'lda bajarilayotgan ishlarni avtomatlashtirish 15 mln so'mdan. Excel, Telegram, sayt va 1C bir tizimga bog'lanadi; hisobot va hujjat o'zi shakllanadi. To'liq yechim — 35 mln so'm.",
+      "Qo'lda bajarilayotgan ishlarni avtomatlashtirish 15 mln so'mdan. Excel, Telegram, sayt va 1C bir tizimga bog'lanadi; hisobot va hujjat o'zi shakllanadi.",
   },
   hero: {
     eyebrow: "Biznes avtomatlashtirish",
@@ -582,7 +582,7 @@ const en: ServiceContent = {
   meta: {
     title: "Business process automation — from 15M UZS",
     description:
-      "Automating manual work from 15M UZS. Excel, Telegram, your website and 1C connected into one system; documents and reports generate themselves. Full solution — 35M UZS.",
+      "Automating manual work from 15M UZS. Excel, Telegram, your website and 1C connected into one system; documents and reports generate themselves.",
   },
   hero: {
     eyebrow: "Business automation",

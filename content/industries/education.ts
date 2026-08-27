@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const EDUCATION: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Ta'lim markazlari uchun LMS va mobil ilova — davomat, to'lov, ota-ona kabineti | Innosoft Systems",
+      title: "Ta'lim markazlari uchun LMS va mobil ilova",
       description:
-        "O'quv markazi uchun platforma: onlayn yozilish, LMS, davomat, to'lov eslatmalari, ota-ona kabineti, testlar va direktor analitikasi. 14 ta g'oya — har biri qanday daromad keltirishi bilan.",
+        "O'quv markazi uchun: onlayn yozilish, LMS, davomat, to'lov eslatmalari, ota-ona kabineti. 14 ta g'oya — daromad effekti bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Ta'lim",
@@ -271,6 +271,31 @@ export const EDUCATION: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Qo'lda hisob-kitob vaqti" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "crm-tizimlar", "korporativ-saytlar"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["elma-lms", "ung-academy"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Platforma qancha vaqtda ishga tushadi?',
+          a: "Yozilish, davomat va to'lov moduli bilan birinchi bosqich odatda 1,5–2 oyda tayyor. LMS va ota-ona kabineti keyingi bosqichda.",
+        },
+        {
+          q: "Kichik markazga ham to'g'ri keladimi?",
+          a: "Ha — tizim modulli: 2–3 guruhli markaz davomat va to'lovdan boshlaydi, o'sgani sari qolganini ulaydi.",
+        },
+        {
+          q: "To'lovlarni qanday qabul qiladi?",
+          a: "Payme, Click, Uzum integratsiyasi bor; eslatmalar avtomatik yuboriladi, qarzdorlik panelda jonli ko'rinadi.",
+        },
+      ],
+    },
     cta: {
       h: "Markazingiz uchun platforma yarataylik",
       p: "Bepul konsultatsiyada o'quv markazingiz uchun qaysi modullar eng ko'p samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const EDUCATION: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "LMS и приложение для учебных центров — посещаемость, оплата, кабинет родителя | Innosoft Systems",
+      title: "LMS и приложение для учебных центров",
       description:
-        "Платформа для учебного центра: онлайн-запись, LMS, посещаемость, напоминания об оплате, кабинет родителя, тесты и аналитика директора. 14 идей с эффектом на доход.",
+        "Для учебного центра: онлайн-запись, LMS, посещаемость, напоминания об оплате, кабинет родителя. 14 идей с эффектом на доход.",
     },
     hero: {
       eyebrow: "Отрасли · Образование",
@@ -546,6 +571,31 @@ export const EDUCATION: Record<Locale, IndustryContent> = {
         { v: "−80%", l: "Времени на ручной учёт" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "crm-tizimlar", "korporativ-saytlar"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["elma-lms", "ung-academy"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Сколько занимает запуск платформы?',
+          a: 'Первый этап с записью, посещаемостью и оплатой обычно готов за 1,5–2 месяца. LMS и кабинет родителя — следующим этапом.',
+        },
+        {
+          q: 'Подойдёт ли это небольшому центру?',
+          a: 'Да — система модульная: центр с 2–3 группами начинает с посещаемости и оплаты, остальное подключает по мере роста.',
+        },
+        {
+          q: 'Как принимаются платежи?',
+          a: 'Есть интеграция Payme, Click, Uzum; напоминания уходят автоматически, задолженность видна в панели вживую.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим платформу для вашего центра",
       p: "На бесплатной консультации определим, какие модули дадут вашему центру наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const EDUCATION: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "LMS and App for Learning Centres — Attendance, Payments, Parent Portal | Innosoft Systems",
+      title: "LMS and App for Learning Centres",
       description:
-        "A platform for learning centres: online enrolment, LMS, attendance, payment reminders, a parent portal, tests and a director's analytics panel. 14 ideas — each with its revenue effect.",
+        "For learning centres: online enrolment, LMS, attendance, payment reminders and a parent portal. 14 ideas with revenue effects.",
     },
     hero: {
       eyebrow: "Industries · Education",
@@ -819,6 +869,31 @@ export const EDUCATION: Record<Locale, IndustryContent> = {
         { v: "+20%", l: "Course completion rate" },
         { v: "5×", l: "Cheaper student acquisition" },
         { v: "−80%", l: "Manual record-keeping time" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "crm-tizimlar", "korporativ-saytlar"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["elma-lms", "ung-academy"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'How long does the platform take to launch?',
+          a: 'The first stage with enrolment, attendance and payments is usually ready in 1.5–2 months. The LMS and parent portal follow.',
+        },
+        {
+          q: 'Does it fit a small centre?',
+          a: "Yes — it's modular: a centre with 2–3 groups starts with attendance and payments and adds the rest as it grows.",
+        },
+        {
+          q: 'How are payments collected?',
+          a: 'Payme, Click and Uzum are integrated; reminders go out automatically and debts are visible live in the panel.',
+        },
       ],
     },
     cta: {

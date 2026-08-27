@@ -24,7 +24,7 @@ import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { JsonLd } from "@/components/seo/json-ld";
 import { faqSchema } from "@/components/seo/schemas";
 import { PROJECTS } from "@/content/projects";
-import { servicePath, servicesHubPath, projectsPath, serviceRoutes } from "@/lib/routes";
+import { servicePath, projectsPath, serviceRoutes } from "@/lib/routes";
 import { CONTACT, SITE_URL } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 import type { ServiceContent } from "@/content/services/types";
@@ -93,15 +93,10 @@ export function ServicePage({
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    // Hub sahifasi bosh sahifaga 301 bo'lgani uchun breadcrumb 2 bosqichli
     itemListElement: [
       { "@type": "ListItem", position: 1, name: crumb.home, item: `${SITE_URL}/${locale}` },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: crumb.services,
-        item: `${SITE_URL}${servicesHubPath(locale)}`,
-      },
-      { "@type": "ListItem", position: 3, name: c.hero.eyebrow, item: url },
+      { "@type": "ListItem", position: 2, name: c.hero.eyebrow, item: url },
     ],
   };
 
@@ -330,7 +325,6 @@ export function ServicePage({
                         src={project.image}
                         alt={project.title[locale]}
                         fill
-                        unoptimized
                         sizes="(min-width: 768px) 33vw, 100vw"
                         className="object-cover"
                       />

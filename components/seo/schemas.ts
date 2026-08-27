@@ -20,6 +20,14 @@ export function organizationSchema(locale: Locale) {
       addressCountry: "UZ",
     },
     areaServed: "UZ",
+    priceRange: "$$",
+    // Google Business Profile bilan bog'lash
+    hasMap: "https://maps.app.goo.gl/ChX199cr3tXeJJcQ8",
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 41.3057459,
+      longitude: 69.2813832,
+    },
     // Ish vaqti — footerdagi yozuv bilan bir xil bo'lishi shart
     openingHoursSpecification: [
       {

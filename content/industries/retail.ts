@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const RETAIL: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Savdo uchun raqamli yechimlar — internet-do'kon, loyalty, POS | Innosoft Systems",
+      title: "Savdo uchun raqamli yechimlar",
       description:
-        "Do'kon va savdo tarmoqlari uchun: internet-do'kon, POS/1C sinxron, loyalty, tashlab ketilgan savat, push-aksiyalar va sotuv analitikasi. 14 ta g'oya — har biri qanday daromad keltirishi bilan.",
+        "Savdo uchun: internet-do'kon, POS/1C sinxron, loyalty, tashlab ketilgan savat va analitika. 14 ta g'oya — daromad effekti bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Savdo",
@@ -271,6 +271,31 @@ export const RETAIL: Record<Locale, IndustryContent> = {
         { v: "−30%", l: "O'lik qoldiq" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["internet-dukonlar", "telegram-botlar", "crm-tizimlar", "seo-xizmatlar"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["atlet", "sts-market", "tamerlan-marketing"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: "Internet-do'kon qancha vaqtda ochiladi?",
+          a: "Katalog, savat va to'lov bilan tayyor do'kon odatda 3–4 haftada ishga tushadi. Loyalty va marketpleys integratsiyasi keyin qo'shiladi.",
+        },
+        {
+          q: "1C yoki kassa dasturimiz bilan sinxron bo'ladimi?",
+          a: "Ha — qoldiq va narxlar 1C/POS bilan avtomatik sinxronlanadi, saytda hech qachon «yo'q mahsulot» sotilmaydi.",
+        },
+        {
+          q: "To'lov va yetkazish qanday ulanadi?",
+          a: "Payme, Click, Uzum to'g'ridan integratsiya qilinadi; yetkazish uchun Express24, Yandex Delivery yoki o'z kuryeringiz moduli sozlanadi.",
+        },
+      ],
+    },
     cta: {
       h: "Do'koningiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada savdongiz uchun qaysi mexanikalar eng ko'p daromad berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const RETAIL: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Цифровые решения для торговли — интернет-магазин, лояльность, POS | Innosoft Systems",
+      title: "Цифровые решения для торговли",
       description:
-        "Для магазинов и сетей: интернет-магазин, синхронизация с POS/1С, лояльность, брошенные корзины, push-акции и аналитика продаж. 14 идей с эффектом на доход.",
+        "Для торговли: интернет-магазин, синхронизация с POS/1С, лояльность, брошенные корзины и аналитика. 14 идей с эффектом на доход.",
     },
     hero: {
       eyebrow: "Отрасли · Торговля",
@@ -546,6 +571,31 @@ export const RETAIL: Record<Locale, IndustryContent> = {
         { v: "−30%", l: "Мёртвые остатки" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["internet-dukonlar", "telegram-botlar", "crm-tizimlar", "seo-xizmatlar"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["atlet", "sts-market", "tamerlan-marketing"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Сколько занимает запуск интернет-магазина?',
+          a: 'Готовый магазин с каталогом, корзиной и оплатой обычно запускается за 3–4 недели. Лояльность и маркетплейсы добавляются позже.',
+        },
+        {
+          q: 'Будет ли синхронизация с 1С или кассой?',
+          a: 'Да — остатки и цены синхронизируются с 1С/POS автоматически, «отсутствующий товар» на сайте не продаётся.',
+        },
+        {
+          q: 'Как подключаются оплата и доставка?',
+          a: 'Payme, Click и Uzum интегрируются напрямую; для доставки настраиваем Express24, Yandex Delivery или вашего курьера.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашего магазина",
       p: "На бесплатной консультации определим, какие механики принесут вашей торговле больше всего дохода, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const RETAIL: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "Digital Solutions for Retail — Online Store, Loyalty, POS | Innosoft Systems",
+      title: "Digital Solutions for Retail",
       description:
-        "For shops and chains: an online store, POS/1C sync, loyalty, abandoned carts, push campaigns and sales analytics. 14 ideas — each with its revenue effect.",
+        "For retail: an online store, POS/1C sync, loyalty, abandoned carts and sales analytics. 14 ideas — each with its revenue effect.",
     },
     hero: {
       eyebrow: "Industries · Retail",
@@ -819,6 +869,31 @@ export const RETAIL: Record<Locale, IndustryContent> = {
         { v: "67%", l: "Loyalty members spend more" },
         { v: "−50%", l: "\"Where is my order?\" calls" },
         { v: "−30%", l: "Dead stock" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["internet-dukonlar", "telegram-botlar", "crm-tizimlar", "seo-xizmatlar"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["atlet", "sts-market", "tamerlan-marketing"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'How fast can the store launch?',
+          a: 'A working store with catalogue, cart and payment usually launches in 3–4 weeks. Loyalty and marketplaces come next.',
+        },
+        {
+          q: 'Will it sync with our 1C or POS?',
+          a: "Yes — stock and prices sync automatically, so the site never sells what you don't have.",
+        },
+        {
+          q: 'How are payment and delivery connected?',
+          a: 'Payme, Click and Uzum integrate directly; for delivery we configure Express24, Yandex Delivery or your own courier module.',
+        },
       ],
     },
     cta: {

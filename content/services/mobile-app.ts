@@ -13,7 +13,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Mobil ilova yaratish — iOS va Android 45 mln so'mdan",
     description:
-      "Mobil ilova yaratish 45 mln so'mdan — iOS va Android bitta narxda. Bitta koddan ikkala platforma, App Store va Play Market'ga chiqarish. To'liq versiya — 90 mln so'm.",
+      "Mobil ilova yaratish 45 mln so'mdan — iOS va Android bitta narxda. Bitta koddan ikkala platforma, App Store va Play Market'ga chiqarish.",
   },
   hero: {
     eyebrow: "Mobil ilova / iOS va Android",
@@ -310,7 +310,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка мобильного приложения — iOS и Android от 45 млн сум",
     description:
-      "Разработка мобильного приложения от 45 млн сум — iOS и Android по одной цене. Один код на обе платформы, публикация в App Store и Play Market. Полная версия — 90 млн сум.",
+      "Разработка мобильного приложения от 45 млн сум — iOS и Android по одной цене. Один код на обе платформы, публикация в App Store и Play Market.",
   },
   hero: {
     eyebrow: "Мобильное приложение / iOS и Android",
@@ -607,7 +607,7 @@ const en: ServiceContent = {
   meta: {
     title: "Mobile app development — iOS and Android from 45M UZS",
     description:
-      "Mobile app development from 45M UZS — iOS and Android for one price. One codebase for both platforms, published to the App Store and Play Market. Full version — 90M UZS.",
+      "Mobile app development from 45M UZS — iOS and Android for one price. One codebase for both platforms, published to the App Store and Play Market.",
   },
   hero: {
     eyebrow: "Mobile app / iOS and Android",

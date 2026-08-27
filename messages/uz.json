@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Innosoft Systems — Biznes o'sishi uchun dasturiy ta'minot",
-    "description": "Korporativ veb-saytlar, AI yechimlar, CRM va ERP tizimlar, mobil ilovalar hamda raqamli transformatsiya — O'zbekistondagi yetakchi dasturiy ta'minot kompaniyasidan."
+    "title": "Veb-sayt, CRM va mobil ilova yaratish — Innosoft Systems",
+    "description": "O'zbekistonda veb-saytlar, CRM/ERP tizimlar, mobil ilovalar va AI yechimlar. 200+ loyiha, IT Park rezidenti. Bepul konsultatsiya oling."
   },
   "nav": {
     "services": "Xizmatlar",
@@ -106,7 +106,8 @@
         "desc": "Loyihani bugun boshlang"
       }
     },
-    "blog": "Blog"
+    "blog": "Blog",
+    "pricing": "Narxlar"
   },
   "hero": {
     "badge": "Ishonchli dasturiy ta'minot kompaniyasi",
@@ -415,7 +416,12 @@
     "subhead": "IT, SEO va biznes avtomatlashtirish bo'yicha foydali materiallar.",
     "viewAll": "Barcha maqolalar",
     "readTime": "daqiqa o'qish",
-    "readMore": "Maqolani o'qish"
+    "readMore": "Maqolani o'qish",
+    "searchLabel": "Maqola qidirish",
+    "searchPlaceholder": "Maqola qidirish… (masalan: SEO, CRM)",
+    "searchBtn": "Qidirish",
+    "searchResults": "«{query}» bo'yicha {count} ta natija",
+    "searchEmpty": "Hech narsa topilmadi — boshqa so'z bilan urinib ko'ring."
   },
   "cta": {
     "title": "Biznesingizni yangi bosqichga olib chiqishga tayyormisiz?",
@@ -438,7 +444,10 @@
     "privacy": "Maxfiylik siyosati",
     "terms": "Foydalanish shartlari",
     "cookies": "Cookie siyosati",
-    "footerNav": "Footer navigatsiyasi"
+    "footerNav": "Footer navigatsiyasi",
+    "pricing": "Narxlar",
+    "about": "Biz haqimizda",
+    "contactPage": "Aloqa"
   },
   "a11y": {
     "skipToContent": "Asosiy kontentga o'tish",
@@ -460,5 +469,33 @@
     "ctaDesc": "Bepul konsultatsiyada g'oyangizni muhokama qilamiz va aniq reja tuzamiz.",
     "ctaAction": "Loyihani boshlash",
     "industries": "soha"
+  },
+  "notFound": {
+    "eyebrow": "404 xato",
+    "title": "Sahifa topilmadi",
+    "desc": "Siz izlagan sahifa ko'chirilgan yoki mavjud emas. Quyidagi bo'limlardan kerakli ma'lumotni topishingiz mumkin.",
+    "home": "Bosh sahifa",
+    "popular": "Ommabop bo'limlar"
+  },
+  "leadForm": {
+    "name": "Ismingiz",
+    "namePh": "Ism",
+    "phone": "Telefon raqamingiz",
+    "service": "Qaysi xizmat kerak?",
+    "servicePh": "Xizmatni tanlang (ixtiyoriy)",
+    "submit": "Ariza yuborish",
+    "doneTitle": "Arizangiz qabul qilindi!",
+    "doneDesc": "Tez orada (ish vaqtida 30 daqiqa ichida) siz bilan bog'lanamiz.",
+    "error": "Yuborib bo'lmadi — qayta urinib ko'ring yoki qo'ng'iroq qiling.",
+    "privacy": "Yuborish orqali maxfiylik siyosatiga rozilik bildirasiz. Ma'lumotlaringiz faqat aloqa uchun ishlatiladi.",
+    "services": {
+      "landing": "Landing / vizitka sayt",
+      "corporate": "Korporativ sayt",
+      "store": "Internet-do'kon",
+      "crm": "CRM / ERP tizim",
+      "mobile": "Mobil ilova",
+      "bot": "Telegram bot",
+      "other": "Boshqa"
+    }
   }
 }

@@ -218,6 +218,31 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                   );
                 }
 
+                if (block.k === "links") {
+                  return (
+                    <Reveal key={i} className="mt-10">
+                      <div className="border border-line bg-surface p-6">
+                        <p className="text-[13px] font-medium uppercase tracking-[0.14em] text-accent">
+                          {block.h}
+                        </p>
+                        <ul className="mt-4 flex flex-wrap gap-3">
+                          {block.items.map((item) => (
+                            <li key={item.href}>
+                              <Link
+                                href={item.href}
+                                className="inline-flex items-center gap-2 border border-line-strong px-4 py-2.5 text-[14px] font-medium transition-colors hover:border-line-brand hover:text-accent"
+                              >
+                                {item.label}
+                                <ArrowUpRight className="size-3.5 text-tertiary" aria-hidden />
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </Reveal>
+                  );
+                }
+
                 return (
                   <Reveal key={i} className="mt-12">
                     <div className="grid gap-px border border-line bg-line sm:grid-cols-3">

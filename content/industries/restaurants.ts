@@ -8,9 +8,9 @@ import type { IndustryContent } from "./types";
 export const RESTAURANTS: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Restoranlar uchun mobil ilova — mijoz sodiqligi va daromad | Innosoft Systems",
+      title: "Restoranlar uchun mobil ilova",
       description:
-        "Restoran uchun mobil ilova: onlayn bron, loyalty dasturi, POS (iiko) integratsiyasi, push-bildirishnomalar va QR menyu. 14 ta g'oya — har biri qanday daromad keltirishi bilan.",
+        "Restoran uchun mobil ilova: onlayn bron, loyalty, POS (iiko) integratsiyasi, push va QR menyu. 14 ta g'oya — har biri daromad effekti bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Restoranlar",
@@ -274,6 +274,31 @@ export const RESTAURANTS: Record<Locale, IndustryContent> = {
         { v: "+67%", l: "Loyalty a'zolarining ko'proq sarflashi" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["mobile-ilovlar", "telegram-botlar", "crm-tizimlar", "ux-ui-dizayn"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["befitpro", "besh-market-app", "bobo-market-app"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: "Ilova qancha vaqtda tayyor bo'ladi?",
+          a: "Asosiy funksiyalar (menyu, bron, loyalty) bilan MVP odatda 2–3 oyda ishga tushadi. Aniq muddat tanlangan g'oyalar soniga bog'liq — konsultatsiyada birga belgilaymiz.",
+        },
+        {
+          q: 'iiko yoki boshqa POS bilan ishlaydimi?',
+          a: "Ha, iiko bilan tayyor integratsiyamiz bor; R-Keeper va boshqa POS tizimlariga ham ulanamiz. Menyu, qoldiq va buyurtmalar ikki tomonlama sinxron bo'ladi.",
+        },
+        {
+          q: 'Hammasini birdan qilish shartmi?',
+          a: "Yo'q. Ko'pchilik QR menyu va bron bilan boshlaydi, loyalty va push keyingi bosqichda qo'shiladi. Tizim modulli — byudjetga qarab bosqichma-bosqich o'samiz.",
+        },
+      ],
+    },
     cta: {
       h: "Restoraningiz uchun ilova yarataylik",
       p: "Bepul konsultatsiyada restoraningiz uchun qaysi mexanikalar eng ko'p daromad berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -283,9 +308,9 @@ export const RESTAURANTS: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Мобильное приложение для ресторанов — лояльность и доход | Innosoft Systems",
+      title: "Мобильное приложение для ресторанов",
       description:
-        "Приложение для ресторана: онлайн-бронь, программа лояльности, интеграция с POS (iiko), push-уведомления и QR-меню. 14 идей — каждая с эффектом на доход.",
+        "Приложение для ресторана: онлайн-бронь, лояльность, интеграция с iiko, push и QR-меню. 14 идей — каждая с эффектом на доход.",
     },
     hero: {
       eyebrow: "Отрасли · Рестораны",
@@ -549,6 +574,31 @@ export const RESTAURANTS: Record<Locale, IndustryContent> = {
         { v: "+67%", l: "Участники лояльности тратят больше" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["mobile-ilovlar", "telegram-botlar", "crm-tizimlar", "ux-ui-dizayn"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["befitpro", "besh-market-app", "bobo-market-app"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Сколько времени займёт разработка приложения?',
+          a: 'MVP с ключевыми функциями (меню, бронь, лояльность) обычно запускается за 2–3 месяца. Точный срок зависит от выбранных идей — определим на консультации.',
+        },
+        {
+          q: 'Работает ли это с iiko или другим POS?',
+          a: 'Да, у нас готовая интеграция с iiko; подключаем также R-Keeper и другие POS. Меню, остатки и заказы синхронизируются в обе стороны.',
+        },
+        {
+          q: 'Обязательно ли делать всё сразу?',
+          a: 'Нет. Большинство начинает с QR-меню и брони, лояльность и push добавляются следующим этапом. Система модульная — растём поэтапно под бюджет.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим приложение для вашего ресторана",
       p: "На бесплатной консультации определим, какие механики принесут вашему ресторану больше всего дохода, и рассчитаем ориентировочную стоимость и сроки.",
@@ -558,9 +608,9 @@ export const RESTAURANTS: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "Mobile App for Restaurants — Loyalty and Revenue | Innosoft Systems",
+      title: "Mobile App for Restaurants",
       description:
-        "A restaurant mobile app: online booking, loyalty program, POS (iiko) integration, push notifications and QR menus. 14 ideas — each with its revenue effect.",
+        "A restaurant app: online booking, loyalty, POS (iiko) integration, push and QR menus. 14 ideas — each with its revenue effect.",
     },
     hero: {
       eyebrow: "Industries · Restaurants",
@@ -822,6 +872,31 @@ export const RESTAURANTS: Record<Locale, IndustryContent> = {
         { v: "×3", l: "Cheaper new-guest acquisition" },
         { v: "4.2×", l: "Fewer public complaints" },
         { v: "+67%", l: "Loyalty members spend more" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["mobile-ilovlar", "telegram-botlar", "crm-tizimlar", "ux-ui-dizayn"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["befitpro", "besh-market-app", "bobo-market-app"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'How long does the app take to build?',
+          a: 'An MVP with the core features (menu, booking, loyalty) usually launches in 2–3 months. The exact timeline depends on the ideas you pick — we scope it together in the consultation.',
+        },
+        {
+          q: 'Does it work with iiko or another POS?',
+          a: 'Yes — we have a ready iiko integration and also connect R-Keeper and other POS systems. Menu, stock and orders sync both ways.',
+        },
+        {
+          q: 'Do we have to build everything at once?',
+          a: 'No. Most restaurants start with the QR menu and booking, adding loyalty and push later. The system is modular — we grow it stage by stage to fit your budget.',
+        },
       ],
     },
     cta: {

@@ -7,7 +7,7 @@ import { ServicePage } from "@/components/pages/service-page";
 import { StoreFlow } from "@/components/sections/store-flow";
 import { ONLINE_STORE } from "@/content/services/online-store";
 import { servicePath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** en: /en/services/e-commerce — online store */
 const PAGE_LOCALE = "en" as const;
@@ -43,7 +43,9 @@ export async function generateMetadata({
       description: c.meta.description,
       url,
       type: "website",
-      locale: PAGE_LOCALE,
+      siteName: "Innosoft Systems",
+      images: [OG_IMAGE],
+      locale: OG_LOCALE[PAGE_LOCALE],
     },
     robots: { index: true, follow: true },
   };

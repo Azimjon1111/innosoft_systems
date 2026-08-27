@@ -15,7 +15,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Vizitka sayt yaratish — narxi 4 mln so'mdan",
     description:
-      "Vizitka sayt yaratish 4 mln so'mdan. Kompaniya yoki mutaxassis uchun ixcham 3–6 sahifali sayt: xizmatlar, portfolio, aloqa. Adminkali variant — 12 mln. Toshkent, 5–10 kunda.",
+      "Vizitka sayt yaratish 4 mln so'mdan. Kompaniya yoki mutaxassis uchun ixcham 3–6 sahifali sayt: xizmatlar, portfolio, aloqa. Adminkali variant — 12 mln.",
   },
   hero: {
     eyebrow: "Vizitka sayt / Sayt-vizitka",
@@ -297,7 +297,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Создание сайта-визитки — цена от 4 млн сум",
     description:
-      "Создание сайта-визитки от 4 млн сум. Компактный сайт на 3–6 страниц для компании или специалиста: услуги, портфолио, контакты. С админкой — 12 млн. Ташкент, 5–10 дней.",
+      "Создание сайта-визитки от 4 млн сум. Компактный сайт на 3–6 страниц для компании или специалиста: услуги, портфолио, контакты. С админкой — 12 млн.",
   },
   hero: {
     eyebrow: "Сайт-визитка",
@@ -579,7 +579,7 @@ const en: ServiceContent = {
   meta: {
     title: "Business-card website development — from 4M UZS",
     description:
-      "Business-card website development from 4M UZS. A compact 3–6 page site for a company or professional: services, portfolio, contact. With an admin panel — 12M UZS. Tashkent, 5–10 days.",
+      "Business-card website development from 4M UZS. A compact 3–6 page site for a company or professional: services, portfolio, contact.",
   },
   hero: {
     eyebrow: "Business-card website",

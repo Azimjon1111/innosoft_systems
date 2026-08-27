@@ -7,7 +7,7 @@ import { ServicePage } from "@/components/pages/service-page";
 import { OutsourceTeam } from "@/components/sections/outsource-team";
 import { IT_OUTSOURCING } from "@/content/services/it-outsourcing";
 import { servicePath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 
 /** ru: /ru/uslugi/it-autsorsing — IT-autsorsing */
 const PAGE_LOCALE = "ru" as const;
@@ -43,7 +43,9 @@ export async function generateMetadata({
       description: c.meta.description,
       url,
       type: "website",
-      locale: PAGE_LOCALE,
+      siteName: "Innosoft Systems",
+      images: [OG_IMAGE],
+      locale: OG_LOCALE[PAGE_LOCALE],
     },
     robots: { index: true, follow: true },
   };

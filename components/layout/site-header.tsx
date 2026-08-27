@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { ChevronDown, ArrowRight, Sun, Moon } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { servicePath, servicesHubPath, projectsPath, industryPath, localizePath } from "@/lib/routes";
+import { servicePath, projectsPath, industryPath, pricingPath, localizePath } from "@/lib/routes";
 import { serviceGroups } from "@/lib/nav";
 import type { Locale } from "@/i18n/routing";
 
@@ -302,6 +302,10 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             {t("caseStudies")}
           </Link>
 
+          <Link href={pricingPath(locale)} onMouseEnter={closeAll} className={topLink} onClick={closeAll}>
+            {t("pricing")}
+          </Link>
+
           <Link href={`/${locale}/blog`} className={topLink}>
             {t("blog")}
           </Link>
@@ -510,7 +514,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                     ))}
                   </div>
                   <Link
-                    href={servicesHubPath(locale)}
+                    href={`/${locale}#services`}
                     onClick={() => setMenuOpen(false)}
                     className="mb-6 inline-flex items-center gap-2 text-[15px] font-semibold text-accent transition-colors hover:text-foreground"
                   >
@@ -558,6 +562,16 @@ export function SiteHeader({ locale }: { locale: Locale }) {
                   className="menu-item flex items-center justify-between border-b border-line py-5 text-xl font-semibold tracking-[-0.02em] transition-colors hover:text-accent lg:text-3xl"
                 >
                   {t("caseStudies")}
+                  <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
+                </Link>
+
+                <Link
+                  href={pricingPath(locale)}
+                  onClick={() => setMenuOpen(false)}
+                  style={{ "--d": "150ms" } as React.CSSProperties}
+                  className="menu-item flex items-center justify-between border-b border-line py-5 text-xl font-semibold tracking-[-0.02em] transition-colors hover:text-accent lg:text-3xl"
+                >
+                  {t("pricing")}
                   <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
                 </Link>
 

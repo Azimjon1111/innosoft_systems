@@ -11,7 +11,7 @@ export const CLEANZA_POST: BlogPost = {
       title: "Cleanza loyihasi: Toshkentdagi tozalash xizmati uchun zamonaviy veb-sayt",
       excerpt:
         "Innosoft Systems Cleanza klining kompaniyasi uchun ko'p tilli, SEO uchun optimallashtirilgan zamonaviy veb-sayt yaratdi. Loyiha qanday amalga oshirilgani haqida batafsil.",
-      metaTitle: "Cleanza loyihasi — klining kompaniyasi uchun sayt | Innosoft Systems",
+      metaTitle: "Cleanza loyihasi — klining kompaniyasi uchun sayt",
       metaDescription:
         "Toshkentdagi Cleanza klining xizmati uchun Next.js'da qurilgan ikki tilli, SEO poydevorli sayt. Vazifa, yechim, texnologiyalar va natija.",
       category: "Loyiha tahlili",
@@ -91,6 +91,16 @@ export const CLEANZA_POST: BlogPost = {
           caption:
             "Har sahifaning o'z title va description'i, sitemap, Schema.org va hreflang — qidiruvda ko'rinish shu poydevordan boshlanadi.",
         },
+        
+        {
+          k: "links",
+          h: "Aloqador xizmatlar",
+          items: [
+            { label: "Korporativ sayt yaratish", href: "/uz/xizmatlar/korporativ-saytlar" },
+            { label: "SEO xizmatlari", href: "/uz/xizmatlar/seo-xizmatlar" },
+            { label: "Barcha loyihalar", href: "/uz/loyihalar" },
+          ],
+        },
         { k: "h2", text: "Texnologiyalar" },
         {
           k: "p",
@@ -117,7 +127,7 @@ export const CLEANZA_POST: BlogPost = {
       title: "Проект Cleanza: современный сайт для клининговой службы в Ташкенте",
       excerpt:
         "Innosoft Systems разработала для клининговой компании Cleanza многоязычный, оптимизированный под SEO современный сайт. Рассказываем, как был реализован проект.",
-      metaTitle: "Проект Cleanza — сайт для клининговой компании | Innosoft Systems",
+      metaTitle: "Проект Cleanza — сайт для клининговой компании",
       metaDescription:
         "Двуязычный сайт с SEO-фундаментом на Next.js для клининговой службы Cleanza в Ташкенте. Задача, решение, технологии и результат.",
       category: "Разбор проекта",
@@ -197,6 +207,16 @@ export const CLEANZA_POST: BlogPost = {
           caption:
             "Свои title и description на каждой странице, sitemap, Schema.org и hreflang — видимость в поиске начинается с этого фундамента.",
         },
+        
+        {
+          k: "links",
+          h: "Связанные услуги",
+          items: [
+            { label: "Корпоративные сайты", href: "/ru/uslugi/korporativnye-sayty" },
+            { label: "SEO-услуги", href: "/ru/uslugi/seo-uslugi" },
+            { label: "Все проекты", href: "/ru/proekty" },
+          ],
+        },
         { k: "h2", text: "Технологии" },
         {
           k: "p",
@@ -223,7 +243,7 @@ export const CLEANZA_POST: BlogPost = {
       title: "Cleanza Case Study: A Modern Website for a Cleaning Service in Tashkent",
       excerpt:
         "Innosoft Systems built a multilingual, SEO-optimized modern website for the Cleanza cleaning company. Here's how the project came together.",
-      metaTitle: "Cleanza Case Study — a website for a cleaning company | Innosoft Systems",
+      metaTitle: "Cleanza Case Study — a website for a cleaning company",
       metaDescription:
         "A bilingual, SEO-ready website built on Next.js for the Cleanza cleaning service in Tashkent. The brief, the solution, the stack and the result.",
       category: "Case study",
@@ -302,6 +322,16 @@ export const CLEANZA_POST: BlogPost = {
           alt: "Search results for \"cleaning service Tashkent\" alongside the site's technical SEO scores",
           caption:
             "Per-page titles and descriptions, a sitemap, Schema.org and hreflang — visibility in search starts with this foundation.",
+        },
+        
+        {
+          k: "links",
+          h: "Related services",
+          items: [
+            { label: "Corporate websites", href: "/en/services/corporate-websites" },
+            { label: "SEO services", href: "/en/services/seo-services" },
+            { label: "All projects", href: "/en/projects" },
+          ],
         },
         { k: "h2", text: "Technologies" },
         {

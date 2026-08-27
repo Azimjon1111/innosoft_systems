@@ -5,8 +5,9 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { Send } from "lucide-react";
-import { SITE_URL, CONTACT } from "@/lib/constants";
+import { SITE_URL, CONTACT, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/json-ld";
+import { Analytics } from "@/components/seo/analytics";
 import { organizationSchema, webSiteSchema } from "@/components/seo/schemas";
 import "../globals.css";
 
@@ -27,6 +28,13 @@ const geistMono = Geist_Mono({
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
+
+export const viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#050816" },
+  ],
+};
 
 export async function generateMetadata({
   params,
@@ -58,14 +66,22 @@ export async function generateMetadata({
       title: t("title"),
       description: t("description"),
       url: `/${locale}`,
-      locale,
+      locale: OG_LOCALE[locale as Locale],
+      alternateLocale: routing.locales
+        .filter((l) => l !== locale)
+        .map((l) => OG_LOCALE[l]),
+      images: [OG_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
     },
-    robots: { index: true, follow: true },
+    icons: {
+      icon: [{ url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+    },
+    manifest: "/manifest.webmanifest",
   };
 }
 
@@ -113,6 +129,7 @@ export default async function LocaleLayout({
         <JsonLd
           data={[organizationSchema(locale as Locale), webSiteSchema(locale as Locale)]}
         />
+        <Analytics />
       </body>
     </html>
   );

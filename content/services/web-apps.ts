@@ -12,7 +12,7 @@ const uz: ServiceContent = {
   meta: {
     title: "Veb-ilova yaratish — narxi 25 mln so'mdan",
     description:
-      "Brauzerda ishlaydigan veb-ilova yaratish 25 mln so'mdan: shaxsiy kabinet, platforma, onlayn xizmat. To'liq versiya — 50 mln so'm. O'rnatish shart emas, istalgan qurilmadan kirish.",
+      "Brauzerda ishlaydigan veb-ilova yaratish 25 mln so'mdan: shaxsiy kabinet, platforma, onlayn xizmat. To'liq versiya — 50 mln so'm.",
   },
   hero: {
     eyebrow: "Veb-ilova / Onlayn platforma",
@@ -305,7 +305,7 @@ const ru: ServiceContent = {
   meta: {
     title: "Разработка веб-приложений — от 25 млн сум",
     description:
-      "Разработка веб-приложения от 25 млн сум: личный кабинет, платформа, онлайн-сервис. Полная версия — 50 млн сум. Ничего устанавливать не нужно, доступ с любого устройства.",
+      "Разработка веб-приложения от 25 млн сум: личный кабинет, платформа, онлайн-сервис. Полная версия — 50 млн сум.",
   },
   hero: {
     eyebrow: "Веб-приложение / Онлайн-платформа",

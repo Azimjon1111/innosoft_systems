@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight, Clock } from "lucide-react";
+import { ArrowUpRight, Clock, Search } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { Section } from "@/components/ui/section";
@@ -16,10 +16,28 @@ import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
 
-export async function BlogListPage({ locale }: { locale: Locale }) {
+/** Oddiy matn qidiruvi — sarlavha, tavsif va bloklar bo'ylab */
+function matches(post: (typeof BLOG_POSTS)[number], locale: Locale, q: string): boolean {
+  const c = post.content[locale];
+  const hay = [
+    c.title,
+    c.excerpt,
+    c.lead,
+    ...c.keywords,
+    ...c.blocks.map((b) => ("text" in b ? b.text : "")),
+  ]
+    .join(" ")
+    .toLowerCase();
+  return q
+    .toLowerCase()
+    .split(/\s+/)
+    .every((word) => hay.includes(word));
+}
+
+export async function BlogListPage({ locale, query }: { locale: Locale; query?: string }) {
   const t = await getTranslations({ locale, namespace: "blog" });
   const url = `${SITE_URL}${blogPath(locale)}`;
-  const posts = BLOG_POSTS;
+  const posts = query ? BLOG_POSTS.filter((p) => matches(p, locale, query)) : BLOG_POSTS;
 
   const schema = [
     {
@@ -80,6 +98,38 @@ export async function BlogListPage({ locale }: { locale: Locale }) {
               <p className="mt-6 max-w-3xl text-lg leading-relaxed text-secondary md:text-xl md:leading-[1.6]">
                 {t("subhead")}
               </p>
+
+              {/* Qidiruv — WebSite SearchAction shu manzilga ishora qiladi */}
+              <form action={blogPath(locale)} method="get" role="search" className="mt-8 flex max-w-xl gap-2">
+                <label htmlFor="blog-q" className="sr-only">
+                  {t("searchLabel")}
+                </label>
+                <div className="relative flex-1">
+                  <Search
+                    className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-tertiary"
+                    aria-hidden
+                  />
+                  <input
+                    id="blog-q"
+                    type="search"
+                    name="q"
+                    defaultValue={query}
+                    placeholder={t("searchPlaceholder")}
+                    className="w-full border border-line bg-surface py-3 pl-11 pr-4 text-[15px] outline-none transition-colors placeholder:text-tertiary focus:border-line-brand"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="border border-line-strong px-5 text-[14px] font-semibold transition-colors hover:border-line-brand hover:text-accent"
+                >
+                  {t("searchBtn")}
+                </button>
+              </form>
+              {query && (
+                <p className="mt-4 text-[14px] text-tertiary">
+                  {t("searchResults", { count: posts.length, query })}
+                </p>
+              )}
             </Reveal>
           </Container>
         </Section>
@@ -87,6 +137,18 @@ export async function BlogListPage({ locale }: { locale: Locale }) {
         {/* ── Maqolalar ── */}
         <Section density="mid" surface="elevated" ariaLabel={t("title")}>
           <Container>
+            {query && posts.length === 0 && (
+              <Reveal className="border border-line bg-surface p-10 text-center">
+                <p className="text-lg font-semibold">{t("searchEmpty")}</p>
+                <Link
+                  href={blogPath(locale)}
+                  className="mt-3 inline-block text-[15px] font-semibold text-accent hover:text-foreground"
+                >
+                  {t("viewAll")}
+                </Link>
+              </Reveal>
+            )}
+
             {/* Katta karta — eng yangi maqola */}
             {featured && (
               <Reveal as="article">

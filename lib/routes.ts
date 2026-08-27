@@ -75,6 +75,35 @@ export function servicesHubPath(locale: Locale): string {
   return `/${locale}/${categoryRoutes.xizmatlar[locale]}`;
 }
 
+/** Narxlar sahifasi — lokalizatsiyalangan slug */
+export const pricingRoutes: Record<Locale, string> = {
+  uz: "narxlar",
+  ru: "tseny",
+  en: "pricing",
+};
+
+export function pricingPath(locale: Locale): string {
+  return `/${locale}/${pricingRoutes[locale]}`;
+}
+
+/** Kompaniya sahifalari — About va Aloqa */
+export const aboutRoutes: Record<Locale, string> = {
+  uz: "biz-haqimizda",
+  ru: "o-kompanii",
+  en: "about",
+};
+export const contactRoutes: Record<Locale, string> = {
+  uz: "aloqa",
+  ru: "kontakty",
+  en: "contact",
+};
+export function aboutPath(locale: Locale): string {
+  return `/${locale}/${aboutRoutes[locale]}`;
+}
+export function contactPath(locale: Locale): string {
+  return `/${locale}/${contactRoutes[locale]}`;
+}
+
 /** Blog — manzil segmenti barcha tillarda bir xil (/uz/blog, /ru/blog, /en/blog) */
 export function blogPath(locale: Locale): string {
   return `/${locale}/blog`;
@@ -112,7 +141,7 @@ const SEGMENT_TABLES: SegmentTable[] = [
   categoryRoutes,
   serviceRoutes,
   industryRoutes,
-  { projects: projectsRoutes },
+  { projects: projectsRoutes, pricing: pricingRoutes, about: aboutRoutes, contact: contactRoutes },
 ];
 
 const SEGMENT_INDEX = new Map<string, { table: SegmentTable; key: string }>();

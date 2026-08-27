@@ -5,9 +5,9 @@ import type { IndustryContent } from "./types";
 export const CLINICS: Record<Locale, IndustryContent> = {
   uz: {
     meta: {
-      title: "Klinikalar uchun mobil ilova va raqamli tizim — onlayn navbat, EMR | Innosoft Systems",
+      title: "Klinikalar uchun mobil ilova va raqamli tizim",
       description:
-        "Klinika uchun mobil ilova va ichki tizim: onlayn navbat, elektron bemor kartasi, tahlil natijalari, telemeditsina, push-eslatmalar va analitika. 14 ta g'oya — har biri qanday daromad keltirishi bilan.",
+        "Klinika uchun ilova va tizim: onlayn navbat, elektron karta, tahlillar, telemeditsina va analitika. 14 ta g'oya — daromad effekti bilan.",
     },
     hero: {
       eyebrow: "Sohalar · Klinikalar",
@@ -271,6 +271,31 @@ export const CLINICS: Record<Locale, IndustryContent> = {
         { v: "−15%", l: "Xarajatlar — analitika hisobiga" },
       ],
     },
+    related: {
+      h: "Aloqador xizmatlar",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "korporativ-saytlar", "crm-tizimlar"],
+    },
+    samples: {
+      h: "Namuna loyihalar",
+      slugs: ["yurak-markazi", "shayana-farm", "dentium"],
+    },
+    faq: {
+      h: "Ko'p so'raladigan savollar",
+      items: [
+        {
+          q: 'Tizim qancha vaqtda joriy etiladi?',
+          a: "Onlayn navbat va bemor kartasi bilan birinchi bosqich odatda 2–3 oyda ishga tushadi. Filiallar va qo'shimcha modullar keyin bosqichma-bosqich ulanadi.",
+        },
+        {
+          q: 'Mavjud dasturlarimiz bilan ishlaydimi?',
+          a: "Ha — laboratoriya, kassa va 1C kabi tizimlar bilan integratsiya qilamiz. Ma'lumotlar ikki marta kiritilmaydi.",
+        },
+        {
+          q: "Bemor ma'lumotlari xavfsizligi qanday ta'minlanadi?",
+          a: "Ma'lumotlar shifrlangan bazada saqlanadi, har xodim faqat o'z vakolati doirasida ko'radi, barcha harakatlar audit izida qoladi.",
+        },
+      ],
+    },
     cta: {
       h: "Klinikangiz uchun tizim yarataylik",
       p: "Bepul konsultatsiyada klinikangiz uchun qaysi modullar eng ko'p samara berishini aniqlaymiz, taxminiy narx va muddatni hisoblab beramiz.",
@@ -280,9 +305,9 @@ export const CLINICS: Record<Locale, IndustryContent> = {
 
   ru: {
     meta: {
-      title: "Мобильное приложение и цифровая система для клиник — онлайн-запись, EMR | Innosoft Systems",
+      title: "Мобильное приложение и цифровая система для клиник",
       description:
-        "Приложение и внутренняя система для клиники: онлайн-запись, электронная карта пациента, результаты анализов, телемедицина, push-напоминания и аналитика. 14 идей с эффектом на доход.",
+        "Приложение и система для клиники: онлайн-запись, электронная карта, анализы, телемедицина и аналитика. 14 идей с эффектом на доход.",
     },
     hero: {
       eyebrow: "Отрасли · Клиники",
@@ -546,6 +571,31 @@ export const CLINICS: Record<Locale, IndustryContent> = {
         { v: "−15%", l: "Расходы — за счёт аналитики" },
       ],
     },
+    related: {
+      h: "Связанные услуги",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "korporativ-saytlar", "crm-tizimlar"],
+    },
+    samples: {
+      h: "Примеры проектов",
+      slugs: ["yurak-markazi", "shayana-farm", "dentium"],
+    },
+    faq: {
+      h: "Частые вопросы",
+      items: [
+        {
+          q: 'Сколько занимает внедрение системы?',
+          a: 'Первый этап с онлайн-записью и картой пациента обычно запускается за 2–3 месяца. Филиалы и дополнительные модули подключаются поэтапно.',
+        },
+        {
+          q: 'Совместимо ли это с нашими текущими программами?',
+          a: 'Да — интегрируемся с лабораторией, кассой, 1С и другими системами. Данные не вводятся дважды.',
+        },
+        {
+          q: 'Как защищены данные пациентов?',
+          a: 'Данные хранятся в зашифрованной базе, каждый сотрудник видит только своё, все действия остаются в аудиторском следе.',
+        },
+      ],
+    },
     cta: {
       h: "Создадим систему для вашей клиники",
       p: "На бесплатной консультации определим, какие модули дадут вашей клинике наибольший эффект, и рассчитаем ориентировочную стоимость и сроки.",
@@ -555,9 +605,9 @@ export const CLINICS: Record<Locale, IndustryContent> = {
 
   en: {
     meta: {
-      title: "Mobile App and Digital System for Clinics — Online Booking, EMR | Innosoft Systems",
+      title: "Mobile App and Digital System for Clinics",
       description:
-        "A clinic app and internal system: online booking, electronic medical records, lab results, telemedicine, push reminders and analytics. 14 ideas — each with its revenue effect.",
+        "A clinic app and system: online booking, EMR, lab results, telemedicine and analytics. 14 ideas — each with its revenue effect.",
     },
     hero: {
       eyebrow: "Industries · Clinics",
@@ -819,6 +869,31 @@ export const CLINICS: Record<Locale, IndustryContent> = {
         { v: "−50%", l: "Calls to the front desk" },
         { v: "2.5×", l: "LTV with family profiles" },
         { v: "−15%", l: "Costs — thanks to analytics" },
+      ],
+    },
+    related: {
+      h: "Related services",
+      keys: ["veb-ilovalar", "mobile-ilovlar", "korporativ-saytlar", "crm-tizimlar"],
+    },
+    samples: {
+      h: "Sample projects",
+      slugs: ["yurak-markazi", "shayana-farm", "dentium"],
+    },
+    faq: {
+      h: "Frequently asked questions",
+      items: [
+        {
+          q: 'How long does implementation take?',
+          a: 'The first stage with online booking and patient records usually launches in 2–3 months. Branches and extra modules connect step by step.',
+        },
+        {
+          q: 'Does it work with our existing software?',
+          a: 'Yes — we integrate with lab systems, the cash desk, 1C and more. No double data entry.',
+        },
+        {
+          q: 'How is patient data protected?',
+          a: 'Data lives in an encrypted database, each employee sees only their scope, and every action stays in the audit trail.',
+        },
       ],
     },
     cta: {

@@ -66,7 +66,6 @@ export async function CaseStudies({ locale }: { locale: Locale }) {
                         alt={title}
                         fill
                         sizes={isBig ? "(min-width: 1024px) 66vw, 100vw" : "(min-width: 1024px) 33vw, 100vw"}
-                        unoptimized
                         priority={i === 0}
                         className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.05]"
                       />

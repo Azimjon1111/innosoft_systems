@@ -11,7 +11,7 @@ export const QURILISH_POST: BlogPost = {
       title: "Nima uchun qurilish kompaniyasi veb saytga muhtoj — 2026 yilda raqamli ustunlik",
       excerpt:
         "Qurilish kompaniyangiz uchun veb sayt nima beradi? Yangi mijozlar, ishonch, portfolio namoyishi va raqobatchilardan ustunlik. 2026 yilda qurilish biznesini onlayn olib boring.",
-      metaTitle: "Qurilish kompaniyasi uchun veb sayt — portfolio va yangi buyurtmalar | Innosoft Systems",
+      metaTitle: "Qurilish kompaniyasi uchun veb sayt — portfolio va yangi buyurtmalar",
       metaDescription:
         "Qurilish kompaniyasiga sayt nima beradi: portfolio, shaffof narxlar, litsenziya, 24/7 ariza qabuli, SEO va tenderlar. Toshkentda sayt yaratish.",
       category: "Soha uchun sayt",
@@ -87,6 +87,16 @@ export const QURILISH_POST: BlogPost = {
             { v: "0 so'm", l: "har bir keyingi organik tashrif narxi" },
           ],
         },
+        
+        {
+          k: "links",
+          h: "Aloqador xizmatlar",
+          items: [
+            { label: "Qurilish uchun raqamli tizim", href: "/uz/sohalar/qurilish" },
+            { label: "Korporativ sayt yaratish", href: "/uz/xizmatlar/korporativ-saytlar" },
+            { label: "SEO xizmatlari", href: "/uz/xizmatlar/seo-xizmatlar" },
+          ],
+        },
         { k: "h2", text: "Yirik shartnoma va tenderlar" },
         {
           k: "p",
@@ -113,7 +123,7 @@ export const QURILISH_POST: BlogPost = {
       title: "Зачем строительной компании сайт — цифровое преимущество в 2026 году",
       excerpt:
         "Что даёт сайт строительной компании: новые клиенты, доверие, витрина портфолио и превосходство над конкурентами. Выводим строительный бизнес в онлайн в 2026 году.",
-      metaTitle: "Сайт для строительной компании — портфолио и новые заказы | Innosoft Systems",
+      metaTitle: "Сайт для строительной компании — портфолио и новые заказы",
       metaDescription:
         "Что даёт сайт строительной компании: портфолио, прозрачные цены, лицензии, приём заявок 24/7, SEO и тендеры. Разработка сайта в Ташкенте.",
       category: "Сайт для отрасли",
@@ -189,6 +199,16 @@ export const QURILISH_POST: BlogPost = {
             { v: "0 сум", l: "стоимость каждого следующего органического визита" },
           ],
         },
+        
+        {
+          k: "links",
+          h: "Связанные услуги",
+          items: [
+            { label: "Цифровая система для стройки", href: "/ru/otrasli/stroitelstvo" },
+            { label: "Корпоративные сайты", href: "/ru/uslugi/korporativnye-sayty" },
+            { label: "SEO-услуги", href: "/ru/uslugi/seo-uslugi" },
+          ],
+        },
         { k: "h2", text: "Крупные договоры и тендеры" },
         {
           k: "p",
@@ -215,7 +235,7 @@ export const QURILISH_POST: BlogPost = {
       title: "Why Every Construction Company Needs a Website in 2026",
       excerpt:
         "What a website does for your construction company: new clients, trust, a portfolio showcase and an edge over competitors. Take your construction business online in 2026.",
-      metaTitle: "Website for a construction company — portfolio and new leads | Innosoft Systems",
+      metaTitle: "Website for a construction company — portfolio and new leads",
       metaDescription:
         "What a website gives a construction company: portfolio, transparent pricing, licences, 24/7 enquiries, SEO and tenders. Web development in Tashkent.",
       category: "Industry guide",
@@ -289,6 +309,16 @@ export const QURILISH_POST: BlogPost = {
             { v: "×3", l: "more enquiries on a site with a real portfolio" },
             { v: "24/7", l: "enquiries captured, including overnight" },
             { v: "0 UZS", l: "cost of every additional organic visit" },
+          ],
+        },
+        
+        {
+          k: "links",
+          h: "Related services",
+          items: [
+            { label: "A digital system for construction", href: "/en/industries/construction" },
+            { label: "Corporate websites", href: "/en/services/corporate-websites" },
+            { label: "SEO services", href: "/en/services/seo-services" },
           ],
         },
         { k: "h2", text: "Winning larger contracts and tenders" },
