@@ -1,4 +1,6 @@
 import type { BlogPost } from "./types";
+import { UMEHMON_POST } from "./umehmon";
+import { TOP5_HOTEL_PMS_POST } from "./top5-hotel-pms";
 import { CLEANZA_POST } from "./cleanza";
 import { KLINIKA_POST } from "./klinika";
 import { QURILISH_POST } from "./qurilish";
@@ -10,6 +12,8 @@ import { VEB_SAYT_POST } from "./veb-sayt";
  * fayl yarating va shu ro'yxatga qo'shing (eng yangisi birinchi bo'lsin).
  */
 export const BLOG_POSTS: BlogPost[] = [
+  UMEHMON_POST,
+  TOP5_HOTEL_PMS_POST,
   CLEANZA_POST,
   KLINIKA_POST,
   QURILISH_POST,
