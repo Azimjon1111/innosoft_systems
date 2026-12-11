@@ -19,9 +19,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // Eski geo-sahifalar (126 ta hudud) → korporativ saytlar xizmati
-      { source: "/uz/hududlar/:slug*", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
-      { source: "/ru/regiony/:slug*", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
-      { source: "/en/regions/:slug*", destination: "/en/services/corporate-websites", permanent: true },
+      // (har til ostida uchala nom ham uchraydi: /ru/hududlar/…, /uz/regions/… — GSC'da 404 edi)
+      { source: "/uz/:seg(hududlar|regiony|regions)/:slug*", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
+      { source: "/ru/:seg(hududlar|regiony|regions)/:slug*", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
+      { source: "/en/:seg(hududlar|regiony|regions)/:slug*", destination: "/en/services/corporate-websites", permanent: true },
+      // Eski shablon (theme demo) sahifalari — Google hali ham eslab yuradi
+      { source: "/uz/:seg(project|project-2|project-details)/:rest*", destination: "/uz/loyihalar", permanent: true },
+      { source: "/ru/:seg(project|project-2|project-details)/:rest*", destination: "/ru/proekty", permanent: true },
+      { source: "/en/:seg(project|project-2|project-details)/:rest*", destination: "/en/projects", permanent: true },
+      { source: "/:seg(project|project-2|project-details)/:rest*", destination: "/uz/loyihalar", permanent: true },
+      { source: "/:locale(uz|ru|en)/:seg(service|service-2|service-3|service-4|service-details|team-details)/:rest*", destination: "/:locale", permanent: true },
+      { source: "/:seg(home|service|service-2|service-3|service-4|service-details|team-details)/:rest*", destination: "/uz", permanent: true },
+      // Portfolio'da sxemasiz yozilgan havola (bernhardt.uz) hosil qilgan manzillar
+      { source: "/:locale(uz|ru|en)/bernhardt.uz", destination: "/:locale", permanent: true },
+      // Hamkor logotiplari: Google "-c" qo'shimchali manzilni eslab qolgan
+      { source: "/assets/img/partners/:file(.+\\.webp)-c", destination: "/assets/img/partners/:file", permanent: true },
       // Eski loyiha sahifalari (/uz/projects/<slug>) — yangi saytda alohida loyiha
       // sahifasi yo'q, hammasi portfolio ro'yxatiga boradi (bitta sakrashda)
       { source: "/uz/:seg(projects|loyihalar|proekty)/:slug+", destination: "/uz/loyihalar", permanent: true },
@@ -32,6 +44,7 @@ const nextConfig: NextConfig = {
       // O'chirilgan SMM xizmati → kontekst reklama
       { source: "/uz/xizmatlar/smm-marketing", destination: "/uz/xizmatlar/kontekst-reklama", permanent: true },
       { source: "/ru/uslugi/smm-marketing", destination: "/ru/uslugi/kontekstnaya-reklama", permanent: true },
+      { source: "/ru/uslugi/smm-prodvijenie", destination: "/ru/uslugi/kontekstnaya-reklama", permanent: true },
       { source: "/en/services/smm-marketing", destination: "/en/services/google-ads", permanent: true },
       // Hali qurilmagan sayt-redizayn → korporativ saytlar
       { source: "/uz/xizmatlar/sayt-redizayn", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
