@@ -6,13 +6,6 @@ import { usePathname } from "next/navigation";
 import { CheckCircle2, Loader2, Send } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void;
-    ym?: (id: number, action: string, goal: string) => void;
-  }
-}
-
 /**
  * Lead formasi: ism + telefon + xizmat turi → /api/lead → Telegram guruh.
  * Konversiya hodisalari GA4 (generate_lead) va Metrika (lead) ga yuboriladi.
@@ -44,7 +37,11 @@ export function LeadForm({ variant = "card" }: { variant?: "card" | "bare" }) {
       setState("done");
       form.reset();
       // Konversiya hodisalari — analitika ulanganda avtomatik hisoblanadi
-      window.gtag?.("event", "generate_lead", { page_path: pathname });
+      window.gtag?.("event", "generate_lead", {
+        page_path: pathname,
+        lead_service: String(data.get("service") ?? ""),
+        click_section: form.closest("section")?.id || "form",
+      });
       if (process.env.NEXT_PUBLIC_YM_ID) {
         window.ym?.(Number(process.env.NEXT_PUBLIC_YM_ID), "reachGoal", "lead");
       }

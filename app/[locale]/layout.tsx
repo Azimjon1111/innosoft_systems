@@ -8,6 +8,7 @@ import { Send } from "lucide-react";
 import { SITE_URL, CONTACT, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Analytics } from "@/components/seo/analytics";
+import { ClickTracker } from "@/components/seo/click-tracker";
 import { organizationSchema, webSiteSchema } from "@/components/seo/schemas";
 import "../globals.css";
 
@@ -121,6 +122,7 @@ export default async function LocaleLayout({
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Telegram"
+          data-track="Telegram (suzuvchi tugma)"
           className="fixed bottom-5 right-5 z-40 inline-flex size-[52px] items-center justify-center rounded-none text-white shadow-[0_8px_24px_rgba(9,131,198,0.4)] transition-transform duration-200 hover:scale-105 print:hidden"
           style={{ background: "linear-gradient(135deg, #0983c6, #065d8f)" }}
         >
@@ -130,6 +132,7 @@ export default async function LocaleLayout({
           data={[organizationSchema(locale as Locale), webSiteSchema(locale as Locale)]}
         />
         <Analytics />
+        <ClickTracker />
       </body>
     </html>
   );
