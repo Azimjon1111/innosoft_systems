@@ -184,6 +184,207 @@ export const PROJECTS: Project[] = [
       }
     },
   {
+      "id": "umehmon",
+      "slug": "umehmon",
+      "title": {
+        "uz": "uMehmon — mehmonxona boshqaruv tizimi",
+        "ru": "uMehmon — система управления отелем",
+        "en": "uMehmon — hotel management system"
+      },
+      "description": {
+        "uz": "uMehmon — Innosoft Systems'ning o'z mahsuloti: O'zbekiston mehmonxona, hostel va guest house'lari uchun bulutli Hotel PMS va channel manager. Bitta platformada shaxmatka (barcha xonalar bir ekranda), kunlik, soatlik va guruh bronlari, so'm va valyuta kassasi, E-mehmon tizimida avtomatik ro'yxatga olish, Booking.com, Airbnb, Expedia, Agoda va Trip.com bilan sinxronizatsiya, dinamik narxlash, hostel rejimi va moliyaviy tahlil jamlangan. Interfeys o'zbek, rus va ingliz tillarida, yangi mijozlar uchun 14 kunlik bepul sinov muddati bor.",
+        "ru": "uMehmon — собственный продукт Innosoft Systems: облачная Hotel PMS и channel manager для отелей, хостелов и гостевых домов Узбекистана. На одной платформе — шахматка (все номера на одном экране), суточные, почасовые и групповые брони, касса в сумах и валюте, автоматическая регистрация гостей в системе E-mehmon, синхронизация с Booking.com, Airbnb, Expedia, Agoda и Trip.com, динамическое ценообразование, режим хостела и финансовая аналитика. Интерфейс на узбекском, русском и английском, для новых клиентов — 14 дней бесплатного пробного периода.",
+        "en": "uMehmon is Innosoft Systems' own product: a cloud Hotel PMS and channel manager for hotels, hostels and guest houses in Uzbekistan. One platform covers the room chart (every room on a single screen), daily, hourly and group bookings, a cash desk in soums and foreign currency, automatic guest registration in the state E-mehmon system, synchronisation with Booking.com, Airbnb, Expedia, Agoda and Trip.com, dynamic pricing, a hostel mode and financial analytics. The interface is available in Uzbek, Russian and English, with a 14-day free trial for new customers."
+      },
+      "image": "/assets/img/projects/umehmon.webp",
+      "technologies": [
+        "Next.js",
+        "TypeScript"
+      ],
+      "url": "https://www.umehmon.uz/",
+      "category": {
+        "title": {
+          "uz": "Biznes",
+          "ru": "Бизнес",
+          "en": "Business"
+        },
+        "slug": "biznes"
+      }
+    },
+  {
+      "id": "mebelgo-app",
+      "slug": "mebelgo-app",
+      "title": {
+        "uz": "MebelGo (mobil ilova)",
+        "ru": "MebelGo (мобильное приложение)",
+        "en": "MebelGo (mobile app)"
+      },
+      "description": {
+        "uz": "MebelGo — mebel sotib olish, buyurtma qilish va sotish uchun marketpleys-ilova: mebel do'konlari, ustalar va b/u mebel e'lonlari bir joyda. Foydalanuvchi tayyor mebel katalogini narx va rasmlari bilan ko'radi, hududi bo'yicha mebel ustasini topadi, uning portfoliosi va sharhlarini o'rganadi yoki buyurtma qoldiradi — mos ustalar o'zlari taklif yuboradi. Ilovada yaqin atrofdagi ustaxonalar xaritasi, sotuvchi bilan qo'ng'iroq yoki Telegram orqali bevosita aloqa, e'lonni TOPga chiqarish, sevimlilar ro'yxati, bildirishnomalar va tungi rejim bor. Interfeys o'zbek va rus tillarida.",
+        "ru": "MebelGo — приложение-маркетплейс для покупки, заказа и продажи мебели: мебельные магазины, мастера и объявления о б/у мебели в одном месте. Пользователь смотрит каталог готовой мебели с ценами и фото, находит мастера в своём районе, изучает его портфолио и отзывы или оставляет заказ — подходящие мастера сами присылают предложения. В приложении есть карта ближайших мастерских, прямая связь с продавцом по телефону или в Telegram, поднятие объявления в ТОП, избранное, уведомления и тёмная тема. Интерфейс на узбекском и русском языках.",
+        "en": "MebelGo is a marketplace app for buying, ordering and selling furniture, bringing furniture stores, craftsmen and second-hand listings together. Users browse a catalogue of ready-made furniture with prices and photos, find a craftsman in their area, review the portfolio and ratings, or post a request and receive offers from matching craftsmen. The app includes a map of nearby workshops, direct contact with the seller by phone or Telegram, paid promotion of listings, favourites, push notifications and a dark theme. The interface is in Uzbek and Russian."
+      },
+      "image": "/assets/img/projects/mebelgo-app.webp",
+      "technologies": [
+        "React Native",
+        "TypeScript"
+      ],
+      "url": "https://apps.apple.com/us/app/mebelgo-mebel-va-ustalar/id6823038061",
+      "category": {
+        "title": {
+          "uz": "Internet magazin",
+          "ru": "Интернет-магазин",
+          "en": "E-commerce"
+        },
+        "slug": "e-commerce"
+      }
+    },
+  {
+      "id": "atlet-app",
+      "slug": "atlet-app",
+      "title": {
+        "uz": "Atlet AI (mobil ilova)",
+        "ru": "Atlet AI (мобильное приложение)",
+        "en": "Atlet AI (mobile app)"
+      },
+      "description": {
+        "uz": "Atlet.uz sport ozuqalari do'konining rasmiy mobil ilovasi — sun'iy intellekt yordamchisi bilan. Xaridor maqsadini yozadi (massa yig'ish, ozish, energiya) va AI yordamchi katalogdan shaxsiy tavsiyalarni tanlab beradi; qo'shimchaning rasmini suratga olib, uni yoki o'xshash mahsulotni do'kondan topish ham mumkin. Ilovada protein, geyner, aminokislota, kreatin va vitaminlar katalogi, chegirmalar, sevimlilar, bir necha bosishda buyurtma berish, push-bildirishnomalar bilan buyurtma holatini kuzatish, buyurtmalar tarixi va ilova ichidagi qo'llab-quvvatlash chati bor. Interfeys o'zbek va rus tillarida.",
+        "ru": "Официальное мобильное приложение магазина спортивного питания Atlet.uz — с ИИ-ассистентом. Покупатель описывает цель (набор массы, похудение, энергия), и ассистент подбирает персональные рекомендации из каталога; можно также сфотографировать добавку и найти её или похожий товар в магазине. В приложении — каталог протеинов, гейнеров, аминокислот, креатина и витаминов, акции, избранное, заказ в несколько касаний, отслеживание статуса заказа с push-уведомлениями, история заказов и чат поддержки. Интерфейс на узбекском и русском языках.",
+        "en": "The official mobile app of the Atlet.uz sports nutrition store, built around an AI assistant. A shopper describes a goal (muscle gain, weight loss, energy) and the assistant returns personal recommendations from the catalogue; a photo of any supplement can also be used to find it or a similar product in the store. The app offers a catalogue of protein, gainers, amino acids, creatine and vitamins, flash sales, a wishlist, ordering in a few taps, order tracking with push notifications, order history and an in-app support chat. The interface is in Uzbek and Russian."
+      },
+      "image": "/assets/img/projects/atlet-app.webp",
+      "technologies": [
+        "React Native",
+        "TypeScript",
+        "AI"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=uz.atlet.app",
+      "category": {
+        "title": {
+          "uz": "Sport",
+          "ru": "Спорт",
+          "en": "Sport"
+        },
+        "slug": "sport"
+      }
+    },
+  {
+      "id": "eleviva",
+      "slug": "eleviva",
+      "title": {
+        "uz": "Eleviva — promo-aksiya sayti",
+        "ru": "Eleviva — сайт промоакции",
+        "en": "Eleviva — promo campaign website"
+      },
+      "description": {
+        "uz": "Eleviva ichimlik brendining «Sotib ol va yutib ol» aksiyasi uchun promo-sayt. Ishtirokchi qopqoq ostidagi QR-kodni skanerlaydi va sovg'a yutadi — chek va ro'yxatdan o'tishsiz. Sayt uch mamlakat — O'zbekiston, Qozog'iston va Qirg'iziston — uchun ishlaydi va to'rt tilda ochiladi. Sahifada ishtirok etish bosqichlari, sovg'alar fondi (smartfon, planshet, quloqchin, aqlli soat), g'oliblar ro'yxati, viloyatlar bo'yicha sovg'a topshirish punktlari Google va Yandex xaritalari bilan hamda savol-javob bo'limi bor.",
+        "ru": "Промосайт акции «Покупай и выигрывай» бренда напитков Eleviva. Участник сканирует QR-код под крышкой и выигрывает приз — без чека и регистрации. Сайт работает для трёх стран — Узбекистана, Казахстана и Кыргызстана — и открывается на четырёх языках. На странице — шаги участия, призовой фонд (смартфоны, планшеты, наушники, смарт-часы), список победителей, пункты выдачи призов по регионам с картами Google и Yandex, а также раздел вопросов и ответов.",
+        "en": "A promo website for the “Buy and win” campaign of the Eleviva beverage brand. A participant scans the QR code under the bottle cap and wins a prize — no receipt and no registration required. The site serves three countries — Uzbekistan, Kazakhstan and Kyrgyzstan — and is available in four languages. It covers the participation steps, the prize pool (smartphones, tablets, headphones, smart watches), the list of winners, prize pickup points by region with Google and Yandex maps, and an FAQ."
+      },
+      "image": "/assets/img/projects/eleviva.webp",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://eleviva.uz/",
+      "category": {
+        "title": {
+          "uz": "Biznes",
+          "ru": "Бизнес",
+          "en": "Business"
+        },
+        "slug": "biznes"
+      }
+    },
+  {
+      "id": "uyplyuz",
+      "slug": "uyplyuz",
+      "title": {
+        "uz": "Uy+ — uy va energiya boshqaruvi",
+        "ru": "Uy+ — управление домом и энергией",
+        "en": "Uy+ — home and energy management"
+      },
+      "description": {
+        "uz": "Uy+ platformasining sayti — uy va energiya xizmatlarini bir joyga jamlaydigan servis. Platforma elektr, gaz, suv va issiqlik nasosi to'lovlarini, quyosh elektr stansiyalarining monitoringi va daromadini, hisob-faktura va shartnomalarni, 24/7 ustalar chaqiruvini hamda energiya do'konini qamraydi. Sayt jismoniy va yuridik shaxslarga mo'ljallangan: yuridik shaxslar uchun alohida kabinet ishlaydi, mobil ilova bo'limi App Store va Google Play'ga yo'naltiradi. Sahifa o'zbek, rus va ingliz tillarida.",
+        "ru": "Сайт платформы Uy+ — сервиса, который собирает услуги для дома и энергии в одном месте. Платформа охватывает оплату электричества, газа, воды и теплового насоса, мониторинг и доходность солнечных электростанций, счета-фактуры и договоры, вызов мастеров 24/7 и магазин энергооборудования. Сайт рассчитан на физических и юридических лиц: для юрлиц работает отдельный кабинет, раздел мобильного приложения ведёт в App Store и Google Play. Страница на узбекском, русском и английском языках.",
+        "en": "The website of Uy+, a service that brings home and energy services together in one place. The platform covers payments for electricity, gas, water and heat pumps, monitoring and revenue of solar power plants, invoices and contracts, 24/7 technician call-outs and an energy store. The site addresses both individuals and legal entities: businesses get a separate account area, and the mobile app section leads to the App Store and Google Play. The page is available in Uzbek, Russian and English."
+      },
+      "image": "/assets/img/projects/uyplyuz.webp",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://www.uyplyuz.uz/",
+      "category": {
+        "title": {
+          "uz": "Biznes",
+          "ru": "Бизнес",
+          "en": "Business"
+        },
+        "slug": "biznes"
+      }
+    },
+  {
+      "id": "agzamov-law",
+      "slug": "agzamov-law",
+      "title": {
+        "uz": "Agzamov Legal Group",
+        "ru": "Agzamov Legal Group",
+        "en": "Agzamov Legal Group"
+      },
+      "description": {
+        "uz": "Agzamov Legal Group advokatlik firmasining korporativ sayti. Sayt firmaning yo'nalishlarini — korporativ huquq, iqtisodiy sudlar, jinoiy himoya va soliq nizolarini — alohida xizmat sahifalarida taqdim etadi, advokatlar jamoasini tajribasi va aloqa ma'lumotlari bilan tanishtiradi. Yangiliklar bo'limi, bepul konsultatsiyaga yozilish formasi va bir bosishda qo'ng'iroq qilish tugmalari bor. Qat'iy, to'q rangdagi dizayn firmaning jiddiy qiyofasini aks ettiradi.",
+        "ru": "Корпоративный сайт адвокатской фирмы Agzamov Legal Group. Сайт представляет направления фирмы — корпоративное право, экономические суды, уголовную защиту и налоговые споры — на отдельных страницах услуг и знакомит с командой адвокатов, их опытом и контактами. Есть раздел новостей, форма записи на бесплатную консультацию и кнопки звонка в одно нажатие. Строгий тёмный дизайн подчёркивает серьёзный образ фирмы.",
+        "en": "The corporate website of the law firm Agzamov Legal Group. It presents the firm's practice areas — corporate law, economic courts, criminal defence and tax disputes — on dedicated service pages and introduces the team of attorneys with their experience and contact details. The site includes a news section, a free-consultation request form and one-tap call buttons. A strict dark design reflects the firm's serious character."
+      },
+      "image": "/assets/img/projects/agzamov-law.webp",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://www.agzamov.law/",
+      "category": {
+        "title": {
+          "uz": "Biznes",
+          "ru": "Бизнес",
+          "en": "Business"
+        },
+        "slug": "biznes"
+      }
+    },
+  {
+      "id": "quvnoq-atraksionlar",
+      "slug": "quvnoq-atraksionlar",
+      "title": {
+        "uz": "Quvnoq Atraksionlar",
+        "ru": "Quvnoq Atraksionlar",
+        "en": "Quvnoq Atraksionlar"
+      },
+      "description": {
+        "uz": "Atraksion, batut va bolalar o'yin maydonchalarini ishlab chiqaruvchi va yetkazib beruvchi Quvnoq Atraksionlar kompaniyasining katalog-sayti. Katalog 12 yo'nalishni qamraydi: boks apparatlari, kran apparatlar, avtodromlar, LED karting, bolalar poyezdi, batutlar, VR texnologiyalar va boshqalar; narxlar so'm va dollarda ko'rsatiladi. Saytda Xitoydan buyurtma berish bo'limi, blog, yangiliklar va bepul maslahat formasi bor. Sayt o'zbek, rus va dariy tillarida ishlaydi.",
+        "ru": "Сайт-каталог компании Quvnoq Atraksionlar — производителя и поставщика аттракционов, батутов и детских игровых площадок. Каталог охватывает 12 направлений: боксёрские автоматы, кран-машины, автодромы, LED-картинг, детские поезда, батуты, VR-технологии и другие; цены указаны в сумах и долларах. На сайте есть раздел заказа из Китая, блог, новости и форма бесплатной консультации. Сайт работает на узбекском, русском и дари.",
+        "en": "A catalogue website for Quvnoq Atraksionlar, a manufacturer and supplier of amusement rides, trampolines and children's playgrounds. The catalogue spans 12 lines — boxing machines, claw machines, bumper cars, LED karting, kids' trains, trampolines, VR equipment and more — with prices shown in soums and US dollars. The site also has an order-from-China section, a blog, news and a free-consultation form. It is available in Uzbek, Russian and Dari."
+      },
+      "image": "/assets/img/projects/quvnoq-atraksionlar.webp",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "url": "https://quvnoq-atraksionlar.uz/",
+      "category": {
+        "title": {
+          "uz": "Internet magazin",
+          "ru": "Интернет-магазин",
+          "en": "E-commerce"
+        },
+        "slug": "e-commerce"
+      }
+    },
+  {
       "id": "serkon-east",
       "slug": "serkon-east",
       "title": {

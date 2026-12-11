@@ -12,7 +12,7 @@ const esc = (s: string) =>
 
 /**
  * Rasm sitemap'i: portfolio muqovalari va blog rasmlari.
- * Google Images'da 49 loyiha muqovasi va maqola illyustratsiyalari indekslanadi.
+ * Google Images'da loyiha muqovalari va maqola illyustratsiyalari indekslanadi.
  */
 export function GET() {
   const urls: string[] = [];
