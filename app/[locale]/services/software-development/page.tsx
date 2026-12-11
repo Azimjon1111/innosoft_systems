@@ -8,6 +8,7 @@ import { MvpSprints } from "@/components/sections/mvp-sprints";
 import { CUSTOM_SOFTWARE } from "@/content/services/custom-software";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/services/software-development — custom software */
 const PAGE_LOCALE = "en" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = CUSTOM_SOFTWARE[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "dasturiy-taminot")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

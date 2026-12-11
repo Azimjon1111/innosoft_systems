@@ -8,6 +8,7 @@ import { SeoRanking } from "@/components/sections/seo-ranking";
 import { SEO_SERVICES } from "@/content/services/seo-services";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/seo-uslugi — SEO-uslugi */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = SEO_SERVICES[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "seo-xizmatlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

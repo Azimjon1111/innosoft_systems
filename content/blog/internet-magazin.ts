@@ -11,7 +11,7 @@ export const INTERNET_MAGAZIN_POST: BlogPost = {
       title: "2026 yilda internet magazin ochish kerakmi? — To'liq qo'llanma",
       excerpt:
         "Onlayn savdo bilan hali ham shug'ullanish mantiqlimi? Ha — 2026 yilda internet magazin ochish nafaqat foydali, balki zaruratga aylandi. To'liq asoslar bilan tushuntiramiz.",
-      metaTitle: "2026 yilda internet magazin ochish — foydalimi? To'liq qo'llanma",
+      metaTitle: "2026 yilda internet magazin ochish — foydalimi?",
       metaDescription:
         "O'zbekistonda e-commerce o'sishi, internet magazinning an'anaviy do'kondan afzalliklari, boshlash uchun nima kerak — platforma, to'lov, yetkazish, SEO.",
       category: "Qo'llanma",
@@ -141,7 +141,7 @@ export const INTERNET_MAGAZIN_POST: BlogPost = {
       title: "Стоит ли открывать интернет-магазин в 2026 году? — Полное руководство",
       excerpt:
         "Есть ли ещё смысл заниматься онлайн-торговлей? Да — в 2026 году интернет-магазин не просто выгоден, а стал необходимостью. Объясняем с полным обоснованием.",
-      metaTitle: "Интернет-магазин в 2026 году — стоит ли открывать? Полное руководство",
+      metaTitle: "Интернет-магазин в 2026 году — стоит ли открывать?",
       metaDescription:
         "Рост e-commerce в Узбекистане, преимущества интернет-магазина перед обычным, что нужно для старта — платформа, оплата, доставка, SEO. Полное руководство.",
       category: "Руководство",
@@ -271,7 +271,7 @@ export const INTERNET_MAGAZIN_POST: BlogPost = {
       title: "Do You Need an Online Store in 2026? — The Complete Guide",
       excerpt:
         "Is online retail still worth entering? Yes — in 2026 an online store is not just profitable, it has become a necessity. Here is the full reasoning.",
-      metaTitle: "Opening an Online Store in 2026 — Is It Worth It? The Complete Guide",
+      metaTitle: "Opening an Online Store in 2026 — Is It Worth It?",
       metaDescription:
         "E-commerce growth in Uzbekistan, why an online store beats a physical one, and what you need to launch — platform, payments, delivery, SEO. The complete guide.",
       category: "Guide",

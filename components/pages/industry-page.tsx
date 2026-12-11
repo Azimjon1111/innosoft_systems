@@ -54,6 +54,16 @@ export async function IndustryPage({
       serviceType: c.hero.eyebrow,
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: { "@type": "Country", name: "Uzbekistan" },
+      // G'oyalar ro'yxati — xizmat tarkibi sifatida. Alohida ItemList emas:
+      // u karusel deb tekshiriladi va har elementda URL talab qiladi.
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: c.ideas.h,
+        itemListElement: c.ideas.items.map((idea) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: idea.t, description: idea.d },
+        })),
+      },
     },
     {
       "@context": "https://schema.org",
@@ -62,18 +72,6 @@ export async function IndustryPage({
         { "@type": "ListItem", position: 1, name: crumb.home, item: `${SITE_URL}/${locale}` },
         { "@type": "ListItem", position: 2, name: c.hero.h1, item: url },
       ],
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "ItemList",
-      "@id": `${url}#ideas`,
-      name: c.ideas.h,
-      itemListElement: c.ideas.items.map((idea, i) => ({
-        "@type": "ListItem",
-        position: i + 1,
-        name: idea.t,
-        description: idea.d,
-      })),
     },
   ];
 

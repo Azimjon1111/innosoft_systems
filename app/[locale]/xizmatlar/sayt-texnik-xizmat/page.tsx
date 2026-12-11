@@ -8,6 +8,7 @@ import { UptimeMonitor } from "@/components/sections/uptime-monitor";
 import { TECH_SUPPORT } from "@/content/services/tech-support";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/xizmatlar/sayt-texnik-xizmat — texnik qo'llab-quvvatlash */
 const PAGE_LOCALE = "uz" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = TECH_SUPPORT[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "sayt-texnik-xizmat")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

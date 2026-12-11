@@ -8,6 +8,7 @@ import { LandingAnatomy } from "@/components/sections/landing-anatomy";
 import { ONE_PAGE_SITE } from "@/content/services/one-page-site";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/lending-sayty — odnostranichnyy sayt / lending */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = ONE_PAGE_SITE[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "lending-saytlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

@@ -11,7 +11,7 @@ export const TOP5_HOTEL_PMS_POST: BlogPost = {
       title: "O'zbekistonda mehmonxonalar ishlatayotgan TOP-5 dastur (2026 tahlili)",
       excerpt:
         "Hotel PMS bozorini tahlil qildik: uMehmon, Opera Cloud, Bnovo, Exely va Shelter — qaysi tizim qanday mehmonxonaga mos? E-mehmon, so'm kassasi va narx bo'yicha taqqoslov.",
-      metaTitle: "O'zbekistonda TOP-5 mehmonxona dasturi (Hotel PMS) — 2026 taqqoslovi",
+      metaTitle: "O'zbekistonda TOP-5 mehmonxona dasturi — 2026 taqqoslovi",
       metaDescription:
         "Mehmonxona uchun qaysi dasturni tanlash kerak? uMehmon, Oracle Opera Cloud, Bnovo, Exely va Shelter taqqoslovi: E-mehmon, channel manager, narxlar va mahalliy bozorga moslik.",
       category: "Tahlil",
@@ -119,7 +119,7 @@ export const TOP5_HOTEL_PMS_POST: BlogPost = {
       title: "ТОП-5 программ, которыми пользуются отели Узбекистана (анализ 2026)",
       excerpt:
         "Мы проанализировали рынок Hotel PMS: uMehmon, Opera Cloud, Bnovo, Exely и Shelter — какая система подходит какому отелю? Сравнение по E-mehmon, кассе в сумах и ценам.",
-      metaTitle: "ТОП-5 программ для гостиниц Узбекистана (Hotel PMS) — сравнение 2026",
+      metaTitle: "ТОП-5 программ для гостиниц Узбекистана — сравнение 2026",
       metaDescription:
         "Какую программу выбрать для гостиницы? Сравнение uMehmon, Oracle Opera Cloud, Bnovo, Exely и Shelter: E-mehmon, channel manager, цены и соответствие местному рынку.",
       category: "Обзор",

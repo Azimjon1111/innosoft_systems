@@ -8,6 +8,7 @@ import { DesignProcess } from "@/components/sections/design-process";
 import { UX_UI_DESIGN } from "@/content/services/ux-ui-design";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/xizmatlar/ux-ui-dizayn — UX/UI dizayn */
 const PAGE_LOCALE = "uz" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = UX_UI_DESIGN[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "ux-ui-dizayn")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

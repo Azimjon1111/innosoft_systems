@@ -6,6 +6,7 @@ import { IndustryPage } from "@/components/pages/industry-page";
 import { MANUFACTURING } from "@/content/industries/manufacturing";
 import { industryPath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/sohalar/ishlab-chiqarish — soha sahifasi */
 const PAGE_LOCALE = "uz" as const;
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const c = MANUFACTURING[PAGE_LOCALE];
   const url = `${SITE_URL}${industryPath(PAGE_LOCALE, "ishlab-chiqarish")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

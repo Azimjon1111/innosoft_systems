@@ -37,10 +37,13 @@ export async function generateMetadata({
   const href = (l: Locale) => `${SITE_URL}${blogListHref(l, page)}`;
   const url = href(locale as Locale);
   const title = page > 1 ? `${t("title")} — ${page}-${PAGE_WORD[locale as Locale]}` : t("title");
+  // 2+ sahifalar va qidiruv natijalari indekslanmaydi (bir xil tavsif, kam matn),
+  // lekin havolalari kuzatiladi — maqolalarning o'zi sitemap'da turibdi.
+  const noindex = page > 1 || Boolean(q?.trim());
   return {
     title,
     description: t("subhead"),
-    ...(q?.trim() ? { robots: { index: false, follow: true } } : {}),
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: url,
       languages: {

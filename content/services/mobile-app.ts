@@ -308,7 +308,7 @@ const uz: ServiceContent = {
 
 const ru: ServiceContent = {
   meta: {
-    title: "Разработка мобильного приложения — iOS и Android от 45 млн сум",
+    title: "Разработка мобильных приложений — от 45 млн сум",
     description:
       "Разработка мобильного приложения от 45 млн сум — iOS и Android по одной цене. Один код на обе платформы, публикация в App Store и Play Market.",
   },

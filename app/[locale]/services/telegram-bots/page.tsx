@@ -8,6 +8,7 @@ import { TelegramBotVisual } from "@/components/sections/telegram-bot-visual";
 import { TELEGRAM_BOT } from "@/content/services/telegram-bot";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/services/telegram-bots — Telegram bot */
 const PAGE_LOCALE = "en" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = TELEGRAM_BOT[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "telegram-botlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

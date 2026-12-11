@@ -8,6 +8,7 @@ import { StoreFlow } from "@/components/sections/store-flow";
 import { ONLINE_STORE } from "@/content/services/online-store";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/xizmatlar/internet-dukonlar — internet do'kon */
 const PAGE_LOCALE = "uz" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = ONLINE_STORE[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "internet-dukonlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

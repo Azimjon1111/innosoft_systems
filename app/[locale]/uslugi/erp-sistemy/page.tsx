@@ -8,6 +8,7 @@ import { ErpModules } from "@/components/sections/erp-modules";
 import { ERP_SYSTEM } from "@/content/services/erp-system";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/erp-sistemy — ERP-sistema */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = ERP_SYSTEM[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "erp-tizimlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

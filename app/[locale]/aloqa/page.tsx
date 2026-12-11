@@ -6,6 +6,7 @@ import { ContactPage } from "@/components/pages/contact-page";
 import { CONTACT_PAGE } from "@/content/company";
 import { contactPath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/aloqa */
 const PAGE_LOCALE = "uz" as const;
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const c = CONTACT_PAGE[PAGE_LOCALE];
   const url = `${SITE_URL}${contactPath(PAGE_LOCALE)}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

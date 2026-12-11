@@ -8,6 +8,7 @@ import { AiChatVisual } from "@/components/sections/ai-chat-visual";
 import { AI_CHATBOT } from "@/content/services/ai-chatbot";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/xizmatlar/ai-chatbotlar — AI chatbot */
 const PAGE_LOCALE = "uz" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = AI_CHATBOT[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "ai-chatbotlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

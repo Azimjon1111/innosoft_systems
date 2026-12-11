@@ -8,6 +8,7 @@ import { OutsourceTeam } from "@/components/sections/outsource-team";
 import { IT_OUTSOURCING } from "@/content/services/it-outsourcing";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/services/it-outsourcing — IT outsourcing */
 const PAGE_LOCALE = "en" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = IT_OUTSOURCING[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "it-autsorsing")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

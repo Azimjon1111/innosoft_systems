@@ -7,6 +7,7 @@ import { LegalPage } from "@/components/pages/legal-page";
 import { COOKIES } from "@/content/legal/cookies";
 import { legalPath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** Cookie siyosati — uchala tilda ham bir xil manzil: /{locale}/cookies */
 export function generateStaticParams() {
@@ -24,7 +25,7 @@ export async function generateMetadata({
   const c = COOKIES[locale as Locale];
   const url = `${SITE_URL}${legalPath(locale as Locale, "cookies")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

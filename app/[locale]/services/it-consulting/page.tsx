@@ -8,6 +8,7 @@ import { ConsultingDoc } from "@/components/sections/consulting-doc";
 import { IT_CONSULTING } from "@/content/services/it-consulting";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/services/it-consulting — IT consulting */
 const PAGE_LOCALE = "en" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = IT_CONSULTING[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "it-konsalting")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

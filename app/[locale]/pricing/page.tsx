@@ -6,6 +6,7 @@ import { PricingPage } from "@/components/pages/pricing-page";
 import { PRICING } from "@/content/pricing";
 import { pricingPath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/pricing — jamlovchi narxlar sahifasi */
 const PAGE_LOCALE = "en" as const;
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const c = PRICING[PAGE_LOCALE];
   const url = `${SITE_URL}${pricingPath(PAGE_LOCALE)}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

@@ -8,6 +8,7 @@ import { AutomationFlow } from "@/components/sections/automation-flow";
 import { BUSINESS_AUTOMATION } from "@/content/services/business-automation";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/avtomatizaciya-biznesa — avtomatizaciya biznesa */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = BUSINESS_AUTOMATION[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "biznes-avtomatlashtirish")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

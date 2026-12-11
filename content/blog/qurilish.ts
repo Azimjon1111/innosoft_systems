@@ -11,7 +11,7 @@ export const QURILISH_POST: BlogPost = {
       title: "Nima uchun qurilish kompaniyasi veb saytga muhtoj — 2026 yilda raqamli ustunlik",
       excerpt:
         "Qurilish kompaniyangiz uchun veb sayt nima beradi? Yangi mijozlar, ishonch, portfolio namoyishi va raqobatchilardan ustunlik. 2026 yilda qurilish biznesini onlayn olib boring.",
-      metaTitle: "Qurilish kompaniyasi uchun veb sayt — portfolio va yangi buyurtmalar",
+      metaTitle: "Qurilish kompaniyasi uchun veb sayt va yangi buyurtmalar",
       metaDescription:
         "Qurilish kompaniyasiga sayt nima beradi: portfolio, shaffof narxlar, litsenziya, 24/7 ariza qabuli, SEO va tenderlar. Toshkentda sayt yaratish.",
       category: "Soha uchun sayt",

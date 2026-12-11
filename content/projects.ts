@@ -104,7 +104,6 @@ export const PROJECTS: Project[] = [
               "Nest.js",
               "Mongodb"
             ],
-            "url": "https://rememberme.uz",
             "category": {
               "title": {
                 "uz": "Boshqalar",
@@ -679,7 +678,6 @@ export const PROJECTS: Project[] = [
               "Nest.js",
               "Mongodb"
             ],
-            "url": "https://tamerlan-marketing.uz",
             "category": {
               "title": {
                 "uz": "Internet magazin",
@@ -1205,7 +1203,6 @@ export const PROJECTS: Project[] = [
               "Nest.js",
               "Mongodb"
             ],
-            "url": "https://neurotagline.com",
             "category": {
               "title": {
                 "uz": "Meditsina",
@@ -1381,7 +1378,6 @@ export const PROJECTS: Project[] = [
               "Tailwind",
               "Typescript"
             ],
-            "url": "https://site1760185143.mywhc.ca",
             "category": {
               "title": {
                 "uz": "Boshqalar",
@@ -1449,7 +1445,7 @@ export const PROJECTS: Project[] = [
               "Tailwind",
               "Lucide"
             ],
-            "url": "bernhardt.uz",
+            "url": "https://bernhardt.uz",
             "category": {
               "title": {
                 "uz": "Internet magazin",
@@ -1627,7 +1623,6 @@ export const PROJECTS: Project[] = [
               "Nest.js",
               "Mongodb"
             ],
-            "url": "https://scriber-arts.uz",
             "category": {
               "title": {
                 "uz": "Qurilish",

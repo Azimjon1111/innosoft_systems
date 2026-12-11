@@ -251,7 +251,7 @@ export const VEB_SAYT_POST: BlogPost = {
       title: "Website Development Services in Tashkent — Build Your Digital Presence",
       excerpt:
         "A professional website is the cornerstone of any successful business strategy. What we build, how the process works, and what it costs.",
-      metaTitle: "Website Development Services in Tashkent — Professional Websites",
+      metaTitle: "Website Development Services in Tashkent",
       metaDescription:
         "Corporate websites, online stores and landing pages — SEO-optimised with 90+ PageSpeed scores. Full details on our process, timelines and pricing.",
       category: "Services",

@@ -8,6 +8,7 @@ import { MvpSprints } from "@/components/sections/mvp-sprints";
 import { STARTUP_SITE } from "@/content/services/startup-site";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/sayty-dlya-startapov — sayt dlya startapa */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = STARTUP_SITE[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "startap-saytlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

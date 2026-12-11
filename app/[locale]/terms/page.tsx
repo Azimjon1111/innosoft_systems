@@ -7,6 +7,7 @@ import { LegalPage } from "@/components/pages/legal-page";
 import { TERMS } from "@/content/legal/terms";
 import { legalPath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** Foydalanish shartlari — uchala tilda ham bir xil manzil: /{locale}/terms */
 export function generateStaticParams() {
@@ -24,7 +25,7 @@ export async function generateMetadata({
   const c = TERMS[locale as Locale];
   const url = `${SITE_URL}${legalPath(locale as Locale, "terms")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

@@ -8,6 +8,7 @@ import { CrmPipeline } from "@/components/sections/crm-pipeline";
 import { CRM_SYSTEM } from "@/content/services/crm-system";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** ru: /ru/uslugi/crm-sistemy — individualnaya CRM */
 const PAGE_LOCALE = "ru" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = CRM_SYSTEM[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "crm-tizimlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

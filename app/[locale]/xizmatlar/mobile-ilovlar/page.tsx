@@ -8,6 +8,7 @@ import { MobileDevices } from "@/components/sections/mobile-devices";
 import { MOBILE_APP } from "@/content/services/mobile-app";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** uz: /uz/xizmatlar/mobile-ilovlar — mobil ilova */
 const PAGE_LOCALE = "uz" as const;
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const c = MOBILE_APP[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "mobile-ilovlar")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

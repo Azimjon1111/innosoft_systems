@@ -7,6 +7,7 @@ import { BlogPostPage } from "@/components/pages/blog-post-page";
 import { BLOG_POSTS, getPost, postSlug } from "@/content/blog";
 import { blogPostPath } from "@/lib/routes";
 import { SITE_URL, OG_LOCALE, absUrl } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** Maqola sahifasi — /{locale}/blog/{slug}; slug tilga xos bo'lishi mumkin (post.slugs) */
 // Ro'yxatda yo'q slug'lar soft-404 emas, haqiqiy 404 qaytarsin
@@ -33,7 +34,7 @@ export async function generateMetadata({
   const url = href(locale as Locale);
   const localCover = post.cover.startsWith("/");
   return {
-    title: c.metaTitle,
+    title: pageTitle(c.metaTitle),
     description: c.metaDescription,
     keywords: c.keywords,
     alternates: {

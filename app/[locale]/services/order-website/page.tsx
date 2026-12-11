@@ -6,6 +6,7 @@ import { OrderPage } from "@/components/pages/order-page";
 import { ORDER_SITE } from "@/content/services/order-site";
 import { servicePath } from "@/lib/routes";
 import { SITE_URL, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { pageTitle } from "@/lib/seo";
 
 /** en: /en/services/order-website — sayt buyurtma berish (konversiya sahifasi) */
 const PAGE_LOCALE = "en" as const;
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const c = ORDER_SITE[PAGE_LOCALE];
   const url = `${SITE_URL}${servicePath(PAGE_LOCALE, "sayt-buyurtma")}`;
   return {
-    title: c.meta.title,
+    title: pageTitle(c.meta.title),
     description: c.meta.description,
     alternates: {
       canonical: url,

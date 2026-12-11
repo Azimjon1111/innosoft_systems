@@ -11,7 +11,7 @@ export const UMEHMON_POST: BlogPost = {
       title: "uMehmon taqdim etildi — O'zbekiston mehmonxonalari uchun bulutli boshqaruv tizimi",
       excerpt:
         "Innosoft Systems yangi mahsulotini ishga tushirdi: uMehmon — mehmonxona, hostel va guest house'lar uchun Hotel PMS. Shaxmatka, E-mehmon, Booking.com sinxronizatsiyasi va moliyaviy tahlil — bitta platformada.",
-      metaTitle: "uMehmon — mehmonxona boshqaruv tizimi (Hotel PMS) | Innosoft Systems",
+      metaTitle: "uMehmon — mehmonxona boshqaruv tizimi (Hotel PMS)",
       metaDescription:
         "uMehmon: O'zbekiston mehmonxonalari uchun bulutli PMS — shaxmatka, bronlar, kassa, E-mehmon avtomatik ro'yxati, Booking.com va Expedia channel manager. 14 kun bepul.",
       category: "Yangilik",
@@ -139,7 +139,7 @@ export const UMEHMON_POST: BlogPost = {
       title: "Представляем uMehmon — облачная система управления отелями Узбекистана",
       excerpt:
         "Innosoft Systems запустила новый продукт: uMehmon — Hotel PMS для гостиниц, хостелов и гостевых домов. Шахматка, E-mehmon, синхронизация с Booking.com и финансовая аналитика — на одной платформе.",
-      metaTitle: "uMehmon — система управления отелем (Hotel PMS) | Innosoft Systems",
+      metaTitle: "uMehmon — система управления отелем (Hotel PMS)",
       metaDescription:
         "uMehmon: облачная PMS для отелей Узбекистана — шахматка, брони, касса, автоматическая регистрация E-mehmon, channel manager Booking.com и Expedia. 14 дней бесплатно.",
       category: "Новости",
@@ -267,7 +267,7 @@ export const UMEHMON_POST: BlogPost = {
       title: "Introducing uMehmon — a Cloud Hotel Management System Built for Uzbekistan",
       excerpt:
         "Innosoft Systems has launched a new product: uMehmon — a Hotel PMS for hotels, hostels and guest houses. Room grid, E-mehmon, Booking.com sync and financial analytics — on a single platform.",
-      metaTitle: "uMehmon — Hotel Management System (Hotel PMS) | Innosoft Systems",
+      metaTitle: "uMehmon — Hotel Management System (Hotel PMS)",
       metaDescription:
         "uMehmon: cloud PMS for hotels in Uzbekistan — room grid, bookings, cash desk, automatic E-mehmon registration, Booking.com and Expedia channel manager. 14 days free.",
       category: "News",
