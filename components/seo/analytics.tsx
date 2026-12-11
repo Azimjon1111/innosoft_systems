@@ -1,11 +1,18 @@
 import Script from "next/script";
 
 /**
- * GA4 va Yandex Metrika — faqat env'da ID berilganda ulanadi.
- * .env: NEXT_PUBLIC_GA_ID=G-XXXXXXX, NEXT_PUBLIC_YM_ID=12345678
+ * GA4 o'lchov ID'si. Maxfiy emas (sahifa kodida baribir ko'rinadi), shuning
+ * uchun kodda turadi: avval faqat .env.local'da edi, Vercel'da o'rnatilmagani
+ * sababli jonli saytga teg umuman chiqmagan va GA bo'sh turgan.
+ */
+const GA_ID_DEFAULT = "G-8NVSX5DQQ3";
+
+/**
+ * GA4 va Yandex Metrika. GA doim ulanadi (env bilan almashtirish mumkin),
+ * Metrika — faqat NEXT_PUBLIC_YM_ID berilganda.
  */
 export function Analytics() {
-  const ga = process.env.NEXT_PUBLIC_GA_ID;
+  const ga = process.env.NEXT_PUBLIC_GA_ID || GA_ID_DEFAULT;
   const ym = process.env.NEXT_PUBLIC_YM_ID;
   if (!ga && !ym) return null;
 
