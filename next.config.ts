@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
       { source: "/uz/hududlar/:slug*", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
       { source: "/ru/regiony/:slug*", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
       { source: "/en/regions/:slug*", destination: "/en/services/corporate-websites", permanent: true },
+      // Eski loyiha sahifalari (/uz/projects/<slug>) — yangi saytda alohida loyiha
+      // sahifasi yo'q, hammasi portfolio ro'yxatiga boradi (bitta sakrashda)
+      { source: "/uz/:seg(projects|loyihalar|proekty)/:slug+", destination: "/uz/loyihalar", permanent: true },
+      { source: "/ru/:seg(projects|loyihalar|proekty)/:slug+", destination: "/ru/proekty", permanent: true },
+      { source: "/en/:seg(projects|loyihalar|proekty)/:slug+", destination: "/en/projects", permanent: true },
       // Eski blog manzillari
       { source: "/:locale(uz|ru|en)/blog-details/:slug*", destination: "/:locale/blog", permanent: true },
       // O'chirilgan SMM xizmati → kontekst reklama
