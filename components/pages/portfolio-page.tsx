@@ -14,14 +14,12 @@ import type { Locale } from "@/i18n/routing";
 export async function PortfolioPage({ locale }: { locale: Locale }) {
   const t = await getTranslations("portfolio");
 
-  const industries = new Set(PROJECTS.map((p) => p.category?.slug).filter(Boolean));
-
   return (
     <>
       <SiteHeader locale={locale} />
       <main id="main">
-        {/* Sahifa sarlavhasi */}
-        <Section density="mid" labelledBy="portfolio-title">
+        {/* Sahifa sarlavhasi — pastki bo'shliq kichik: filtr va loyihalar darhol ko'rinsin */}
+        <Section density="mid" labelledBy="portfolio-title" className="pb-8 md:pb-10">
           <Container>
             <Reveal className="max-w-3xl">
               <p className="text-[13px] font-medium uppercase tracking-[0.14em] text-accent">
@@ -36,27 +34,17 @@ export async function PortfolioPage({ locale }: { locale: Locale }) {
               <p className="mt-6 text-lg leading-relaxed text-secondary md:text-[22px] md:leading-[1.55]">
                 {t("subhead")}
               </p>
-
-              <dl className="mt-10 flex flex-wrap items-end gap-x-12 gap-y-6">
-                <div>
-                  <dd className="grad-text text-5xl font-light leading-none tracking-[-0.02em]">
-                    {PROJECTS.length}
-                  </dd>
-                  <dt className="mt-2 text-sm text-tertiary">{t("counter")}</dt>
-                </div>
-                <div>
-                  <dd className="grad-text text-5xl font-light leading-none tracking-[-0.02em]">
-                    {industries.size}
-                  </dd>
-                  <dt className="mt-2 text-sm text-tertiary">{t("industries")}</dt>
-                </div>
-              </dl>
             </Reveal>
           </Container>
         </Section>
 
         {/* Filtr + grid */}
-        <Section density="full" surface="elevated" ariaLabel={t("title")}>
+        <Section
+          density="mid"
+          surface="elevated"
+          ariaLabel={t("title")}
+          className="pt-8 md:pt-10"
+        >
           <Container>
             <PortfolioGrid
               projects={PROJECTS}
@@ -75,7 +63,7 @@ export async function PortfolioPage({ locale }: { locale: Locale }) {
         {/* Yakuniy CTA */}
         <Section density="mid" ariaLabel={t("ctaTitle")}>
           <Container>
-            <Reveal className="proc-active relative overflow-hidden rounded-xl px-6 py-16 text-center md:px-16 md:py-20">
+            <Reveal className="proc-active relative overflow-hidden rounded-xl px-6 py-12 text-center md:px-16 md:py-16">
               <h2 className="mx-auto max-w-2xl text-3xl font-semibold tracking-[-0.02em] md:text-4xl">
                 {t("ctaTitle")}
               </h2>

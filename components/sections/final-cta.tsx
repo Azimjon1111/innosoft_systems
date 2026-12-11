@@ -11,9 +11,9 @@ export async function FinalCta() {
   const t = await getTranslations("cta");
 
   return (
-    <section id="contact" aria-labelledby="cta-title" className="scroll-mt-20 py-24 md:py-[140px]">
+    <section id="contact" aria-labelledby="cta-title" className="scroll-mt-20 py-12 md:py-14 lg:py-16">
       <Container>
-        <Reveal className="relative overflow-hidden rounded-xl border border-line bg-bg-elevated px-6 py-20 text-center md:px-16 md:py-28">
+        <Reveal className="relative overflow-hidden rounded-xl border border-line bg-bg-elevated px-6 py-14 text-center md:px-16 md:py-20">
           <div className="grid-pattern absolute inset-0" aria-hidden />
           {/* Nozik gradient dog' — sarlavha orqasida */}
           <div

@@ -490,7 +490,7 @@ export function ServicePage({
         {/* ── Yakuniy CTA ── */}
         <Section density="mid" labelledBy="op-cta">
           <Container>
-            <Reveal className="proc-active relative overflow-hidden px-6 py-16 text-center md:px-16 md:py-20">
+            <Reveal className="proc-active relative overflow-hidden px-6 py-12 text-center md:px-16 md:py-16">
               <h2
                 id="op-cta"
                 className="mx-auto max-w-2xl text-3xl font-semibold tracking-[-0.02em] md:text-4xl"
