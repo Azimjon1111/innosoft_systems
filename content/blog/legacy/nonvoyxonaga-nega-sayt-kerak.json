@@ -6,880 +6,515 @@
   "en": "why-bakery-needs-a-website"
  },
  "date": "2026-04-07",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Nonvoyxona biznesiga nega veb-sayt kerak?",
-   "excerpt": "Nonvoyxona uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Nonvoyxona biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Nonvoyxona uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Nonvoyxonaga nega veb-sayt kerak?",
+   "excerpt": "Nonvoyxona puli peshtaxta, to'y buyurtmalari va ulgurji yetkazib berishdan keladi. Sayt shulardan qaysi biriga ta'sir qiladi va qachon o'zini qoplaydi?",
+   "metaTitle": "Nonvoyxonaga nega sayt kerak: buyurtma va daromad",
+   "metaDescription": "Nonvoyxona sayti to'y va ma'raka buyurtmalariga, ulgurji xaridorlarga va oldindan buyurtmaga qanday ta'sir qiladi? Vizitka sayt 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Nonvoyxona biznesiga nega veb-sayt kerak?",
-   "lead": "Nonvoyxona egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"yangi non yetkazib berish\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Nonvoyxona biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Nonvoyxonaga nega veb-sayt kerak",
+   "lead": "Mahalladagi nonvoyxonaga odamlar sayt orqali emas, tandirdan uzilgan non hidiga keladi. Lekin to'yga uch yuzta patir oladigan xonadon yoki har kuni ertalab non xarid qiladigan kafe egasi boshqacha yo'l tutadi: telefonda qidiradi, suratlarni ko'radi, narx va muddatni solishtiradi. Sayt aynan shunday buyurtmalar uchun ishlaydi, peshtaxta savdosi uchun emas.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Nonvoyxonaga sayt kundalik non sotish uchun emas, katta va doimiy buyurtmalarni olish uchun kerak. Yo'ldan o'tgan xaridor shundoq ham kiradi. To'y, ma'raka yoki nahorgi oshga patir buyurtma qiladigan oila hamda non yetkazib beruvchi izlayotgan do'kon, kafe yoki oshxona esa avval internetdan qidiradi. Ular non turlari va suratini, narxni, eng kam hajmni, necha kun oldin buyurtma berish kerakligini va yetkazib berish shartlarini ko'rmoqchi bo'ladi. Bu savollarga [nonvoyxona uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) javob beradi: assortiment, buyurtma shartlari, manzil, telefon va Telegram bitta ixcham saytda turadi. Innosoft Systems'da vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Assortiment keng bo'lib, pishiriq va shirinliklarni onlayn to'lov bilan yetkazib bermoqchi bo'lsangiz, internet-do'kon kerak bo'ladi — u 15 mln so'mdan boshlanadi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Mahsulot katalogi va buyurtma — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"yangi non yetkazib berish\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Nonvoyxonaning puli qayerdan keladi va sayt qaysi qismiga ta'sir qiladi?"
     },
     {
      "k": "p",
-     "text": "Nonvoyxona xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Nonvoyxona daromadi odatda uch manbadan yig'iladi. Birinchisi — peshtaxta: mahalla ahli va yo'lovchilar har kuni non oladi. Ikkinchisi — tadbir buyurtmalari: to'y, tug'ilgan kun, nahorgi osh uchun patir va naqshli nonlar. Uchinchisi — doimiy ulgurji xaridorlar: oziq-ovqat do'konlari, kafe, choyxona va oshxonalar. Sayt birinchi manbaga deyarli ta'sir qilmaydi. Ikkinchi va uchinchisida esa xaridor sizni hali tanimaydi, bir nechta nonvoyxonani solishtiradi va telefonda ko'rgan ma'lumotiga qarab qaror qiladi. Saytning foydasi ana shu yerda seziladi."
     },
     {
      "k": "h2",
-     "text": "Mahsulot katalogi va buyurtma — mijoz uchun qulaylik"
+     "text": "To'yga patir buyurtmasi: xaridor nimani ko'rib qaror qiladi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi mahsulot katalogi va buyurtma imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Tadbirga non oladigan odam odatda «to'yga patir buyurtma», «naqshli patir Toshkent», «nonvoyxona Yunusobod» kabi so'rovlar bilan qidiradi yoki Instagramda surat ko'rib, batafsil ma'lumot izlaydi. Unga aniq narsalar kerak: patirning o'lchami va og'irligi, ustiga yozuv yoki naqsh tushirish mumkinmi, donasi qancha, necha kun oldin aytish kerak, to'yxonaga yetkazib berasizmi. Shular saytda yozilgan bo'lsa, u qo'ng'iroq qilganda faqat sana va sonini aytadi. Yozilmagan bo'lsa, har bir mijozning bir xil savollariga javob berasiz yoki u javobi tayyor joyga ketib qolishi mumkin."
     },
     {
      "k": "h2",
-     "text": "Google'da \"yangi non yetkazib berish\" bo'yicha topilish"
+     "text": "Do'kon va kafelarga non yetkazib berish: ulgurji xaridor nimani so'raydi?"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"yangi non yetkazib berish\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Kafe yoki do'kon egasi uchun non — har kungi xarid, shuning uchun u yetkazib beruvchini uzoq muddatga izlaydi. Uni chiroyli surat emas, shartlar qiziqtiradi: qanday non turlari bor, kunlik eng kam hajm qancha, soat nechada olib kelasiz, qaysi tumanlarga borasiz, to'lov naqdmi yoki pul o'tkazish yo'li bilanmi, sotilmagan nonni qaytarib olasizmi. Saytda «Ulgurji xaridorlarga» degan alohida bo'lim bo'lsa, bunday mijozga so'rov qoldirish osonlashadi. Bitta doimiy xaridor har kuni buyurtma beradi, shuning uchun bu yo'nalishda bir nechta murojaat ham ahamiyatli."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Sotilmay qolgan non: oldindan buyurtma partiyani rejalashtirishga yordam beradi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Mahsulot katalogi va buyurtma, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Nonvoyxonadagi asosiy yo'qotishlardan biri — kechgacha sotilmay qolgan non. Ertasiga u arzonga ketadi yoki umuman sotilmaydi. Qancha xamir qorishni har kuni chamalab hal qilasiz. Kechqurun sayt yoki Telegram orqali qabul qilingan ertangi buyurtmalar bu chamani aniqroq qiladi: ertalabki birinchi partiyaning bir qismi kimga ketishi oldindan ma'lum bo'ladi. Saytdagi buyurtma shaklidan kelgan ariza [non buyurtmalari uchun Telegram bot](/uz/xizmatlar/telegram-botlar) orqali to'g'ridan-to'g'ri nonvoyga yoki administratorga boradi."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "Javobsiz qo'ng'iroq: narx, ish vaqti va «issiq non bormi?» savoli"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Nonvoyxona uchun muhim."
+     "text": "Tandir oldida turgan odam telefonni ko'tara olmaydi, javobsiz qolgan qo'ng'iroq esa yo'qotilgan buyurtma bo'lishi mumkin. Savollar takrorlanadi: soat nechagacha ishlaysiz, non soat nechada chiqadi, patir qancha turadi, yetkazib berasizmi. Saytda va xaritadagi kartochkada ish vaqti, non chiqadigan soatlar, narxlar ro'yxati va yetkazib berish hududi ko'rsatilgan bo'lsa, shu savollar bilan qo'ng'iroq qilishga ehtiyoj kamayadi. Yaqin nonvoyxonani Google Maps, Yandex Maps va 2GISdan ham izlashadi, shuning uchun kartochkadagi ma'lumot saytdagi bilan bir xil bo'lishi kerak."
     },
     {
      "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
+     "text": "Sayt o'zini qachon qoplashini o'z raqamlaringiz bilan hisoblang"
     },
     {
      "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, mahsulot katalogi va buyurtma, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Nonvoyxona biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Tayyor o'rtacha ko'rsatkichlarga ishonmang — o'z daftaringizga qarang. Avval bitta tadbir buyurtmasidan xarajatlar chiqarilgach, qo'lingizda qancha qolishini aniqlang. Keyin o'tgan oyda shunday buyurtmalar nechta bo'lganini va ulardan nechtasi internet orqali kelganini sanang. Sayt narxini bitta buyurtmadan qoladigan foydaga bo'ling — chiqqan son sayt o'zini qoplashi uchun nechta qo'shimcha buyurtma kerakligini ko'rsatadi. Ulgurji savdoda hisob boshqacha: bitta doimiy mijoz bir oyda keltiradigan foydani olib, sayt narxi bilan solishtiring. Tadbirlar uchun ham, ulgurji savdo uchun ham ishlamasangiz, xuddi shu hisob saytni keyinga qoldirish mumkinligini ko'rsatadi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Buyurtma qayerdan kelganini yozib boring: har bir yangi mijozdan sizni qanday topganini so'rang. Busiz sayt, Instagram yoki tanishlar tavsiyasidan qaysi biri ishlayotganini bilib bo'lmaydi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Nonvoyxona saytida nima bo'lishi kerak va nimani ulash shart emas?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, mahsulot katalogi va buyurtma yoki avtomatlashtirish"
+       "t": "Non turlari va narxi",
+       "d": "Har bir tur uchun o'z surati, og'irligi va dona narxi — internetdan olingan rasm emas."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Tadbirlar uchun buyurtma",
+       "d": "Eng kam son, necha kun oldin aytish kerakligi, yozuv va naqsh tushirish imkoniyati."
       },
       {
-       "t": "Saytga yoki Telegram botga mahsulot katalogi va buyurtma imkoniyatini ulang"
+       "t": "Ulgurji xaridorlarga",
+       "d": "Kunlik hajm, yetkazib berish vaqti va hududi, to'lov shakli."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Ish vaqti va manzil",
+       "d": "Non chiqadigan soatlar, xarita, mo'ljal, telefon va Telegram."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Buyurtma shakli",
+       "d": "Sana, vaqt, non turi va soni; ariza Telegramga keladi."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Payme, Click yoki Uzum orqali onlayn to'lov katta buyurtma uchun oldindan to'lov olganda foydali, lekin vizitka saytda u shart emas: to'lovni yetkazib berganda ham olish mumkin. Savat va to'liq katalog faqat pishiriq va shirinliklarni donalab yetkazib beradigan nonvoyxonaga kerak. CRM, shaxsiy kabinet va mobil ilova bitta tandirli nonvoyxona uchun ortiqcha xarajat."
+    },
+    {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Nonvoyxona sayti qancha turadi va qachon tayyor bo'ladi?"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Bitta savdo nuqtasi bor nonvoyxonaga vizitka sayt yetadi: 4 mln so'mdan, 1–2 haftada tayyor bo'ladi. Savdo nuqtalari bir nechta bo'lib, alohida ulgurji yo'nalish ham bo'lsa, korporativ sayt (8 mln so'mdan, 2–3 hafta) o'rinli. Tort, pishiriq va shirinliklarni savat va onlayn to'lov bilan sotmoqchi bo'lsangiz, bu endi [pishiriqlar uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar) — 15 mln so'mdan, 3–4 hafta. Innosoft Systems bepul konsultatsiyadan keyin bir kun ichida aniq taklif beradi. O'z nonlaringizning sifatli suratlari va yozib qo'yilgan narxlar ro'yxati ishni tezlashtiradi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Nonvoyxona saytlaridagi xatolar va sayt qila olmaydigan ish"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "k": "p",
+     "text": "Nonvoyxona saytlarida uch xato takrorlanadi. Begona suratlar: xaridor aslida qanday non olishini bilmaydi. Katta buyurtma uchun muddat ko'rsatilmagan, natijada odam to'ydan bir kun oldin qo'ng'iroq qiladi. Telefon raqami rasm qilib qo'yilgan — ustiga bosib qo'ng'iroq qilib bo'lmaydi. Endi chegaralar haqida. Sayt mahalla xaridorini ko'paytirmaydi: kundalik nonni odamlar uyiga yaqin joydan, o'rgangan nonvoyidan oladi. Faqat peshtaxtadan sotsangiz, saytga shoshilmang: xaritadagi kartochkani to'ldirib, ish vaqti va telefonni to'g'ri ko'rsating. Buyurtma asosida ishlay boshlaganingizda yoki ikkinchi tandir qurganingizda saytga qaytasiz."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Nonvoyxona biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, mahsulot katalogi va buyurtma va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Kichik nonvoyxonaga sayt kerakmi?",
+       "a": "Faqat peshtaxtadan sotadigan nonvoyxonaga shart emas — xaritadagi kartochka yetadi. To'y va tadbirlarga patir yopsangiz yoki do'kon va kafelarga non yetkazib bersangiz, sayt kerak: bunday xaridor sizni tanimaydi va non turlari, narx, muddat hamda yetkazib berish shartlarini oldindan ko'rmoqchi bo'ladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"yangi non yetkazib berish\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Nonvoyxona uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta savdo nuqtasi uchun korporativ sayt 8 mln so'mdan, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi. Yakuniy narx sahifalar soni va funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda mahsulot katalogi va buyurtma imkoniyati bo'ladimi?",
-       "a": "Ha, mahsulot katalogi va buyurtma imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Non narxi o'zgarib turadi. Saytni tez-tez tahrirlashga to'g'ri kelmaydimi?",
+       "a": "Un va boshqa mahsulotlar qimmatlasa, non narxi ham o'zgaradi, shuning uchun narxlar ro'yxati qanday yangilanishini oldindan kelishib oling: uni o'zingiz tahrirlaysizmi yoki texnik qo'llab-quvvatlash doirasida ishlab chiquvchi almashtiradimi. Eskirgan narx narx yo'qligidan yomonroq: xaridor telefonda boshqa raqam eshitadi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Buyurtmani Instagram va Telegram orqali olyapmiz. Sayt nima qo'shadi?",
+       "a": "Instagram naqshli patir suratlarini ko'rsatishga yaxshi, Telegram esa buyurtma qabul qilishga qulay. Lekin Google yoki Yandex orqali «to'yga patir buyurtma» deb qidirgan odam ularga odatda tushmaydi. Sayt qidiruvdan kelgan xaridorni kutib oladi va barcha shartlarni bir joyda ko'rsatadi, buyurtma esa baribir Telegramingizga keladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Tegishli xizmatlar",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Nonvoyxona uchun sayt",
-    "Nonvoyxona sayt yasash",
-    "Nonvoyxona veb-sayt",
-    "yangi non yetkazib berish",
-    "Nonvoyxona SEO"
+    "nonvoyxona uchun sayt",
+    "nonvoyxona sayti narxi",
+    "to'yga patir buyurtma",
+    "ulgurji non yetkazib berish",
+    "nonvoyxona uchun vizitka sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт пекарне? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт пекарне? Доверие клиентов, каталог продукции и заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт пекарне? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт пекарне? Доверие клиентов, каталог продукции и заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем пекарне сайт?",
+   "excerpt": "Пекарня зарабатывает на прилавке, заказах на мероприятия и оптовых поставках. На что из этого влияет сайт и как посчитать, когда он окупится.",
+   "metaTitle": "Зачем пекарне сайт: заказы и доход",
+   "metaDescription": "Как сайт пекарни влияет на заказы патыра к свадьбам, на оптовых покупателей и предзаказы и когда он окупается. Сайт-визитка от 4 млн сум, 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт пекарне? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Пекарня» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «доставка хлеба» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт пекарне и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем пекарне сайт",
+   "lead": "В пекарню у дома приходят не через сайт, а на запах лепёшек из тандыра. Но семья, которой на свадьбу нужно триста патыров, или владелец кафе, который каждое утро закупает хлеб, действуют иначе: ищут в телефоне, смотрят фотографии, сравнивают цены и сроки. Сайт работает именно на такие заказы, а не на продажу с прилавка.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен пекарне не для ежедневной продажи хлеба, а для крупных и постоянных заказов. Прохожий зайдёт и так. А семья, которая заказывает патыр на свадьбу, семейное мероприятие или утренний плов, и магазин, кафе или столовая, которым нужен поставщик хлеба, сначала ищут в интернете. Они хотят увидеть виды хлеба и фотографии, цену, минимальный объём, условия доставки и узнать, за сколько дней нужно заказывать. На эти вопросы отвечает [сайт-визитка для пекарни](/ru/uslugi/sayt-vizitka): ассортимент, условия заказа, адрес, телефон и Telegram собраны на одном компактном сайте. В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Если ассортимент широкий и вы хотите доставлять выпечку и сладости с онлайн-оплатой, понадобится интернет-магазин — от 15 млн сум."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Каталог продукции и заказ — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «доставка хлеба»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Откуда у пекарни деньги и на какую часть влияет сайт"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Пекарня» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Доход пекарни обычно складывается из трёх источников. Первый — прилавок: жители махалли и прохожие покупают хлеб каждый день. Второй — заказы на мероприятия: патыр и лепёшки с узором на свадьбу, день рождения, утренний плов. Третий — постоянные оптовые покупатели: продуктовые магазины, кафе, чайханы и столовые. На первый источник сайт почти не влияет. А во втором и третьем покупатель вас ещё не знает, сравнивает несколько пекарен и решает по тому, что увидел в телефоне. Здесь польза от сайта и заметна."
     },
     {
      "k": "h2",
-     "text": "Каталог продукции и заказ — удобство для клиента"
+     "text": "Заказ патыра на свадьбу: на что смотрит покупатель перед решением"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог продукции и заказ» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Тот, кто берёт хлеб на мероприятие, обычно ищет так: «патыр на заказ Ташкент», «лепёшки на свадьбу», «пекарня Юнусабад» — или видит фото в Instagram и идёт за подробностями. Ему нужны конкретные сведения: каковы размер и вес патыра, можно ли сделать надпись или узор, сколько стоит штука, за сколько дней предупреждать, привезёте ли вы заказ в зал торжеств. Если всё это написано на сайте, по телефону он называет только дату и количество. Если нет, вам приходится отвечать каждому на одни и те же вопросы, а кто-то может уйти туда, где ответ уже готов."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «доставка хлеба»"
+     "text": "Поставки хлеба в магазины и кафе: о чём спрашивает оптовый покупатель"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «доставка хлеба» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Для владельца кафе или магазина хлеб — ежедневная закупка, поэтому поставщика он ищет надолго. Его интересуют не красивые фотографии, а условия: какие виды хлеба есть, каков минимальный дневной объём, к которому часу вы привозите, в какие районы, как принимаете оплату (наличными или перечислением), забираете ли непроданный хлеб. Если на сайте есть отдельный раздел «Оптовым покупателям», такому клиенту проще оставить запрос. Один постоянный покупатель заказывает каждый день, поэтому в этом направлении важны даже несколько обращений."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Непроданный хлеб: как предзаказ помогает планировать партию"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог продукции и заказ», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Один из главных источников потерь в пекарне — хлеб, который не продали до вечера. Назавтра он уходит дешевле или не уходит совсем. Сколько теста замесить, вы каждый день решаете на глаз. Заказы на завтра, принятые вечером через сайт или Telegram, делают эту оценку точнее: заранее известно, кому уйдёт часть первой утренней партии. Заявка из формы на сайте через [Telegram-бота для заказов хлеба](/ru/uslugi/telegram-boty) сразу попадает к пекарю или администратору."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Пропущенный звонок: цена, часы работы и вопрос «есть ли горячий хлеб»"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Пекарня», который хочет стать лидером в своём районе."
+     "text": "Человек у тандыра не может взять трубку, а пропущенный звонок может оказаться потерянным заказом. Вопросы при этом повторяются: до которого часа вы работаете, в котором часу выходит хлеб, сколько стоит патыр, есть ли доставка. Если на сайте и в карточке на картах указаны часы работы, время выпечки, прайс и зона доставки, звонить с такими вопросами приходится реже. Ближайшую пекарню ищут и в Google Maps, Яндекс Картах и 2GIS, поэтому данные в карточке должны совпадать с данными на сайте."
     },
     {
      "k": "h2",
-     "text": "С чего начать?"
+     "text": "Посчитайте окупаемость сайта на своих цифрах"
     },
     {
      "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог продукции и заказ, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Не верьте готовым средним показателям — смотрите в свою тетрадь. Сначала определите, сколько остаётся у вас с одного заказа на мероприятие после вычета расходов. Затем посчитайте, сколько таких заказов было в прошлом месяце и сколько из них пришло через интернет. Разделите стоимость сайта на прибыль с одного заказа — получится, сколько дополнительных заказов нужно, чтобы сайт окупился. Для опта расчёт другой: возьмите прибыль, которую один постоянный клиент приносит за месяц, и сравните её со стоимостью сайта. Если у вас нет ни заказов на мероприятия, ни опта, тот же расчёт покажет, что с сайтом можно подождать."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Записывайте, откуда пришёл заказ: спрашивайте каждого нового клиента, как он вас нашёл. Без этого не понять, что работает — сайт, Instagram или рекомендации знакомых."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Что должно быть на сайте пекарни и что подключать не обязательно"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог продукции и заказ или автоматизация"
+       "t": "Виды хлеба и цены",
+       "d": "Для каждого вида — своё фото, а не картинка из интернета, вес и цена за штуку."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Заказы на мероприятия",
+       "d": "Минимальное количество, срок предварительного заказа, возможность надписи и узора."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «каталог продукции и заказ»"
+       "t": "Оптовым покупателям",
+       "d": "Дневной объём, время и районы доставки, форма оплаты."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Часы работы и адрес",
+       "d": "Время выпечки, карта, ориентир, телефон и Telegram."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Форма заказа",
+       "d": "Дата, время, вид хлеба и количество; заявка приходит в Telegram."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Онлайн-оплата через Payme, Click или Uzum полезна, когда вы берёте предоплату за крупный заказ, но на сайте-визитке она не обязательна: оплату можно принимать и при доставке. Корзина и полный каталог нужны только пекарне, которая доставляет выпечку и сладости поштучно. CRM, личный кабинет и мобильное приложение для пекарни с одним тандыром — лишние расходы."
+    },
+    {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сколько стоит сайт пекарни и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Пекарне с одной точкой хватит сайта-визитки: от 4 млн сум, срок — 1–2 недели. Если точек несколько и есть отдельное оптовое направление, уместен корпоративный сайт (от 8 млн сум, 2–3 недели). Если вы хотите продавать торты, выпечку и сладости с корзиной и онлайн-оплатой, это уже [интернет-магазин выпечки](/ru/uslugi/internet-magazini) — от 15 млн сум, 3–4 недели. Innosoft Systems после бесплатной консультации в течение дня даёт конкретное предложение. Ускоряют работу хорошие фотографии вашего хлеба и готовый прайс."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Ошибки на сайтах пекарен и то, чего сайт не сделает"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "k": "p",
+     "text": "На сайтах пекарен повторяются три ошибки. Чужие фотографии: покупатель не понимает, какой хлеб получит на самом деле. Не указан срок для крупного заказа, и человек звонит за день до свадьбы. Номер телефона вставлен картинкой — нажать и позвонить нельзя. Теперь о пределах. Сайт не прибавит покупателей из махалли: хлеб на каждый день берут рядом с домом, у привычного пекаря. Если вы продаёте только с прилавка, с сайтом не спешите: заполните карточку на картах, укажите верные часы работы и телефон. К сайту вы вернётесь, когда начнёте работать на заказ или поставите второй тандыр."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт пекарне?",
-       "a": "Цена зависит от числа страниц, функции «каталог продукции и заказ» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Нужен ли сайт маленькой пекарне?",
+       "a": "Пекарне, которая продаёт только с прилавка, сайт не обязателен — достаточно карточки на картах. Если вы печёте патыр на свадьбы и мероприятия или поставляете хлеб в магазины и кафе, сайт нужен: такой покупатель вас не знает и хочет заранее увидеть виды хлеба, цены, сроки и условия доставки."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «доставка хлеба» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для пекарни?",
+       "a": "В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Корпоративный сайт для нескольких точек — от 8 млн сум, интернет-магазин с корзиной и онлайн-оплатой — от 15 млн сум. Итоговая цена зависит от количества страниц и функций."
       },
       {
-       "q": "Будет ли на сайте «каталог продукции и заказ»?",
-       "a": "Да, мы подключим «каталог продукции и заказ» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Цены на хлеб меняются. Не придётся ли постоянно править сайт?",
+       "a": "Когда дорожают мука и другие продукты, меняется и цена хлеба, поэтому порядок обновления прайса лучше обсудить заранее: правите ли вы его сами или это делает разработчик в рамках технической поддержки. Устаревшая цена хуже, чем её отсутствие: по телефону покупатель слышит другую цифру."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Мы принимаем заказы через Instagram и Telegram. Что добавит сайт?",
+       "a": "Instagram хорошо показывает фотографии патыра с узором, а в Telegram удобно принимать заказ. Но человек, который ищет «патыр на заказ» в Google или в Яндексе, туда обычно не попадает. Сайт встречает покупателя из поиска и показывает все условия в одном месте, а заказ всё равно приходит в ваш Telegram."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Связанные услуги",
+     "items": [
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Разработка интернет-магазина",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт пекарне",
-    "создание сайта пекарне",
-    "Пекарня сайт",
-    "доставка хлеба",
-    "SEO пекарне"
+    "сайт для пекарни",
+    "сколько стоит сайт пекарни",
+    "патыр на заказ",
+    "лепёшки оптом с доставкой",
+    "сайт-визитка для пекарни"
    ]
   },
   "en": {
    "title": "Why does a bakery need a website?",
-   "excerpt": "Why does a bakery need a website? Customer trust, product catalog and orders, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a bakery need a website?",
-   "metaDescription": "Why does a bakery need a website? Customer trust, product catalog and orders, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "A bakery earns at the counter, from event orders and from wholesale supply. Which of these a website affects, and how to work out when it pays for itself.",
+   "metaTitle": "Why a bakery needs a website: orders and income",
+   "metaDescription": "How a bakery website affects wedding and event orders, wholesale buyers and pre-orders, and when it pays off. Business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a bakery need a website?",
-   "lead": "Owners of a bakery often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"bakery delivery\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a bakery and why it is essential today.",
+   "coverAlt": "Article cover: Why does a bakery need a website",
+   "lead": "People come to a neighbourhood bakery for the smell of bread fresh from the tandoor, not through a website. A family that needs three hundred patir flatbreads for a wedding, or a café owner who buys bread every morning, behaves differently: they search on their phones, look at photos, compare prices and lead times. A website works for these orders, not for sales over the counter.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A bakery needs a website not for selling daily bread but for winning large and regular orders. A passer-by will come in anyway. A family ordering patir for a wedding, a family gathering or a morning plov, and a shop, café or canteen looking for a bread supplier, search online first. They want to see the kinds of bread with photos, the price, the minimum quantity, how many days ahead to order and the delivery terms. [A business-card website for a bakery](/en/services/business-card-websites) answers these questions: the range, the ordering terms, the address, phone and Telegram sit on one compact site. At Innosoft Systems a business-card site starts from 4 million UZS and is ready in 1–2 weeks. If your range is wide and you want to deliver pastries and sweets with online payment, you will need an online store, from 15 million UZS."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Product catalog and orders — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"bakery delivery\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Where a bakery's money comes from and which part a website affects"
     },
     {
      "k": "p",
-     "text": "Before choosing a bakery, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "A bakery's income usually comes from three sources. The first is the counter: neighbours and passers-by buy bread every day. The second is event orders: patir and patterned flatbreads for a wedding, a birthday, a morning plov. The third is regular wholesale buyers: grocery shops, cafés, teahouses and canteens. A website has almost no effect on the first. In the second and third, the buyer does not know you yet, compares several bakeries and decides by what they see on their phone. That is where a website shows its value."
     },
     {
      "k": "h2",
-     "text": "Product catalog and orders — convenience for the client"
+     "text": "Patir for a wedding: what the buyer looks at before deciding"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"product catalog and orders\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Someone buying bread for an event usually searches with queries such as \"to'yga patir buyurtma\" (order patir for a wedding), \"patyr na zakaz Tashkent\" (patir to order in Tashkent) or \"nonvoyxona Yunusobod\" (bakery in Yunusabad), or sees a photo on Instagram and goes looking for details. They need specifics: the size and weight of the patir, whether an inscription or pattern is possible, the price per piece, how many days' notice you need, whether you deliver to the banquet hall. If all this is on the site, the phone call is only about the date and the quantity. If not, you answer the same questions for every caller, or the buyer goes where the answer is ready."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"bakery delivery\""
+     "text": "Supplying shops and cafés: what a wholesale buyer asks"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"bakery delivery\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "For a café or shop owner bread is a daily purchase, so they look for a supplier for the long term. They care about terms, not pretty photos: which kinds of bread you bake, the minimum daily quantity, what time you deliver, which districts you cover, payment in cash or by bank transfer, whether you take back unsold bread. A separate section headed \"For wholesale buyers\" makes it easier for such a customer to send a request. One regular buyer orders every day, so in this line of work even a few enquiries matter."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Unsold bread: how pre-orders help you plan the batch"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Product catalog and orders, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "One of the main sources of loss in a bakery is bread not sold by evening. The next day it sells for less or not at all. Every day you decide by eye how much dough to make. Orders for tomorrow taken in the evening through the site or Telegram make that estimate more accurate: you know in advance where part of the first morning batch will go. From the order form on the site the request goes through [a Telegram bot for bread orders](/en/services/telegram-bots) straight to the baker or the administrator."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "The missed call: price, opening hours and \"is the bread hot?\""
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a bakery that wants to lead in its area."
+     "text": "Someone standing at the tandoor cannot pick up the phone, and a missed call may be a lost order. The same questions come up: what hours you are open, what time the bread comes out, how much a patir costs, whether you deliver. If the site and your map listing show the opening hours, baking times, price list and delivery area, people have less reason to call with these questions. People also look for the nearest bakery on Google Maps, Yandex Maps and 2GIS, so the details in the listing must match those on the site."
     },
     {
      "k": "h2",
-     "text": "Where to start?"
+     "text": "Work out the payback with your own numbers"
     },
     {
      "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, product catalog and orders, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "Do not trust ready-made averages; look in your own ledger. First work out how much you keep from one event order after costs. Then count how many such orders you had last month and how many of them came through the internet. Divide the price of the site by the profit from one order: the result is the number of extra orders needed for the site to pay for itself. For wholesale the sum is different: take the profit one regular customer brings in a month and compare it with the price of the site. If you do neither event orders nor wholesale, the same sum will show that the site can wait."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Record where each order came from: ask every new customer how they found you. Without this you cannot tell which is working: the site, Instagram or word of mouth."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "What a bakery website must contain and what it can do without"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, product catalog and orders or automation"
+       "t": "Kinds of bread and prices",
+       "d": "For each kind, your own photo, the weight and the price per piece, not a picture from the internet."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Event orders",
+       "d": "The minimum quantity, the notice required, and whether inscriptions and patterns are possible."
       },
       {
-       "t": "Add product catalog and orders on the website or in a Telegram bot"
+       "t": "For wholesale buyers",
+       "d": "Daily quantity, delivery time and districts, method of payment."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Opening hours and address",
+       "d": "Baking times, a map, a landmark, phone and Telegram."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Order form",
+       "d": "Date, time, kind of bread and quantity; the request arrives on Telegram."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Online payment through Payme, Click or Uzum is useful when you take a deposit for a large order, but on a business-card site it is optional: payment can also be taken on delivery. A cart and a full catalogue are needed only by a bakery that delivers pastries and sweets by the piece. A CRM, a client account and a mobile app are an unnecessary expense for a bakery with one tandoor."
+    },
+    {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "What a bakery website costs and when it will be ready"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "A bakery with one outlet needs no more than a business-card site: from 4 million UZS, ready in 1–2 weeks. With several outlets and a separate wholesale line, a corporate website (from 8 million UZS, 2–3 weeks) makes sense. If you want to sell cakes, pastries and sweets with a cart and online payment, that is [an online store for baked goods](/en/services/e-commerce), from 15 million UZS and 3–4 weeks. After a free consultation Innosoft Systems sends a proposal within one day. Good photos of your own bread and a written price list speed the work up."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "Mistakes on bakery websites and what a site will not do"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "k": "p",
+     "text": "Three mistakes recur on bakery websites. Someone else's photos: the buyer cannot tell what bread will actually arrive. No lead time for large orders, so people call the day before the wedding. The phone number is shown as an image and cannot be tapped to call. Now the limits. A site will not add neighbourhood customers: people buy everyday bread close to home, from the baker they are used to. If you sell only over the counter, do not rush into a site: fill in your map listing with the correct hours and phone number. You will come back to the site when you start baking to order or build a second tandoor."
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "Does a small bakery need a website?",
+       "a": "A bakery that sells only over the counter does not have to have one; a map listing is enough. If you bake patir for weddings and events or supply bread to shops and cafés, you do need a site: such a buyer does not know you and wants to see the kinds of bread, prices, lead times and delivery terms in advance."
+      },
+      {
        "q": "How much does a website for a bakery cost?",
-       "a": "The price depends on the number of pages, the \"product catalog and orders\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a business-card site starts from 4 million UZS and is ready in 1–2 weeks. A corporate website for several outlets starts from 8 million UZS, and an online store with a cart and online payment from 15 million UZS. The final price depends on the number of pages and functions."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"bakery delivery\" and isn't yours. A website gives full control and trust."
+       "q": "Bread prices change. Will I have to keep editing the site?",
+       "a": "When flour and other ingredients go up, the price of bread changes too, so agree in advance how the price list will be updated: whether you edit it yourself or the developer does it as part of technical support. An outdated price is worse than none: the buyer hears a different figure on the phone."
       },
       {
-       "q": "Will the site have product catalog and orders?",
-       "a": "Yes, we add product catalog and orders on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "We take orders through Instagram and Telegram. What does a site add?",
+       "a": "Instagram is good for showing photos of patterned patir, and Telegram is convenient for taking the order. But someone who searches Google or Yandex for patir to order does not usually end up there. A site meets the buyer who comes from search and shows all the terms in one place, while the order still arrives in your Telegram."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related services",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a bakery",
     "bakery website",
-    "bakery delivery",
-    "bakery SEO",
-    "bakery online"
+    "website for a bakery in Uzbekistan",
+    "bakery website cost",
+    "order patir for a wedding",
+    "wholesale bread delivery Tashkent"
    ]
   }
  }

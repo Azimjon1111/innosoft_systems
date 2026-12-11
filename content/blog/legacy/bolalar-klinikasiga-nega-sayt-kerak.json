@@ -6,7 +6,8 @@
   "en": "why-childrens-clinic-needs-a-website"
  },
  "date": "2026-04-10",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,793 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Bolalar klinikasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Bolalar klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, shifokorga onlayn navbat, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Bolalar klinikasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Bolalar klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, shifokorga onlayn navbat, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Bolalar klinikasiga nega veb-sayt kerak?",
+   "excerpt": "Ona bolalar shifokorini qidiruvdan qabulgacha qanday tanlaydi va klinika sayti har bir qadamda nima qilishi kerak: shifokor sahifalari, narxlar, yozilish va xatolar.",
+   "metaTitle": "Bolalar klinikasiga nega sayt kerak? Ota-ona yo'li",
+   "metaDescription": "Ota-ona bolalar shifokorini qanday qidiradi va tanlaydi, klinika saytida nimalar bo'lishi kerak, qabulga yozilish qanday ishlaydi va sayt qancha turadi.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Bolalar klinikasi biznesiga nega veb-sayt kerak?",
-   "lead": "Bolalar klinikasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"bolalar shifokori\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Bolalar klinikasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Bolalar klinikasiga nega veb-sayt kerak",
+   "lead": "Bolaning isitmasi kechasi ko'tariladi, toshma dam olish kuni chiqadi, bog'cha uchun ma'lumotnoma esa ertaga kerak bo'ladi. Ona shunday paytda telefonni oladi va shifokor qidiradi. Quyida uning yo'li qadam-baqadam ko'rsatilgan: ehtiyoj paydo bo'lgan daqiqadan qabulgacha va undan keyin. Har bir qadamda bolalar klinikasi sayti nima qilishi va usiz nima uzilishi yozilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Bolalar klinikasiga sayt ota-ona shifokor tanlayotgan paytda uning savollariga javob berish va uni qabulga yozish uchun kerak. Ota-ona qo'ng'iroq qilishdan oldin shifokor kimligini, necha yoshdan bolalarni qabul qilishini, konsultatsiya qancha turishini, klinika dam olish kuni ishlash-ishlamasligini va shifokorni uyga chaqirish mumkinligini bilmoqchi bo'ladi. Bu ma'lumot saytda bo'lmasa, u qidiruvdagi keyingi klinikani ochishi mumkin. Bolalar klinikasiga [klinika uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: shifokorlar sahifalari, xizmatlar va narxlar, qabulga yozilish shakli, manzil va xarita. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; jadval, narx va shifokorlar ro'yxatini o'zingiz yangilaydigan boshqaruv panelli variant — 18 mln so'mdan. Sayt tashxis qo'ymaydi va davolamaydi: uning vazifasi — ota-onani kerakli shifokorga tez yetkazish."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi qadam: ona bolalar shifokorini qayerdan qidiradi?"
     },
     {
      "k": "p",
-     "text": "Bolalar klinikasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Qidiruv ikki xil bo'ladi. Shoshilinch holatda ona «bolalar shifokori Toshkent», «pediatr uyga chaqirish», «bolalar LOR dam olish kuni» kabi so'rovlarni yozadi va Google Maps, Yandex Maps yoki 2GIS xaritasidan yaqin va hozir ochiq klinikani qidiradi. Rejali holatda — nevropatolog ko'rigi, emlash, ma'lumotnoma — u avval tanishlaridan, onalarning Telegram guruhlaridan va Instagramdan shifokor tavsiya qilishlarini so'raydi, keyin shu shifokorning ismini qidiruvga yozadi. Ikkala holatda ham u klinika sahifasiga keladi."
     },
     {
      "k": "h2",
-     "text": "Shifokorga onlayn navbat — mijoz uchun qulaylik"
+     "text": "Ikkinchi qadam: shifokor sahifasi — ota-ona bolasini kimga ishonadi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi shifokorga onlayn navbat imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"bolalar shifokori\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"bolalar shifokori\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Shifokorga onlayn navbat, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Bolalar klinikasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, shifokorga onlayn navbat, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Bolalar klinikasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Ota-ona ko'pincha klinikani emas, shifokorni tanlaydi. Shuning uchun har bir shifokorga alohida sahifa kerak, umumiy ro'yxatdagi bir qator yozuv yetmaydi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Ixtisosligi va bolalar yoshi",
+       "d": "Qaysi yo'nalish bo'yicha va necha yoshdan bolalarni qabul qilishi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Ma'lumoti va ish tajribasi",
+       "d": "Qayerda o'qigani, toifasi va qayerlarda ishlagani."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Qabul kunlari va soatlari",
+       "d": "Jadval haqiqiy bo'lsin; shifokor ta'tilda bo'lsa, shu ham yozilsin."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Konsultatsiya narxi",
+       "d": "Birlamchi va takroriy qabul narxi alohida."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Haqiqiy surati",
+       "d": "Ota-ona kabinetda kim kutib olishini oldindan ko'radi."
+      },
+      {
+       "t": "Yozilish tugmasi",
+       "d": "Aynan shu shifokorga, boshqa sahifaga o'tmasdan."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Uchinchi qadam: narx, ish vaqti va uyga chaqirish"
+    },
+    {
+     "k": "p",
+     "text": "Shifokorni tanlagan ota-onaning qo'ng'iroqdan oldin yana bir nechta savoli qoladi. Konsultatsiya, tahlillar va UTT qancha turadi? Klinika kechqurun va yakshanba kuni ishlaydimi? Pediatrni uyga chaqirish mumkinmi, qaysi tumanlarga va soat nechagacha? Tahlilni shu yerning o'zida topshirsa bo'ladimi? Bularning hammasiga narxlar sahifasi va «Uyga chaqirish» sahifasi javob beradi. Narx yozilmagan bo'lsa, registratura kun bo'yi telefonda narx aytib o'tiradi, kechasi qidirayotgan ona esa javobsiz qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "To'rtinchi qadam: qabulga yozilish — kechasi qoldirilgan ariza yo'qolmasin"
+    },
+    {
+     "k": "p",
+     "text": "Yozilish shakli qisqa bo'lishi kerak: ota-onaning ismi va telefon raqami, bolaning yoshi, shifokor yoki yo'nalish va qulay vaqt. Ariza registraturaga va ma'murning Telegramiga keladi; kechasi ariza qoldirganlarga ertalab birinchi navbatda qo'ng'iroq qiling. Telefon raqami bosilganda qo'ng'iroq boshlanadigan bo'lsin. Bo'sh vaqtni haqiqiy jadvaldan tanlash imkonini ham berish mumkin, lekin buning uchun sayt klinikada jadval yuritiladigan tizimga ulanishi kerak; bu ish kelishuv asosida baholanadi. Qabul haqida bir kun oldin eslatish uchun [klinika uchun Telegram bot](/uz/xizmatlar/telegram-botlar) sozlash ham mumkin. Onlayn to'lov bu yerda shart emas — to'lov odatda kassada qilinadi, savat esa umuman kerak emas."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Diqqat",
+     "text": "Shaklda tashxis yoki batafsil shikoyatni so'ramang. Tibbiy faoliyat va bemor ma'lumotlariga oid amaldagi talablarni sayt ishga tushishidan oldin tekshirib oling: sayt ularga mos bo'lishi kerak."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Beshinchi qadam: qabuldan oldin va keyin — tayyorgarlik sahifasi va eslatmalar"
+    },
+    {
+     "k": "p",
+     "text": "Yozilgan ota-ona endi boshqa narsani so'raydi: o'zi bilan nima olish kerak, tahlil soat nechagacha qabul qilinadi, mashinani qayerga qo'yish mumkin, aravacha bilan kirsa bo'ladimi. «Qabulga tayyorgarlik» sahifasi shu savollarga javob beradi; undagi tibbiy qoidalarni klinikangiz shifokorlari yozadi va tasdiqlaydi. Qabuldan keyin ham aloqa uzilmaydi: bola o'sadi, takroriy ko'rik va emlash vaqti keladi. Bu haqda Telegram orqali eslatma yuborishni sozlash mumkin. Tahlil natijalarini onlayn berish esa alohida veb-ilovani talab qiladi: u kelishuv asosida ishlab chiqiladi va undagi bemor ma'lumotlari himoyalanishi kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Bolalar klinikasi sayti ota-ona ishonchini qayerda yo'qotadi?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, shifokorga onlayn navbat yoki avtomatlashtirish"
+       "t": "Shifokorlar bitta ro'yxatda",
+       "d": "Ismi bor, lekin ixtisosligi, tajribasi va qabul soatlari yo'q."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Narxlar yashirilgan",
+       "d": "«Narxni telefon orqali bilib oling» yozuvi kechasi shifokor qidirayotgan onaga yordam bermaydi."
       },
       {
-       "t": "Saytga yoki Telegram botga shifokorga onlayn navbat imkoniyatini ulang"
+       "t": "Kattalar klinikasi qolipi",
+       "d": "Bolalar yoshi, uyga chaqirish va ma'lumotnomalar haqida hech narsa yozilmagan."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Davolash natijasini va'da qilish",
+       "d": "«Kafolat bilan davolaymiz» kabi yozuvlar ishonchni oshirmaydi va talablarga zid bo'lishi mumkin."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Eskirgan jadval",
+       "d": "Ishdan ketgan shifokorning sahifasi yoki o'zgarib ketgan ish vaqti."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Bolalar klinikasi sayti qancha turadi va qancha vaqtda tayyor bo'ladi?"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Bitta filialli bolalar klinikasiga 8 mln so'mdan boshlanadigan korporativ sayt mos keladi; u 2–3 haftada tayyor bo'ladi. Shifokorlar, jadval va narxlar tez-tez o'zgarsa, boshqaruv panelli variantni oling — 18 mln so'mdan: o'zgarishlarni ma'murning o'zi kiritadi. Klinika tizimiga ulangan onlayn jadval, bemor kabineti yoki Telegram bot alohida, kelishuv asosida baholanadi. Yakka tartibda qabul qiladigan bitta shifokorning kabineti uchun 4 mln so'mdan boshlanadigan vizitka sayt ham yetadi. To'liq ro'yxat [sayt turlari va narxlari sahifasida](/uz/narxlar) bor. Maslahat bepul; Innosoft Systems undan keyin bir kun ichida aniq taklif yuboradi."
     },
     {
      "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
+     "text": "Sayt shifokor obro'sini yaratmaydi: bolalar klinikasi uchun cheklovlar"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "k": "p",
+     "text": "Sayt shifokorning obro'sini yaratmaydi: pediatrni baribir bir-biriga tavsiya qilishadi, sayt esa shu tavsiyani qabulga aylantirishga yordam beradi. U onlayn tashxis qo'ymaydi va shoshilinch yordam o'rnini bosmaydi — buni saytning o'zida ham ochiq yozgan ma'qul. Agar qabulingiz kelgusi bir necha haftaga band bo'lsa va yangi shifokor olish rejangiz bo'lmasa, katta sayt shart emas: xaritalardagi to'g'ri to'ldirilgan kartochka va vizitka sayt yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Bolalar klinikasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, shifokorga onlayn navbat va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Bolalar klinikasi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da klinika uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Shifokorlar, jadval va narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Onlayn jadval va Telegram bot kabi qo'shimchalar kelishuv asosida baholanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"bolalar shifokori\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Onlayn yozilish registratura o'rnini bosadimi?",
+       "a": "Yo'q, uning ishini yengillashtiradi. Oddiy variantda ota-ona ariza qoldiradi, ma'mur qo'ng'iroq qilib vaqtni tasdiqlaydi. Bo'sh vaqtni to'g'ridan-to'g'ri tanlash uchun sayt klinikadagi jadval tizimiga ulanishi kerak; buni sozlash mumkin, lekin ish hajmi alohida kelishiladi. Ikkala holatda ham arizalarga javob beradigan xodim kerak."
       },
       {
-       "q": "Saytda shifokorga onlayn navbat imkoniyati bo'ladimi?",
-       "a": "Ha, shifokorga onlayn navbat imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytga tibbiy maqolalar yozish kerakmi?",
+       "a": "Ularni o'z shifokorlaringiz yozsa yoki tekshirib bersagina kerak. Muallifi ko'rsatilgan, klinikangiz tajribasiga asoslangan matnlar ota-onaga foydali va shifokorni tanishtiradi. Boshqa saytlardan ko'chirilgan maqolalar foyda bermaydi. Avval shifokor sahifalari, narxlar va yozilishni tartibga keltiring, maqolalar esa keyingi bosqich."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Instagram va Telegram kanalimiz bor, sayt shartmi?",
+       "a": "Instagram va Telegram klinikani biladigan ota-onalar bilan aloqa uchun yaxshi. Lekin shifokorni Google, Yandex yoki xaritalar orqali izlayotgan ona u yerdan jadval va narxni topa olmaydi. Sayt shu ma'lumotni bir joyda beradi va arizani qabul qiladi; ijtimoiy tarmoqlardagi havolalar ham saytga olib keladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Bolalar klinikasi sayti uchun sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Bolalar klinikasi uchun sayt",
-    "Bolalar klinikasi sayt yasash",
-    "Bolalar klinikasi veb-sayt",
-    "bolalar shifokori",
-    "Bolalar klinikasi SEO"
+    "bolalar klinikasi uchun sayt",
+    "klinika sayti narxi",
+    "pediatr qabuliga onlayn yozilish",
+    "tibbiyot markazi uchun sayt",
+    "bolalar klinikasi sayti yaratish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт детской клинике? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт детской клинике? Доверие клиентов, онлайн-запись к врачу, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт детской клинике? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт детской клинике? Доверие клиентов, онлайн-запись к врачу, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем детской клинике сайт?",
+   "excerpt": "Путь мамы от поиска педиатра до приёма и то, что на каждом шаге должен делать сайт детской клиники. Страницы врачей, цены, запись и типичные ошибки.",
+   "metaTitle": "Зачем детской клинике сайт: путь родителей и цены",
+   "metaDescription": "Как родители ищут и выбирают детского врача, что должно быть на сайте клиники, как устроить запись на приём и сколько стоит такой сайт.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт детской клинике? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Детская клиника» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «детский врач» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт детской клинике и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем детской клинике сайт",
+   "lead": "Температура у ребёнка поднимается ночью, сыпь появляется в выходной, а справка для детского сада нужна уже завтра. В такой момент мама берёт телефон и ищет врача. Ниже её путь показан по шагам: от минуты, когда возникла необходимость, до приёма и после него. На каждом шаге видно, что должен делать сайт детской клиники и что без него обрывается.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен детской клинике, чтобы ответить на вопросы родителей в тот момент, когда они выбирают врача, и записать их на приём. До звонка родители хотят знать, кто врач, с какого возраста он принимает детей, сколько стоит консультация, работает ли клиника в выходной и можно ли вызвать врача на дом. Если этого на сайте нет, они могут открыть следующую клинику из поиска. Детской клинике подходит [корпоративный сайт для клиники](/ru/uslugi/korporativnye-sayty): страницы врачей, услуги и цены, форма записи, адрес и карта. В Innosoft Systems такой сайт стоит от 8 млн сум и готов за 2–3 недели; вариант с админ-панелью, где расписание, цены и список врачей вы обновляете сами, — от 18 млн сум. Сайт не ставит диагноз и не лечит: его задача — быстро привести родителей к нужному врачу."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Шаг первый: где мама ищет детского врача?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Детская клиника» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Поиск бывает двух видов. В срочной ситуации мама пишет «детский врач Ташкент», «педиатр на дом», «детский лор в выходной» и ищет в Google Maps, Яндекс Картах или 2GIS клинику, которая находится рядом и сейчас открыта. В плановой — осмотр невролога, прививка, справка — она сначала спрашивает совета у знакомых, в Telegram-чатах для мам и в Instagram, а потом пишет в поиске фамилию врача. В обоих случаях она приходит на страницу клиники."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись к врачу — удобство для клиента"
+     "text": "Шаг второй: страница врача — кому родители доверят ребёнка?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись к врачу» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «детский врач»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «детский врач» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись к врачу», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Детская клиника», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись к врачу, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Родители часто выбирают не клинику, а врача. Поэтому каждому врачу нужна отдельная страница — одной строки в общем списке мало."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Специализация и возраст детей",
+       "d": "По какому направлению и с какого возраста врач принимает."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Образование и опыт",
+       "d": "Где учился, какая категория, где работал."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Дни и часы приёма",
+       "d": "Расписание должно быть актуальным; если врач в отпуске, это тоже указано."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Стоимость консультации",
+       "d": "Первичный и повторный приём — отдельно."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Настоящая фотография",
+       "d": "Родители заранее видят, кто встретит их в кабинете."
+      },
+      {
+       "t": "Кнопка записи",
+       "d": "Именно к этому врачу, без перехода на другую страницу."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Шаг третий: цены, часы работы и вызов на дом"
+    },
+    {
+     "k": "p",
+     "text": "У родителей, выбравших врача, до звонка остаётся ещё несколько вопросов. Сколько стоят консультация, анализы и УЗИ? Работает ли клиника вечером и в воскресенье? Можно ли вызвать педиатра на дом, в какие районы и до которого часа? Можно ли сдать анализы здесь же? На всё это отвечают страница цен и страница «Вызов на дом». Если цен нет, регистратура весь день диктует их по телефону, а мама, которая ищет врача ночью, остаётся без ответа."
+    },
+    {
+     "k": "h2",
+     "text": "Шаг четвёртый: запись на приём — ночная заявка не должна потеряться"
+    },
+    {
+     "k": "p",
+     "text": "Форма записи должна быть короткой: имя и телефон родителя, возраст ребёнка, врач или направление и удобное время. Заявка приходит в регистратуру и администратору в Telegram; тем, кто оставил её ночью, утром перезванивайте в первую очередь. Номер телефона должен набираться по нажатию. Можно дать и выбор свободного времени из реального расписания, но для этого сайт нужно подключить к системе, в которой клиника ведёт расписание; такая работа оценивается по договорённости. Чтобы напоминать о приёме за день, можно настроить [Telegram-бота для клиники](/ru/uslugi/telegram-boty). Онлайн-оплата здесь не обязательна — обычно платят в кассе, а корзина не нужна вовсе."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Не просите указывать в форме диагноз или подробные жалобы. До запуска уточните действующие требования к медицинской деятельности и к данным пациентов: сайт должен им соответствовать."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Шаг пятый: до и после приёма — страница подготовки и напоминания"
+    },
+    {
+     "k": "p",
+     "text": "Записавшись, родители спрашивают уже о другом: что взять с собой, до которого часа принимают анализы, где оставить машину, можно ли зайти с коляской. На это отвечает страница «Подготовка к приёму»; медицинские правила для неё пишут и утверждают врачи вашей клиники. После приёма связь не обрывается: ребёнок растёт, приходит время повторного осмотра и прививок. Напоминание об этом можно настроить в Telegram. А выдача результатов анализов онлайн требует отдельного веб-приложения: его разрабатывают по договорённости, и данные пациентов в нём должны быть защищены."
+    },
+    {
+     "k": "h2",
+     "text": "Где сайт детской клиники теряет доверие родителей?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись к врачу или автоматизация"
+       "t": "Врачи одним списком",
+       "d": "Есть фамилия, но нет специализации, опыта и часов приёма."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Скрытые цены",
+       "d": "Фраза «стоимость уточняйте по телефону» не поможет маме, которая ищет врача ночью."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись к врачу»"
+       "t": "Шаблон взрослой клиники",
+       "d": "Ничего о возрасте детей, вызове на дом и справках."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Обещание результата лечения",
+       "d": "Фразы вроде «вылечим с гарантией» доверия не добавляют и могут противоречить требованиям."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Устаревшее расписание",
+       "d": "Страница врача, который уже не работает, или прежние часы работы."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Сколько стоит сайт детской клиники и за какой срок он готов?"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Детской клинике с одним филиалом подходит корпоративный сайт от 8 млн сум; он готов за 2–3 недели. Если врачи, расписание и цены меняются часто, берите вариант с админ-панелью — от 18 млн сум: изменения вносит сам администратор. Онлайн-расписание, подключённое к системе клиники, кабинет пациента или Telegram-бот оцениваются отдельно, по договорённости. Кабинету одного врача с частной практикой хватит сайта-визитки от 4 млн сум. Полный список — [на странице с видами сайтов и ценами](/ru/tseny). Консультация бесплатная; после неё Innosoft Systems в течение дня присылает конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Чего ждать от сотрудничества"
+     "text": "Репутацию врача сайт не создаст: ограничения для детской клиники"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "k": "p",
+     "text": "Репутацию врачу сайт не создаёт: педиатра всё равно советуют друг другу, а сайт помогает превратить этот совет в запись на приём. Он не ставит диагноз онлайн и не заменяет скорую помощь — об этом лучше прямо написать и на самом сайте. Если запись к вам расписана на несколько недель вперёд и брать новых врачей вы не планируете, большой сайт не обязателен: достаточно правильно заполненных карточек на картах и сайта-визитки."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт детской клинике?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись к врачу» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для детской клиники?",
+       "a": "В Innosoft Systems корпоративный сайт для клиники стоит от 8 млн сум и готов за 2–3 недели. Вариант с админ-панелью, где врачей, расписание и цены вы обновляете сами, — от 18 млн сум. Дополнения вроде онлайн-расписания и Telegram-бота оцениваются по договорённости."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «детский врач» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Заменит ли онлайн-запись регистратуру?",
+       "a": "Нет, она её разгружает. В простом варианте родители оставляют заявку, а администратор перезванивает и подтверждает время. Чтобы свободное время выбиралось напрямую, сайт нужно подключить к системе расписания клиники; это можно настроить, но объём работ обсуждается отдельно. В обоих случаях нужен сотрудник, который отвечает на заявки."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись к врачу»?",
-       "a": "Да, мы подключим «онлайн-запись к врачу» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужны ли на сайте медицинские статьи?",
+       "a": "Только если их пишут или проверяют ваши врачи. Тексты с указанным автором, основанные на опыте клиники, полезны родителям и знакомят их с врачом. Статьи, скопированные с других сайтов, пользы не принесут. Сначала приведите в порядок страницы врачей, цены и запись, а статьи — следующий этап."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "У нас есть Instagram и Telegram-канал. Обязателен ли сайт?",
+       "a": "Instagram и Telegram хороши для связи с родителями, которые клинику уже знают. Но мама, которая ищет врача через Google, Яндекс или карты, не найдёт там расписание и цены. Сайт даёт эти сведения в одном месте и принимает заявку; ссылки из соцсетей тоже ведут на него."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы для сайта детской клиники",
+     "items": [
+      {
+       "label": "Разработка корпоративных сайтов",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт детской клинике",
-    "создание сайта детской клинике",
-    "Детская клиника сайт",
-    "детский врач",
-    "SEO детской клинике"
+    "сайт для детской клиники",
+    "сайт клиники цена",
+    "онлайн-запись к педиатру",
+    "создание сайта для медицинского центра",
+    "зачем клинике сайт"
    ]
   },
   "en": {
    "title": "Why does a children's clinic need a website?",
-   "excerpt": "Why does a children's clinic need a website? Customer trust, online doctor booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a children's clinic need a website?",
-   "metaDescription": "Why does a children's clinic need a website? Customer trust, online doctor booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "How a mother looks for a paediatrician, from search to appointment, and what a children's clinic website must do at each step: doctor pages, prices, booking and mistakes.",
+   "metaTitle": "Why a children's clinic needs a website",
+   "metaDescription": "How parents look for and choose a children's doctor, what a clinic website must contain, how to set up appointment booking and what such a site costs.",
    "category": "Business & digital",
-   "coverAlt": "Why does a children's clinic need a website?",
-   "lead": "Owners of a children's clinic often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"pediatrician Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a children's clinic and why it is essential today.",
+   "coverAlt": "Article cover: Why does a children's clinic need a website",
+   "lead": "A child's temperature rises at night, a rash appears at the weekend, and the certificate for kindergarten is needed tomorrow. At such a moment a mother picks up her phone and looks for a doctor. Her path is shown below step by step, from the moment the need arises to the appointment and after it. Each step shows what a children's clinic website should do and what breaks without it.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A children's clinic needs a website to answer parents' questions at the moment they are choosing a doctor, and to book them in for an appointment. Before calling, parents want to know who the doctor is, from what age he or she sees children, how much a consultation costs, whether the clinic is open at the weekend and whether a doctor can make a home visit. If this is not on the site, they may open the next clinic in the search results. The right format is [a corporate website for a clinic](/en/services/corporate-websites): doctor pages, services and prices, a booking form, the address and a map. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where you update the timetable, prices and list of doctors yourself, starts from 18 million UZS. A site does not diagnose or treat: its job is to bring parents to the right doctor quickly."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Step one: where does a mother look for a children's doctor?"
     },
     {
      "k": "p",
-     "text": "Before choosing a children's clinic, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "There are two kinds of search. In an urgent situation a mother types \"bolalar shifokori Toshkent\" (children's doctor in Tashkent), \"pediatr na dom\" (paediatrician home visit) or \"detskiy lor v vykhodnoy\" (children's ENT doctor at the weekend) and looks on Google Maps, Yandex Maps or 2GIS for a clinic that is nearby and open now. In a planned situation, such as a neurologist's check-up, a vaccination or a certificate, she first asks friends, mothers' Telegram chats and Instagram for a recommendation, and then types the doctor's surname into search. In both cases she arrives at the clinic's page."
     },
     {
      "k": "h2",
-     "text": "Online doctor booking — convenience for the client"
+     "text": "Step two: the doctor's page and the question of whom parents trust"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online doctor booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"pediatrician Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"pediatrician Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online doctor booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a children's clinic that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online doctor booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Parents often choose a doctor rather than a clinic. So every doctor needs a separate page; one line in a general list is not enough."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Specialisation and children's age",
+       "d": "The specialty and the age from which the doctor sees children."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Education and experience",
+       "d": "Where the doctor studied, the qualification category and previous workplaces."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Appointment days and hours",
+       "d": "The timetable must be current; if the doctor is on leave, say so."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Consultation price",
+       "d": "First and follow-up appointments listed separately."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "A real photograph",
+       "d": "Parents see in advance who will meet them in the consulting room."
+      },
+      {
+       "t": "Booking button",
+       "d": "For this particular doctor, without going to another page."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Step three: prices, opening hours and home visits"
+    },
+    {
+     "k": "p",
+     "text": "Parents who have chosen a doctor still have several questions before they call. How much do a consultation, tests and an ultrasound scan cost? Is the clinic open in the evening and on Sunday? Can a paediatrician make a home visit, in which districts and until what time? Can tests be done on site? The price page and the \"Home visits\" page answer all of this. If prices are missing, the reception desk spends the day reading them out over the phone, and a mother searching at night gets no answer."
+    },
+    {
+     "k": "h2",
+     "text": "Step four: booking an appointment so that a night-time request is not lost"
+    },
+    {
+     "k": "p",
+     "text": "The booking form should be short: the parent's name and phone number, the child's age, the doctor or specialty and a convenient time. The request goes to the reception desk and to the administrator on Telegram; parents who sent it at night should be called back first thing in the morning. The phone number should dial when tapped. Choosing a free slot from the real timetable is also possible, but for that the site has to be connected to the system in which the clinic keeps its timetable; this work is priced individually. To remind parents of an appointment a day ahead, [a Telegram bot for the clinic](/en/services/telegram-bots) can be set up. Online payment is not essential here, since payment is usually made at the cash desk, and a cart is not needed at all."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Do not ask for a diagnosis or detailed complaints in the form. Before launch, check the current requirements for medical practice and for patient data: the site must comply with them."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Step five: before and after the appointment, a preparation page and reminders"
+    },
+    {
+     "k": "p",
+     "text": "Once booked, parents ask about other things: what to bring, until what time samples are taken, where to leave the car, whether they can come in with a pushchair. The \"Preparing for your appointment\" page answers this; the medical rules on it are written and approved by your clinic's doctors. Contact does not end after the appointment: the child grows, and the time comes for a follow-up check or vaccinations. A Telegram reminder about this can be set up. Providing test results online, however, requires a separate web application: it is developed by agreement, and the patient data in it must be protected."
+    },
+    {
+     "k": "h2",
+     "text": "Where does a children's clinic website lose parents' trust?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online doctor booking or automation"
+       "t": "Doctors as a single list",
+       "d": "There is a surname, but no specialisation, experience or appointment hours."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Hidden prices",
+       "d": "\"Ask for the price by phone\" does not help a mother who is looking for a doctor at night."
       },
       {
-       "t": "Add online doctor booking on the website or in a Telegram bot"
+       "t": "A template made for an adult clinic",
+       "d": "Nothing about children's ages, home visits or certificates."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Promising a treatment result",
+       "d": "Phrases such as \"guaranteed cure\" do not build trust and may conflict with the requirements."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Outdated timetable",
+       "d": "The page of a doctor who has left, or opening hours that have since changed."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "How much does a children's clinic website cost and how long does it take?"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "A corporate website from 8 million UZS suits a children's clinic with one branch; it is ready in 2–3 weeks. If doctors, the timetable and prices change often, take the version with an admin panel, from 18 million UZS: the administrator makes the changes. An online timetable connected to the clinic's system, a patient account or a Telegram bot is priced separately, by agreement. For the office of a single doctor in private practice, a business-card site from 4 million UZS is enough. The full list is on [the page with site types and prices](/en/pricing). The consultation is free; Innosoft Systems sends a proposal within one day of it."
     },
     {
      "k": "h2",
-     "text": "What to expect from the partnership"
+     "text": "A site does not build a doctor's reputation: limits for a children's clinic"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "k": "p",
+     "text": "A site does not create a doctor's reputation: paediatricians are still recommended by word of mouth, and the site helps turn that recommendation into a booking. It does not diagnose online and does not replace emergency care, and it is better to say so plainly on the site itself. If your appointments are booked up several weeks ahead and you do not plan to take on new doctors, a large site is not necessary: correctly completed map listings and a business-card site are enough."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a children's clinic cost?",
-       "a": "The price depends on the number of pages, the \"online doctor booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website for a clinic starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update doctors, the timetable and prices yourself, starts from 18 million UZS. Additions such as an online timetable or a Telegram bot are priced individually."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"pediatrician Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Will online booking replace the reception desk?",
+       "a": "No, it takes some of the load off it. In the simple version parents send a request, and the administrator calls back and confirms the time. For a free slot to be chosen directly, the site has to be connected to the clinic's timetable system; this can be set up, but the scope of work is agreed separately. In both cases you need a member of staff who answers requests."
       },
       {
-       "q": "Will the site have online doctor booking?",
-       "a": "Yes, we add online doctor booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Does the site need medical articles?",
+       "a": "Only if your own doctors write or check them. Texts with a named author, based on the clinic's experience, are useful to parents and introduce the doctor to them. Articles copied from other sites bring no benefit. First put the doctor pages, prices and booking in order; articles are the next stage."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "We have Instagram and a Telegram channel. Is a website necessary?",
+       "a": "Instagram and Telegram are good for keeping in touch with parents who already know the clinic. But a mother looking for a doctor through Google, Yandex or the maps will not find the timetable and prices there. The site gives this information in one place and accepts the request; the links from social networks lead to it as well."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Pages for a children's clinic website",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a children's clinic",
     "children's clinic website",
-    "pediatrician Tashkent",
-    "children's clinic SEO",
-    "children's clinic online"
+    "paediatric clinic website",
+    "clinic website cost Uzbekistan",
+    "online booking for a paediatrician",
+    "medical centre website development"
    ]
   }
  }

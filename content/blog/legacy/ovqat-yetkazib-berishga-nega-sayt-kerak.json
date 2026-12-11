@@ -6,7 +6,8 @@
   "en": "why-food-delivery-service-needs-a-website"
  },
  "date": "2026-05-20",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,793 +17,579 @@
  ],
  "content": {
   "uz": {
-   "title": "Ovqat yetkazib berish xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Ovqat yetkazib berish xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va kuzatuv, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Ovqat yetkazib berish xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Ovqat yetkazib berish xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va kuzatuv, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Ovqat yetkazib berish xizmatiga nega sayt kerak?",
+   "excerpt": "Instagram, agregator va o'z saytingiz ovqat yetkazib berishda nimani bera oladi va nimani bera olmaydi: menyu, savat, to'lov, narx va muddat bo'yicha solishtiruv.",
+   "metaTitle": "Ovqat yetkazib berish xizmatiga nega sayt kerak?",
+   "metaDescription": "Ovqat yetkazib berishda Instagram, agregator va sayt nima beradi: onlayn menyu, savat, Payme va Click to'lovi, 15 mln so'mdan narx, 3–4 hafta muddat.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Ovqat yetkazib berish xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Ovqat yetkazib berish xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"ovqat yetkazib berish\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Ovqat yetkazib berish xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Ovqat yetkazib berish xizmatiga nega sayt kerak",
+   "lead": "Tushlik payti. Operator bir vaqtning o'zida Instagram Directdagi uchta yozishmaga, Telegramdagi ikkita xabarga va jiringlayotgan telefonga javob berishga urinadi. Biri menyu so'rayapti, ikkinchisi «Sergeliga yetkazasizmi?» deb yozgan, uchinchisi esa javob kutmasdan agregator ilovasida boshqa oshxonadan buyurtma berib bo'ldi. Ovqat yetkazib berish xizmatida sayt aynan shu tirbandlikni bartaraf etish uchun kerak.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Ovqat yetkazib berish xizmatiga sayt buyurtmani operatorsiz qabul qilish uchun kerak: mijoz har bir taomni surati, og'irligi va narxi bilan ko'radi, uni savatga soladi, manzilini kiritadi, yetkazib berish narxini darhol biladi va Payme, Click yoki Uzum orqali to'laydi. Buyurtma oshxonaga tayyor holda keladi, uni hech kim yozishmadan ko'chirib o'tirmaydi. Bunday xizmatga [onlayn menyu va savatli internet-do'kon](/uz/xizmatlar/internet-dukonlar) to'g'ri keladi: Innosoft Systems'da u 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Sayt Instagram va agregatorlarning o'rnini bosmaydi, ular bilan birga ishlaydi: ijtimoiy tarmoq ishtaha ochadi, agregator yangi mijoz olib keladi, sayt esa doimiy mijozning takroriy buyurtmalarini agregator komissiyasisiz qabul qiladi va o'z bazangizda saqlaydi. Quyida shu uch kanalni ovqat yetkazib berish misolida birma-bir solishtiramiz."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Instagram va Telegramda buyurtma olish: qayerda tiqilib qoladi?"
     },
     {
      "k": "p",
-     "text": "Ovqat yetkazib berish xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Ko'plab oshxonalar Instagram sahifasi va Telegram kanaldan boshlaydi va bu to'g'ri yo'l: taomning yaxshi surati ishtahani har qanday matndan yaxshiroq ochadi. Qiyinchilik buyurtma bosqichida boshlanadi. Menyu rasm ko'rinishida turadi; narx o'zgarsa ham, eski rasm tarmoqda aylanib yuraveradi. Mijoz «narxi qancha?», «qancha vaqtda yetkazasiz?» deb yozadi, operator har biriga qo'lda javob beradi va tushlik paytida ulgurmay qoladi. Yozishmada xato qilish ham oson: manzil chala yozilgan, «achchiq bo'lmasin» degan izoh oshpazga yetib bormagan. Ijtimoiy tarmoq vitrina sifatida kuchli, lekin kassa sifatida zaif."
     },
     {
      "k": "h2",
-     "text": "Onlayn buyurtma va kuzatuv — mijoz uchun qulaylik"
+     "text": "Agregatorlar yangi mijoz beradi, lekin mijoz kimda qoladi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn buyurtma va kuzatuv imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Ovqat yetkazib berish agregatorlari — tayyor auditoriya: odam ilovani ochadi, yaqin atrofdagi oshxonalar ro'yxatini ko'radi va sizni birinchi marta o'sha yerda uchratishi mumkin. Yangi ochilgan oshxona uchun bu — tez boshlash imkoniyati. Buning bahosi ham bor. Agregator odatda har bir buyurtmadan komissiya oladi, shuning uchun bitta buyurtmadan qo'lingizda qancha qolishini o'z shartnomangiz bo'yicha hisoblab chiqing. Ro'yxatda siz o'nlab oshxona bilan yonma-yon turasiz, mijoz bilan aloqa esa asosan ilova ichida qoladi: yangi taom yoki aksiya haqida unga o'zingiz xabar bera olmasligingiz mumkin."
     },
     {
      "k": "h2",
-     "text": "Google'da \"ovqat yetkazib berish\" bo'yicha topilish"
+     "text": "O'z saytingizda menyu, savat va mijozlar bazasi sizniki"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"ovqat yetkazib berish\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn buyurtma va kuzatuv, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Ovqat yetkazib berish xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn buyurtma va kuzatuv, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Ovqat yetkazib berish xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Saytda qoidalarni o'zingiz belgilaysiz: qaysi taom birinchi turadi, eng kam buyurtma summasi qancha, qaysi tumanlarga yetkazasiz. Har bir buyurtma telefon raqami va manzili bilan o'z bazangizga tushadi. Ovqat yetkazib berish saytida quyidagilar bo'lishi shart:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Suratli menyu",
+       "d": "Har bir taomning surati, og'irligi, tarkibi va narxi bor; stop-listdagi taom bir tugma bilan yashiriladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Qo'shimchalar va izoh",
+       "d": "Souslar, achchiqlik darajasi, «piyozsiz» kabi tanlovlar savatning o'zida belgilanadi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Yetkazib berish hududlari",
+       "d": "Har bir hudud uchun narx, eng kam buyurtma summasi va taxminiy vaqt ko'rsatiladi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Ish vaqti va oldindan buyurtma",
+       "d": "Oshxona yopiq paytda sayt buyurtmani ertangi kunga yoki aniq soatga qabul qiladi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Buyurtma holati va takrorlash",
+       "d": "Mijoz «tayyorlanmoqda — yo'lda» bosqichlarini ko'radi, keyingi safar esa odatdagi tushligini bir bosishda yig'adi."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Mijoz ovqat yetkazib berishni qayerdan qidiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Och odamning so'rovi qisqa va aniq bo'ladi: «lavash yetkazib berish Chilonzor», «osh buyurtma berish Toshkent», «dostavka sushi Tashkent», «ofisga tushlik yetkazib berish». Bunday so'rovlar Google va Yandex qidiruvida, shuningdek, Google Maps, Yandex Maps va 2GIS xaritalarida teriladi. Xaritadagi kartochkada sayt havolasi bo'lsa, odam undan to'g'ridan-to'g'ri menyuga o'tadi; havola bo'lmasa, unga qo'ng'iroq qilish yoki boshqa joyni tanlash qoladi. Qidiruvda ko'rinish uchun har bir taom toifasiga — pitsa, lavash, milliy taomlar, tushlik to'plamlariga — saytda alohida sahifa ajratgan ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Uch kanal bitta oshxonada qanday birga ishlaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Bu kanallar bir-birini inkor etmaydi. Instagram va Telegram kanal — vitrina: yangi taom, aksiya, oshxona ichidan video. Profildagi havola saytdagi menyuga olib boradi, Directdagi «menyu bormi?» degan savolga operator bitta havola yuboradi. Agregator — yangi mijoz sizni topadigan joy. Sayt — doimiy mijoz buyurtma beradigan manzil."
+    },
+    {
+     "k": "p",
+     "text": "Mijozni saytga o'rgatish qiyin emas: telefon va Direct orqali kelgan har bir buyurtma paketiga sayt manzili va QR-kod bosilgan varaqa soling. Foydani o'z raqamlaringiz bilan hisoblang: oyiga agregator orqali nechta buyurtma keladi, ulardan nechtasi takroriy va har biridan qancha komissiya ketadi. Takroriy buyurtmalarning bir qismi saytga o'tsa, tejalgan komissiya sayt xarajatini necha oyda qoplashini ko'rasiz."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Sayt ishga tushgan kuniyoq Instagram profilidagi havolani, Telegram kanaldagi mahkamlangan xabarni va xaritalardagi kartochkalarni yangilang. Aks holda mijozlar eski rasm-menyudagi narx bo'yicha buyurtma berishda davom etadi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "To'lov, Telegram bot va kassa: oshxonaga qaysi integratsiya kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi navbatda onlayn to'lov kerak: Payme, Click va Uzum ulangan saytda mijoz buyurtmani oldindan to'laydi, kuryer qaytim qidirmaydi, soxta buyurtma xavfi kamayadi. Ikkinchisi — xabarnoma: yangi buyurtma oshxona va operatorning Telegram guruhiga darhol tushishi kerak. Buning uchun [buyurtmalarni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar) sozlanadi; uning narxi kelishuv asosida belgilanadi. Oshxonadagi kassa yoki hisob dasturiga buyurtmalarni uzatish ham alohida kelishiladi. Boshida alohida mobil ilova va murakkab CRM kerak emas: avval sayt orqali barqaror buyurtma kelayotganiga ishonch hosil qiling."
+    },
+    {
+     "k": "h2",
+     "text": "Ovqat yetkazib berish saytlarida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn buyurtma va kuzatuv yoki avtomatlashtirish"
+       "t": "Menyu PDF yoki rasm holida",
+       "d": "Uni telefonda o'qish noqulay, taomni savatga qo'shib bo'lmaydi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Yetkazib berish narxi oxirgi qadamda chiqadi",
+       "d": "Mijoz to'lov sahifasida kutilmagan summaga duch kelib, buyurtmani tashlab ketadi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn buyurtma va kuzatuv imkoniyatini ulang"
+       "t": "Yetkazib berish hududi ko'rsatilmagan",
+       "d": "Operator har kuni «sizning tumaningizga yetkazmaymiz» deb rad javobi berishga vaqt sarflaydi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Tugagan taom menyuda turibdi",
+       "d": "Mijoz pulini to'laydi, keyin operator qo'ng'iroq qilib uzr so'raydi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ro'yxatdan o'tish majburiy",
+       "d": "Och odam parol o'ylab topib o'tirmaydi: telefon raqami va manzil yetarli."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Yetkazib berish sayti qanchaga tushadi va qachon tayyor bo'ladi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Savatli va onlayn to'lovli menyu narxlar jadvalidagi internet-do'kon qatoriga to'g'ri keladi: 15 mln so'mdan, 3–4 hafta. Bu narxga katalog (ya'ni menyu), savat hamda Payme, Click va Uzum to'lovi kiradi. Bir nechta filial, bonus tizimi yoki shaxsiy kabinet kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Hali savat kerak bo'lmasa, menyu va qo'ng'iroq tugmasi bor landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi, lekin u buyurtmani o'zi qabul qilmaydi. Boshqa sayt turlari bilan solishtirish uchun [narxlar jadvalini](/uz/narxlar) ko'ring. Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Sayt oshxonaning qaysi muammosini hal qilmaydi?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "k": "p",
+     "text": "Sayt taomni mazali qilmaydi va kuryerni tezlashtirmaydi. Ovqat sovib yetib borsa yoki bir soat kechiksa, eng qulay savat ham mijozni qaytarmaydi. Agar endi boshlayotgan bo'lsangiz, kuniga bir necha buyurtma olsangiz va menyu har hafta o'zgarib tursa, shoshilmang: agregator va Instagram bilan ishlab, menyuni sinab oling. Menyu barqarorlashib, doimiy mijozlar paydo bo'lganda sayt o'z o'rnini topadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Ovqat yetkazib berish xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn buyurtma va kuzatuv va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Agregator orqali ishlayapmiz, sayt nimaga kerak?",
+       "a": "Agregator yangi mijoz topishga yordam beradi, lekin odatda har bir buyurtmadan komissiya oladi. Sayt doimiy mijozlar uchun kerak: ular sizga to'g'ridan-to'g'ri buyurtma beradi, telefon raqami va buyurtmalar tarixi esa sizning bazangizga tushadi. Ikkala kanalni birga yuritish mumkin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"ovqat yetkazib berish\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Ovqat yetkazib berish sayti qancha turadi?",
+       "a": "Menyu, savat hamda Payme, Click va Uzum to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Bir nechta filial yoki bonus tizimi qo'shilsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Yakuniy narx menyu hajmi va kerakli funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda onlayn buyurtma va kuzatuv imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn buyurtma va kuzatuv imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "O'z kuryerlarimiz yo'q, sayt ochsak bo'ladimi?",
+       "a": "Bo'ladi. Sayt buyurtmani qabul qiladi, yetkazishni esa o'zingiz tashkil qilasiz: kelishib olingan kuryerlik xizmati yoki mijozning o'zi olib ketishi. Saytda «o'zim olib ketaman» varianti bo'lsa, mijoz buyurtmani oldindan beradi va tayyor taomga keladi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Telegram botning o'zi yetarli emasmi?",
+       "a": "Bot doimiy mijoz uchun qulay: u Telegramdan chiqmasdan buyurtma beradi. Lekin bot odatda qidiruvda va xaritalarda ko'rinmaydi, shuning uchun yangi odamning uni topishi qiyin. Bot saytning o'rnini bosmaydi, uni to'ldiradi: sayt qidiruvdan mijoz olib keladi, bot takroriy buyurtmani osonlashtiradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Restoran va kafelar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Sayt narxlari",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Ovqat yetkazib berish xizmati uchun sayt",
-    "Ovqat yetkazib berish xizmati sayt yasash",
-    "Ovqat yetkazib berish xizmati veb-sayt",
-    "ovqat yetkazib berish",
-    "Ovqat yetkazib berish xizmati SEO"
+    "ovqat yetkazib berish sayti",
+    "ovqat yetkazib berish uchun sayt yaratish",
+    "onlayn menyu va savat",
+    "yetkazib berish xizmati uchun internet-do'kon",
+    "oshxona uchun sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт службе доставки еды? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт службе доставки еды? Доверие клиентов, онлайн-заказ и отслеживание, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт службе доставки еды? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт службе доставки еды? Доверие клиентов, онлайн-заказ и отслеживание, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем службе доставки еды нужен сайт?",
+   "excerpt": "Что дают доставке еды Instagram, агрегаторы и собственный сайт и чего они дать не могут: сравнение по меню, корзине, оплате, цене и срокам запуска.",
+   "metaTitle": "Зачем сайт службе доставки еды: каналы, цена, сроки",
+   "metaDescription": "Instagram, агрегатор или свой сайт для доставки еды: онлайн-меню, корзина, оплата через Payme и Click, цена от 15 млн сум и срок 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт службе доставки еды? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Служба доставки еды» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «доставка еды» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт службе доставки еды и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем службе доставки еды нужен сайт",
+   "lead": "Время обеда. Оператор одновременно ведёт три диалога в Instagram Direct, отвечает на два сообщения в Telegram и на телефонный звонок. Один просит меню, другой спрашивает «в Сергели доставляете?», а третий, не дождавшись ответа, уже оформил заказ у другой кухни в приложении агрегатора. Сайт нужен службе доставки еды как раз для того, чтобы убрать этот затор.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен службе доставки еды, чтобы принимать заказы без оператора: клиент видит меню с фото, весом и ценой, кладёт блюда в корзину, вводит адрес, сразу узнаёт стоимость доставки и платит через Payme, Click или Uzum. Заказ приходит на кухню готовым: его никто не переносит вручную из переписки. Такой службе подходит [интернет-магазин с онлайн-меню и корзиной](/ru/uslugi/internet-magazini): в Innosoft Systems он стоит от 15 млн сум и делается за 3–4 недели. Сайт не заменяет Instagram и агрегаторы, а работает вместе с ними: соцсеть пробуждает аппетит, агрегатор приводит нового клиента, а сайт оставляет повторные заказы постоянных клиентов у вас — без комиссии агрегатора и в вашей собственной базе. Ниже сравним эти три канала на примере доставки еды."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Заказы через Instagram и Telegram: где возникает затор"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Служба доставки еды» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Многие кухни начинают со страницы в Instagram и канала в Telegram, и это правильно: хорошее фото блюда вызывает аппетит лучше любого текста. Сложности начинаются на этапе заказа. Меню лежит в виде картинки; цена меняется, а старая картинка продолжает гулять по сети. Клиент пишет «сколько стоит?», «за сколько привезёте?», оператор отвечает каждому вручную и в обед не успевает. В переписке к тому же легко ошибиться: адрес записан не полностью, пожелание «не острое» не дошло до повара. Соцсеть сильна как витрина, но слаба как касса."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заказ и отслеживание — удобство для клиента"
+     "text": "Агрегаторы приводят новых клиентов, но у кого остаётся клиент?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заказ и отслеживание» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Агрегаторы доставки еды — это готовая аудитория: человек открывает приложение, видит список кухонь поблизости и вполне может впервые узнать о вас именно там. Для недавно открывшейся кухни это возможность быстро стартовать. Но у неё есть цена. Агрегатор, как правило, берёт комиссию с каждого заказа, поэтому посчитайте по своему договору, сколько остаётся у вас с одного заказа. В списке вы стоите рядом с десятками других кухонь, а общение с клиентом в основном остаётся внутри приложения: сообщить ему о новом блюде или акции напрямую у вас может не получиться."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «доставка еды»"
+     "text": "На своём сайте меню, корзина и база клиентов принадлежат вам"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «доставка еды» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заказ и отслеживание», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Служба доставки еды», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заказ и отслеживание, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "На сайте правила задаёте вы: какое блюдо стоит первым, какова минимальная сумма заказа, в какие районы вы возите. Каждый заказ попадает в вашу базу вместе с телефоном и адресом. На сайте доставки еды обязательно должны быть:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Меню с фотографиями",
+       "d": "У каждого блюда есть фото, вес, состав и цена; блюдо из стоп-листа скрывается одной кнопкой."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Добавки и комментарий",
+       "d": "Соусы, степень остроты, пожелание «без лука» — всё выбирается прямо в корзине."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Зоны доставки",
+       "d": "Для каждой зоны указаны стоимость, минимальная сумма заказа и примерное время."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Часы работы и предзаказ",
+       "d": "Когда кухня закрыта, сайт принимает заказ на завтра или к определённому часу."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Статус и повтор заказа",
+       "d": "Клиент видит этапы «готовится — в пути», а в следующий раз собирает привычный обед в одно нажатие."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Где клиент ищет доставку еды"
+    },
+    {
+     "k": "p",
+     "text": "Запрос голодного человека короткий и конкретный: «доставка лаваша Чиланзар», «доставка суши Ташкент», «osh buyurtma berish Toshkent», «обеды в офис с доставкой». Такие запросы вводят в Google и Яндексе, а также на картах — в Google Maps, Яндекс Картах и 2GIS. Если в карточке на карте есть ссылка на сайт, человек переходит по ней прямо в меню; если ссылки нет, ему остаётся звонить или выбирать другое место. Чтобы сайт был заметен в поиске, каждую категорию блюд — пиццу, лаваш, национальную кухню, обеденные наборы — стоит вынести на отдельную страницу."
+    },
+    {
+     "k": "h2",
+     "text": "Как три канала работают вместе на одной кухне"
+    },
+    {
+     "k": "p",
+     "text": "Эти каналы не исключают друг друга. Instagram и Telegram-канал — витрина: новое блюдо, акция, видео с кухни. Ссылка в профиле ведёт в меню на сайте, а на вопрос «меню есть?» в Direct оператор отправляет одну ссылку. Агрегатор — место, где вас находит новый клиент. Сайт — адрес, по которому заказывает постоянный."
+    },
+    {
+     "k": "p",
+     "text": "Приучить клиента к сайту несложно: в каждый пакет с заказом, принятым по телефону или через Direct, кладите листовку с адресом сайта и QR-кодом. Выгоду считайте на своих цифрах: сколько заказов в месяц приходит через агрегатор, сколько из них повторные и какая комиссия уходит с каждого. Если часть повторных заказов перейдёт на сайт, вы увидите, за сколько месяцев сэкономленная комиссия покроет расходы на сайт."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "В день запуска сайта обновите ссылку в профиле Instagram, закреплённое сообщение в Telegram-канале и карточки на картах. Иначе клиенты продолжат заказывать по ценам из старого меню-картинки."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Оплата, Telegram-бот и касса: какие интеграции нужны кухне"
+    },
+    {
+     "k": "p",
+     "text": "В первую очередь нужна онлайн-оплата: на сайте с подключёнными Payme, Click и Uzum клиент оплачивает заказ заранее, курьер не ищет сдачу, а риск ложных заказов снижается. Второе — уведомления: новый заказ должен сразу попадать в Telegram-группу, где его видят кухня и оператор. Для этого настраивается [Telegram-бот для приёма заказов](/ru/uslugi/telegram-boty); его стоимость определяется по договорённости. Передача заказов в кассу или учётную программу кухни тоже обсуждается отдельно. На старте не нужны отдельное мобильное приложение и сложная CRM: сначала убедитесь, что через сайт стабильно идут заказы."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки сайтов доставки еды"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заказ и отслеживание или автоматизация"
+       "t": "Меню в PDF или картинкой",
+       "d": "Его неудобно читать с телефона, а блюдо нельзя положить в корзину."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Стоимость доставки появляется на последнем шаге",
+       "d": "Клиент видит неожиданную сумму на странице оплаты и бросает заказ."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заказ и отслеживание»"
+       "t": "Не указаны зоны доставки",
+       "d": "Оператор каждый день тратит время на отказы: «в ваш район не возим»."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "В меню стоит блюдо, которое закончилось",
+       "d": "Клиент платит, а потом оператор звонит с извинениями."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Обязательная регистрация",
+       "d": "Голодный человек не будет придумывать пароль: достаточно номера телефона и адреса."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Сколько стоит сайт доставки и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Меню с корзиной и онлайн-оплатой соответствует строке «интернет-магазин» в таблице цен: от 15 млн сум, 3–4 недели. В эту стоимость входят каталог (то есть меню), корзина и оплата через Payme, Click и Uzum. Если нужны несколько филиалов, бонусная система или личный кабинет, расширенный вариант стоит от 30 млн сум. Если корзина пока не нужна, подойдёт лендинг с меню и кнопкой звонка: он стоит от 4 млн сум и делается за 1–2 недели, но сам заказы не принимает. Сравнить с другими типами сайтов можно в [таблице цен](/ru/tseny). После бесплатной консультации Innosoft Systems в течение дня даёт конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Чего сайт не решит за кухню"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "k": "p",
+     "text": "Сайт не сделает еду вкуснее и не ускорит курьера. Если блюдо приехало остывшим или с опозданием на час, клиента не вернёт даже самая удобная корзина. Если вы только начинаете, получаете несколько заказов в день, а меню меняется каждую неделю, не торопитесь: поработайте с агрегатором и Instagram, обкатайте меню. Сайт займёт своё место, когда меню устоится и появятся постоянные клиенты."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт службе доставки еды?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заказ и отслеживание» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Мы уже работаем через агрегатор. Зачем нам сайт?",
+       "a": "Агрегатор помогает находить новых клиентов, но, как правило, берёт комиссию с каждого заказа. Сайт нужен для постоянных клиентов: они заказывают у вас напрямую, а телефон и история заказов попадают в вашу базу. Оба канала можно вести параллельно."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «доставка еды» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для доставки еды?",
+       "a": "Интернет-магазин с меню, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум и делается за 3–4 недели. Если добавить несколько филиалов или бонусную систему, расширенный вариант стоит от 30 млн сум. Итоговая цена зависит от объёма меню и нужных функций."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заказ и отслеживание»?",
-       "a": "Да, мы подключим «онлайн-заказ и отслеживание» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "У нас нет своих курьеров. Можно ли запускать сайт?",
+       "a": "Можно. Сайт принимает заказ, а доставку вы организуете сами — через курьерскую службу, с которой у вас есть договорённость, или в формате самовывоза. Если на сайте есть вариант «заберу сам», клиент оформляет заказ заранее и приходит к готовому блюду."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Разве одного Telegram-бота недостаточно?",
+       "a": "Бот удобен постоянному клиенту: он заказывает, не выходя из Telegram. Но в поиске и на картах бота обычно не видно, поэтому новому человеку трудно его найти. Бот не заменяет сайт, а дополняет его: сайт приводит клиентов из поиска, бот упрощает повторные заказы."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для ресторанов и кафе",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены на сайты",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт службе доставки еды",
-    "создание сайта службе доставки еды",
-    "Служба доставки еды сайт",
-    "доставка еды",
-    "SEO службе доставки еды"
+    "сайт для доставки еды",
+    "создать сайт доставки еды Ташкент",
+    "онлайн-меню с корзиной",
+    "интернет-магазин для службы доставки",
+    "сколько стоит сайт доставки еды"
    ]
   },
   "en": {
    "title": "Why does a food delivery service need a website?",
-   "excerpt": "Why does a food delivery service need a website? Customer trust, online order and tracking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "What Instagram, aggregator apps and your own website can and cannot do for a food delivery kitchen: compared by menu, basket, payment, price and launch time.",
    "metaTitle": "Why does a food delivery service need a website?",
-   "metaDescription": "Why does a food delivery service need a website? Customer trust, online order and tracking, customers from Google and process automation — what a website gives…",
+   "metaDescription": "Instagram, an aggregator or your own site for food delivery: online menu, basket, Payme and Click payment, from 15 million UZS, ready in 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a food delivery service need a website?",
-   "lead": "Owners of a food delivery service often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"food delivery\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a food delivery service and why it is essential today.",
+   "coverAlt": "Article cover: Why does a food delivery service need a website",
+   "lead": "It is lunchtime. The operator is answering three chats on Instagram Direct, two Telegram messages and a ringing phone at the same time. One person wants the menu, another asks \"Do you deliver to Sergeli?\", and a third has given up waiting and ordered from another kitchen on an aggregator app. A food delivery service needs a website to clear exactly this bottleneck.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A food delivery service needs a website so that orders come in without an operator: the customer sees the menu with photos, weights and prices, adds dishes to the basket, enters an address, sees the delivery fee straight away and pays through Payme, Click or Uzum. The order reaches the kitchen complete, and nobody has to copy it out of a chat. The right format is [an online store with a menu and basket](/en/services/e-commerce): at Innosoft Systems it starts from 15 million UZS and takes 3–4 weeks. The site does not replace Instagram or the aggregator apps; it works alongside them. Social media makes people hungry, an aggregator brings a new customer, and the site keeps a regular customer's repeat orders with you, free of aggregator commission and in your own database. Below, the three channels are compared one by one."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Orders through Instagram and Telegram: where they get stuck"
     },
     {
      "k": "p",
-     "text": "Before choosing a food delivery service, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Many kitchens start with an Instagram page and a Telegram channel, and rightly so: a good photo of a dish whets the appetite better than any text. The trouble begins at the ordering stage. The menu is an image; the price changes, but the old image keeps circulating. The customer writes \"how much is it?\" or \"how long will delivery take?\", the operator answers each one by hand and cannot keep up at lunchtime. A chat order is also easy to get wrong: the address is incomplete, the \"not spicy\" request never reaches the cook. Social media is strong as a shop window but weak as a till."
     },
     {
      "k": "h2",
-     "text": "Online order and tracking — convenience for the client"
+     "text": "Aggregators bring new customers, but who keeps the customer?"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online order and tracking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Food delivery aggregators are a ready-made audience: a person opens the app, sees a list of kitchens nearby and may well come across you there for the first time. For a newly opened kitchen this is a quick way to start. It comes at a cost, though. An aggregator usually takes a commission on every order, so check in your own contract how much you keep per order. In the list you appear alongside dozens of other kitchens, and communication with the customer mostly stays inside the app: you may not be able to tell them directly about a new dish or a promotion."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"food delivery\""
+     "text": "On your own site the menu, the basket and the customer base are yours"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"food delivery\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online order and tracking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a food delivery service that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online order and tracking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "On your site you set the rules: which dish comes first, what the minimum order is, which districts you deliver to. Every order lands in your own database with a phone number and an address. A food delivery site must have the following:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Menu with photos",
+       "d": "Each dish has a photo, weight, ingredients and price; a dish that has run out is hidden with one click."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Extras and comments",
+       "d": "Sauces, the level of spice, a \"no onions\" request: all of it is chosen right in the basket."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Delivery zones",
+       "d": "Each zone shows its fee, minimum order and approximate delivery time."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Opening hours and pre-orders",
+       "d": "When the kitchen is closed, the site takes the order for tomorrow or for a set time."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Order status and repeat orders",
+       "d": "The customer sees the \"cooking, on the way\" stages and next time puts together the usual lunch in one tap."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Where customers look for food delivery"
+    },
+    {
+     "k": "p",
+     "text": "A hungry person's search is short and specific: \"lavash yetkazib berish Chilonzor\" (lavash delivery in Chilanzar), \"dostavka sushi Tashkent\" (sushi delivery in Tashkent), \"ofisga tushlik yetkazib berish\" (lunch delivery to the office). People type these into Google and Yandex, and into map apps: Google Maps, Yandex Maps and 2GIS. If the map listing has a link to the site, the person goes from it straight to the menu; without a link they can only call or pick another place. To be visible in search, each category of dishes (pizza, lavash, traditional dishes, lunch sets) deserves its own page."
+    },
+    {
+     "k": "h2",
+     "text": "How the three channels work together in one kitchen"
+    },
+    {
+     "k": "p",
+     "text": "These channels do not rule each other out. Instagram and the Telegram channel are the shop window: a new dish, a promotion, a video from the kitchen. The link in the profile leads to the menu on the site, and when someone asks \"do you have a menu?\" in Direct, the operator sends one link. The aggregator is where a new customer finds you. The site is where a regular customer orders."
+    },
+    {
+     "k": "p",
+     "text": "Getting customers used to the site is not hard: put a leaflet with the site address and a QR code into the bag of every order taken by phone or through Direct. Work out the benefit with your own numbers: how many orders a month come through the aggregator, how many of them are repeat orders and how much commission goes on each. If some repeat orders move to the site, you will see how many months the saved commission needs to cover the cost of the site."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "On the day the site goes live, update the link in your Instagram profile, the pinned message in the Telegram channel and your map listings. Otherwise customers will keep ordering at the prices from the old menu image."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Payment, a Telegram bot and the till: which integrations a kitchen needs"
+    },
+    {
+     "k": "p",
+     "text": "Online payment comes first: with Payme, Click and Uzum connected, the customer pays in advance, the courier does not hunt for change, and fake orders become less likely. Notifications come second: a new order should land at once in the Telegram group of the kitchen and the operator. For this, [a Telegram bot for taking orders](/en/services/telegram-bots) is set up; it is priced individually. Passing orders into the kitchen's till or accounting software is also agreed separately. A separate mobile app and a complex CRM are not needed at the start: first make sure that orders come through the site steadily."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on food delivery sites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online order and tracking or automation"
+       "t": "The menu is a PDF or an image",
+       "d": "It is hard to read on a phone, and a dish cannot be added to the basket."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "The delivery fee appears only at the last step",
+       "d": "The customer meets an unexpected total on the payment page and abandons the order."
       },
       {
-       "t": "Add online order and tracking on the website or in a Telegram bot"
+       "t": "No delivery zones are shown",
+       "d": "Every day the operator spends time on refusals: \"we do not deliver to your district\"."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "A sold-out dish is still on the menu",
+       "d": "The customer pays, and then the operator calls to apologise."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Registration is compulsory",
+       "d": "A hungry person will not make up a password; a phone number and an address are enough."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "How much a delivery site costs and when it will be ready"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "A menu with a basket and online payment matches the online store row in the price table: from 15 million UZS, 3–4 weeks. The price covers the catalogue (your menu), the basket and payment through Payme, Click and Uzum. If you need several branches, a bonus scheme or a client account, the extended version starts from 30 million UZS. If you do not need a basket yet, a landing page with the menu and a call button starts from 4 million UZS and takes 1–2 weeks, but it does not take orders on its own. To compare with other types of site, see [the price table](/en/pricing). After a free consultation, Innosoft Systems sends a quote within one day."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "What a site will not fix for the kitchen"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "k": "p",
+     "text": "A site will not make the food tastier or the courier faster. If a dish arrives cold or an hour late, even the most convenient basket will not bring the customer back. If you are only starting out, get a few orders a day and change the menu every week, do not rush: work with an aggregator and Instagram and test the menu. The site will find its place once the menu settles and you have regular customers."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a food delivery service cost?",
-       "a": "The price depends on the number of pages, the \"online order and tracking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "We already work through an aggregator. Why do we need a site?",
+       "a": "An aggregator helps you find new customers, but it usually takes a commission on every order. A site is for regular customers: they order from you directly, and their phone numbers and order history go into your own database. You can run both channels side by side."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"food delivery\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a food delivery website cost?",
+       "a": "An online store with a menu, a basket and payment through Payme, Click and Uzum starts from 15 million UZS and takes 3–4 weeks. With several branches or a bonus scheme, the extended version starts from 30 million UZS. The final price depends on the menu size and the functions you need."
       },
       {
-       "q": "Will the site have online order and tracking?",
-       "a": "Yes, we add online order and tracking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "We have no couriers of our own. Can we still launch a site?",
+       "a": "Yes. The site takes the order, and you arrange delivery yourself: a courier service you have an agreement with, or collection by the customer. With an \"I will collect it myself\" option, the customer orders in advance and arrives when the dish is ready."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Is a Telegram bot alone not enough?",
+       "a": "A bot suits a regular customer, who orders without leaving Telegram. But a bot is usually not visible in search or on maps, so a new person will struggle to find it. It complements the site rather than replacing it: the site brings customers from search, and the bot makes repeat orders easier."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for restaurants and cafes",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Website prices",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a food delivery service",
-    "food delivery service website",
-    "food delivery",
-    "food delivery service SEO",
-    "food delivery service online"
+    "food delivery website",
+    "website for a food delivery service in Tashkent",
+    "online menu with basket",
+    "online store for a delivery kitchen",
+    "food delivery site cost"
    ]
   }
  }

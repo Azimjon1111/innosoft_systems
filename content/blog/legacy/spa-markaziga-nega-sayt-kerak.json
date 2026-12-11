@@ -6,7 +6,8 @@
   "en": "why-spa-center-needs-a-website"
  },
  "date": "2026-05-17",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,789 +17,492 @@
  ],
  "content": {
   "uz": {
-   "title": "SPA markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "SPA markazi uchun veb-sayt nega zarur? Mijoz ishonchi, seanslarga onlayn bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "SPA markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "SPA markazi uchun veb-sayt nega zarur? Mijoz ishonchi, seanslarga onlayn bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "SPA markaziga nega veb-sayt kerak?",
+   "excerpt": "SPA markazi saytida mijoz dasturlar tarkibi va narxini ko'radi, sovg'a sertifikati sotib oladi va qulay vaqtga yoziladi. Qaysi sahifa nima uchun kerakligini birma-bir ko'ramiz.",
+   "metaTitle": "SPA markaziga nega sayt kerak: sahifalar va narx",
+   "metaDescription": "SPA markazi saytida qaysi sahifalar bo'lishi kerak: dasturlar, sovg'a sertifikatlari, ustalar, yozilish. Narxi 8 mln so'mdan, muddati 2–3 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "SPA markazi biznesiga nega veb-sayt kerak?",
-   "lead": "SPA markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"spa Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan SPA markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: SPA markaziga nega veb-sayt kerak",
+   "lead": "SPA markaziga odam tasodifan kirmaydi. U oldindan tanlaydi: dasturga nima kiradi, qancha davom etadi, ikki kishiga qancha turadi, ichkarisi qanday ko'rinadi. Yana bir guruh mijozlar o'zi uchun emas, sovg'a uchun keladi va sertifikatni bugun, uydan chiqmasdan olmoqchi bo'ladi. Instagramdagi suratlar bu savollarga to'liq javob bermaydi. Quyida SPA markazi saytini sahifama-sahifa ko'rib chiqamiz: har birida nima turadi va u mijozga nima uchun kerak.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "SPA markaziga sayt uch vazifa uchun kerak: dasturlarni tarkibi va narxi bilan ko'rsatish, sovg'a sertifikatlarini onlayn sotish va mijozni qulay vaqtga yozish. Mijoz tashrifdan oldin nimaga pul to'layotganini aniq bilmoqchi, sovg'a qidirayotgan odam esa sertifikatni kechqurun telefonidan sotib olmoqchi. Bitta sahifa bu ishlarni uddalay olmaydi, shuning uchun SPA markaziga [dasturlar va sertifikatlar bo'limi bor korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; dastur va narxlarni o'zingiz yangilaydigan boshqaruv panelli varianti 18 mln so'mdan boshlanadi. Markazga chet ellik mehmonlar ham kelsa, sayt o'zbek va rus tillaridan tashqari ingliz tilida ham tayyorlanadi. Saytdagi matnlar muolajalarning sog'liqqa ta'sirini va'da qilmaydi: ular faqat dasturga nima kirishini va u qancha turishini aytadi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "SPA markazini kim va qanday qidiradi"
     },
     {
      "k": "p",
-     "text": "SPA markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "SPA markazini uch xil odam qidiradi. Birinchisi o'zi uchun dam olish joyi izlaydi va Google yoki Yandex'ga «spa Toshkent», «hammom va massaj narxlari» deb yozadi. Ikkinchisi sovg'a qidiradi: «spa sertifikat sovg'a», «ikki kishilik spa»; bunday so'rovlar odatda bayramlar oldidan ko'payadi. Uchinchisi — shahar mehmoni: u ingliz tilida qidiradi va mehmonxonaga yaqin joyni xaritadan tanlaydi. Uchalasi ham Google Maps, Yandex Maps yoki 2GISdagi sharhlarni o'qiydi va Instagramda interyerni ko'radi. Sayt qidiruvda topilishi uchun har bir dasturga va sertifikatlarga alohida sahifa kerak: [saytni qidiruv tizimlarida ilgari surish](/uz/xizmatlar/seo-xizmatlar) aynan shunday sahifalarga tayanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Bosh sahifa: muhit va uchta tugma"
+    },
+    {
+     "k": "p",
+     "text": "Bosh sahifaning vazifasi — bir necha soniyada muhitni ko'rsatish va mijozni kerakli joyga yo'naltirish. Birinchi ekranda markazingizning haqiqiy surati yoki qisqa videosi turadi: stok rasmdagi begona basseyn emas, o'z zalingiz. Uning ostida uchta tugma bo'ladi: «Dasturlar», «Sovg'a sertifikati» va «Yozilish». Pastroqda ko'proq so'raladigan dasturlar narxi bilan, keyin ish vaqti, manzil va xarita joylashadi. Markaz haqidagi uzun matn bu yerga kerak emas: mijozni tarixingiz emas, bugun kechqurun bo'sh vaqt bor-yo'qligi qiziqtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Dasturlar sahifasi: tarkibi, davomiyligi va narxi"
+    },
+    {
+     "k": "p",
+     "text": "Bu — saytning asosiy sahifasi. Har bir dastur alohida kartochka yoki sahifa bo'lib, to'rt savolga javob beradi: unga nima kiradi, qancha davom etadi, necha kishiga mo'ljallangan va qancha turadi. Masalan, «hammom, piling, massaj va choy marosimi, ikki soat, ikki kishi uchun» degan tavsif «unutilmas dam olish» degan jumladan foydaliroq. Massaj turlari uchun davomiylik bo'yicha narxlar jadvalini bering. Narxga xalat, shippak, sochiq va ichimliklar kirish-kirmasligini ham yozing: bu haqda oldindan so'rashadi. Narxlar matn ko'rinishida bo'lsin: menyuning suratini telefonda o'qib bo'lmaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Diqqat",
+     "text": "Dasturlarni ta'siriga qarab emas, tarkibiga qarab tasvirlang. «Og'riqni oladi» yoki «davolaydi» kabi sog'liq bilan bog'liq va'dalarni saytga yozmang: mehmon nima olishini, qancha vaqt va pul sarflashini bilsa, shuning o'zi yetarli."
     },
     {
      "k": "h2",
-     "text": "Seanslarga onlayn bron — mijoz uchun qulaylik"
+     "text": "Sovg'a sertifikatlari sahifasi: onlayn to'lov aynan shu yerda kerak"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi seanslarga onlayn bron imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Sertifikat xaridori shoshiladi: tug'ilgan kun ertaga, markazga borishga esa vaqt yo'q. Shuning uchun bu sahifada sertifikat turini tanlash (ma'lum summaga yoki aniq dasturga), Payme, Click yoki Uzum orqali to'lash va elektron sertifikatni darhol olish imkonini sozlagan ma'qul. Sertifikatning amal qilish muddatini, uni boshqa dasturga almashtirish va pulni qaytarish shartlarini shu yerda aniq yozing. Sovg'a olgan odam qanday yozilishini ham tushuntiring: sertifikat raqamini kimga aytadi va vaqtni necha kun oldin band qiladi. Oddiy tashriflar uchun esa oldindan onlayn to'lov shart emas: mijoz joyida to'lashi mumkin."
     },
     {
      "k": "h2",
-     "text": "Google'da \"spa Toshkent\" bo'yicha topilish"
+     "text": "Ustalar va zonalar sahifalari: hammom, sauna, basseyn"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"spa Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Mijoz markazni tashrifdan oldin ichkaridan ko'rmoqchi. «Zonalar» sahifasida hammom, sauna, basseyn, dam olish xonasi va kiyinish xonalarining haqiqiy suratlarini joylang va har birida nima borligini bir-ikki jumla bilan yozing. Ayollar va erkaklar uchun alohida kunlar yoki zallar bo'lsa, buni ko'zga tashlanadigan joyda ko'rsating. «Ustalar» sahifasida mutaxassisning ismi, surati va qaysi massaj turlarini qilishi yoziladi: doimiy mijozlar ustani ismi bo'yicha tanlashi mumkin. Sertifikat va diplomlarni faqat ular haqiqatan bor bo'lsa, ko'rsating. «Tashrif qoidalari» bo'limida necha daqiqa oldin kelish, bronni qanday bekor qilish va o'zi bilan nima olish kerakligini yozing."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Yozilish sahifasi: forma, Telegram bot va CRM"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Seanslarga onlayn bron, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Yozilish formasi qisqa bo'lishi kerak: dastur, sana, vaqt, mehmonlar soni va telefon raqami. U ariza administratorning Telegramiga darhol tushadigan qilib sozlanadi, administrator esa vaqtni tasdiqlab, mijozga qo'ng'iroq qiladi yoki yozadi. Telegram botni tashrifdan bir kun oldin eslatma yuboradigan qilib sozlash mumkin; botning narxi kelishuv asosida belgilanadi. Ustalar va xonalar ko'payib, jadval qog'ozga sig'may qolganda yozuvlar, sertifikatlar va doimiy mijozlar bir joyda yuritiladigan CRM tizimi kerak bo'ladi. Kosmetika sotmasangiz, savat va yetkazib berish SPA markaziga kerak emas. Mobil ilovaga ham shoshilmang: avval sayt va bot orqali yozilishni yo'lga qo'ying."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "SPA markazi sayti qancha turadi"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan SPA markazi uchun muhim."
+     "text": "SPA markazi uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Dasturlar, narxlar va aksiyalar tez-tez o'zgarsa, boshqaruv panelli variant qulay: u 18 mln so'mdan boshlanadi. CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Bitta xonali kichik massaj studiyasiga 4 mln so'mdan boshlanadigan vizitka sayt ham yetishi mumkin. Variantlarni solishtirishda [sayt yaratish narxlari ro'yxati](/uz/narxlar) yordam beradi. Yakuniy summa sahifalar soni, tillar va onlayn to'lov ulanishiga bog'liq; Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, seanslarga onlayn bron, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, SPA markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "SPA markazlari saytlaridagi xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Stok suratlar",
+       "d": "Mijoz kelib, saytdagi basseynni ham, zalni ham topa olmaydi va birinchi taassurot buziladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Narxlar menyu surati ko'rinishida",
+       "d": "Telefonda kattalashtirib o'qishga to'g'ri keladi, narx o'zgarganda esa rasm eskiligicha qoladi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Dastur tarkibi yozilmagan",
+       "d": "«Sharqona marosim» degan nom mijozga nimaga pul to'layotganini tushuntirmaydi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Sertifikatni faqat markazning o'zida olish mumkin",
+       "d": "Sovg'a ko'pincha oxirgi kuni qidiriladi, borishga ulgurmagan odam esa boshqa sovg'a tanlaydi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Sog'liq haqidagi va'dalar",
+       "d": "Bunday jumlalar isbotlab bo'lmaydigan da'vo bo'lib, markaz uchun ortiqcha xavf tug'diradi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, seanslarga onlayn bron yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga seanslarga onlayn bron imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Qaysi holatda SPA markazi saytni keyinga qoldirsa bo'ladi"
     },
     {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Markazingiz mehmonxona yoki fitnes-klub qoshida ishlasa va mijozlarning deyarli hammasi o'sha joyning mehmonlari bo'lsa, alohida sayt hozircha shart emas: asosiy saytdagi yaxshi tuzilgan bo'lim yetadi. Bitta ustali kichik studiya ham xaritadagi kartochka va Telegram bilan ishlay oladi. Sayt xizmat sifatini o'zgartirmaydi: dasturda va'da qilingan vaqt qisqartirilsa yoki zal suratdagidan boshqacha ko'rinsa, mijoz bu haqda sharhda yozadi. Sayt faqat bor narsani aniq ko'rsatadi va uni topishni osonlashtiradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "SPA markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, seanslarga onlayn bron va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "SPA markazi uchun sayt qancha turadi?",
+       "a": "Dasturlar, sertifikatlar, ustalar va yozilish sahifalari bo'lgan korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Aniq summani Innosoft Systems bepul maslahatdan keyin bir kun ichida aytadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"spa Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Sovg'a sertifikatini saytda sotsa bo'ladimi?",
+       "a": "Ha. Saytda sertifikat turini tanlash va Payme, Click yoki Uzum orqali to'lash imkonini sozlash mumkin; to'lovdan keyin xaridor elektron sertifikat oladi. Sahifada amal qilish muddati, almashtirish va pulni qaytarish shartlari aniq yozilishi kerak. Qog'oz sertifikat ham bersangiz, uni qanday olib ketish mumkinligini ko'rsating."
       },
       {
-       "q": "Saytda seanslarga onlayn bron imkoniyati bo'ladimi?",
-       "a": "Ha, seanslarga onlayn bron imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Instagramning o'zi yetarli emasmi?",
+       "a": "Instagram muhitni ko'rsatish uchun juda qulay, lekin dasturlar tarkibi, narxlar jadvali va sertifikat xaridini u yerga joylash noqulay. Bundan tashqari, «spa Toshkent» deb yozgan odam qidiruv natijalarida odatda saytlar va xaritalarni ko'radi. Sayt va Instagram birga ishlaydi: Instagram qiziqish uyg'otadi, sayt esa yozilish va to'lovni qabul qiladi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Saytni qaysi tillarda qilish kerak?",
+       "a": "Kamida o'zbek va rus tillarida, chunki mahalliy mijozlar ikkala tilda ham qidiradi. Sizga sayyohlar yoki chet ellik mutaxassislar kelsa, inglizcha versiya ham foydali bo'ladi. Innosoft Systems saytlarni uch tilda tayyorlaydi; muhimi, dastur nomlari va narxlar barcha versiyalarda bir vaqtda yangilanib tursin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Shu mavzuga oid",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "SPA markazi uchun sayt",
-    "SPA markazi sayt yasash",
-    "SPA markazi veb-sayt",
-    "spa Toshkent",
-    "SPA markazi SEO"
+    "spa markazi uchun sayt",
+    "spa salon sayti yaratish",
+    "spa sertifikat onlayn",
+    "spa markaz sayti narxi",
+    "massaj saloni uchun sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт SPA-центру? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт SPA-центру? Доверие клиентов, онлайн-бронь сеансов, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт SPA-центру? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт SPA-центру? Доверие клиентов, онлайн-бронь сеансов, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем SPA-центру сайт?",
+   "excerpt": "На сайте SPA-центра клиент видит состав и цену программ, покупает подарочный сертификат и записывается на удобное время. Разбираем по страницам, что и зачем нужно.",
+   "metaTitle": "Зачем SPA-центру сайт: страницы, функции и цена",
+   "metaDescription": "Какие страницы нужны сайту SPA-центра: программы, подарочные сертификаты, мастера, запись. Цена — от 8 млн сум, срок — 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт SPA-центру? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «SPA-центр» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «спа Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт SPA-центру и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем SPA-центру сайт",
+   "lead": "В SPA-центр не заходят случайно. Его выбирают заранее и хотят знать, что входит в программу, сколько она длится, сколько стоит на двоих, как выглядит центр внутри. Ещё одна группа клиентов приходит не для себя, а за подарком и хочет купить сертификат сегодня, не выходя из дома. Фотографии в Instagram на эти вопросы полностью не отвечают. Ниже разберём сайт SPA-центра страница за страницей: что на каждой находится и зачем это клиенту.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен SPA-центру для трёх задач: показать программы с составом и ценой, продавать подарочные сертификаты онлайн и записывать клиента на удобное время. Перед визитом клиент хочет точно знать, за что платит, а тот, кто ищет подарок, — купить сертификат вечером с телефона. Одна страница с этим не справится, поэтому SPA-центру подходит [корпоративный сайт с разделами программ и сертификатов](/ru/uslugi/korporativnye-sayty). В Innosoft Systems такой сайт стоит от 8 млн сум и делается за 2–3 недели; вариант с админ-панелью, где программы и цены вы обновляете сами, — от 18 млн сум. Если в центр приходят и иностранные гости, сайт делают не только на узбекском и русском, но и на английском языке. Тексты на сайте не обещают влияния процедур на здоровье: они говорят только о том, что входит в программу и сколько она стоит."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Кто и как ищет SPA-центр"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «SPA-центр» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "SPA-центр ищут три типа людей. Первый выбирает место отдыха для себя и набирает в Google или Яндексе «спа Ташкент», «хаммам и массаж цены». Второй ищет подарок: «подарочный сертификат в спа», «спа для двоих»; таких запросов обычно больше перед праздниками. Третий — гость города: он ищет на английском и выбирает по карте место рядом с отелем. Все трое читают отзывы в Google Maps, Яндекс Картах или 2GIS и смотрят интерьер в Instagram. Чтобы сайт находили в поиске, каждой программе и сертификатам нужна отдельная страница: именно на такие страницы опирается [продвижение сайта в поисковых системах](/ru/uslugi/seo-uslugi)."
+    },
+    {
+     "k": "h2",
+     "text": "Главная страница: атмосфера и три кнопки"
+    },
+    {
+     "k": "p",
+     "text": "Задача главной страницы — за несколько секунд показать атмосферу и направить клиента туда, куда ему нужно. На первом экране — реальная фотография или короткое видео вашего центра: не чужой бассейн со стоковой картинки, а ваш зал. Под ним три кнопки: «Программы», «Подарочный сертификат» и «Записаться». Ниже — программы, о которых спрашивают чаще всего, с ценами, затем часы работы, адрес и карта. Длинный текст о центре здесь не нужен: клиенту важна не ваша история, а то, есть ли свободное время сегодня вечером."
+    },
+    {
+     "k": "h2",
+     "text": "Страница программ: состав, длительность и цена"
+    },
+    {
+     "k": "p",
+     "text": "Это основная страница сайта. Каждая программа оформляется отдельной карточкой или страницей и отвечает на четыре вопроса: что в неё входит, сколько она длится, на сколько человек рассчитана и сколько стоит. Например, описание «хаммам, пилинг, массаж и чайная церемония, два часа, для двоих» полезнее фразы «незабываемый отдых». Для видов массажа дайте таблицу цен по длительности. Напишите и о том, входят ли в стоимость халат, тапочки, полотенце и напитки: об этом спрашивают заранее. Цены должны быть текстом: фотографию меню с телефона не прочитать."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Внимание",
+     "text": "Описывайте программы по составу, а не по эффекту. Не пишите на сайте обещаний, связанных со здоровьем, вроде «снимает боль» или «лечит»: гостю достаточно знать, что он получит и сколько времени и денег потратит."
     },
     {
      "k": "h2",
-     "text": "Онлайн-бронь сеансов — удобство для клиента"
+     "text": "Страница подарочных сертификатов: онлайн-оплата нужна именно здесь"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-бронь сеансов» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Покупатель сертификата спешит: день рождения завтра, а ехать в центр некогда. Поэтому на этой странице стоит настроить выбор типа сертификата (на сумму или на конкретную программу), оплату через Payme, Click или Uzum и мгновенное получение электронного сертификата. Здесь же чётко укажите срок действия, условия обмена на другую программу и возврата денег. Объясните и то, как записывается получатель подарка: кому он называет номер сертификата и за сколько дней бронирует время. А для обычных визитов предоплата онлайн не обязательна: клиент может заплатить на месте."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «спа Ташкент»"
+     "text": "Страницы мастеров и зон: хаммам, сауна, бассейн"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «спа Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Клиент хочет увидеть центр изнутри ещё до визита. На странице «Зоны» разместите реальные фотографии хаммама, сауны, бассейна, комнаты отдыха и раздевалок и в одной-двух фразах напишите, что есть в каждой. Если для женщин и мужчин предусмотрены отдельные дни или залы, укажите это на видном месте. На странице «Мастера» приводятся имя, фотография и виды массажа, которые делает специалист: постоянные клиенты могут выбирать мастера по имени. Сертификаты и дипломы показывайте, только если они действительно есть. В разделе «Правила посещения» напишите, за сколько минут приходить, как отменить бронь и что взять с собой."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Страница записи: форма, Telegram-бот и CRM"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-бронь сеансов», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Форма записи должна быть короткой: программа, дата, время, число гостей и телефон. Её настраивают так, чтобы заявка сразу попадала в Telegram администратора, а он подтверждает время и звонит или пишет клиенту. Telegram-бота можно настроить так, чтобы он присылал напоминание за день до визита; стоимость бота определяется по договорённости. Когда мастеров и кабинетов становится много и расписание перестаёт помещаться на бумаге, нужна CRM-система, в которой записи, сертификаты и постоянные клиенты ведутся в одном месте. Если вы не продаёте косметику, корзина и доставка SPA-центру не нужны. С мобильным приложением тоже не спешите: сначала наладьте запись через сайт и бота."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Сколько стоит сайт SPA-центра"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «SPA-центр», который хочет стать лидером в своём районе."
+     "text": "Корпоративный сайт для SPA-центра стоит от 8 млн сум и делается за 2–3 недели. Если программы, цены и акции часто меняются, удобен вариант с админ-панелью — от 18 млн сум. CRM-система стоит от 25 млн сум, срок разработки — 1,5–3 месяца. Небольшой массажной студии с одним кабинетом может хватить и сайта-визитки от 4 млн сум. Сравнить варианты помогут [актуальные цены на разработку сайтов](/ru/tseny). Итоговая сумма зависит от числа страниц, языков и подключения онлайн-оплаты; после бесплатной консультации Innosoft Systems в течение дня присылает конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-бронь сеансов, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки на сайтах SPA-центров"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Стоковые фотографии",
+       "d": "Клиент приходит и не находит ни бассейна, ни зала, которые видел на сайте, — первое впечатление испорчено."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Цены в виде фотографии меню",
+       "d": "С телефона приходится увеличивать и вчитываться, а при смене цен картинка остаётся старой."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Не указан состав программы",
+       "d": "Название «Восточный ритуал» не объясняет клиенту, за что он платит."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Сертификат можно купить только в самом центре",
+       "d": "Подарок часто ищут в последний день, и тот, кто не успевает приехать, выбирает другой."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Обещания о здоровье",
+       "d": "Такие фразы — недоказуемые утверждения, которые создают для центра лишние риски."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-бронь сеансов или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-бронь сеансов»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "В каком случае SPA-центру можно подождать с сайтом"
     },
     {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Если ваш центр работает при отеле или фитнес-клубе и почти все клиенты — гости этого места, отдельный сайт пока не обязателен: хватит хорошо сделанного раздела на основном сайте. Небольшая студия с одним мастером тоже может обходиться карточкой на картах и Telegram. Качество услуги сайт не меняет: если обещанное в программе время сокращают или зал выглядит не так, как на фотографиях, клиент напишет об этом в отзыве. Сайт лишь точно показывает то, что есть, и помогает это найти."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт SPA-центру?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-бронь сеансов» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для SPA-центра?",
+       "a": "Корпоративный сайт со страницами программ, сертификатов, мастеров и записи стоит от 8 млн сум и делается за 2–3 недели. Вариант с админ-панелью, где цены вы обновляете сами, — от 18 млн сум. Точную сумму Innosoft Systems называет в течение дня после бесплатной консультации."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «спа Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Можно ли продавать подарочные сертификаты на сайте?",
+       "a": "Да. На сайте можно настроить выбор типа сертификата и оплату через Payme, Click или Uzum; после оплаты покупатель получает электронный сертификат. На странице должны быть чётко указаны срок действия, условия обмена и возврата денег. Если вы выдаёте и бумажные сертификаты, опишите, как их забрать."
       },
       {
-       "q": "Будет ли на сайте «онлайн-бронь сеансов»?",
-       "a": "Да, мы подключим «онлайн-бронь сеансов» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Разве одного Instagram недостаточно?",
+       "a": "Instagram отлично подходит, чтобы показать атмосферу, но состав программ, таблицу цен и покупку сертификата там разместить неудобно. Кроме того, человек, который набирает «спа Ташкент», обычно видит в результатах поиска сайты и карты. Сайт и Instagram работают вместе: Instagram вызывает интерес, а сайт принимает запись и оплату."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "На каких языках делать сайт?",
+       "a": "Как минимум на узбекском и русском: местные клиенты ищут на обоих языках. Если к вам приходят туристы или иностранные специалисты, пригодится и английская версия. Innosoft Systems делает сайты на трёх языках; важно, чтобы названия программ и цены обновлялись во всех версиях одновременно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "По этой теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт SPA-центру",
-    "создание сайта SPA-центру",
-    "SPA-центр сайт",
-    "спа Ташкент",
-    "SEO SPA-центру"
+    "сайт для спа-центра",
+    "создать сайт спа-салона",
+    "подарочный сертификат в спа онлайн",
+    "сайт спа-центра цена",
+    "сайт для массажного салона"
    ]
   },
   "en": {
-   "title": "Why does a spa center need a website?",
-   "excerpt": "Why does a spa center need a website? Customer trust, online session booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a spa center need a website?",
-   "metaDescription": "Why does a spa center need a website? Customer trust, online session booking, customers from Google and process automation — what a website gives your business.",
+   "title": "Why does a spa centre need a website?",
+   "excerpt": "On a spa centre's website a client sees what each programme includes and costs, buys a gift certificate and books a convenient time. A page-by-page guide.",
+   "metaTitle": "Why a spa centre needs a website: pages and cost",
+   "metaDescription": "Which pages a spa centre website needs: programmes, gift certificates, therapists, booking. A corporate website from 8 million UZS, ready in 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a spa center need a website?",
-   "lead": "Owners of a spa center often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"spa Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a spa center and why it is essential today.",
+   "coverAlt": "Article cover: Why does a spa centre need a website",
+   "lead": "People do not walk into a spa centre by chance. They choose in advance: what the programme includes, how long it lasts, what it costs for two, what the place looks like inside. Another group comes not for themselves but for a present and wants to buy a certificate today without leaving home. Photos on Instagram do not fully answer these questions. Below we go through a spa centre website page by page: what each one holds and why the client needs it.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A spa centre needs a website for three tasks: to show programmes with their contents and prices, to sell gift certificates online and to let a client book a convenient time. Before a visit the client wants to know exactly what they are paying for, and a person looking for a present wants to buy a certificate in the evening from a phone. One page cannot do all this, so [a corporate website with programme and certificate sections](/en/services/corporate-websites) suits a spa centre. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where you update programmes and prices yourself, starts from 18 million UZS. If foreign guests visit the centre too, the site is built in English as well as Uzbek and Russian. The texts on the site make no promises about the health effects of treatments: they say only what a programme includes and what it costs."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Who looks for a spa centre and how"
     },
     {
      "k": "p",
-     "text": "Before choosing a spa center, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "Three kinds of people look for a spa centre. The first wants a place to relax and types 'spa Toshkent' or 'khammam i massazh tseny' (hammam and massage prices) on Google or Yandex. The second is looking for a present: 'podarochnyy sertifikat v spa' (a spa gift certificate); there are usually more such queries before holidays. The third is a visitor to the city, who searches in English and picks a place near the hotel on a map. All three read reviews on Google Maps, Yandex Maps or 2GIS and look at the interior on Instagram. To be found in search, each programme and the certificates need a separate page: [search engine optimisation of the site](/en/services/seo-services) relies on exactly such pages."
+    },
+    {
+     "k": "h2",
+     "text": "The home page: atmosphere and three buttons"
+    },
+    {
+     "k": "p",
+     "text": "The job of the home page is to show the atmosphere in a few seconds and send the client where they need to go. The first screen carries a real photo or a short video of your centre: not someone else's pool from a stock image, but your own space. Under it are three buttons: 'Programmes', 'Gift certificate' and 'Book'. Lower down come the programmes people ask about most often, with prices, then the opening hours, address and map. A long text about the centre is not needed here: the client cares not about your history but about whether there is a free slot this evening."
+    },
+    {
+     "k": "h2",
+     "text": "The programmes page: contents, duration and price"
+    },
+    {
+     "k": "p",
+     "text": "This is the main page of the site. Each programme gets its own card or page and answers four questions: what it includes, how long it lasts, how many people it is for and what it costs. For example, the description 'hammam, scrub, massage and a tea ceremony, two hours, for two' is more useful than the phrase 'unforgettable relaxation'. For the types of massage, give a table of prices by duration. Say too whether the price includes a robe, slippers, a towel and drinks: people ask about this in advance. Prices must be text: a photo of the menu cannot be read on a phone."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Note",
+     "text": "Describe programmes by their contents, not by their effect. Do not put health-related promises such as 'relieves pain' or 'treats' on the site: it is enough for a guest to know what they will get and how much time and money they will spend."
     },
     {
      "k": "h2",
-     "text": "Online session booking — convenience for the client"
+     "text": "The gift certificates page: this is where online payment is needed"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online session booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A certificate buyer is in a hurry: the birthday is tomorrow and there is no time to travel to the centre. So on this page it is worth setting up a choice of certificate type (for an amount or for a specific programme), payment through Payme, Click or Uzum and instant delivery of an electronic certificate. State clearly here the validity period and the terms for exchanging the certificate for another programme and for refunds. Explain too how the recipient books: who they give the certificate number to and how many days ahead they reserve a time. For ordinary visits online prepayment is not required: the client can pay on the spot."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"spa Tashkent\""
+     "text": "The therapists and facilities pages: hammam, sauna, pool"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"spa Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The client wants to see the centre from the inside before visiting. On the 'Facilities' page, place real photos of the hammam, sauna, pool, relaxation room and changing rooms and say in a sentence or two what each one has. If there are separate days or areas for women and men, show this in a prominent place. The 'Therapists' page gives each specialist's name, photo and the types of massage they do: regular clients may choose a therapist by name. Show certificates and diplomas only if they really exist. In the 'Visiting rules' section, say how many minutes early to arrive, how to cancel a booking and what to bring."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "The booking page: a form, a Telegram bot and a CRM"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online session booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "The booking form should be short: programme, date, time, number of guests and phone number. It is set up so that the request goes straight to the administrator's Telegram, and the administrator confirms the time and calls or messages the client. A Telegram bot can be set up to send a reminder a day before the visit; the bot is priced individually. When there are many therapists and rooms and the schedule no longer fits on paper, a CRM system is needed to keep bookings, certificates and regular clients in one place. Unless you sell cosmetics, a spa centre does not need a cart or delivery. Do not rush into a mobile app either: first get booking through the site and the bot working."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "What a spa centre website costs"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a spa center that wants to lead in its area."
+     "text": "A corporate website for a spa centre starts from 8 million UZS and takes 2–3 weeks. If programmes, prices and promotions change often, the version with an admin panel is convenient; it starts from 18 million UZS. A CRM system starts from 25 million UZS and takes 1.5–3 months. For a small one-room massage studio, a business-card website from 4 million UZS may be enough. To compare the options, see [the current website development prices](/en/pricing). The final amount depends on the number of pages and languages and on online payment; after a free consultation Innosoft Systems sends a quote within one day."
     },
     {
      "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online session booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes on spa centre websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Stock photos",
+       "d": "The client arrives and finds neither the pool nor the rooms shown on the site, and the first impression is spoilt."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Prices as a photo of the menu",
+       "d": "On a phone it has to be enlarged and deciphered, and when prices change the old picture stays."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No programme contents",
+       "d": "The name 'Oriental ritual' does not tell the client what they are paying for."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "A certificate can only be bought at the centre itself",
+       "d": "A present is often sought on the last day, and someone who cannot come in time chooses something else."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Promises about health",
+       "d": "Such phrases are claims that cannot be proved and create unnecessary risks for the centre."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online session booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online session booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "When a spa centre's website can wait"
     },
     {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "If your centre operates within a hotel or a fitness club and almost all clients are guests of that place, a separate website is not essential yet: a well-made section on the main site is enough. A small studio with one therapist can also manage with a map listing and Telegram. A website does not change the quality of the service: if the time promised in a programme is cut short or the place looks different from the photos, the client will say so in a review. A site only shows accurately what exists and makes it easier to find."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a spa center cost?",
-       "a": "The price depends on the number of pages, the \"online session booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a spa centre cost?",
+       "a": "A corporate website with pages for programmes, certificates, therapists and booking starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update prices yourself, starts from 18 million UZS. Innosoft Systems gives the exact amount within one day after a free consultation."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"spa Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Can gift certificates be sold on the site?",
+       "a": "Yes. A choice of certificate type and payment through Payme, Click or Uzum can be set up on the site; after paying, the buyer receives an electronic certificate. The page must state clearly the validity period and the exchange and refund terms. If you also issue paper certificates, describe how to collect them."
       },
       {
-       "q": "Will the site have online session booking?",
-       "a": "Yes, we add online session booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Is Instagram alone not enough?",
+       "a": "Instagram is excellent for showing the atmosphere, but programme contents, a price table and certificate sales are awkward to fit in there. Besides, a person who types 'spa Tashkent' usually sees websites and maps in the search results. A website and Instagram work together: Instagram sparks interest, and the site takes the booking and the payment."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Which languages should the site be in?",
+       "a": "At least Uzbek and Russian: local clients search in both languages. If tourists or foreign specialists visit you, an English version is useful too. Innosoft Systems builds websites in three languages; what matters is that programme names and prices are updated in all versions at the same time."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "On this topic",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a spa center",
-    "spa center website",
-    "spa Tashkent",
-    "spa center SEO",
-    "spa center online"
+    "website for a spa centre",
+    "spa salon website development",
+    "spa gift certificate online",
+    "spa website cost Uzbekistan",
+    "massage salon website"
    ]
   }
  }

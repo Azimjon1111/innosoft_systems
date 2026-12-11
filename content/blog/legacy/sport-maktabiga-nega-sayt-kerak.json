@@ -6,7 +6,8 @@
   "en": "why-sports-school-needs-a-website"
  },
  "date": "2026-02-17",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,866 +17,504 @@
  ],
  "content": {
   "uz": {
-   "title": "Sport maktabi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Sport maktabi uchun veb-sayt nega zarur? Mijoz ishonchi, seksiyalarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Sport maktabi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Sport maktabi uchun veb-sayt nega zarur? Mijoz ishonchi, seksiyalarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Sport maktabiga nega veb-sayt kerak?",
+   "excerpt": "Ota-ona sport maktabi saytidan uch narsani qidiradi: farzandining yoshiga mos guruh jadvali, oylik to'lov va murabbiyning ismi. Odatiy xatolar va to'g'ri tuzilmani ko'rib chiqamiz.",
+   "metaTitle": "Sport maktabiga nega sayt kerak: xatolar va yechim",
+   "metaDescription": "Sport maktabi saytlaridagi odatiy xatolar: rasm ko'rinishidagi jadval, yashirin narx, ismsiz murabbiylar. To'g'ri tuzilma va narx: 8 mln so'mdan, 2–3 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Sport maktabi biznesiga nega veb-sayt kerak?",
-   "lead": "Sport maktabi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"bolalar sport maktabi\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Sport maktabi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Sport maktabiga nega veb-sayt kerak",
+   "lead": "Ona olti yoshli o'g'lini suzishga bermoqchi. U maktab saytini ochadi va kubok ushlagan o'smirlar suratini hamda «Biz chempionlar tayyorlaymiz» degan shiorni ko'radi. Olti yoshlilar guruhi qaysi kunlari shug'ullanishi, oyiga qancha to'lanishi va bolani kim o'rgatishi esa hech qayerda yozilmagan. U sahifani yopadi va keyingi maktabni ochadi. Bu sahnada sport maktablari saytlarida takrorlanadigan xatolar ko'rinadi. Avval ularni, keyin to'g'ri tuzilmani ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Sport maktabiga sayt ota-onaning uchta savoliga telefon qo'ng'irog'isiz javob berish uchun kerak: farzandimning yoshiga mos guruh qachon shug'ullanadi, bu oyiga qancha turadi va uni kim o'rgatadi. Javoblar topilsa, ota-ona sinov mashg'ulotiga yoziladi; topilmasa, ko'pincha keyingi maktabga o'tadi. Jadval, murabbiylar, narxlar, filiallar va yozilish alohida sahifalarni talab qiladi, shuning uchun sport maktabiga [bir necha bo'limli korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Jadval har mavsumda o'zgargani uchun uni o'zingiz tahrirlaydigan boshqaruv panelli variant qulayroq, u 18 mln so'mdan boshlanadi. Bitta zali va bitta sport turi bor kichik seksiyaga 4 mln so'mdan boshlanadigan landing ham yetadi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Birinchi xato: jadval rasm ko'rinishida va eskirgan"
+    },
+    {
+     "k": "p",
+     "text": "Odatiy holat: jadval devordagi qog'ozdan suratga olinib, saytga yoki Instagramga qo'yilgan. Telefonda uni kattalashtirib o'qishga to'g'ri keladi, turli yoshdagi guruhlar aralashib ketgan, mavsum almashganda esa rasm eskiligicha qoladi. Ota-ona uchun jadval — hal qiluvchi masala: mashg'ulot vaqti uning ishiga va bolaning maktabdagi darslariga to'g'ri kelishi kerak. To'g'ri yechim — matnli jadval: sport turi, tug'ilgan yil yoki yosh guruhi, filial, hafta kunlari, vaqt va murabbiy. Ota-ona filtr orqali o'z tumanidagi zalni va farzandining yoshini tanlaydi hamda bitta qatorni ko'radi. Guruhda bo'sh joy bor-yo'qligini ham ko'rsatsangiz, administratorga beriladigan savollar yanada kamayadi."
+    },
+    {
+     "k": "h2",
+     "text": "Ikkinchi xato: narx va sinov mashg'uloti yashirilgan"
+    },
+    {
+     "k": "p",
+     "text": "«Narxni administratordan bilib oling» degan yozuv ota-onani qo'ng'iroq qilishga majbur qiladi, administrator esa mashg'ulot paytida zalda bo'ladi va telefonni ko'tarmaydi. Narxlar sahifasida oylik to'lovni har bir sport turi va haftalik mashg'ulotlar soni bo'yicha yozing. Narxga nima kirishini ham ko'rsating: forma, inventar, basseynga kirish; musobaqalarda qatnashish alohida to'lanadimi. Aka-uka va opa-singillar uchun chegirma yoki qoldirilgan mashg'ulotlarni hisobga olish tartibi bo'lsa, ular ham shu yerda turishi kerak. Sinov mashg'uloti alohida blokka chiqariladi: u bepulmi yoki pullikmi, unga qanday yoziladi, bola o'zi bilan nima olib keladi. Birinchi qadam tushunarli bo'lsa, ota-onaga qaror qilish osonroq."
+    },
+    {
+     "k": "h2",
+     "text": "Uchinchi xato: murabbiylar ismsiz, sayt esa faqat medallar haqida"
+    },
+    {
+     "k": "p",
+     "text": "Ota-ona farzandini maktabga emas, aniq bir odamga ishonib topshiradi. «Tajribali murabbiylar jamoasi» degan ibora unga hech narsa anglatmaydi. Har bir murabbiyning ism-familiyasini, suratini, qaysi yosh guruhlari bilan ishlashini, ma'lumoti va sportdagi yo'lini yozing — faqat haqiqatda bor narsani. Xatoning ikkinchi tomoni ham bor: sayt faqat kuboklar va terma jamoa a'zolari haqida gapirsa, endi boshlayotgan bolaning ota-onasi bu joy ular uchun emas deb o'ylaydi. Yutuqlar bo'limi kerak, lekin uning yonida yangi boshlovchilar uchun sahifa bo'lsin: birinchi mashg'ulot qanday o'tadi, bola nimani o'rganadi, guruhda necha kishi bor."
+    },
+    {
+     "k": "h2",
+     "text": "To'rtinchi xato: yozilish faqat telefon orqali, filiallar esa bitta manzil ostida"
+    },
+    {
+     "k": "p",
+     "text": "Maktabning uch joyda zali bor, saytda esa faqat bosh ofis manzili va bitta telefon raqami ko'rsatilgan. Ota-ona uyiga yaqin zal bor-yo'qligini bilmaydi. Har bir filialga alohida blok ajrating: manzil, xarita, zal yoki basseyn suratlari, shu filialdagi guruhlar va kirish joyining tavsifi. Yozilish ham telefonga bog'lanib qolmasligi kerak. Saytni kechqurun ochgan ota-ona qo'ng'iroq qilish uchun ertangi kunni kutadi va shu orada fikridan qaytishi mumkin. Bu muammoni qisqa forma hal qiladi: bolaning yoshi, sport turi, filial va telefon raqami. Ariza administratorga Telegram orqali keladi, ertalab esa u qo'ng'iroq qilib, sinov mashg'uloti vaqtini belgilaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Ota-onalar sport maktabini qanday qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv so'rovi odatda uch qismdan iborat bo'ladi: sport turi, bolaning yoshi va tuman. Masalan, «bolalar uchun futbol maktabi Toshkent», «bolalar suzishi Chilonzor», «5 yoshdan gimnastika». Keyin ota-ona Google Maps, Yandex Xaritalar yoki 2GISda uyga yaqin variantlarni ko'radi va sharhlarni o'qiydi. Tanishlar tavsiyasi va ota-onalarning Telegram guruhlari katta rol o'ynaydi, Instagramda esa mashg'ulotlardan olingan videolarni ko'rishadi. Maktab nomini shu kanallarning birida eshitgan odam oxir-oqibat aniq ma'lumot uchun saytga keladi. Shuning uchun sport turlari va filiallar bo'yicha alohida sahifalar foydali: «Chilonzorda bolalar uchun suzish» sahifasi aynan shunday so'rovga javob beradi."
+    },
+    {
+     "k": "h2",
+     "text": "To'g'ri tuzilgan sport maktabi saytida nimalar bo'ladi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Jadval",
+       "d": "Sport turi, yosh guruhi, filial, kunlar va vaqt bo'yicha filtrli matnli jadval."
       },
       {
-       "t": "Seksiyalarga yozilish — mijoz uchun qulaylik"
+       "t": "Narxlar va sinov mashg'uloti",
+       "d": "Oylik to'lov, unga nima kirishi va birinchi mashg'ulotga yozilish tartibi."
       },
       {
-       "t": "Google'da \"bolalar sport maktabi\" bo'yicha topilish"
+       "t": "Murabbiylar",
+       "d": "Ism, surat, qaysi guruhlar bilan ishlashi va haqiqiy malakasi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Filiallar",
+       "d": "Har bir zal uchun manzil, xarita, suratlar va u yerda shug'ullanadigan guruhlar."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Yangi boshlovchilar uchun",
+       "d": "Birinchi mashg'ulot qanday o'tishi, qanday kiyim kerakligi va hujjatlar ro'yxati."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Yangiliklar va natijalar",
+       "d": "Musobaqalar, belbog' imtihonlari va ta'til kunlaridagi jadval o'zgarishlari."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Yozilish, oylik to'lov va Telegram bot: qaysi biri kerak"
     },
     {
      "k": "p",
-     "text": "Sport maktabi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Birinchi navbatda sinov mashg'ulotiga yozilish formasi va arizalarni administratorga yetkazadigan Telegram bot kerak; botning narxi kelishuv asosida belgilanadi. Xuddi shu botni jadval o'zgargani yoki mashg'ulot bekor qilingani haqida ota-onalarga xabar beradigan qilib sozlash mumkin. O'quvchilar ko'p bo'lsa, oylik to'lovni Payme, Click yoki Uzum orqali qabul qilishni qo'shish o'rinli: ota-ona zalga naqd pul olib kelmaydi, siz esa kim to'laganini ko'rasiz. Guruhlar, davomat va to'lovlar hisobini yuritish o'quv markazlaridagi vazifalarga o'xshaydi, shuning uchun [ta'lim sohasi uchun yechimlar](/uz/sohalar/talim) sport maktabiga ham to'g'ri keladi. O'quvchilar yuzlab, filiallar bir nechta bo'lganda bularning hammasi CRM tizimiga o'tkaziladi. Forma sotmasangiz, internet-do'kon kerak emas; mobil ilova bilan ham shoshilmang."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Mashg'ulotlardan olingan haqiqiy suratlar stok rasmlarga qaraganda ko'proq ishonch uyg'otadi. Lekin bolalar suratini e'lon qilishdan oldin ota-onalardan yozma rozilik oling; kimdir rozi bo'lmasa, uning farzandi tushgan kadrlarni ishlatmang."
     },
     {
      "k": "h2",
-     "text": "Seksiyalarga yozilish — mijoz uchun qulaylik"
+     "text": "Sport maktabi sayti qancha turadi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi seksiyalarga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Sport maktabi uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Filiallar bir nechta bo'lib, jadval har mavsumda o'zgarsa, boshqaruv panelli variantni tanlang: u 18 mln so'mdan boshlanadi va jadvalni administratorning o'zi yangilaydi. Bitta sport turi va bitta zal uchun 4 mln so'mdan boshlanadigan landing yetarli. O'quvchilar va to'lovlar hisobi uchun CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Barcha variantlar va muddatlar [narxlar bo'limida](/uz/narxlar) ko'rsatilgan. Aniq summa filiallar soni, tillar va onlayn to'lov ulanishiga bog'liq; Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"bolalar sport maktabi\" bo'yicha topilish"
+     "text": "Qachon sayt sport maktabiga yangi o'quvchi keltirmaydi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"bolalar sport maktabi\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Seksiyalarga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Sport maktabi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, seksiyalarga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Sport maktabi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, seksiyalarga yozilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga seksiyalarga yozilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Barcha guruhlaringiz to'lgan va navbat bo'lsa, sayt daromadni oshirmaydi: yangi bolani qabul qiladigan joy yo'q. Bu holda u faqat jadval va e'lonlar uchun xizmat qiladi, katta loyihani esa yangi zal yoki guruh ochilguncha kechiktirish mumkin. Sayt murabbiyning o'rnini ham bosmaydi: bolalar mashg'ulotlarda zeriksa, ota-onalar buni bir-biriga aytadi va hech qanday sahifa buni tuzata olmaydi. Qidiruvdan tashrif buyuruvchilar darhol kelmaydi, shuning uchun saytni asosiy qabuldan bir necha oy oldin ishga tushirgan ma'qul."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Sport maktabi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, seksiyalarga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Sport maktabi uchun sayt qancha turadi?",
+       "a": "Jadval, murabbiylar, narxlar, filiallar va yozilish formasi bo'lgan korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Jadvalni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Bitta zalli kichik seksiyaga 4 mln so'mdan boshlanadigan landing yetadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"bolalar sport maktabi\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Telegram kanalimiz bor. Sayt nimaga kerak?",
+       "a": "Telegram kanal hozirgi o'quvchilarning ota-onalari uchun qulay: jadval o'zgarishlari, e'lonlar, suratlar. Lekin sizni hali bilmaydigan ota-ona Google yoki Yandex'da qidiradi va kanalni topishi qiyin. Sayt aynan yangi oilalar uchun kerak: jadval, narxlar va murabbiylar doimiy joyda turadi, kanal esa saytdagi havola orqali ochiladi."
       },
       {
-       "q": "Saytda seksiyalarga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, seksiyalarga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Oylik to'lovni sayt orqali qabul qilsa bo'ladimi?",
+       "a": "Ha, Payme, Click yoki Uzum orqali to'lovni sozlash mumkin. Bu o'quvchilar ko'p bo'lganda o'zini oqlaydi: ota-onalar naqd pul olib kelmaydi, administrator esa to'lovlarni daftarga qo'lda yozmaydi. Bir-ikki guruhli kichik seksiyaga oddiy pul o'tkazmasi yetadi, onlayn to'lovni keyinroq qo'shsa ham bo'ladi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Saytga bolalar suratini joylasa bo'ladimi?",
+       "a": "Mashg'ulotlardan olingan haqiqiy suratlar ota-onalarga zal va muhitni ko'rsatadi, shuning uchun ular foydali. Lekin e'lon qilishdan oldin ota-onalarning roziligini oling va rozi bo'lmaganlarning farzandlari tushgan kadrlarni ishlatmang. Suratlar ostiga familiya yoki maktab raqami kabi shaxsiy ma'lumotlarni yozmang."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Yana o'qing",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Ta'lim sohasi uchun yechimlar",
+       "href": "/uz/sohalar/talim"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Sport maktabi uchun sayt",
-    "Sport maktabi sayt yasash",
-    "Sport maktabi veb-sayt",
-    "bolalar sport maktabi",
-    "Sport maktabi SEO"
+    "sport maktabi uchun sayt",
+    "sport seksiyasi sayti yaratish",
+    "futbol akademiyasi sayti",
+    "bolalar sport maktabi sayti narxi",
+    "sport maktabiga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт спортивной школе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт спортивной школе? Доверие клиентов, запись в секции, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт спортивной школе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт спортивной школе? Доверие клиентов, запись в секции, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем спортивной школе сайт?",
+   "excerpt": "На сайте спортивной школы родитель ищет три вещи: расписание группы по возрасту ребёнка, цену за месяц и имя тренера. Разбираем типичные ошибки и правильную структуру.",
+   "metaTitle": "Зачем спортивной школе сайт: ошибки и решение",
+   "metaDescription": "Типичные ошибки сайтов спортивных школ: расписание картинкой, скрытая цена, тренеры без имён. Правильная структура и цена: от 8 млн сум, 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт спортивной школе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Спортивная школа» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «детская спортшкола» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт спортивной школе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем спортивной школе сайт",
+   "lead": "Мама хочет отдать шестилетнего сына на плавание. Она открывает сайт школы и видит фотографии подростков с кубками и лозунг «Мы растим чемпионов». А в какие дни занимается группа шестилеток, сколько платить в месяц и кто будет учить ребёнка, не написано нигде. Она закрывает вкладку и открывает сайт следующей школы. В этой сцене видны ошибки, которые повторяются на сайтах спортивных школ. Сначала разберём их, затем — правильную структуру.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен спортивной школе, чтобы без телефонного звонка ответить родителю на три вопроса: когда занимается группа для возраста его ребёнка, сколько это стоит в месяц и кто будет его тренировать. Если ответы находятся, родитель записывается на пробное занятие; если нет — часто переходит к следующей школе. Расписание, тренеры, цены, филиалы и запись требуют отдельных страниц, поэтому спортивной школе подходит [корпоративный сайт из нескольких разделов](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и делается за 2–3 недели. Расписание меняется каждый сезон, поэтому удобнее вариант с админ-панелью, где вы правите его сами, — от 18 млн сум. Небольшой секции с одним залом и одним видом спорта хватит и лендинга от 4 млн сум."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Первая ошибка: расписание выложено картинкой и устарело"
+    },
+    {
+     "k": "p",
+     "text": "Типичная ситуация: расписание сфотографировали с листа на стене и выложили на сайт или в Instagram. С телефона его приходится увеличивать, группы разных возрастов перемешаны, а когда меняется сезон, картинка остаётся старой. Для родителя расписание — решающий вопрос: время тренировки не должно пересекаться с его работой и школьными уроками ребёнка. Правильное решение — текстовое расписание: вид спорта, год рождения или возрастная группа, филиал, дни недели, время и тренер. Родитель выбирает в фильтре зал в своём районе и возраст ребёнка и видит одну строку. Если показать, есть ли в группе свободные места, вопросов к администратору станет ещё меньше."
+    },
+    {
+     "k": "h2",
+     "text": "Вторая ошибка: цена и пробное занятие спрятаны"
+    },
+    {
+     "k": "p",
+     "text": "Надпись «Цену уточняйте у администратора» заставляет родителя звонить, а администратор во время тренировок находится в зале и трубку не берёт. На странице цен укажите месячную оплату по каждому виду спорта и числу тренировок в неделю. Напишите, что входит в цену: форма, инвентарь, вход в бассейн; оплачивается ли отдельно участие в соревнованиях. Скидка для братьев и сестёр и порядок учёта пропущенных занятий, если они у вас есть, тоже должны быть здесь. Пробное занятие выносится в отдельный блок: бесплатное оно или платное, как на него записаться, что ребёнку взять с собой. Когда первый шаг понятен, родителю проще на него решиться."
+    },
+    {
+     "k": "h2",
+     "text": "Третья ошибка: тренеры без имён, а сайт только о медалях"
+    },
+    {
+     "k": "p",
+     "text": "Родитель доверяет ребёнка не школе, а конкретному человеку. Фраза «команда опытных тренеров» ему ничего не говорит. Для каждого тренера укажите имя и фамилию, фотографию, возрастные группы, с которыми он работает, образование и спортивный путь — только то, что есть на самом деле. У этой ошибки есть и вторая сторона: если сайт рассказывает только о кубках и членах сборной, родитель начинающего ребёнка решает, что это место не для них. Раздел достижений нужен, но рядом с ним должна быть страница для новичков: как проходит первое занятие, чему ребёнок научится, сколько человек в группе."
+    },
+    {
+     "k": "h2",
+     "text": "Четвёртая ошибка: запись только по телефону, а все филиалы под одним адресом"
+    },
+    {
+     "k": "p",
+     "text": "У школы залы в трёх местах, а на сайте указаны только адрес главного офиса и один номер телефона. Родитель не знает, есть ли зал рядом с домом. Выделите каждому филиалу отдельный блок: адрес, карта, фотографии зала или бассейна, группы этого филиала и описание входа. Запись тоже не должна зависеть от телефона. Родителю, который открыл сайт вечером, придётся ждать до завтра, чтобы позвонить, и за это время он может передумать. Эту проблему решает короткая форма: возраст ребёнка, вид спорта, филиал и телефон. Заявка приходит администратору в Telegram, а утром он звонит и назначает время пробного занятия."
+    },
+    {
+     "k": "h2",
+     "text": "Как родители ищут спортивную школу"
+    },
+    {
+     "k": "p",
+     "text": "Поисковый запрос обычно состоит из трёх частей: вид спорта, возраст ребёнка и район. Например: «футбольная школа для детей Ташкент», «плавание для детей Чиланзар», «гимнастика с 5 лет». Затем родитель смотрит варианты рядом с домом в Google Maps, Яндекс Картах или 2GIS и читает отзывы. Большую роль играют рекомендации знакомых и родительские группы в Telegram, а в Instagram смотрят видео с тренировок. Услышав название школы в любом из этих каналов, человек в итоге приходит за точной информацией на сайт. Поэтому полезны отдельные страницы по видам спорта и филиалам: страница «Плавание для детей на Чиланзаре» отвечает именно на такой запрос."
+    },
+    {
+     "k": "h2",
+     "text": "Что есть на правильно устроенном сайте спортивной школы"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Расписание",
+       "d": "Текстовая таблица с фильтром по виду спорта, возрастной группе, филиалу, дням и времени."
       },
       {
-       "t": "Запись в секции — удобство для клиента"
+       "t": "Цены и пробное занятие",
+       "d": "Сколько стоит месяц занятий, что входит в оплату и как записаться на первое занятие."
       },
       {
-       "t": "Поиск в Google по запросу «детская спортшкола»"
+       "t": "Тренеры",
+       "d": "Имя, фотография, группы, с которыми он работает, и реальная квалификация."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Филиалы",
+       "d": "Для каждого зала — адрес, карта, фотографии и группы, которые там занимаются."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Новичкам",
+       "d": "Как проходит первое занятие, какая нужна одежда и какие документы принести."
       },
       {
-       "t": "С чего начать?"
+       "t": "Новости и результаты",
+       "d": "Соревнования, аттестации на пояса и изменения расписания в каникулы."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Запись, ежемесячная оплата и Telegram-бот: что из этого нужно"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Спортивная школа» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "В первую очередь нужны форма записи на пробное занятие и Telegram-бот, который передаёт заявки администратору; стоимость бота определяется по договорённости. Того же бота можно настроить так, чтобы он сообщал родителям об изменении расписания или отмене тренировки. Если учеников много, уместно добавить приём ежемесячной оплаты через Payme, Click или Uzum: родителю не нужно привозить наличные в зал, а вы видите, кто заплатил. Учёт групп, посещаемости и оплат здесь похож на задачи учебных центров, поэтому [решения для сферы образования](/ru/otrasli/obrazovanie) подходят и спортивной школе. Когда учеников сотни, а филиалов несколько, всё это переносят в CRM-систему. Если вы не продаёте форму, интернет-магазин не нужен; с мобильным приложением тоже не спешите."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Настоящие фотографии с тренировок вызывают больше доверия, чем стоковые картинки. Но прежде чем публиковать снимки детей, получите письменное согласие родителей, а если кто-то не согласен, не используйте кадры с его ребёнком."
     },
     {
      "k": "h2",
-     "text": "Запись в секции — удобство для клиента"
+     "text": "Сколько стоит сайт спортивной школы"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись в секции» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Корпоративный сайт для спортивной школы стоит от 8 млн сум и делается за 2–3 недели. Если филиалов несколько, а расписание меняется каждый сезон, выбирайте вариант с админ-панелью: он стоит от 18 млн сум, и расписание обновляет сам администратор. Для одного вида спорта и одного зала достаточно лендинга от 4 млн сум. CRM-система для учёта учеников и оплат стоит от 25 млн сум, срок разработки — 1,5–3 месяца. Все варианты и сроки указаны [в разделе с ценами](/ru/tseny). Точная сумма зависит от числа филиалов, языков и подключения онлайн-оплаты; после бесплатной консультации Innosoft Systems в течение дня присылает конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «детская спортшкола»"
+     "text": "Когда сайт не приведёт в спортивную школу новых учеников"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «детская спортшкола» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись в секции», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Спортивная школа», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись в секции, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись в секции или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «запись в секции»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Если все группы заполнены и есть очередь, сайт доход не увеличит: принять нового ребёнка некуда. В этом случае он служит только для расписания и объявлений, а большой проект можно отложить до открытия нового зала или группы. Тренера сайт тоже не заменит: если детям на занятиях скучно, родители расскажут об этом друг другу, и никакая страница этого не исправит. Посетители из поиска появляются не сразу, поэтому запускать сайт лучше за несколько месяцев до основного набора."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт спортивной школе?",
-       "a": "Цена зависит от числа страниц, функции «запись в секции» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для спортивной школы?",
+       "a": "Корпоративный сайт с расписанием, тренерами, ценами, филиалами и формой записи стоит от 8 млн сум и делается за 2–3 недели. Вариант с админ-панелью, где расписание вы обновляете сами, — от 18 млн сум. Небольшой секции с одним залом хватит лендинга от 4 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «детская спортшкола» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У нас есть Telegram-канал. Зачем сайт?",
+       "a": "Telegram-канал удобен родителям нынешних учеников: изменения расписания, объявления, фотографии. Но родитель, который о вас ещё не знает, ищет в Google или Яндексе, и найти канал ему трудно. Сайт нужен именно новым семьям: расписание, цены и тренеры находятся на постоянном месте, а канал открывается по ссылке с сайта."
       },
       {
-       "q": "Будет ли на сайте «запись в секции»?",
-       "a": "Да, мы подключим «запись в секции» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли принимать ежемесячную оплату через сайт?",
+       "a": "Да, оплату через Payme, Click или Uzum можно настроить. Это оправдано, когда учеников много: родители не привозят наличные, а администратор не записывает оплаты в тетрадь вручную. Небольшой секции с одной-двумя группами хватит обычного перевода, а онлайн-оплату можно добавить позже."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Можно ли размещать на сайте фотографии детей?",
+       "a": "Настоящие фотографии с тренировок показывают родителям зал и атмосферу, поэтому они полезны. Но перед публикацией получите согласие родителей и не используйте кадры с детьми тех, кто не согласился. Не подписывайте снимки личными данными вроде фамилии или номера школы."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Читайте также",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для образования",
+       "href": "/ru/otrasli/obrazovanie"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт спортивной школе",
-    "создание сайта спортивной школе",
-    "Спортивная школа сайт",
-    "детская спортшкола",
-    "SEO спортивной школе"
+    "сайт для спортивной школы",
+    "создать сайт спортивной секции",
+    "сайт футбольной академии",
+    "сайт детской спортивной школы цена",
+    "онлайн-запись в спортивную школу"
    ]
   },
   "en": {
    "title": "Why does a sports school need a website?",
-   "excerpt": "Why does a sports school need a website? Customer trust, section enrollment, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a sports school need a website?",
-   "metaDescription": "Why does a sports school need a website? Customer trust, section enrollment, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "On a sports school's website a parent looks for three things: the timetable for their child's age, the monthly fee and the coach's name. Typical mistakes and the right structure.",
+   "metaTitle": "Why a sports school needs a website: mistakes, fixes",
+   "metaDescription": "Typical mistakes on sports school websites: a timetable as an image, a hidden price, nameless coaches. The right structure, from 8 million UZS in 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a sports school need a website?",
-   "lead": "Owners of a sports school often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"kids sports school\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a sports school and why it is essential today.",
+   "coverAlt": "Article cover: Why does a sports school need a website",
+   "lead": "A mother wants to enrol her six-year-old son in swimming. She opens the school's website and sees photos of teenagers holding cups and the slogan 'We raise champions'. But the days the six-year-olds train, the monthly cost and the coach's name are nowhere to be found. She closes the tab and opens the next school. The scene shows mistakes that recur on sports school websites. We look at them first, then at the right structure.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A sports school needs a website to answer a parent's three questions without a phone call: when the group for my child's age trains, what it costs a month and who will coach them. If the answers are there, the parent signs up for a trial session; if not, they often move on to the next school. The timetable, coaches, prices, branches and enrolment each need their own page, so [a corporate website with several sections](/en/services/corporate-websites) suits a sports school. At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks. The timetable changes every season, so the version with an admin panel, where you edit it yourself, is more practical; it starts from 18 million UZS. For a small club with one hall and one sport, a landing page from 4 million UZS is enough."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "Mistake one: the timetable is an image and out of date"
+    },
+    {
+     "k": "p",
+     "text": "Typically, the timetable has been photographed from a sheet on the wall and posted on the site or on Instagram. On a phone it has to be enlarged, age groups are mixed together, and when the season changes the old picture stays up. Yet for a parent the timetable is the deciding factor: training has to fit their work and the child's school lessons. The right solution is a text timetable: sport, year of birth or age group, branch, days of the week, time and coach. The parent filters by district and the child's age and sees a single row. Show whether a group has free places too, and the administrator gets even fewer questions."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake two: the price and the trial session are hidden"
+    },
+    {
+     "k": "p",
+     "text": "The line 'Ask the administrator for the price' forces a parent to call, while the administrator is in the hall during training and does not pick up. On the prices page, state the monthly fee for each sport and number of sessions a week. Say what it includes: kit, equipment, pool entry, and whether competitions are paid for separately. A sibling discount and the rules for missed sessions, if you have them, belong here too. Give the trial session its own block: whether it is free or paid, how to sign up and what the child should bring. When the first step is clear, a parent finds it easier to take."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake three: nameless coaches and a site only about medals"
+    },
+    {
+     "k": "p",
+     "text": "A parent entrusts their child not to a school but to a specific person. The phrase 'a team of experienced coaches' tells them nothing. For each coach, give the full name, a photo, the age groups they work with, their education and sporting background, stating only what is true. The mistake has another side: if the site talks only about cups and national team members, the parent of a beginner decides the place is not for them. Keep the achievements section, but put a page for beginners next to it: how the first session goes, what the child will learn, how many children are in a group."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake four: enrolment by phone only and all branches under one address"
+    },
+    {
+     "k": "p",
+     "text": "The school has halls in three places, but the site shows only the head office address and one phone number. A parent cannot tell whether there is a hall near home. Give each branch its own block: the address, a map, photos of the hall or pool, its groups and how to find the entrance. Enrolment should not depend on the phone either. A parent who opens the site in the evening has to wait until the next day to call and may change their mind. A short form solves this: the child's age, the sport, the branch and a phone number. The request reaches the administrator on Telegram, and in the morning they call to set a time for the trial session."
+    },
+    {
+     "k": "h2",
+     "text": "How parents look for a sports school"
+    },
+    {
+     "k": "p",
+     "text": "A search query usually has three parts: the sport, the child's age and the district. For example: 'bolalar uchun futbol maktabi Toshkent' (football school for children in Tashkent) or 'plavanie dlya detey Chilanzar' (swimming for children in Chilanzar). Then the parent checks the options near home on Google Maps, Yandex Maps or 2GIS and reads the reviews. Recommendations from friends and parents' groups on Telegram play a large part, and on Instagram people watch training videos. Whichever channel they hear the school's name through, they eventually come to the website for exact information. So separate pages by sport and by branch are useful: a page on children's swimming in Chilanzar answers exactly that kind of query."
+    },
+    {
+     "k": "h2",
+     "text": "What a well-built sports school website contains"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Timetable",
+       "d": "A text table with a filter by sport, age group, branch, days and time."
       },
       {
-       "t": "Section enrollment — convenience for the client"
+       "t": "Prices and the trial session",
+       "d": "The monthly fee, what it includes and how to sign up for the first session."
       },
       {
-       "t": "Being found on Google for \"kids sports school\""
+       "t": "Coaches",
+       "d": "Name, photo, the groups they work with and their actual qualifications."
       },
       {
-       "t": "Process automation"
+       "t": "Branches",
+       "d": "For each hall: the address, a map, photos and the groups that train there."
       },
       {
-       "t": "An edge over competitors"
+       "t": "For beginners",
+       "d": "How the first session goes, the clothing needed and the list of documents."
       },
       {
-       "t": "Where to start?"
+       "t": "News and results",
+       "d": "Competitions, belt gradings and timetable changes during school holidays."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Enrolment, the monthly fee and a Telegram bot: which do you need"
     },
     {
      "k": "p",
-     "text": "Before choosing a sports school, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "First you need a sign-up form for the trial session and a Telegram bot that passes requests to the administrator; the bot is priced individually. The same bot can be set up to tell parents about a timetable change or a cancelled session. With many pupils, it makes sense to add monthly payment through Payme, Click or Uzum: parents need not bring cash to the hall, and you see who has paid. Keeping records of groups, attendance and payments resembles the work of training centres, so [solutions for the education sector](/en/industries/education) suit a sports school too. With hundreds of pupils and several branches, all of this is moved to a CRM system. Unless you sell kit, you do not need an online store; do not rush into a mobile app either."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Real photos from training inspire more trust than stock images. But before publishing pictures of children, obtain written consent from the parents, and if someone does not agree, do not use shots that show their child."
     },
     {
      "k": "h2",
-     "text": "Section enrollment — convenience for the client"
+     "text": "What a sports school website costs"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"section enrollment\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A corporate website for a sports school starts from 8 million UZS and takes 2–3 weeks. With several branches and a timetable that changes every season, choose the version with an admin panel: it starts from 18 million UZS, and the administrator updates the timetable. For one sport and one hall, a landing page from 4 million UZS is enough. A CRM system for pupil records and payments starts from 25 million UZS and takes 1.5–3 months. All the options and timelines are shown on [the pricing page](/en/pricing). The exact amount depends on the number of branches, the languages and online payment; after a free consultation Innosoft Systems sends a quote within one day."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"kids sports school\""
+     "text": "When a website will not bring a sports school new pupils"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"kids sports school\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Section enrollment, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a sports school that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, section enrollment, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, section enrollment or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add section enrollment on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "If all your groups are full and there is a waiting list, a website will not increase your income: there is nowhere to put a new child. It then serves only for the timetable and announcements, and a large project can wait until a new hall or group opens. Nor does a website replace a coach: if children are bored in sessions, parents tell each other, and no page will fix that. Visitors from search do not appear at once, so launch a few months before the main intake."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a sports school cost?",
-       "a": "The price depends on the number of pages, the \"section enrollment\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate website with a timetable, coaches, prices, branches and a sign-up form starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update the timetable yourself, starts from 18 million UZS. For a small club with one hall, a landing page from 4 million UZS is enough."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"kids sports school\" and isn't yours. A website gives full control and trust."
+       "q": "We have a Telegram channel. Why have a site?",
+       "a": "A Telegram channel suits the parents of current pupils: timetable changes, announcements, photos. But a parent who does not know you yet searches on Google or Yandex and will find it hard to come across the channel. A website is for new families: the timetable, prices and coaches stay in one permanent place, and the channel opens from a link on the site."
       },
       {
-       "q": "Will the site have section enrollment?",
-       "a": "Yes, we add section enrollment on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can the monthly fee be taken through the site?",
+       "a": "Yes, payment through Payme, Click or Uzum can be set up. It is worth it when there are many pupils: parents do not bring cash, and the administrator does not write payments into a notebook by hand. For a small club with one or two groups an ordinary transfer is enough; online payment can be added later."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Can we put photos of children on the site?",
+       "a": "Real photos from training show parents the hall and the atmosphere, so they are useful. But first obtain the parents' consent and do not use shots of children whose parents have not agreed. Do not caption pictures with personal data such as a surname or school number."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "See also",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for education",
+       "href": "/en/industries/education"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a sports school",
-    "sports school website",
-    "kids sports school",
-    "sports school SEO",
-    "sports school online"
+    "sports club website development",
+    "football academy website",
+    "children's sports school website cost",
+    "sports school online enrolment"
    ]
   }
  }

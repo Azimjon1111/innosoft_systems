@@ -6,7 +6,8 @@
   "en": "why-grocery-store-needs-a-website"
  },
  "date": "2026-05-08",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,862 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Oziq-ovqat do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Oziq-ovqat do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Oziq-ovqat do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Oziq-ovqat do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Oziq-ovqat do'koniga nega sayt kerak?",
+   "excerpt": "Oziq-ovqat do'koni uchun bosqichma-bosqich reja: qarordan birinchi buyurtmagacha. Do'kon egasidan nima talab qilinadi, qaysi integratsiyalar kerak, narx va muddat.",
+   "metaTitle": "Oziq-ovqat do'koniga nega sayt kerak: ishga tushirish rejasi",
+   "metaDescription": "Oziq-ovqat do'koni uchun sayt: katalog, savat, tortiladigan mahsulot, almashtirish qoidasi, Payme va Click. 3–4 haftalik reja, narx 15 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Oziq-ovqat do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Oziq-ovqat do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"oziq-ovqat yetkazib berish\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Oziq-ovqat do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Oziq-ovqat do'koniga nega sayt kerak",
+   "lead": "Kechqurun kassir bir qo'lida telefon, ikkinchisida xaridorning savati bilan turibdi: doimiy mijoz qo'ng'iroq qilib, uyiga olib boriladigan mahsulotlar ro'yxatini aytib turibdi. Navbatdagilar kutyapti, ro'yxatdagi uchinchi tovar esa qog'ozga noto'g'ri yozildi. Mahalladagi ko'plab oziq-ovqat do'konlari yetkazib berishni aynan shunday boshlaydi. Sayt bu ishni kassadan olib, tartibga soladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Oziq-ovqat do'koniga sayt uyga yetkazib beriladigan buyurtmalarni telefonsiz qabul qilish uchun kerak: mijoz kerakli tovarni katalogdan tanlaydi, savatga soladi, yetkazib berish vaqtini belgilaydi va Payme, Click yoki Uzum orqali yoki kuryerga to'laydi. Yig'uvchi tayyor ro'yxatni oladi, kassir esa navbatda turgan xaridordan chalg'imaydi. Buning uchun [katalog va savatli internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak: Innosoft Systems'da u 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Bunday sayt har bir do'konga ham zarur emas: u allaqachon uyga yetkazib berayotgan yoki buni boshlash uchun alohida xodimi bor do'konda o'zini oqlaydi. Quyida qarordan birinchi buyurtmagacha bo'lgan reja bosqichma-bosqich berilgan, har bir bosqichda aynan sizdan nima kerakligi ham ko'rsatilgan."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Do'koningiz onlayn savdoga tayyormi: uch savol"
+    },
+    {
+     "k": "p",
+     "text": "Ishni boshlashdan oldin o'zingizga uch savol bering. Birinchisi: hozir telefon yoki Telegram orqali buyurtma keladimi? Kelsa, talab bor va sayt uni tartibga soladi. Ikkinchisi: buyurtmani kim yig'adi va kim olib boradi? Kassir bir vaqtning o'zida ham savdo qilib, ham paket yig'a olmaydi. Uchinchisi: tovarlar hisob dasturida nomi, shtrix-kodi va narxi bilan yuritiladimi? Yuritilsa, katalogni to'ldirish ancha oson. Agar do'koningiz kichik bo'lib, xaridorlarning deyarli hammasi shu ko'chada yashasa va yo'l-yo'lakay kirib o'tsa, internet-do'konga shoshilmang: xaritadagi kartochka va aksiyalar e'lon qilinadigan Telegram kanal yetarli."
+    },
+    {
+     "k": "h2",
+     "text": "Tayyorgarlik bosqichi: assortiment, hudud va yig'uvchi"
+    },
+    {
+     "k": "p",
+     "text": "Ishlab chiquvchilar ish boshlashidan oldin bir nechta qarorni o'zingiz qabul qilasiz. Ularsiz sayt chiroyli chiqadi, lekin birinchi buyurtmadayoq chalkashlik boshlanadi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Boshlang'ich assortiment",
+       "d": "Hamma tovarni emas, uyga buyurtma qilinadiganini tanlang: suv va ichimliklar, sut mahsulotlari, non, un, guruch va yog', meva-sabzavot, ro'zg'or buyumlari."
       },
       {
-       "t": "Onlayn buyurtma va yetkazib berish — mijoz uchun qulaylik"
+       "t": "Yetkazib berish hududi va vaqti",
+       "d": "Qaysi mahallalarga, soat nechadan nechagacha yetkazasiz, eng kam buyurtma summasi va yetkazib berish narxi qancha."
       },
       {
-       "t": "Google'da \"oziq-ovqat yetkazib berish\" bo'yicha topilish"
+       "t": "Yig'uvchi va kuryer",
+       "d": "Buyurtmani kim yig'ishini, kim olib borishini va dam olish kunida ularning o'rnini kim bosishini belgilang."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Tovarlar ro'yxati",
+       "d": "Hisob dasturidan nom, shtrix-kod, o'lchov birligi va narx yozilgan ro'yxatni chiqarib bering."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi hafta: katalog tuzilishi va tovar kartochkalari"
     },
     {
      "k": "p",
-     "text": "Oziq-ovqat do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Birinchi haftada saytning tuzilishi va dizayni kelishib olinadi. Bo'limlarni do'kondagi peshtaxtalar tartibida tuzgan ma'qul: mijoz sutni «Sut mahsulotlari» bo'limidan, kir yuvish kukunini «Ro'zg'or buyumlari» bo'limidan izlaydi. Har bir tovar kartochkasida surat, to'liq nom, og'irlik yoki hajm, narx va o'lchov birligi — dona yoki kilogramm — bo'ladi. Bu haftada sizning vazifangiz — suratlar: qadoqlangan tovarni oq fonda o'zingiz suratga olasiz yoki suratini yetkazib beruvchidan so'raysiz, meva-sabzavotni esa do'koningizdagi haqiqiy holatida suratga olasiz. Surati yo'q tovarni birinchi versiyaga qo'shmagan ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Ikkinchi hafta: savat, tortiladigan mahsulot va almashtirish qoidasi"
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi haftada savat va buyurtmani rasmiylashtirish sahifasi yig'iladi: manzil, yetkazib berish oralig'i, izoh. Aynan oziq-ovqat do'koniga xos ikki qiyinchilik shu yerda hal qilinadi. Birinchisi — tortiladigan mahsulot: mijoz bir kilogramm go'sht buyurtma qiladi, tarozida esa bir kilogramm yuz gramm chiqadi. Saytda bunday tovar yonida yakuniy summa tortilgandan keyin aniqlanishi yozib qo'yiladi. Ikkinchisi — almashtirish: tovar tugab qolgan bo'lsa, nima qilinadi? Buyurtma berayotganda mijoz uch variantdan birini tanlaydi: «o'xshashiga almashtiring», «menga qo'ng'iroq qiling» yoki «buyurtmadan olib tashlang». Bu qoidalarni siz belgilaysiz, ishlab chiquvchi esa ularni saytga joylaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Muhim",
+     "text": "Tortiladigan mahsulot bor buyurtmada yakuniy summa buyurtma yig'ilgandan keyingina ma'lum bo'ladi. Bunday buyurtmalar uchun to'lov tartibini oldindan belgilab oling: masalan, to'lovni yetkazib berilganda qabul qilish."
     },
     {
      "k": "h2",
-     "text": "Onlayn buyurtma va yetkazib berish — mijoz uchun qulaylik"
+     "text": "Uchinchi hafta: to'lov, Telegram xabarnomasi va qoldiqlar"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn buyurtma va yetkazib berish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Uchinchi haftada integratsiyalar ulanadi. Onlayn to'lov uchun Payme, Click va Uzum yetarli; kuryerga naqd yoki karta orqali to'lash imkoni ham qoladi. Yangi buyurtma yig'uvchining Telegram guruhiga darhol tushishi kerak; buni [buyurtma xabarnomalari uchun Telegram bot](/uz/xizmatlar/telegram-botlar) bajaradi, uning narxi kelishuv asosida belgilanadi. Narx va qoldiqlarni 1C yoki boshqa hisob dasturi bilan sinxronlashtirish mumkin: assortiment katta bo'lib, narxlar tez-tez o'zgarsa, busiz saytdagi narx peshtaxtadagidan orqada qoladi. Bu ish alohida kelishiladi. Mobil ilova va bonus kartalari tizimi boshida kerak emas — ular buyurtmalar oqimi barqarorlashgach qo'shiladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"oziq-ovqat yetkazib berish\" bo'yicha topilish"
+     "text": "To'rtinchi hafta: sinov buyurtmalari va xodimlarni o'rgatish"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"oziq-ovqat yetkazib berish\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Oxirgi hafta — sinov. Xodimlar va yaqinlaringiz saytda haqiqiy buyurtma beradi, siz esa soatga qaraysiz: buyurtma berilganidan eshik oldiga yetib borguncha qancha vaqt o'tdi va u qayerda to'xtab qoldi. Yig'uvchi boshqaruv panelida tugagan tovarni yashirishni, kassir esa onlayn to'langan buyurtmani naqd savdodan ajratishni o'rganadi. Paketlash qoidasini ham kelishib oling: muzlatilgan mahsulot alohida, tuxum va non ustida. Sinovda aniqlangan kamchiliklar tuzatilgach, sayt ochiladi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Ochilgandan keyin: mahalla saytingizni qanday topadi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn buyurtma va yetkazib berish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Dastlabki buyurtmalar qidiruvdan emas, hozirgi xaridorlaringizdan keladi. Kassa yoniga va eshikka sayt manzili yozilgan QR-kod osing, har bir paketga varaqa soling, Telegram kanalingizdagi haftalik aksiyalarni saytdagi tovarga havola bilan bering. Qidiruv keyinroq qo'shiladi: odamlar «mahsulot yetkazib berish Chilonzor», «oziq-ovqat uyga yetkazib berish», «dostavka produktov na dom Tashkent» deb yozadi. Bunday so'rovlar Google va Yandex qidiruvida, shuningdek, Google Maps, Yandex Maps va 2GIS xaritalarida teriladi, shuning uchun xaritadagi kartochkangizga sayt havolasi va yetkazib berish vaqtini qo'shing. Mahsulot yetkazib berish ilovalari bilan ham parallel ishlash mumkin: ular yangi mijoz olib keladi, sayt esa o'z mahallangizdagi doimiy xaridorga xizmat qiladi."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Oziq-ovqat do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn buyurtma va yetkazib berish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Oziq-ovqat do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Peshtaxtadagi narx saytdagidan farq qilsa: tipik xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Butun assortiment suratsiz yuklangan",
+       "d": "Minglab nomdan iborat suratsiz ro'yxatda mijoz kerakli tovarni topa olmaydi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Saytdagi narx peshtaxtadagidan farq qiladi",
+       "d": "Kuryer farqni mijozning eshigi oldida tushuntirishga majbur bo'ladi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Tortiladigan mahsulot dona narxida sotiladi",
+       "d": "Mijoz necha gramm olishini bilmaydi, do'kon esa har bir ortiqcha grammda yutqazadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Almashtirish qoidasi yo'q",
+       "d": "Yig'uvchi har bir yo'q tovar uchun mijozga qo'ng'iroq qiladi yoki o'zicha boshqasini solib yuboradi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Yetkazib berish vaqti aniq aytilmagan",
+       "d": "«Bugun yetkazamiz» degan va'da o'rniga mijoz uyda bo'ladigan aniq vaqt oralig'i kerak."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn buyurtma va yetkazib berish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn buyurtma va yetkazib berish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Narx va muddat: internet-do'kon narxiga nima kiradi"
     },
     {
      "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Katalog, savat hamda Payme, Click va Uzum to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi — yuqoridagi reja shu muddatga mo'ljallangan. Bir nechta filial, har birining o'z qoldig'i, bonus tizimi yoki shaxsiy kabinet kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Hisob dasturi bilan sinxronlashtirish hajmi ham narxga ta'sir qiladi. Hali savatga tayyor bo'lmasangiz, manzil, ish vaqti va haftalik aksiyalar ko'rsatilgan vizitka sayt 4 mln so'mdan boshlanadi. Variantlarni [narxlar sahifasida](/uz/narxlar) solishtirishingiz mumkin. Assortiment va integratsiyalar hajmi bepul maslahatda aniqlanadi, shundan so'ng Innosoft Systems bir kun ichida aniq taklif beradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Oziq-ovqat do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn buyurtma va yetkazib berish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Oziq-ovqat do'koni uchun internet-do'kon qancha turadi?",
+       "a": "Katalog, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Filiallar bir nechta bo'lsa yoki bonus tizimi kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Yakuniy narx tovarlar soni va hisob dasturi bilan sinxronlashtirish hajmiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"oziq-ovqat yetkazib berish\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Do'kondagi hamma tovarni saytga qo'yish shartmi?",
+       "a": "Shart emas. Uyga buyurtma qilinadigan toifalardan boshlang: ichimliklar, sut mahsulotlari, non, un, guruch va yog', meva-sabzavot. Keyin mijozlar saytdagi qidiruvga nima yozayotganiga qarab assortimentni kengaytirasiz. Surati yo'q va narxi tez-tez o'zgaradigan tovarni keyinga qoldirgan ma'qul."
       },
       {
-       "q": "Saytda onlayn buyurtma va yetkazib berish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn buyurtma va yetkazib berish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytni 1C bilan bog'lash majburiymi?",
+       "a": "Majburiy emas. Assortiment kichik bo'lsa, narx va qoldiqni boshqaruv panelida qo'lda yangilash mumkin. Tovarlar ko'p bo'lib, narxlar tez-tez o'zgarsa, 1C yoki boshqa hisob dasturi bilan sinxronlashtirish saytdagi va peshtaxtadagi narx farqining oldini oladi. Bu ish alohida kelishiladi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Yetkazib berish ilovalari bor-ku, o'z saytimiz nimaga kerak?",
+       "a": "Ilovalar yangi mijoz topishga yordam beradi, lekin odatda buyurtmadan komissiya oladi. O'z saytingiz mahallangizdagi doimiy xaridorlar uchun kerak: narx, hudud va aksiyani o'zingiz belgilaysiz, mijozning telefon raqami esa sizda qoladi. Ikkala kanalni bir vaqtda yuritish mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Foydali havolalar",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Oziq-ovqat do'koni uchun sayt",
-    "Oziq-ovqat do'koni sayt yasash",
-    "Oziq-ovqat do'koni veb-sayt",
-    "oziq-ovqat yetkazib berish",
-    "Oziq-ovqat do'koni SEO"
+    "oziq-ovqat do'koni uchun sayt",
+    "oziq-ovqat internet-do'koni yaratish",
+    "mahsulot uyga yetkazib berish sayti",
+    "do'kon uchun onlayn katalog va savat",
+    "internet-do'kon narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт продуктовому магазину? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт продуктовому магазину? Доверие клиентов, онлайн-заказ и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт продуктовому магазину? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт продуктовому магазину? Доверие клиентов, онлайн-заказ и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем продуктовому магазину нужен сайт?",
+   "excerpt": "Пошаговый план для продуктового магазина: от решения до первых заказов на дом. Что подготовить владельцу, какие интеграции нужны, сколько это стоит и сколько занимает времени.",
+   "metaTitle": "Зачем продуктовому магазину сайт: план запуска",
+   "metaDescription": "Сайт для продуктового магазина: каталог, корзина, весовой товар, замены, оплата через Payme и Click. План запуска за 3–4 недели, цена от 15 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт продуктовому магазину? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Продуктовый магазин» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «доставка продуктов» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт продуктовому магазину и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем продуктовому магазину нужен сайт",
+   "lead": "Вечер. Кассир держит в одной руке телефон, в другой — корзину покупателя: постоянный клиент звонит и диктует список продуктов на дом. Очередь ждёт, а третий товар из списка записан на бумажке неправильно. Так начинают доставку многие продуктовые магазины у дома. Сайт забирает эту работу у кассы и наводит в ней порядок.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен продуктовому магазину, чтобы принимать заказы на дом без телефона: клиент выбирает товары в каталоге, кладёт их в корзину, указывает время доставки и платит через Payme, Click или Uzum либо курьеру. Сборщик получает готовый список, а кассир не отвлекается от покупателя в очереди. Для этого нужен [интернет-магазин с каталогом и корзиной](/ru/uslugi/internet-magazini): в Innosoft Systems он стоит от 15 млн сум и делается за 3–4 недели. Такой сайт нужен не каждому магазину: он оправдан, если вы уже возите продукты на дом или у вас есть сотрудник, который этим займётся. Ниже — план по этапам от решения до первого заказа, с указанием того, что на каждом этапе требуется от вас."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Готов ли ваш магазин к онлайн-продажам: три вопроса"
+    },
+    {
+     "k": "p",
+     "text": "Прежде чем начинать, ответьте себе на три вопроса. Первый: приходят ли уже заказы по телефону или в Telegram? Если да, спрос есть, и сайт наведёт в этих заказах порядок. Второй: кто собирает заказ и кто его везёт? Кассир не может одновременно продавать и собирать пакеты. Третий: ведётся ли товар в учётной программе с названием, штрихкодом и ценой? Если да, наполнить каталог намного проще. Если же магазин маленький и почти все покупатели живут на той же улице и заходят по пути, не спешите с интернет-магазином: хватит карточки на картах и Telegram-канала с акциями."
+    },
+    {
+     "k": "h2",
+     "text": "Подготовительный этап: ассортимент, зона доставки и сборщик"
+    },
+    {
+     "k": "p",
+     "text": "До того как разработчики начнут работу, несколько решений принимаете вы. Без них сайт получится красивым, но путаница начнётся с первого же заказа."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Стартовый ассортимент",
+       "d": "Выберите не всё, а то, что заказывают на дом: воду и напитки, молочные продукты, хлеб, муку, рис и масло, овощи и фрукты, товары для дома."
       },
       {
-       "t": "Онлайн-заказ и доставка — удобство для клиента"
+       "t": "Зона и время доставки",
+       "d": "Решите, в какие махалли вы возите, с которого и до которого часа, какова минимальная сумма заказа и стоимость доставки."
       },
       {
-       "t": "Поиск в Google по запросу «доставка продуктов»"
+       "t": "Сборщик и курьер",
+       "d": "Определите, кто собирает заказ, кто везёт и кто подменяет их в выходной."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Список товаров",
+       "d": "Выгрузите из учётной программы список с названиями, штрихкодами, единицами измерения и ценами."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Первая неделя: структура каталога и карточки товаров"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Продуктовый магазин» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "В первую неделю согласовываются структура и дизайн сайта. Разделы лучше строить так же, как стоят полки в магазине: молоко клиент ищет в «Молочных продуктах», стиральный порошок — в «Товарах для дома». В карточке товара есть фото, полное название, вес или объём, цена и единица измерения — штука или килограмм. Ваша задача на этой неделе — фотографии: фасованный товар вы снимаете сами на белом фоне или запрашиваете снимки у поставщика, а овощи и фрукты фотографируете такими, какими они лежат у вас. Товар без фото в первую версию лучше не включать."
+    },
+    {
+     "k": "h2",
+     "text": "Вторая неделя: корзина, весовой товар и правило замены"
+    },
+    {
+     "k": "p",
+     "text": "На второй неделе собираются корзина и страница оформления заказа: адрес, интервал доставки, комментарий. Здесь же решаются две трудности, характерные именно для продуктового магазина. Первая — весовой товар: клиент заказывает килограмм мяса, а на весах выходит килограмм сто. На сайте рядом с таким товаром указано, что итоговая сумма уточняется после взвешивания. Вторая — замены: что делать, если товар закончился? При оформлении клиент выбирает один из трёх вариантов: «замените похожим», «позвоните мне» или «уберите из заказа». Эти правила задаёте вы, а разработчик переносит их на сайт."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Важно",
+     "text": "В заказе с весовым товаром итоговая сумма известна только после сборки. Заранее определите порядок оплаты таких заказов: например, принимать оплату при доставке."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заказ и доставка — удобство для клиента"
+     "text": "Третья неделя: оплата, уведомления в Telegram и остатки"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заказ и доставка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "На третьей неделе подключаются интеграции. Для онлайн-оплаты достаточно Payme, Click и Uzum; остаётся и оплата курьеру — наличными или картой. Новый заказ должен сразу попадать в Telegram-группу сборщика; это делает [Telegram-бот для уведомлений о заказах](/ru/uslugi/telegram-boty), стоимость которого определяется по договорённости. Цены и остатки можно синхронизировать с 1С или другой учётной программой: если ассортимент большой и цены меняются часто, без этого цена на сайте отстаёт от цены на полке. Эта работа обсуждается отдельно. Мобильное приложение и система бонусных карт на старте не нужны — их добавляют, когда поток заказов становится стабильным."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «доставка продуктов»"
+     "text": "Четвёртая неделя: тестовые заказы и обучение сотрудников"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «доставка продуктов» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Последняя неделя — тестирование. Сотрудники и ваши близкие делают на сайте настоящие заказы, а вы смотрите на часы: сколько времени прошло от заказа до двери и где он застрял. Сборщик учится скрывать в панели управления закончившийся товар, кассир — отделять заказы, оплаченные онлайн, от продаж за наличные. Договоритесь и о правилах упаковки: заморозка отдельно, яйца и хлеб сверху. Когда найденные на тесте недочёты исправлены, сайт открывается."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "После запуска: как махалля узнаёт о вашем сайте"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заказ и доставка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Первые заказы приходят не из поиска, а от ваших нынешних покупателей. Повесьте у кассы и на двери QR-код с адресом сайта, кладите листовку в каждый пакет, а еженедельные акции в Telegram-канале давайте со ссылкой на товар на сайте. Поиск подключается позже: люди вводят «доставка продуктов на дом Ташкент», «продукты с доставкой Юнусабад», «mahsulot yetkazib berish Chilonzor». Такие запросы задают в Google и Яндексе, а также в Google Maps, Яндекс Картах и 2GIS, поэтому добавьте в карточку на картах ссылку на сайт и часы доставки. Параллельно можно работать и с приложениями доставки продуктов: они приводят новых клиентов, а сайт обслуживает постоянных покупателей из вашей махалли."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Продуктовый магазин», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заказ и доставка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Цена на полке не совпадает с сайтом: типичные ошибки"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Весь ассортимент загружен без фото",
+       "d": "В списке из тысяч позиций без картинок клиент не находит нужный товар."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Цена на сайте отличается от цены на полке",
+       "d": "Курьеру приходится объяснять разницу у двери клиента."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Весовой товар продаётся по цене за штуку",
+       "d": "Клиент не знает, сколько граммов получит, а магазин теряет на каждом лишнем грамме."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Нет правила замены",
+       "d": "Сборщик звонит клиенту из-за каждой отсутствующей позиции или кладёт другой товар на своё усмотрение."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Не названо точное время доставки",
+       "d": "Вместо обещания «привезём сегодня» нужен интервал, в который клиент будет дома."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заказ и доставка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заказ и доставка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Цена и срок: что входит в строку «интернет-магазин»"
     },
     {
      "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Интернет-магазин с каталогом, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум и делается за 3–4 недели — план выше рассчитан на этот срок. Если нужны несколько филиалов со своими остатками, бонусная система или личный кабинет, расширенный вариант стоит от 30 млн сум. На цену влияет и объём синхронизации с учётной программой. Если к корзине вы пока не готовы, сайт-визитка с адресом, часами работы и акциями недели стоит от 4 млн сум. Сравнить строки можно [на странице цен](/ru/tseny). Объём ассортимента и интеграций уточняется на бесплатной консультации, после которой Innosoft Systems в течение дня даёт конкретное предложение."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт продуктовому магазину?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заказ и доставка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит интернет-магазин для продуктового магазина?",
+       "a": "Интернет-магазин с каталогом, корзиной и онлайн-оплатой стоит от 15 млн сум и делается за 3–4 недели. С несколькими филиалами или бонусной системой расширенный вариант стоит от 30 млн сум. Итоговая цена зависит от числа товаров и объёма синхронизации с учётной программой."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «доставка продуктов» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Обязательно ли выкладывать на сайт весь ассортимент?",
+       "a": "Нет. Начните с категорий, которые заказывают на дом: напитки, молочные продукты, хлеб, мука, рис и масло, овощи и фрукты. Потом расширяйте ассортимент, глядя на то, что клиенты вводят в поиске на сайте. Товары без фото и с часто меняющейся ценой лучше отложить."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заказ и доставка»?",
-       "a": "Да, мы подключим «онлайн-заказ и доставка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли связывать сайт с 1С?",
+       "a": "Не обязательно. При небольшом ассортименте цены и остатки можно обновлять вручную в панели управления. Если товаров много и цены меняются часто, синхронизация с 1С или другой учётной программой избавляет от расхождений между сайтом и полкой. Эта работа обсуждается отдельно."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Зачем свой сайт, если есть приложения доставки?",
+       "a": "Приложения помогают находить новых клиентов, но, как правило, берут комиссию с заказа. Свой сайт нужен для постоянных покупателей из вашей махалли: цены, зону и акции задаёте вы, а телефон клиента остаётся у вас. Оба канала можно вести одновременно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Полезные ссылки",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Сайты-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт продуктовому магазину",
-    "создание сайта продуктовому магазину",
-    "Продуктовый магазин сайт",
-    "доставка продуктов",
-    "SEO продуктовому магазину"
+    "сайт для продуктового магазина",
+    "интернет-магазин продуктов создать",
+    "доставка продуктов на дом сайт",
+    "онлайн-каталог для магазина у дома",
+    "сколько стоит интернет-магазин"
    ]
   },
   "en": {
    "title": "Why does a grocery store need a website?",
-   "excerpt": "Why does a grocery store need a website? Customer trust, online order and delivery, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a grocery store need a website?",
-   "metaDescription": "Why does a grocery store need a website? Customer trust, online order and delivery, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A stage-by-stage plan for a grocery store, from the decision to the first home delivery orders: what the owner prepares, which integrations to connect, cost and timing.",
+   "metaTitle": "Why does a grocery store need a website? Launch plan",
+   "metaDescription": "A website for a grocery store: catalogue, basket, weighed goods, substitutions, Payme and Click payment. A 3–4 week launch plan, from 15 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a grocery store need a website?",
-   "lead": "Owners of a grocery store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"grocery delivery\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a grocery store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a grocery store need a website",
+   "lead": "It is evening, and the cashier has a phone in one hand and a customer's basket in the other: a regular is calling to dictate a shopping list for home delivery. The queue waits, and the third item on the list has been written down wrong. This is how many neighbourhood grocery stores start delivering. A website takes this work away from the till and puts it in order.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "A grocery store needs a website to take home delivery orders without the phone: the customer picks goods from the catalogue, adds them to the basket, chooses a delivery time and pays through Payme, Click or Uzum, or pays the courier. The picker gets a finished list, and the cashier is not pulled away from the customer in the queue. This calls for [an online store with a catalogue and basket](/en/services/e-commerce): at Innosoft Systems it starts from 15 million UZS and takes 3–4 weeks. Not every store needs one: it pays off if you already deliver to homes or have a member of staff to start doing so. Below is a stage-by-stage plan from the decision to the first order, with what is required from you at each stage."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "Is your store ready to sell online? Three questions"
+    },
+    {
+     "k": "p",
+     "text": "Before you start, answer three questions. First: do orders already come in by phone or on Telegram? If so, the demand exists and a site will put it in order. Second: who picks the order and who delivers it? A cashier cannot sell and pack bags at the same time. Third: are your goods recorded in accounting software with a name, barcode and price? If so, filling the catalogue is much easier. But if the store is small and nearly all customers live on the same street and drop in as they pass, do not rush into an online store: a map listing and a Telegram channel with promotions are enough."
+    },
+    {
+     "k": "h2",
+     "text": "Preparation stage: range, delivery zone and picker"
+    },
+    {
+     "k": "p",
+     "text": "Before the developers begin, several decisions are yours to make. Without them the site will look good, but confusion will start with the very first order."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Starting range",
+       "d": "Do not list everything; choose what people order for home delivery: water and drinks, dairy, bread, flour, rice and oil, fruit and vegetables, household goods."
       },
       {
-       "t": "Online order and delivery — convenience for the client"
+       "t": "Delivery zone and hours",
+       "d": "Which neighbourhoods you deliver to, from what time until what time, the minimum order and the delivery fee."
       },
       {
-       "t": "Being found on Google for \"grocery delivery\""
+       "t": "Picker and courier",
+       "d": "Decide who picks the order, who delivers it and who covers for them on a day off."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Product list",
+       "d": "Export a list from your accounting software with names, barcodes, units of measure and prices."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Week one: catalogue structure and product cards"
     },
     {
      "k": "p",
-     "text": "Before choosing a grocery store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "In the first week the structure and design of the site are agreed. Sections are best arranged the way the shelves are laid out in the store: a customer looks for milk under \"Dairy\" and washing powder under \"Household goods\". Each product card has a photo, full name, weight or volume, price and unit: per item or per kilogram. Your task this week is the photos: you shoot packaged goods on a white background yourself or ask the supplier for images, and photograph fruit and vegetables as they actually look in your store. Goods without a photo are better left out of the first version."
+    },
+    {
+     "k": "h2",
+     "text": "Week two: basket, weighed goods and the substitution rule"
+    },
+    {
+     "k": "p",
+     "text": "In the second week the basket and checkout page are built: address, delivery slot, comment. Two difficulties specific to a grocery store are settled here. The first is weighed goods: the customer orders a kilogram of meat, and the scales show a kilogram and a hundred grams. On the site such goods carry a note that the final total is confirmed after weighing. The second is substitutions: what happens if an item has run out? At checkout the customer chooses one of three options: \"replace with a similar item\", \"call me\" or \"remove it from the order\". You set these rules, and the developer builds them into the site."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Important",
+     "text": "In an order with weighed goods the final total is known only after picking. Decide in advance how such orders are paid for: for example, by taking payment on delivery."
     },
     {
      "k": "h2",
-     "text": "Online order and delivery — convenience for the client"
+     "text": "Week three: payment, Telegram notifications and stock"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online order and delivery\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "In the third week the integrations are connected. Payme, Click and Uzum are enough for online payment; paying the courier in cash or by card remains an option. A new order should land in the picker's Telegram group at once; [a Telegram bot for order notifications](/en/services/telegram-bots) does this and is priced individually. Prices and stock can be synchronised with 1C or other accounting software: with a large range and frequent price changes, the price on the site otherwise lags behind the price on the shelf. This work is agreed separately. A mobile app and a bonus card scheme are not needed at the start; they are added once orders are steady."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"grocery delivery\""
+     "text": "Week four: test orders and staff training"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"grocery delivery\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The last week is for testing. Staff and people close to you place real orders on the site while you watch the clock: how long it took from order to door and where it got stuck. The picker learns to hide a sold-out item in the admin panel, and the cashier learns to separate orders paid online from cash sales. Agree the packing rules too: frozen goods separately, eggs and bread on top. Once the faults found in testing are fixed, the site opens."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "After launch: how the neighbourhood finds your site"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online order and delivery, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "The first orders come not from search but from your existing customers. Put a QR code with the site address by the till and on the door, drop a leaflet into every bag, and post the weekly promotions in your Telegram channel with a link to the product on the site. Search comes into play later: people type \"mahsulot yetkazib berish Chilonzor\" (grocery delivery in Chilanzar) or \"dostavka produktov na dom Tashkent\" (home grocery delivery in Tashkent). They search on Google and Yandex, and on Google Maps, Yandex Maps and 2GIS, so add the site link and delivery hours to your map listing. You can also work with grocery delivery apps in parallel: they bring new customers, while the site serves the regulars from your own neighbourhood."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a grocery store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online order and delivery, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "The shelf price differs from the site price: typical mistakes"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "The whole range is uploaded without photos",
+       "d": "In a list of thousands of items without pictures, the customer cannot find what they need."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "The site price differs from the shelf price",
+       "d": "The courier has to explain the difference at the customer's door."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Weighed goods are sold at a per-item price",
+       "d": "The customer does not know how many grams they will get, and the store loses on every extra gram."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "There is no substitution rule",
+       "d": "The picker calls the customer about every missing item or puts in something else at their own discretion."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "No exact delivery time is given",
+       "d": "Instead of the promise \"we will deliver today\", the customer needs a slot when they will be at home."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online order and delivery or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online order and delivery on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "Cost and timing: what the online store price includes"
     },
     {
      "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "An online store with a catalogue, a basket and payment through Payme, Click and Uzum starts from 15 million UZS and takes 3–4 weeks; the plan above is built around that timing. If you need several branches with their own stock, a bonus scheme or a client account, the extended version starts from 30 million UZS. The amount of synchronisation with your accounting software also affects the price. If you are not ready for a basket yet, a business-card site with the address, opening hours and weekly promotions starts from 4 million UZS. You can compare the options on [the pricing page](/en/pricing). The range and the integrations are clarified at a free consultation, after which Innosoft Systems sends a quote within one day."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a grocery store cost?",
-       "a": "The price depends on the number of pages, the \"online order and delivery\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does an online store for a grocery shop cost?",
+       "a": "An online store with a catalogue, a basket and online payment starts from 15 million UZS and takes 3–4 weeks. If you have several branches or want a bonus scheme, the extended version starts from 30 million UZS. The final price depends on the number of products and the amount of synchronisation with your accounting software."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"grocery delivery\" and isn't yours. A website gives full control and trust."
+       "q": "Do we have to put the whole range on the site?",
+       "a": "No. Start with the categories people order for home delivery: drinks, dairy, bread, flour, rice and oil, fruit and vegetables. Then widen the range by looking at what customers type into the site search. Goods without photos or with frequently changing prices are better left for later."
       },
       {
-       "q": "Will the site have online order and delivery?",
-       "a": "Yes, we add online order and delivery on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Is linking the site to 1C compulsory?",
+       "a": "No. With a small range you can update prices and stock by hand in the admin panel. If there are many products and prices change often, synchronisation with 1C or other accounting software prevents differences between the site and the shelf. This work is agreed separately."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Why have our own site when delivery apps exist?",
+       "a": "Apps help you find new customers, but they usually take a commission on the order. Your own site is for the regulars in your neighbourhood: you set the prices, the zone and the promotions, and the customer's phone number stays with you. You can run both channels at once."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful links",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a grocery store",
-    "grocery store website",
-    "grocery delivery",
-    "grocery store SEO",
-    "grocery store online"
+    "online grocery store development",
+    "home grocery delivery website",
+    "online catalogue for a neighbourhood shop",
+    "online store cost Uzbekistan"
    ]
   }
  }

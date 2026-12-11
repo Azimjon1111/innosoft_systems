@@ -6,7 +6,8 @@
   "en": "why-sanatorium-needs-a-website"
  },
  "date": "2026-05-11",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,567 @@
  ],
  "content": {
   "uz": {
-   "title": "Sanatoriy biznesiga nega veb-sayt kerak?",
-   "excerpt": "Sanatoriy uchun veb-sayt nega zarur? Mijoz ishonchi, yo'llanma bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Sanatoriy biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Sanatoriy uchun veb-sayt nega zarur? Mijoz ishonchi, yo'llanma bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Sanatoriyga nega veb-sayt kerak?",
+   "excerpt": "Sanatoriy sayti mavsumdan tashqari davrda xonalarni to'ldirishga, yo'llanmani to'g'ridan-to'g'ri sotishga va qabul bo'limini bir xil savollardan xalos qilishga yordam beradi.",
+   "metaTitle": "Sanatoriyga nega sayt kerak: bron, narx va xarajat",
+   "metaDescription": "Sanatoriy sayti nima beradi: mavsumdan tashqari bron, yo'llanma tarkibi va narxlar sahifasi, oldindan to'lov. Korporativ sayt 8 mln so'mdan, 2–3 haftada.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Sanatoriy biznesiga nega veb-sayt kerak?",
-   "lead": "Sanatoriy egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"sanatoriy O'zbekiston\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Sanatoriy biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Sanatoriyga nega veb-sayt kerak",
+   "lead": "Yozda sanatoriyda bo'sh joy topilmaydi, noyabrda esa xonalarning bir qismi bo'sh turadi. Qabul bo'limi telefonda har kuni bir xil savollarga javob beradi: yo'llanmaga nima kiradi, bir kunlik narx qancha, qanday yetib boriladi. Mehmonlarning bir qismi vositachi orqali keladi va tushumning bir ulushi unda qoladi. Sayt aynan shu uch nuqtada pulga ta'sir qiladi. Quyida ularning har birini o'z raqamlaringiz bilan hisoblab ko'rasiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Sanatoriyga sayt uch narsa uchun kerak: mavsumdan tashqari oylarda bo'sh xonalarni to'ldirish, yo'llanmani vositachisiz sotish va qabul bo'limi vaqtini tejash. Mehmon saytda xona toifalarini suratlari bilan ko'radi, yo'llanmaga nima kirishini o'qiydi, o'z sanasi uchun narxni bilib oladi va ariza qoldiradi. Buning uchun bir sahifali landing kamlik qiladi: xonalar, dasturlar, narxlar, yo'l va tashkilotlar uchun bo'lim alohida sahifalarni talab qiladi. Shuning uchun sanatoriyga [ko'p sahifali korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Sanatoriyda narxlar mavsumga qarab o'zgargani uchun ularni o'zingiz tahrirlaydigan boshqaruv panelli variant qulayroq, u 18 mln so'mdan boshlanadi. Saytni uch tilda tayyorlash mumkin: o'zbek va rus tillari mahalliy mehmonlar uchun, ingliz tili chet eldan keluvchilar uchun."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Mavsumdan tashqari bo'sh turgan xonalar sizga qanchaga tushadi?"
+    },
+    {
+     "k": "p",
+     "text": "Sanatoriyning asosiy xarajatlari mehmon bor-yo'qligidan qat'i nazar davom etadi: bino isitiladi, oshxona ishlaydi, xodimlar maosh oladi. Shuning uchun sotilmay qolgan har bir o'rin-kun qaytarib bo'lmaydigan tushumdir. Yozda xonalar o'zi to'ladi, sayt bu davrda ko'p narsa qo'shmaydi. Uning ishi kuz, qish va erta bahorga to'g'ri keladi: aynan shu paytda odamlar «qishda sanatoriy narxlari» yoki «ota-onam uchun yo'llanma» deb qidiradi va sizning mavsumiy narxingizni ko'rishi kerak."
+    },
+    {
+     "k": "p",
+     "text": "Yo'qotishni o'zingiz hisoblang. O'tgan yilning eng sust uch oyini oling. Har bir oy uchun bo'sh qolgan o'rinlar sonini kunlar soniga ko'paytiring, natijani esa o'sha mavsumdagi bir kunlik o'rtacha narxga ko'paytiring. Chiqqan summa mavsumdan tashqari olinmay qolgan tushumdir. Endi uni sayt narxi bilan solishtiring: sayt shu o'rinlarning kichik bir qismini to'ldirsa ham, xarajat qancha vaqtda qoplanishini ko'rasiz. Bu hisob va'da emas, qaror qabul qilish uchun o'lchov."
+    },
+    {
+     "k": "h2",
+     "text": "Vositachiga to'lanadigan haq va to'g'ridan-to'g'ri bron"
+    },
+    {
+     "k": "p",
+     "text": "Turagentliklar va bron platformalari sanatoriyga mehmon olib keladi, lekin odatda har bir sotilgan yo'llanmadan haq oladi. Ulardan voz kechish shart emas. Ammo mehmon sanatoriy nomini eshitib, uni Google'da qidirsa-yu, sizning saytingizni topmasa, yana vositachi sahifasiga o'tadi va siz o'zingizni allaqachon bilgan mijoz uchun ham haq to'laysiz. Hisoblash oson: bir yilda vositachilar orqali sotilgan yo'llanmalar summasini ularga beriladigan ulushga ko'paytiring. Shu mehmonlarning nechtasi sizni nomingiz bilan qidirganini qabul bo'limidan so'rang: sayt birinchi navbatda aynan ularni to'g'ridan-to'g'ri bronga qaytaradi."
+    },
+    {
+     "k": "h2",
+     "text": "Qabul bo'limi kuniga necha marta bir xil savolga javob beradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bir hafta davomida qabul bo'limiga kelgan qo'ng'iroqlar va Telegram xabarlarini yozib boring. Savollarning ko'pi takrorlanadi: bir kunlik narx qancha, yo'llanmaga ovqat va muolajalar kiradimi, o'zi bilan qanday hujjat olish kerak, Toshkentdan qanday yetib boriladi. Har bir javobga bir necha daqiqa ketadi, navbatdagi qo'ng'iroq esa bu vaqtda javobsiz qoladi. Saytdagi «Yo'llanma tarkibi» va «Savol-javob» sahifalari bu savollarga xodimsiz javob beradi. Kechqurun va dam olish kunlari kelgan arizalar forma orqali saqlanib qoladi, ertalab xodim tayyor ro'yxat bilan ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Mehmon sanatoriyni qanday qidiradi va aslida kim tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Sanatoriyni ko'pincha mehmonning o'zi emas, uning farzandi tanlaydi: ota-onasi uchun joy qidiradi, narxlarni solishtiradi va to'lovni ham o'zi qiladi. U Google yoki Yandex'da «Toshkent viloyati sanatoriylari narxlari» yoki «ota-ona uchun sanatoriy» kabi so'rovlarni yozadi, keyin Google Maps, Yandex Maps yoki 2GISda joylashuv va sharhlarni ko'radi. Instagram va Telegram kanal hudud va xonalarni ko'rsatish uchun yaxshi, lekin u yerda mavsumiy narxlar jadvalini topish qiyin. Ikkinchi guruh — tashkilotlar va kasaba uyushmalari: ular xodimlari uchun yo'llanma oladi va rekvizitlar hamda rasmiy narxlar ro'yxatini izlaydi. Qo'shni davlatlardan keladigan mehmonlar uchun saytning ruscha versiyasi zarur."
+    },
+    {
+     "k": "h2",
+     "text": "Sanatoriy saytining qaysi sahifalari bron keltiradi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Xonalar",
+       "d": "Har bir toifa alohida: haqiqiy suratlar, necha kishilik ekani, xonada nima borligi va bir kunlik narx."
       },
       {
-       "t": "Yo'llanma bron qilish — mijoz uchun qulaylik"
+       "t": "Yo'llanma tarkibi",
+       "d": "Yashash, ovqatlanish va muolajalardan nimasi narxga kiradi, nimasi alohida to'lanadi."
       },
       {
-       "t": "Google'da \"sanatoriy O'zbekiston\" bo'yicha topilish"
+       "t": "Mavsumiy narxlar jadvali",
+       "d": "Oylar bo'yicha narxlar matn ko'rinishida: mehmon o'z sanasini topib, summani o'zi hisoblaydi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Dasturlar va muolajalar",
+       "d": "Sanatoriy yo'nalishlari va muolajalar ro'yxati; ularni shifokor joyida tayinlashi aniq yozilgan."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Qanday yetib boriladi",
+       "d": "Xarita, yo'l tavsifi, transfer bor-yo'qligi, kelish va ketish vaqti."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Tashkilotlar uchun",
+       "d": "Rekvizitlar, shartnoma tuzish tartibi va guruh arizasi uchun alohida forma."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "To'lov, Telegram bot va CRM: sanatoriyga qaysi biri kerak"
     },
     {
      "k": "p",
-     "text": "Sanatoriy xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Birinchi zarur narsa — bron arizasi formasi: sanalar, mehmonlar soni, xona toifasi va telefon raqami. Ariza qabul bo'limining Telegramiga darhol tushishi uchun [arizalarni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar) ulanadi; bunday botning narxi kelishuv asosida belgilanadi. Payme, Click yoki Uzum orqali oldindan to'lovni ham sozlash mumkin: mehmon joyni band qilib qo'yadi, bron qilib kelmay qolish hollari esa kamayadi. Xonalar bandligini real vaqtda ko'rsatadigan onlayn bron tizimi alohida veb-ilova hisoblanadi, uni xonalar hisobi tartibga keltirilgandan keyin qo'shgan ma'qul. Savat va internet-do'kon sanatoriyga kerak emas. CRM tizimi esa arizalar va tashkilotlar bilan shartnomalarni daftarda yuritib bo'lmay qolganda kerak bo'ladi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Ehtiyot bo'ling",
+     "text": "Muolajalar tavsifida natija va'da qilmang va tashxis qo'ymang. Sanatoriy tibbiy faoliyat bilan bog'liq, shuning uchun saytdagi matnlar ushbu faoliyat uchun amaldagi talablarga mos bo'lishi kerak. Matnlarni e'lon qilishdan oldin bosh shifokor va yuristga ko'rsatib oling."
     },
     {
      "k": "h2",
-     "text": "Yo'llanma bron qilish — mijoz uchun qulaylik"
+     "text": "Sanatoriy sayti qancha turadi va xarajat qachon qoplanadi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi yo'llanma bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Sanatoriy uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxlar yiliga bir necha marta o'zgarsa, boshqaruv panelli variantni tanlagan ma'qul: u 18 mln so'mdan boshlanadi, lekin jadvalni dasturchisiz o'zingiz yangilaysiz. Faqat bitta mavsumiy taklifni sinab ko'rmoqchi bo'lsangiz, 4 mln so'mdan boshlanadigan landingdan boshlash mumkin. Savdo bo'limi uchun CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Barcha variantlar [narxlar sahifasida](/uz/narxlar) yonma-yon keltirilgan. Yakuniy summa sahifalar soni, tillar va ulanadigan to'lov tizimlariga bog'liq. Uni yuqoridagi uch hisob bilan solishtiring: bo'sh o'rin-kunlar, vositachilar haqi va javobsiz qolgan qo'ng'iroqlar."
     },
     {
      "k": "h2",
-     "text": "Google'da \"sanatoriy O'zbekiston\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"sanatoriy O'zbekiston\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Yo'llanma bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Sanatoriy uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, yo'llanma bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Sanatoriy biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Sanatoriy saytlarida uchraydigan odatiy xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Narxlar surat yoki PDF ko'rinishida",
+       "d": "Telefonda o'qish qiyin, qidiruv tizimlari ham bunday jadvalni oddiy matndan yomonroq tushunadi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "O'tgan mavsum narxlari qolib ketgan",
+       "d": "Mehmon bir summani ko'rib keladi, qabul bo'limida boshqasini eshitadi va ishonch yo'qoladi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Suratlar xona toifasiga mos emas",
+       "d": "«Lyuks» sahifasida eng yaxshi xona suratga olingan, standart xonaning esa surati umuman yo'q."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "«Narxni telefon orqali bilib oling»",
+       "d": "Farzand uchta sanatoriyni solishtiradi va odatda avval narxi ko'rsatilganiga qo'ng'iroq qiladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, yo'llanma bron qilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga yo'llanma bron qilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
+     "text": "Sayt sanatoriy uchun nimani hal qilmaydi"
     },
     {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt eskirgan xonalarni, sovuq ovqatni yoki xodimlarning qo'pol muomalasini yashira olmaydi: mehmon kelib o'zi ko'radi va xaritalarda sharh qoldiradi. Qidiruvdan mehmon kelishi ham darhol boshlanmaydi: sahifalar qidiruv tizimlarida ko'rinishi uchun odatda bir necha oy kerak, shuning uchun saytni sust mavsumdan ancha oldin ishga tushirgan ma'qul. Agar barcha o'rinlar yil bo'yi tashkilotlar bilan tuzilgan shartnomalar bo'yicha band bo'lsa, katta saytga shoshilmasangiz ham bo'ladi: rekvizitlar va aloqa ma'lumotlari yozilgan ixcham sayt yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Sanatoriy biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, yo'llanma bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Sanatoriy uchun sayt qancha turadi?",
+       "a": "Ko'p sahifali korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxlar va xonalarni o'zingiz tahrirlaydigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Yakuniy narx sahifalar soni, tillar va onlayn to'lov ulanishiga bog'liq. Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"sanatoriy O'zbekiston\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Bron platformalarida bormiz, yana sayt nimaga kerak?",
+       "a": "Platformalar sizni bilmagan mehmonni olib keladi va bu foydali. Lekin sanatoriy nomini bilib, uni qidirgan mehmon sizning saytingizni topmasa, yana vositachi orqali bron qiladi. Sayt bunday mehmonlarga to'g'ridan-to'g'ri ariza qoldirish imkonini beradi, mavsumiy narxlar va yo'llanma tarkibini esa siz xohlagan ko'rinishda ko'rsatadi."
       },
       {
-       "q": "Saytda yo'llanma bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, yo'llanma bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Muolajalar haqida saytda nima yozish mumkin?",
+       "a": "Muolajalar ro'yxatini, ular qayerda va qanday tartibda o'tkazilishini, yo'llanma narxiga kirishini yoki alohida to'lanishini yozing. Natija va'da qilmang, muayyan kasalliklardan davolanish kafolatini bermang. Matnlar tibbiy faoliyat uchun amaldagi talablarga mos bo'lishi kerak, shuning uchun ularni e'lon qilishdan oldin shifokor va yuristga ko'rsating."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt qachondan mehmon keltira boshlaydi?",
+       "a": "Sanatoriyni nomi bilan qidirganlar saytni odatda ishga tushgandan keyingi birinchi haftalardayoq topadi. «Tog'dagi sanatoriy narxlari» kabi umumiy so'rovlar bo'yicha ko'rinish uchun esa, qoida tariqasida, bir necha oy va SEO ishlari kerak bo'ladi. Shuning uchun xaritalardagi kartochkalarni saytga darhol bog'lash ma'qul."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Sanatoriy uchun sayt",
-    "Sanatoriy sayt yasash",
-    "Sanatoriy veb-sayt",
-    "sanatoriy O'zbekiston",
-    "Sanatoriy SEO"
+    "sanatoriy uchun sayt",
+    "sanatoriy sayti yaratish",
+    "sanatoriy onlayn bron",
+    "sanatoriy sayti narxi",
+    "yo'llanma onlayn sotish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт санаторию? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт санаторию? Доверие клиентов, бронь путёвок, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт санаторию? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт санаторию? Доверие клиентов, бронь путёвок, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем санаторию сайт?",
+   "excerpt": "Сайт санатория помогает заполнять номера в межсезонье, продавать путёвки напрямую и разгружать отдел бронирования от одних и тех же вопросов. Разбираем по деньгам.",
+   "metaTitle": "Зачем санаторию сайт: бронь, цены и окупаемость",
+   "metaDescription": "Что даёт сайт санаторию: бронь в межсезонье, страница с составом путёвки и ценами, предоплата онлайн. Корпоративный сайт от 8 млн сум, срок 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт санаторию? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Санаторий» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «санаторий Узбекистан» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт санаторию и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем санаторию сайт",
+   "lead": "Летом в санатории нет свободных мест, а в ноябре часть номеров пустует. Отдел бронирования каждый день отвечает по телефону на одни и те же вопросы: что входит в путёвку, сколько стоят сутки, как добраться. Часть гостей приходит через посредников, и доля выручки остаётся у них. Сайт влияет на деньги именно в этих трёх точках. Ниже показано, как посчитать каждую из них на своих цифрах.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен санаторию для трёх вещей: заполнять номера в межсезонье, продавать путёвки без посредника и экономить время отдела бронирования. На сайте гость видит категории номеров с фотографиями, читает, что входит в путёвку, узнаёт цену на свои даты и оставляет заявку. Одностраничного лендинга для этого мало: номера, программы, цены, дорога и раздел для организаций требуют отдельных страниц. Поэтому санаторию подходит [многостраничный корпоративный сайт](/ru/uslugi/korporativnye-sayty). В Innosoft Systems такой сайт стоит от 8 млн сум и делается за 2–3 недели. Цены в санатории меняются по сезонам, поэтому удобнее вариант с админ-панелью, где вы правите их сами, — он стоит от 18 млн сум. Сайт можно сделать на трёх языках: узбекский и русский нужны местным гостям, английский — тем, кто едет из-за рубежа."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Во сколько вам обходятся номера, пустующие в межсезонье?"
+    },
+    {
+     "k": "p",
+     "text": "Основные расходы санатория идут независимо от того, есть гости или нет: корпус отапливается, кухня работает, персонал получает зарплату. Поэтому каждый непроданный койко-день — это выручка, которую уже не вернуть. Летом номера заполняются сами, и сайт в этот период мало что добавит. Его работа приходится на осень, зиму и раннюю весну: именно тогда люди набирают «санаторий зимой цены» или «путёвка для родителей» и должны увидеть ваш сезонный тариф."
+    },
+    {
+     "k": "p",
+     "text": "Посчитайте потери сами. Возьмите три самых слабых месяца прошлого года. Для каждого умножьте число пустовавших мест на количество дней, а результат — на среднюю цену суток в этом сезоне. Получится выручка, недополученная в межсезонье. Теперь сравните её со стоимостью сайта: даже если он заполнит небольшую часть этих мест, вы увидите, за какой срок окупятся расходы. Этот расчёт — не обещание, а мерка для принятия решения."
+    },
+    {
+     "k": "h2",
+     "text": "Вознаграждение посредников и прямое бронирование"
+    },
+    {
+     "k": "p",
+     "text": "Турагентства и площадки бронирования приводят в санаторий гостей, но обычно берут вознаграждение с каждой проданной путёвки. Отказываться от них не нужно. Но если гость услышал название санатория, ищет его в Google и не находит ваш сайт, он снова попадает на страницу посредника — и вы платите за клиента, который и так вас знал. Считается это просто: сумму путёвок, проданных за год через посредников, умножьте на долю, которую вы им отдаёте. Спросите в отделе бронирования, сколько таких гостей искали вас по названию: сайт в первую очередь возвращает в прямую бронь именно их."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько раз в день отдел бронирования отвечает на один и тот же вопрос?"
+    },
+    {
+     "k": "p",
+     "text": "В течение недели записывайте звонки и сообщения в Telegram, которые приходят в отдел бронирования. Большинство вопросов повторяется: сколько стоят сутки, входят ли в путёвку питание и процедуры, какие документы взять с собой, как добраться из Ташкента. На каждый ответ уходит несколько минут, а следующий звонок в это время остаётся без ответа. Страницы «Состав путёвки» и «Вопросы и ответы» отвечают на всё это без участия сотрудника. Заявки, пришедшие вечером и в выходные, сохраняются через форму, и утром менеджер работает с готовым списком."
+    },
+    {
+     "k": "h2",
+     "text": "Как гость ищет санаторий и кто на самом деле выбирает"
+    },
+    {
+     "k": "p",
+     "text": "Санаторий часто выбирает не сам гость, а его сын или дочь: они ищут место для родителей, сравнивают цены и сами оплачивают путёвку. В Google или Яндексе они набирают «санаторий в Ташкентской области цены» или «санаторий для родителей», затем смотрят расположение и отзывы в Google Maps, Яндекс Картах или 2GIS. Instagram и Telegram-канал хорошо показывают территорию и номера, но сезонную таблицу цен там найти трудно. Вторая группа — организации и профсоюзы: они берут путёвки для сотрудников и ищут реквизиты и официальный прайс-лист. Гостям из соседних стран необходима русская версия сайта."
+    },
+    {
+     "k": "h2",
+     "text": "Какие страницы сайта санатория приносят бронь"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Номера",
+       "d": "Каждая категория отдельно: реальные фотографии, вместимость, оснащение и цена за сутки."
       },
       {
-       "t": "Бронь путёвок — удобство для клиента"
+       "t": "Состав путёвки",
+       "d": "Что из проживания, питания и процедур входит в цену, а что оплачивается отдельно."
       },
       {
-       "t": "Поиск в Google по запросу «санаторий Узбекистан»"
+       "t": "Сезонная таблица цен",
+       "d": "Цены по месяцам в виде текста: гость находит свои даты и сам считает сумму."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Программы и процедуры",
+       "d": "Профили санатория и перечень процедур с ясной пометкой, что их назначает врач на месте."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Как добраться",
+       "d": "Карта, описание дороги, наличие трансфера, время заезда и выезда."
       },
       {
-       "t": "С чего начать?"
+       "t": "Организациям",
+       "d": "Реквизиты, порядок заключения договора и отдельная форма для групповой заявки."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Оплата, Telegram-бот и CRM: что из этого нужно санаторию"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Санаторий» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Первое, что необходимо, — форма заявки на бронь: даты, число гостей, категория номера и телефон. Чтобы заявка сразу попадала в Telegram отдела бронирования, подключают [Telegram-бота для приёма заявок](/ru/uslugi/telegram-boty); стоимость такого бота определяется по договорённости. Можно настроить и предоплату через Payme, Click или Uzum: гость закрепляет за собой место, а риск незаездов снижается. Система онлайн-бронирования, которая показывает занятость номеров в реальном времени, — это отдельное веб-приложение, и добавлять её стоит после того, как наведён порядок в учёте номерного фонда. Корзина и интернет-магазин санаторию не нужны. А CRM-система понадобится тогда, когда заявки и договоры с организациями уже не получается вести в тетради."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Осторожно",
+     "text": "В описаниях процедур не обещайте результат и не ставьте диагнозы. Санаторий связан с медицинской деятельностью, поэтому тексты на сайте должны соответствовать действующим требованиям к ней. Перед публикацией покажите их главному врачу и уточните у юриста, всё ли в порядке."
     },
     {
      "k": "h2",
-     "text": "Бронь путёвок — удобство для клиента"
+     "text": "Сколько стоит сайт санатория и когда окупятся расходы"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «бронь путёвок» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Корпоративный сайт для санатория стоит от 8 млн сум и делается за 2–3 недели. Если цены меняются несколько раз в год, выбирайте вариант с админ-панелью: он стоит от 18 млн сум, зато таблицу вы обновляете сами, без программиста. Если хотите проверить одно сезонное предложение, можно начать с лендинга от 4 млн сум. CRM-система для отдела продаж стоит от 25 млн сум, срок разработки — 1,5–3 месяца. Все варианты собраны [на странице с ценами](/ru/tseny). Итоговая сумма зависит от числа страниц, языков и подключаемых платёжных систем. Сравните её с тремя расчётами выше: пустые койко-дни, вознаграждение посредников и пропущенные звонки."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «санаторий Узбекистан»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «санаторий Узбекистан» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Бронь путёвок», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Санаторий», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, бронь путёвок, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Типичные ошибки на сайтах санаториев"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Цены картинкой или в PDF",
+       "d": "С телефона их трудно прочитать, а поисковые системы разбирают такую таблицу хуже, чем обычный текст."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Остались цены прошлого сезона",
+       "d": "Гость едет с одной суммой в голове, на месте слышит другую — и доверие потеряно."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Фотографии не соответствуют категории",
+       "d": "На странице «Люкс» снят лучший номер, а у стандарта фотографий нет вообще."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "«Цену уточняйте по телефону»",
+       "d": "Сын или дочь сравнивают три санатория и обычно сначала звонят туда, где цена указана."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, бронь путёвок или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «бронь путёвок»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "Чего сайт для санатория не решит"
     },
     {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт не скроет изношенные номера, остывшую еду или грубость персонала: гость приедет, увидит всё сам и оставит отзыв на картах. Гости из поиска тоже появляются не сразу: чтобы страницы стали заметны в поисковых системах, обычно нужно несколько месяцев, поэтому запускать сайт лучше задолго до слабого сезона. Если все места круглый год заняты по договорам с организациями, с большим сайтом можно не спешить: хватит компактного сайта с реквизитами и контактами."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт санаторию?",
-       "a": "Цена зависит от числа страниц, функции «бронь путёвок» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для санатория?",
+       "a": "Многостраничный корпоративный сайт стоит от 8 млн сум и делается за 2–3 недели. Вариант с админ-панелью, где вы сами правите цены и номера, — от 18 млн сум. Итоговая цена зависит от числа страниц, языков и подключения онлайн-оплаты. После бесплатной консультации Innosoft Systems в течение дня присылает конкретное предложение."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «санаторий Узбекистан» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы уже есть на площадках бронирования. Зачем ещё сайт?",
+       "a": "Площадки приводят гостей, которые о вас не знали, и это полезно. Но гость, который знает название санатория и ищет его, без вашего сайта снова бронирует через посредника. Сайт даёт таким гостям возможность оставить заявку напрямую, а сезонные цены и состав путёвки показывает так, как нужно вам."
       },
       {
-       "q": "Будет ли на сайте «бронь путёвок»?",
-       "a": "Да, мы подключим «бронь путёвок» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Что можно писать на сайте о процедурах?",
+       "a": "Приведите перечень процедур и укажите, где и в каком порядке они проходят, входят ли они в цену путёвки или оплачиваются отдельно. Не обещайте результат и не гарантируйте излечение от конкретных болезней. Тексты должны соответствовать действующим требованиям к медицинской деятельности, поэтому перед публикацией покажите их врачу и юристу."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Когда сайт начнёт приводить гостей?",
+       "a": "Те, кто ищет санаторий по названию, обычно находят сайт уже в первые недели после запуска. Чтобы появиться по общим запросам вроде «санаторий в горах цены», как правило, нужны несколько месяцев и работа по SEO. Поэтому карточки санатория на картах стоит привязать к сайту сразу."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт санаторию",
-    "создание сайта санаторию",
-    "Санаторий сайт",
-    "санаторий Узбекистан",
-    "SEO санаторию"
+    "сайт для санатория",
+    "создание сайта санатория",
+    "онлайн-бронирование санатория",
+    "сайт санатория цена",
+    "продажа путёвок через сайт"
    ]
   },
   "en": {
    "title": "Why does a sanatorium need a website?",
-   "excerpt": "Why does a sanatorium need a website? Customer trust, package booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a sanatorium need a website?",
-   "metaDescription": "Why does a sanatorium need a website? Customer trust, package booking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "A sanatorium website helps fill rooms in the low season, sell packages directly and take repeat questions off the reservations desk. Here is how to put a figure on it.",
+   "metaTitle": "Why a sanatorium needs a website: bookings and cost",
+   "metaDescription": "What a website does for a sanatorium: low-season bookings, a clear page on what the package includes, online prepayment. Corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a sanatorium need a website?",
-   "lead": "Owners of a sanatorium often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"sanatorium Uzbekistan\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a sanatorium and why it is essential today.",
+   "coverAlt": "Article cover: Why does a sanatorium need a website",
+   "lead": "In summer a sanatorium has no free beds; in November some of the rooms stand empty. The reservations desk answers the same phone questions every day: what the package includes, how much a night costs, how to get there. Some guests arrive through intermediaries, and a share of the revenue stays with them. A website makes a financial difference at exactly these three points. Below is how to estimate each with your own numbers.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A sanatorium needs a website for three things: to fill rooms in the low season, to sell packages without an intermediary and to save the reservations desk's time. On the site a guest sees the room categories with photos, reads what the package includes, finds the price for their dates and sends a request. A single landing page is not enough: rooms, programmes, prices, directions and a section for organisations each need a page of their own. That is why [a multi-page corporate website](/en/services/corporate-websites) suits a sanatorium. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks. Because prices change with the season, the version with an admin panel, where you edit them yourself, is more practical; it starts from 18 million UZS. The site can be built in three languages: Uzbek and Russian for local guests, English for visitors from abroad."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "What do rooms that stand empty in the low season cost you?"
+    },
+    {
+     "k": "p",
+     "text": "A sanatorium's main costs run with or without guests: the building is heated, the kitchen works, the staff are paid. So every unsold bed-night is revenue that cannot be recovered. In summer the rooms fill by themselves, and a website adds little. Its work is done in autumn, winter and early spring: that is when people type 'qishda sanatoriy narxlari' (sanatorium prices in winter) and need to see your seasonal rate."
+    },
+    {
+     "k": "p",
+     "text": "Estimate the loss yourself. Take the three weakest months of last year. For each one, multiply the number of beds that stood empty by the number of days, then by the average nightly rate in that season. The total is the revenue you did not receive. Now compare it with the price of a website: even if the site fills only a small part of those beds, you will see how long the site takes to pay for itself. This is not a promise; it is a yardstick for the decision."
+    },
+    {
+     "k": "h2",
+     "text": "The intermediaries' fee and direct booking"
+    },
+    {
+     "k": "p",
+     "text": "Travel agencies and booking platforms bring guests to a sanatorium, but they usually take a fee from every package sold. There is no need to give them up. But if a guest who has heard the sanatorium's name searches for it on Google and does not find your site, they end up on an intermediary's page, and you pay for a client who already knew you. The sum is simple: multiply the value of the packages sold through intermediaries in a year by the share you pay them. Ask the reservations desk how many of those guests searched for you by name: a website brings them back to direct booking first."
+    },
+    {
+     "k": "h2",
+     "text": "How many times a day does the reservations desk answer the same question?"
+    },
+    {
+     "k": "p",
+     "text": "For one week, write down the calls and Telegram messages that reach the reservations desk. Most questions repeat: how much a night costs, whether meals and treatments are included, which documents to bring, how to get there from Tashkent. Each answer takes a few minutes, and meanwhile the next call goes unanswered. The 'What the package includes' and 'Questions and answers' pages cover all of this without staff. Evening and weekend requests are captured by the form, and in the morning the manager works from a ready-made list."
+    },
+    {
+     "k": "h2",
+     "text": "How a guest searches for a sanatorium and who actually chooses"
+    },
+    {
+     "k": "p",
+     "text": "A sanatorium is often chosen not by the guest but by their son or daughter: they look for a place for their parents, compare prices and pay. On Google or Yandex they type queries such as 'Toshkent viloyati sanatoriylari narxlari' (sanatorium prices in Tashkent region) or 'sanatoriy dlya roditeley' (a sanatorium for parents), then check the location and reviews on Google Maps, Yandex Maps or 2GIS. Instagram and a Telegram channel show the grounds and rooms well, but a seasonal price table is hard to find there. The second group is organisations and trade unions: they buy packages for employees and look for company details and an official price list. Guests from neighbouring countries need a Russian version of the site."
+    },
+    {
+     "k": "h2",
+     "text": "Which pages of a sanatorium website bring bookings"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Rooms",
+       "d": "Each category separately: real photos, capacity, what is in the room and the nightly rate."
       },
       {
-       "t": "Package booking — convenience for the client"
+       "t": "What the package includes",
+       "d": "Which parts of accommodation, meals and treatments are in the price and which are paid for separately."
       },
       {
-       "t": "Being found on Google for \"sanatorium Uzbekistan\""
+       "t": "Seasonal price table",
+       "d": "Prices by month as text, so a guest finds their dates and works out the total."
       },
       {
-       "t": "Process automation"
+       "t": "Programmes and treatments",
+       "d": "Specialisms and a list of treatments, with a clear note that the doctor prescribes them on site."
       },
       {
-       "t": "An edge over competitors"
+       "t": "How to get there",
+       "d": "A map, the route, transfer availability, check-in and check-out times."
       },
       {
-       "t": "Where to start?"
+       "t": "For organisations",
+       "d": "Company details, how a contract is signed and a separate form for group requests."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Payment, a Telegram bot and a CRM: which of them a sanatorium needs"
     },
     {
      "k": "p",
-     "text": "Before choosing a sanatorium, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "The first essential is a booking request form: dates, number of guests, room category and phone number. To send each request straight to the desk's Telegram, [a Telegram bot for booking requests](/en/services/telegram-bots) is connected; such a bot is priced individually. Prepayment through Payme, Click or Uzum can also be set up: the guest secures the room and the risk of no-shows goes down. An online booking system with real-time room availability is a separate web application, worth adding once your room records are in order. A sanatorium does not need a cart or an online store. A CRM system becomes necessary when requests and contracts with organisations can no longer be kept in a notebook."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Caution",
+     "text": "Do not promise results or suggest diagnoses in the descriptions of treatments. A sanatorium is linked to medical activity, so the texts on the site must follow the current requirements for it. Before publishing, show them to your chief physician and have a lawyer check them."
     },
     {
      "k": "h2",
-     "text": "Package booking — convenience for the client"
+     "text": "What a sanatorium website costs and when it pays for itself"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"package booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A corporate website for a sanatorium starts from 8 million UZS and takes 2–3 weeks. If prices change several times a year, choose the version with an admin panel: it starts from 18 million UZS, but you update the table yourself, without a developer. If you only want to test one seasonal offer, you can start with a landing page from 4 million UZS. A CRM system for the sales team starts from 25 million UZS and takes 1.5–3 months. All options are listed on [the pricing page](/en/pricing). The final amount depends on the number of pages, languages and payment systems. Compare it with the three estimates above: empty bed-nights, intermediaries' fees and missed calls."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"sanatorium Uzbekistan\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"sanatorium Uzbekistan\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Package booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a sanatorium that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, package booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Typical mistakes on sanatorium websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Prices as an image or a PDF",
+       "d": "They are hard to read on a phone, and search engines handle such a table worse than plain text."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Last season's prices left in place",
+       "d": "The guest arrives expecting one amount, hears another at the desk, and trust is lost."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Photos that do not match the category",
+       "d": "The 'Deluxe' page shows the best room, while the standard room has no photos at all."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "'Call us for the price'",
+       "d": "A son or daughter compares three sanatoriums and usually calls first where the price is shown."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, package booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add package booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
+     "text": "What a website will not fix for a sanatorium"
     },
     {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A website will not hide worn rooms, cold food or rude staff: the guest sees everything on arrival and leaves a review on map services. Guests from search do not appear at once either: pages usually need several months to become visible in search engines, so launch well before the low season. If every bed is taken all year under contracts with organisations, there is no hurry with a large site: a compact one with company and contact details is enough."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a sanatorium cost?",
-       "a": "The price depends on the number of pages, the \"package booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A multi-page corporate website starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you edit prices and rooms yourself, starts from 18 million UZS. The final price depends on the number of pages and languages and on online payment. After a free consultation Innosoft Systems sends a quote within one day."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"sanatorium Uzbekistan\" and isn't yours. A website gives full control and trust."
+       "q": "We are already listed on booking platforms. Why have a site as well?",
+       "a": "Platforms bring guests who did not know about you, and that is useful. But a guest who knows the sanatorium's name and searches for it will, without your own site, book through an intermediary again. A site lets such guests send a request directly and shows seasonal prices and package contents the way you want."
       },
       {
-       "q": "Will the site have package booking?",
-       "a": "Yes, we add package booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "What can we write about treatments on the site?",
+       "a": "List the treatments, where and in what order they take place, and whether the package price includes them. Do not promise results or guarantee a cure for specific illnesses. The texts must follow the current requirements for medical activity, so show them to a doctor and a lawyer before publishing."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "When will the site start bringing in guests?",
+       "a": "People who search for the sanatorium by name usually find the site within the first weeks after launch. Appearing for general queries such as 'mountain sanatorium prices' typically takes several months and SEO work. So it is worth linking your map listings to the site straight away."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a sanatorium",
-    "sanatorium website",
-    "sanatorium Uzbekistan",
-    "sanatorium SEO",
-    "sanatorium online"
+    "sanatorium website development",
+    "sanatorium online booking",
+    "sanatorium website cost Uzbekistan",
+    "sell sanatorium packages online"
    ]
   }
  }

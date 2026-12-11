@@ -6,884 +6,632 @@
   "en": "why-car-wash-needs-a-website"
  },
  "date": "2026-01-16",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Avtomoyka biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avtomoyka uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avtomoyka biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avtomoyka uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Avtomoykaga nega veb-sayt kerak?",
+   "excerpt": "Xaritalar, Instagram, Telegram va o'z sayti avtomoyka uchun nima qila oladi va nima qila olmaydi. Vizitka sayt tarkibi, narxi va tayyor bo'lish muddati.",
+   "metaTitle": "Avtomoykaga nega sayt kerak: kanallar va narx",
+   "metaDescription": "Avtomoyka uchun xaritalar, Instagram, Telegram va sayt taqqosi: har biri nima beradi. Vizitka sayt 4 mln so'mdan boshlanadi, 1–2 haftada tayyor bo'ladi.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avtomoyka biznesiga nega veb-sayt kerak?",
-   "lead": "Avtomoyka egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avtomoyka Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avtomoyka biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avtomoykaga nega veb-sayt kerak",
+   "lead": "Haydovchi mashinasini yuvdirmoqchi bo'lganda ikki savolga javob izlaydi: yaqin atrofda qaysi moyka ochiq va u yerda mening mashinam uchun qancha olishadi. Salonni kimyoviy tozalash yoki polirovka kerak bo'lsa, uchinchi savol qo'shiladi: qaysi vaqtga yozilsa bo'ladi. Avtomoykalar odatda xaritalar, Instagram va Telegram orqali ishlaydi. Quyida har bir kanal nimaga yarashini va o'z sayti ular orasida qanday o'rin tutishini ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Avtomoykaga sayt to'liq narxnomani mashina klassi bo'yicha ko'rsatish, salonni kimyoviy tozalash va polirovka kabi uzoq davom etadigan xizmatlarga yozilishni qabul qilish hamda xaritalar, Instagram va Telegramdagi sahifalarni bitta manzilga bog'lash uchun kerak. Bitta yoki ikkita nuqtasi bor moykaga [avtomoyka uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi: xizmatlar va narxlar jadvali, bokslar va kutish zalining suratlari, ish vaqti, kirish yo'li ko'rsatilgan xarita va yozilish tugmasi. Innosoft Systems'da bunday sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Filiallar bir nechta bo'lsa, har biriga alohida sahifa ajratilgan korporativ sayt kerak — 8 mln so'mdan, 2–3 hafta. Onlayn to'lov va savat oddiy moykaga kerak emas: mijoz xizmat haqini joyida to'laydi. Yo'l bo'yidagi, doim navbat turadigan moyka uchun sayt shoshilinch emas — unga xaritadagi kartochka muhimroq."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Haydovchi avtomoykani qanday tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Oddiy yuvish uchun odam uzoqqa bormaydi: yo'l ustidagi yoki uyi yonidagi moykani tanlaydi. So'rovlar ham shunga mos: «avtomoyka yaqin atrofda», «24 soat avtomoyka Toshkent», «o'z-o'ziga xizmat ko'rsatish avtomoykasi». Bu yerda tanlov Google Maps, Yandex Maps va 2GIS xaritalarida hal bo'ladi. Qimmatroq xizmatlarda — «salon ximchistka narxi», «kuzov polirovka Toshkent» — haydovchi shoshmaydi: bir nechta joyni solishtiradi, natija suratlarini ko'radi, narxni so'raydi va uzoqroqqa borishga ham rozi bo'ladi. Demak, sizda ikki xil mijoz bor va har biriga o'z kanali kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Xaritalardagi kartochka: yaqin atrofdagi mijoz shu yerdan keladi"
+    },
+    {
+     "k": "p",
+     "text": "Kartochka manzil, ish vaqti, suratlar va sharhlarni ko'rsatadi, navigatorda yo'lni ochib beradi. Tezkor yuvish uchun bu asosiy kanal, shuning uchun uni birinchi navbatda to'ldiring. Lekin kartochkaning imkoniyati cheklangan: sedan, krossover va miniven uchun alohida narx yozilgan to'liq jadvalni, komplekslar tarkibini yoki korporativ mijozlar uchun shartlarni unga sig'dirish qiyin. Kartochkalarda odatda sayt havolasi uchun joy bo'ladi — haydovchi batafsil narxnomani shu havola orqali ko'radi."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram: polirovka natijasini ko'rsatadi, narxnomani saqlamaydi"
+    },
+    {
+     "k": "p",
+     "text": "Polirovka, kimyoviy tozalash yoki himoya qoplamasidan «oldin va keyin» videolari uchun Instagram qulay: natija ko'z bilan ko'riladi. Biroq storisga qo'yilgan narxlar tez yo'qoladi, postlar esa lentada pastga tushib ketadi. Yangi mijoz Directga «Cobaltga ximchistka qancha?» deb yozadi va yuvuvchilar band bo'lgani uchun javobni soatlab kutadi. Instagram qiziqish uyg'otadi, lekin narx va yozilish uchun doimiy manzil kerak: profildagi havola saytga olib borsa, bu savollarga sayt javob beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram kanal va bot: doimiy mijozlar uchun"
+    },
+    {
+     "k": "p",
+     "text": "Telegram kanal aksiyalar va ish vaqtidagi o'zgarishlar haqida xabar berishga yaraydi, lekin unga faqat sizni allaqachon biladiganlar obuna bo'ladi. Bot ko'proq ish qila oladi: [yuvishga yozadigan Telegram bot](/uz/xizmatlar/telegram-botlar) orqali mijoz kun va soatni tanlaydi, administrator tasdiqlaydi, bot esa tashrif haqida eslatadi. Bunday botning narxi kelishuv asosida belgilanadi. U uzoq davom etadigan xizmatlar va korporativ mijozlar uchun foydali; tezkor yuvishga odamlar baribir navbat tartibida keladi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtomoykaning o'z sayti: narx jadvali, bokslar va yozilish"
+    },
+    {
+     "k": "p",
+     "text": "Sayt boshqa kanallarga sig'maydigan ma'lumotni bir joyga to'playdi va qidiruvda xizmat nomi bo'yicha topilishi mumkin bo'lgan sahifani beradi. Avtomoykaning vizitka saytida quyidagilar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Mashina klassi bo'yicha narx jadvali",
+       "d": "Sedan, krossover, jip va miniven uchun alohida ustun; «dan boshlab» degan bitta raqam mijozga hech narsa anglatmaydi."
       },
       {
-       "t": "Onlayn navbatga yozilish — mijoz uchun qulaylik"
+       "t": "Komplekslar tarkibi",
+       "d": "Har bir to'plamga nima kiradi: kuzov, gilamchalar, salonni changyutgich bilan tozalash, shinalarni qoraytirish."
       },
       {
-       "t": "Google'da \"avtomoyka Toshkent\" bo'yicha topilish"
+       "t": "Bokslar va kutish zalining suratlari",
+       "d": "Haqiqiy suratlar: nechta post bor va mashina yuvilguncha qayerda o'tirish mumkin."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Kirish yo'li va ish vaqti",
+       "d": "Qaysi ko'chadan burilish kerak, tun-u kun ishlaysizmi, qishda jadval o'zgaradimi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Yozilish tugmasi",
+       "d": "Telegram, telefon yoki qisqa shakl — uzoq davom etadigan xizmatlar uchun."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Korporativ mijozlar uchun blok",
+       "d": "Taksi parklari va kompaniyalarning avtoparklari uchun shartnoma asosida yuvish shartlari."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Uch kanal va sayt birga qanday ishlaydi"
     },
     {
      "k": "p",
-     "text": "Avtomoyka xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Kanallar bir-birining o'rnini bosmaydi, har biri o'z bosqichida ishlaydi:"
     },
     {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Onlayn navbatga yozilish — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbatga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avtomoyka Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avtomoyka Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "k": "list",
+     "ordered": true,
      "items": [
       {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
+       "t": "Xarita mijozni olib keladi",
+       "d": "Haydovchi eng yaqin moykani topadi va kartochkadagi havola orqali saytga o'tadi."
+      },
+      {
+       "t": "Sayt narx va shartlarni ko'rsatadi",
+       "d": "Haydovchi o'z mashinasi klassi uchun narxni ko'radi va kerak bo'lsa yoziladi."
+      },
+      {
+       "t": "Instagram natijani ko'rsatadi",
+       "d": "Polirovka yoki kimyoviy tozalash borasida ikkilanayotgan odam bajargan ishlaringizni ko'radi."
+      },
+      {
+       "t": "Telegram mijozni qaytaradi",
+       "d": "Bot yozilgan vaqtni eslatadi, kanal esa aksiya haqida xabar beradi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbatga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avtomoyka uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbatga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avtomoyka biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Avtomoyka saytidagi tipik xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Narx mashina klassisiz yozilgan",
+       "d": "Krossover egasi kassada boshqa summani eshitadi va o'zini aldangandek his qiladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Internetdan olingan rasmlar",
+       "d": "Ko'pikka botgan begona mashina surati sizning bokslaringiz qandayligini ko'rsatmaydi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Xaritadagi nuqta noto'g'ri",
+       "d": "Belgi binoning orqa tomoniga qo'yilgan, kirish joyi esa tushuntirilmagan."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Xizmat nomlari izohsiz",
+       "d": "«Kompleks 2» yoki «Lyuks» nimani anglatishini faqat xodimlaringiz biladi."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Avtomoyka uchun vizitka sayt narxi va muddati"
+    },
+    {
+     "k": "p",
+     "text": "Vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; yakuniy narx ish hajmiga bog'liq. Keyingi pog'ona — 8 mln so'mdan boshlanadigan korporativ sayt: u filiallar bir nechta bo'lib, har biriga o'z sahifasi va o'z narxlari kerak bo'lganda o'zini oqlaydi. Narxlarni o'zingiz o'zgartirishingiz uchun boshqaruv panelli variant 18 mln so'mdan turadi. Barcha boshlang'ich narxlar [saytlar narxnomasida](/uz/narxlar) ko'rsatilgan. Sizdan narxnoma, bokslar va kutish zalining suratlari hamda aniq manzil kerak bo'ladi. Konsultatsiya bepul; undan keyin Innosoft Systems bir kun ichida aniq taklif yuboradi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Shoshilmang",
+     "text": "Sayt moyka yonidan o'tib ketayotgan haydovchini to'xtatmaydi — buni ko'zga tashlanadigan peshlavha va qulay kirish yo'li qiladi. Sizda bitta boksli, doim navbat turadigan moyka bo'lsa, avval xaritalardagi kartochkalarni tartibga keltiring; saytga esa qimmatroq xizmatlar yoki korporativ mijozlar paydo bo'lganda qayting."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbatga yozilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn navbatga yozilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Avtomoyka egalari beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avtomoyka biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbatga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Avtomoyka uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da avtomoyka uchun vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial uchun alohida sahifalari bor korporativ sayt 8 mln so'mdan, uning boshqaruv panelli varianti 18 mln so'mdan turadi. Aniq narx ish hajmi kelishilgach aytiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avtomoyka Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Xaritada kartochkam bor. Sayt yana nima beradi?",
+       "a": "Kartochka manzil va ish vaqtini ko'rsatadi, sayt esa mashina klassi bo'yicha to'liq narxnomani, komplekslar tarkibini va yozilish imkonini beradi. Bundan tashqari, «salon ximchistka narxi» kabi so'rovlar bo'yicha qidiruvda xizmat tavsifi yozilgan sahifa chiqishi mumkin, kartochkada esa bunday matn uchun joy kam."
       },
       {
-       "q": "Saytda onlayn navbatga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbatga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda onlayn navbat tashkil qilsa bo'ladimi?",
+       "a": "Tezkor yuvish uchun bu odatda kerak emas: mashinalar kelish tartibida qabul qilinadi. Kimyoviy tozalash yoki polirovka kabi bir necha soat davom etadigan xizmatlarga esa oldindan yozilish foydali. Uni oddiy shakl yoki Telegram bot orqali yo'lga qo'yish mumkin; botning narxi kelishuv asosida belgilanadi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "O'z-o'ziga xizmat ko'rsatish moykasiga ham sayt kerakmi?",
+       "a": "Bunday moykada mijozga yo'riqnoma kerak: postdan qanday foydalaniladi, tariflar va to'lov usullari qanday. Bularning barchasini vizitka saytga joylab, postlarga QR-kod yopishtirib qo'yish mumkin. Sayt 4 mln so'mdan boshlanadi; onlayn yozilish bu yerda kerak bo'lmaydi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Foydali havolalar",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avtomoyka uchun sayt",
-    "Avtomoyka sayt yasash",
-    "Avtomoyka veb-sayt",
-    "avtomoyka Toshkent",
-    "Avtomoyka SEO"
+    "avtomoyka uchun sayt",
+    "avtomoyka sayti yaratish",
+    "avtomoyka narxlari sayti",
+    "avtomoykaga onlayn yozilish",
+    "avtomoyka uchun vizitka sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт автомойке? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт автомойке? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт автомойке? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт автомойке? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем автомойке сайт?",
+   "excerpt": "Что могут и чего не могут дать автомойке карты, Instagram, Telegram и собственный сайт. Что должно быть на сайте-визитке, сколько он стоит и когда готов.",
+   "metaTitle": "Зачем автомойке сайт: сравнение каналов и цена",
+   "metaDescription": "Карты, Instagram, Telegram и сайт для автомойки: что даёт каждый канал. Сайт-визитка стоит от 4 млн сум и делается за 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт автомойке? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Автомойка» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «автомойка Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт автомойке и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем автомойке сайт",
+   "lead": "Когда водитель хочет помыть машину, он ищет ответ на два вопроса: какая мойка рядом сейчас открыта и сколько там возьмут за его автомобиль. Если нужна химчистка салона или полировка, добавляется третий: на какое время можно записаться. Автомойки обычно работают через карты, Instagram и Telegram. Ниже разбираем, на что годится каждый канал и какое место среди них занимает собственный сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен автомойке, чтобы показать полный прайс по классам автомобилей, принимать запись на долгие услуги — химчистку салона и полировку — и свести страницы на картах, в Instagram и Telegram к одному адресу. Мойке с одной-двумя точками хватает [сайта-визитки для автомойки](/ru/uslugi/sayt-vizitka): таблица услуг и цен, фотографии боксов и зоны ожидания, график, карта с заездом и кнопка записи. В Innosoft Systems такой сайт стоит от 4 млн сум и делается за 1–2 недели. Если филиалов несколько, нужен корпоративный сайт с отдельной страницей для каждого — от 8 млн сум, 2–3 недели. Онлайн-оплата и корзина обычной мойке не нужны: за услугу платят на месте. Мойке у дороги, где всегда стоит очередь, с сайтом можно не спешить — ей важнее карточка на картах."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как водитель выбирает автомойку"
+    },
+    {
+     "k": "p",
+     "text": "Ради обычной мойки далеко не едут: выбирают ту, что по пути или возле дома. Запросы соответствующие: «автомойка рядом», «круглосуточная автомойка Ташкент», «мойка самообслуживания». Здесь всё решают Google Maps, Яндекс Карты и 2GIS. С дорогими услугами — «химчистка салона цена», «полировка кузова Ташкент» — водитель не спешит: сравнивает несколько мест, смотрит фотографии результата, спрашивает цену и готов поехать подальше. Значит, клиентов у вас два типа, и каждому нужен свой канал."
+    },
+    {
+     "k": "h2",
+     "text": "Карточка на картах: отсюда приходит клиент, который рядом"
+    },
+    {
+     "k": "p",
+     "text": "Карточка показывает адрес, график, фотографии и отзывы и строит маршрут в навигаторе. Для экспресс-мойки это основной канал, поэтому заполните её в первую очередь. Но возможности карточки ограничены: полную таблицу с отдельной ценой для седана, кроссовера и минивэна, состав комплексов или условия для корпоративных клиентов в ней уместить трудно. В карточках обычно есть место для ссылки на сайт — по ней водитель и открывает подробный прайс."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram: показывает результат полировки, но не хранит прайс"
+    },
+    {
+     "k": "p",
+     "text": "Для видео «до и после» полировки, химчистки или нанесения защитного покрытия Instagram удобен: результат видно своими глазами. Но цены из сторис быстро пропадают, а посты уходят вниз по ленте. Новый клиент пишет в директ «сколько стоит химчистка на Cobalt?» и ждёт ответа часами, потому что мойщики заняты. Instagram вызывает интерес, но для цен и записи нужен постоянный адрес: когда ссылка в профиле ведёт на сайт, на эти вопросы отвечает он."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram-канал и бот: для постоянных клиентов"
+    },
+    {
+     "k": "p",
+     "text": "Telegram-канал годится, чтобы сообщать об акциях и изменениях графика, но подписываются на него только те, кто вас уже знает. Бот умеет больше: через [Telegram-бота для записи на мойку](/ru/uslugi/telegram-boty) клиент выбирает день и время, администратор подтверждает, а бот напоминает о визите. Стоимость такого бота определяется по договорённости. Он полезен для долгих услуг и корпоративных клиентов; на экспресс-мойку всё равно приезжают в порядке живой очереди."
+    },
+    {
+     "k": "h2",
+     "text": "Собственный сайт автомойки: таблица цен, боксы и запись"
+    },
+    {
+     "k": "p",
+     "text": "Сайт собирает в одном месте то, что не помещается в других каналах, и даёт страницу, которую можно найти в поиске по названию услуги. На сайте-визитке автомойки должны быть:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Таблица цен по классам автомобилей",
+       "d": "Отдельный столбец для седана, кроссовера, джипа и минивэна; одна цифра «от» клиенту ничего не говорит."
       },
       {
-       "t": "Онлайн-запись — удобство для клиента"
+       "t": "Состав комплексов",
+       "d": "Что входит в каждый пакет: кузов, коврики, уборка салона пылесосом, чернение шин."
       },
       {
-       "t": "Поиск в Google по запросу «автомойка Ташкент»"
+       "t": "Фотографии боксов и зоны ожидания",
+       "d": "Настоящие снимки: сколько постов и где можно посидеть, пока моют машину."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Заезд и график",
+       "d": "С какой улицы поворачивать, работаете ли вы круглосуточно, меняется ли график зимой."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Кнопка записи",
+       "d": "Telegram, телефон или короткая форма — для долгих услуг."
       },
       {
-       "t": "С чего начать?"
+       "t": "Блок для корпоративных клиентов",
+       "d": "Условия мойки по договору для таксопарков и автопарков компаний."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как три канала и сайт работают вместе"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Автомойка» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Каналы не заменяют друг друга — каждый работает на своём этапе:"
     },
     {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Онлайн-запись — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «автомойка Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «автомойка Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
+     "k": "list",
+     "ordered": true,
      "items": [
       {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
+       "t": "Карта приводит клиента",
+       "d": "Водитель находит ближайшую мойку и по ссылке из карточки переходит на сайт."
+      },
+      {
+       "t": "Сайт показывает цену и условия",
+       "d": "Водитель видит цену для своего класса автомобиля и при необходимости записывается."
+      },
+      {
+       "t": "Instagram показывает результат",
+       "d": "Тот, кто сомневается насчёт полировки или химчистки, смотрит ваши работы."
+      },
+      {
+       "t": "Telegram возвращает клиента",
+       "d": "Бот напоминает о записи, а канал сообщает об акции."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Автомойка», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Типичные ошибки на сайте автомойки"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Цена без класса автомобиля",
+       "d": "Владелец кроссовера слышит на кассе другую сумму и чувствует себя обманутым."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Картинки из интернета",
+       "d": "Фото чужой машины в пене не показывает, какие у вас боксы."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Неверная точка на карте",
+       "d": "Метка стоит с обратной стороны здания, а заезд не объяснён."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Названия услуг без пояснений",
+       "d": "Что значит «Комплекс 2» или «Люкс», знают только ваши сотрудники."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Цена и срок разработки сайта-визитки для автомойки"
+    },
+    {
+     "k": "p",
+     "text": "Сайт-визитка стоит от 4 млн сум и готов за 1–2 недели; итоговая цена зависит от объёма работ. Следующая ступень — корпоративный сайт от 8 млн сум: он оправдан, когда филиалов несколько и каждому нужны своя страница и свои цены. Вариант с панелью управления, в которой вы сами меняете цены, стоит от 18 млн сум. Все стартовые цены указаны в [прайс-листе на разработку сайтов](/ru/tseny). От вас понадобятся прайс, фотографии боксов и зоны ожидания и точный адрес. Консультация бесплатная; в течение дня после неё Innosoft Systems присылает конкретное предложение."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Не спешите",
+     "text": "Сайт не остановит водителя, который проезжает мимо, — это делают заметная вывеска и удобный заезд. Если у вас мойка с одним боксом и постоянной очередью, сначала приведите в порядок карточки на картах, а к сайту вернитесь, когда появятся дорогие услуги или корпоративные клиенты."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Вопросы, которые задают владельцы автомоек"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт автомойке?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для автомойки?",
+       "a": "В Innosoft Systems сайт-визитка для автомойки стоит от 4 млн сум и делается за 1–2 недели. Корпоративный сайт с отдельными страницами для нескольких филиалов — от 8 млн сум, его вариант с панелью управления — от 18 млн сум. Точная цена называется после согласования объёма работ."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «автомойка Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У меня есть карточка на картах. Что ещё даст сайт?",
+       "a": "Карточка показывает адрес и график, а сайт — полный прайс по классам автомобилей, состав комплексов и запись. Кроме того, по запросам вроде «химчистка салона цена» в поиске может показываться страница с описанием услуги, а в карточке для такого текста мало места."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись»?",
-       "a": "Да, мы подключим «онлайн-запись» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли сделать на сайте онлайн-очередь?",
+       "a": "Для экспресс-мойки это обычно не нужно: машины принимают в порядке приезда. А на химчистку или полировку, которые занимают несколько часов, предварительная запись полезна. Её можно организовать через простую форму или Telegram-бота; стоимость бота определяется по договорённости."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Нужен ли сайт мойке самообслуживания?",
+       "a": "На такой мойке клиенту нужна инструкция: как пользоваться постом, какие тарифы и способы оплаты. Всё это можно разместить на сайте-визитке, а на постах наклеить QR-код. Сайт стоит от 4 млн сум; онлайн-запись здесь не понадобится."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Полезные ссылки",
+     "items": [
+      {
+       "label": "Разработка сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт автомойке",
-    "создание сайта автомойке",
-    "Автомойка сайт",
-    "автомойка Ташкент",
-    "SEO автомойке"
+    "сайт для автомойки",
+    "создание сайта автомойки",
+    "сайт-визитка для автомойки",
+    "онлайн-запись на автомойку",
+    "прайс автомойки на сайте"
    ]
   },
   "en": {
    "title": "Why does a car wash need a website?",
-   "excerpt": "Why does a car wash need a website? Customer trust, online booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a car wash need a website?",
-   "metaDescription": "Why does a car wash need a website? Customer trust, online booking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "What maps, Instagram, Telegram and your own website can and cannot do for a car wash, what a business-card site should contain, what it costs and how long it takes.",
+   "metaTitle": "Why a car wash needs a website: channels and cost",
+   "metaDescription": "Maps, Instagram, Telegram and a website for a car wash: what each channel offers. A business-card site starts from 4 million UZS and takes 1–2 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a car wash need a website?",
-   "lead": "Owners of a car wash often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"car wash Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a car wash and why it is essential today.",
+   "coverAlt": "Article cover: Why does a car wash need a website",
+   "lead": "When a driver wants to get the car washed, they look for answers to two questions: which car wash nearby is open now, and what will it charge for my car? If the interior needs deep cleaning or the body needs polishing, a third appears: when can I book? Car washes usually rely on maps, Instagram and Telegram. Below we look at what each channel is good for and where your own website fits among them.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A car wash needs a website to show the full price list by vehicle class, to take bookings for long services such as interior deep cleaning and polishing, and to bring its map, Instagram and Telegram pages together at one address. For a car wash with one or two locations, [a business-card website for a car wash](/en/services/business-card-websites) is enough: a table of services and prices, photos of the bays and the waiting area, opening hours, a map showing the entrance and a booking button. At Innosoft Systems such a site starts from 4 million UZS and takes 1–2 weeks. With several branches you need a corporate site with a separate page for each, from 8 million UZS in 2–3 weeks. An ordinary car wash does not need online payment or a cart: customers pay on the spot. For a roadside car wash with a constant queue, a website is not urgent; the map listing matters more."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How a driver chooses a car wash"
+    },
+    {
+     "k": "p",
+     "text": "Nobody drives far for an ordinary wash: people choose one on their route or near home. The queries match: \"avtomoyka yaqin atrofda\" (car wash near me), \"kruglosutochnaya avtomoyka Tashkent\" (24-hour car wash in Tashkent), \"moyka samoobsluzhivaniya\" (self-service car wash). Here the choice is made on Google Maps, Yandex Maps or 2GIS. With more expensive services, such as \"ximchistka salona tsena\" (interior cleaning price) or \"polirovka kuzova Tashkent\" (body polishing in Tashkent), the driver is in no hurry: they compare several places, look at photos of results, ask the price and are ready to drive further. So you have two types of customer, and each needs its own channel."
+    },
+    {
+     "k": "h2",
+     "text": "The map listing: where the nearby customer comes from"
+    },
+    {
+     "k": "p",
+     "text": "A listing shows the address, opening hours, photos and reviews, and opens the route in a navigation app. For an express wash it is the main channel, so fill it in first. But a listing has limits: a full table with separate prices for a saloon, a crossover and a minivan, the contents of each package or the terms for corporate customers are hard to fit into it. Listings usually have a place for a website link, and that link is how the driver opens the detailed price list."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram: shows the polishing result but is no place for a price list"
+    },
+    {
+     "k": "p",
+     "text": "Instagram suits \"before and after\" videos of polishing, deep cleaning or a protective coating: the result is visible. But prices posted in stories soon disappear, and posts sink down the feed. A new customer writes \"how much is interior cleaning for a Cobalt?\" in a direct message and waits for hours, because the washers are busy. Instagram creates interest, but prices and booking need a permanent address: when the link in your profile leads to the site, the site answers these questions."
+    },
+    {
+     "k": "h2",
+     "text": "A Telegram channel and bot: for regular customers"
+    },
+    {
+     "k": "p",
+     "text": "A Telegram channel is fine for announcing promotions and changes to opening hours, but only people who already know you subscribe to it. A bot can do more: through [a Telegram bot for car wash bookings](/en/services/telegram-bots) the customer picks a day and time, the administrator confirms, and the bot sends a reminder of the visit. Such a bot is priced individually. It is useful for long services and corporate customers; for an express wash people still turn up and queue."
+    },
+    {
+     "k": "h2",
+     "text": "The car wash's own website: price table, bays and booking"
+    },
+    {
+     "k": "p",
+     "text": "A website gathers in one place what does not fit into the other channels and provides a page that can be found in search by the name of a service. A business-card site for a car wash should contain:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "A price table by vehicle class",
+       "d": "A separate column for a saloon, a crossover, an SUV and a minivan; a single \"from\" figure tells the customer nothing."
       },
       {
-       "t": "Online booking — convenience for the client"
+       "t": "What each package includes",
+       "d": "Body, mats, vacuuming the interior, tyre dressing: the contents of every package."
       },
       {
-       "t": "Being found on Google for \"car wash Tashkent\""
+       "t": "Photos of the bays and the waiting area",
+       "d": "Real pictures: how many bays there are and where to sit while the car is being washed."
       },
       {
-       "t": "Process automation"
+       "t": "The entrance and opening hours",
+       "d": "Which street to turn in from, whether you are open round the clock, whether the hours change in winter."
       },
       {
-       "t": "An edge over competitors"
+       "t": "A booking button",
+       "d": "Telegram, phone or a short form, for the long services."
       },
       {
-       "t": "Where to start?"
+       "t": "A section for corporate customers",
+       "d": "Terms for washing under contract for taxi fleets and company vehicle fleets."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How the three channels and the website work together"
     },
     {
      "k": "p",
-     "text": "Before choosing a car wash, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "The channels do not replace one another; each works at its own stage:"
     },
     {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Online booking — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"car wash Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"car wash Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
+     "k": "list",
+     "ordered": true,
      "items": [
       {
-       "label": "Get a quote",
-       "href": "/en/contact"
+       "t": "The map brings the customer",
+       "d": "The driver finds the nearest car wash and follows the link in the listing to the site."
+      },
+      {
+       "t": "The site shows the price and terms",
+       "d": "The driver sees the price for their vehicle class and books if necessary."
+      },
+      {
+       "t": "Instagram shows the result",
+       "d": "Someone hesitating over polishing or deep cleaning looks at your work."
+      },
+      {
+       "t": "Telegram brings the customer back",
+       "d": "The bot reminds them of a booking, and the channel announces a promotion."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a car wash that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Typical mistakes on a car wash website"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "A price without a vehicle class",
+       "d": "The owner of a crossover is quoted a different amount at the till and feels cheated."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Pictures from the internet",
+       "d": "A photo of someone else's car covered in foam does not show what your bays look like."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "A misplaced pin on the map",
+       "d": "The pin sits at the back of the building, and the entrance is not explained."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Service names without explanations",
+       "d": "Only your staff know what \"Package 2\" or \"Lux\" means."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Price and timeline of a business-card site for a car wash"
+    },
+    {
+     "k": "p",
+     "text": "A business-card site starts from 4 million UZS and is ready in 1–2 weeks; the final price depends on the scope of work. The next step up is a corporate site from 8 million UZS: it is justified when there are several branches and each needs its own page and its own prices. The version with an admin panel, where you change prices yourself, starts from 18 million UZS. All starting prices are shown in [the price list for websites](/en/pricing). We will need your price list, photos of the bays and the waiting area, and the exact address. The consultation is free; within one day of it Innosoft Systems sends you a proposal."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "No rush",
+     "text": "A website will not stop a driver who is passing by; a visible sign and an easy entrance do that. If you have a single-bay car wash with a constant queue, put your map listings in order first, and come back to the website when more expensive services or corporate customers appear."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "Questions car wash owners ask"
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a car wash cost?",
-       "a": "The price depends on the number of pages, the \"online booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a business-card site for a car wash starts from 4 million UZS and takes 1–2 weeks. A corporate site with separate pages for several branches starts from 8 million UZS, and its version with an admin panel from 18 million UZS. The exact price is given once the scope of work is agreed."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"car wash Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "I have a map listing. What else does a website offer?",
+       "a": "A listing shows the address and opening hours, while a website gives the full price list by vehicle class, the contents of each package and booking. In addition, for queries such as \"interior cleaning price\", search may show a page describing the service, and a listing has little room for such text."
       },
       {
-       "q": "Will the site have online booking?",
-       "a": "Yes, we add online booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can an online queue be set up on the site?",
+       "a": "For an express wash it is not usually needed: cars are taken in order of arrival. For services that take several hours, such as deep cleaning or polishing, advance booking is useful. It can be arranged through a simple form or a Telegram bot; the bot is priced individually."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Does a self-service car wash need a website?",
+       "a": "At such a car wash the customer needs instructions: how to use the bay, what the rates are and how to pay. All of this can be placed on a business-card site, with a QR code stuck on each bay. The site starts from 4 million UZS; online booking is not needed here."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful links",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a car wash",
     "car wash website",
-    "car wash Tashkent",
-    "car wash SEO",
-    "car wash online"
+    "website for a car wash in Tashkent",
+    "car wash price list online",
+    "car wash online booking",
+    "business-card website for a car wash"
    ]
   }
  }

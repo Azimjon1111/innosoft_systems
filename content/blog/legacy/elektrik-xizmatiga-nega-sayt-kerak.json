@@ -6,799 +6,542 @@
   "en": "why-electrician-service-needs-a-website"
  },
  "date": "2026-02-05",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Elektrik xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Elektrik xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, usta chaqirish so'rovi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Elektrik xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Elektrik xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, usta chaqirish so'rovi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Elektrik xizmatiga nega sayt kerak?",
+   "excerpt": "Chiroq o'chgan mijoz elektrikni qanday qidiradi va sayt har qadamda nima qiladi: hudud, chaqiruv narxi, qo'ng'iroq tugmasi. Vizitka sayt 4 mln so'mdan.",
+   "metaTitle": "Elektrik xizmatiga nega sayt kerak: narx va tarkib",
+   "metaDescription": "Elektrik xizmati sayti nima uchun kerak: mijoz yo'li, narxlar ro'yxati, hududlar, Telegram orqali ariza. Vizitka sayt 4 mln so'mdan, 1–2 haftada.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Elektrik xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Elektrik xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"elektrik chaqirish\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Elektrik xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Elektrik xizmatiga nega sayt kerak",
+   "lead": "Kechqurun soat to'qqizda kvartiraning yarmida chiroq o'chadi, shchitdagi avtomat qayta yoqilmaydi. Uy egasi telefonini olib, «elektrik chaqirish» deb yozadi. Keyingi besh daqiqada u ikki-uchta raqamga qo'ng'iroq qiladi va birinchi bo'lib aniq javob bergan ustani chaqiradi. Quyida shu mijozning qidiruvdan to'lovgacha bo'lgan yo'li va har bir qadamda sayt nima qilishi ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Elektrik xizmatiga sayt shoshilinch vaziyatda qidirayotgan odam sizni topishi, qaysi tumanlarga chiqishingizni va chaqiruv qancha turishini bir qarashda ko'rishi hamda bitta tugma bilan qo'ng'iroq qilishi uchun kerak. Elektrikni odam oldindan tanlamaydi: chiroq o'chganda yoki rozetka qiziganda qidiradi va ishonchli ko'ringan birinchi raqamga qo'ng'iroq qiladi. Bu vazifaga katta sayt shart emas: xizmatlar va narxlar ro'yxati, hududlar, bajarilgan ishlar va aloqa tugmalari joylashgan [elektrik uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli. Innosoft Systems uni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi. Bir nechta brigada bilan ishlasangiz va har bir xizmat turiga alohida sahifa kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'zini oqlaydi. Sayt telefonni siz uchun ko'tarmaydi: javobsiz qolgan qo'ng'iroq baribir boshqa ustaga ketadi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Chiroq o'chdi: mijoz elektrikni qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "Elektrik xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Shoshilinch holatda odam telefonidan qidiradi. So'rovlar qisqa: «elektrik chaqirish Toshkent», «elektrik xizmati narxlari», rus tilida «vyzov elektrika na dom», «srochno elektrik Chilanzar». Ikkinchi yo'l — xarita: Google Maps, Yandex Maps yoki 2GISda yaqin atrofdagi ustalar, ularning reytingi va ish vaqti ko'rinadi. Uchinchisi — OLXdagi e'lonlar va uy yoki mahalla Telegram guruhidagi «tanish elektrik bormi?» degan savol. Rejali ish, masalan, yangi kvartirada sim tortish, boshqacha izlanadi: odam bir necha kun narxlarni solishtiradi va ishlarning suratini ko'rmoqchi bo'ladi. Saytingiz bo'lmasa, bunday solishtiruv uchun hech narsa taklif qila olmaysiz."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi ekran: qaysi tumanga chiqasiz, qachon ishlaysiz, chaqiruv qancha"
+    },
+    {
+     "k": "p",
+     "text": "Sahifa ochilgach, mijoz bir necha soniyada qaror qiladi. Unga uchta javob kerak: mening tumanimga kelasizmi, hozir ishlayapsizmi va ustaning kelishi qancha turadi. Bularni eng tepaga yozing: «Toshkent bo'ylab, har kuni 8:00 dan 23:00 gacha, chaqiruv va diagnostika narxi». Tun-u kun ishlamasangiz, «24/7» deb yozmang: tunda javobsiz qolgan qo'ng'iroqdan keyin xaritada yomon sharh paydo bo'lishi mumkin. Yonida ikkita yirik tugma tursin — qo'ng'iroq va Telegram. Telefon raqami surat ichida emas, bosiladigan matn bo'lishi kerak: qorong'i xonada raqamni qo'lda terish noqulay."
+    },
+    {
+     "k": "h2",
+     "text": "Qo'ng'iroq yoki Telegram: shchit surati bilan ariza"
+    },
+    {
+     "k": "p",
+     "text": "Hamma ham qo'ng'iroq qilishni xohlamaydi, ayrim nosozlikni esa so'z bilan tushuntirish qiyin. Mijoz Telegram orqali shchit yoki kuygan rozetkaning suratini yuborsa, yo'lga chiqishdan oldin qaysi avtomat yoki kabel kerakligini bilasiz va do'konga ikkinchi marta qatnamaysiz. Boshlanishiga oddiy Telegram havolasi yetadi. Arizalar ko'payganda [usta chaqirish arizalari uchun Telegram bot](/uz/xizmatlar/telegram-botlar) qulayroq: u manzil, muammo tavsifi va suratni so'raydi, tayyor arizani usta yoki dispetcherga yuboradi. Obyektda qo'lingiz band bo'lsa ham ariza yo'qolmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Usta yo'lda: kim keladi va ish qancha turadi"
+    },
+    {
+     "k": "p",
+     "text": "Notanish odamni uyga chaqirish — ishonch masalasi. Saytda ustaning ismi va surati, malakasini tasdiqlovchi hujjatlari bo'lsa, ularning nusxasi ham tursin. Ikkinchi savol — narx: mijoz hisob oxirida kutilmagan summa chiqishidan xavotirlanadi. Shuning uchun tipik ishlar narxini ro'yxat qilib bering."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Chaqiruv va diagnostika",
+       "d": "Ustaning kelishi qancha turadi va ish bajarilsa, bu summa umumiy hisobga kiradimi."
+      },
+      {
+       "t": "Mayda ishlar",
+       "d": "Rozetka va o'chirgich o'rnatish, avtomat almashtirish, qandil osish — donasining narxi."
+      },
+      {
+       "t": "Sim tortish",
+       "d": "Narx qanday hisoblanadi: bir nuqta uchunmi yoki kvadrat metr uchunmi."
+      },
+      {
+       "t": "Materiallar va kafolat",
+       "d": "Kabel va avtomatlarni kim sotib oladi, bajarilgan ishga qancha muddat kafolat berasiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Ish tugagach: sharh, bajarilgan ishlar va rejali montaj"
+    },
+    {
+     "k": "p",
+     "text": "Avariya bartaraf etilgach, mijoz bilan aloqa uzilmasin. Undan xaritada sharh qoldirishni so'rang: keyingi odam sizni shu sharhlarga qarab tanlaydi. Saytda bajarilgan ishlar bo'limi bo'lsin — yig'ilgan shchitlarning yaqindan olingan suratlari, tartibli tortilgan kabellar, obyekt turi yozilgan qisqa izoh. Bugun bitta avtomatni almashtirgan uy egasi keyinroq ta'mir boshlasa, butun kvartiraning elektr montaji uchun yana sizga murojaat qilishi mumkin. Buning uchun alohida blok kerak: ish bosqichlari, smeta qanday tuzilishi va kvartira rejasini yuborish mumkin bo'lgan forma. Do'kon, ofis va kafe egalari uchun shartnoma asosida ishlashingizni yozing."
+    },
+    {
+     "k": "h2",
+     "text": "Elektrik saytiga nima ulanadi va nima ortiqcha"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi navbatda xaritalarni ulang. Google Maps, Yandex Maps va 2GISda profil oching, hamma joyda bir xil nom, raqam va ish vaqtini yozing, saytga havola qo'ying. Saytning o'zida xizmat ko'rsatish hududi, qo'ng'iroq tugmasi va Telegram bo'lsa kifoya. Google Analytics yoki Yandex Metrika qaysi sahifadan ko'proq murojaat bo'layotganini ko'rsatadi. Onlayn to'lov shart emas: mijoz odatda ish tugagach, joyida to'laydi. Savat va onlayn yozilish taqvimi ham ortiqcha — avariya jadvalga qarab kelmaydi. CRM yakka usta uchun emas, bir nechta brigada va dispetcher bo'lganda kerak bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Elektrik uchun vizitka sayt qancha turadi va qachon tayyor bo'ladi"
+    },
+    {
+     "k": "p",
+     "text": "Vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Unga birinchi ekran, xizmatlar va narxlar ro'yxati, bajarilgan ishlar, hududlar va aloqa bo'limi sig'adi — yakka usta yoki bitta brigada uchun shu yetarli. Bir nechta brigada bilan butun shahar bo'ylab ishlasangiz, avariya chaqiruvi, kvartira montaji va tijorat obyektlari uchun alohida sahifalar kerak bo'ladi; bu 8 mln so'mdan boshlanadigan korporativ sayt, muddati 2–3 hafta. Qaysi variantga nima kirishini [sayt turlari va narxlari sahifasida](/uz/narxlar) ko'ring. Sizdan narxlar ro'yxati, o'z ishlaringiz suratlari va hududlar ro'yxati kerak bo'ladi. Konsultatsiya bepul, Innosoft Systems aniq taklifni bir kun ichida beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Elektrik saytlaridagi tipik xatolar"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Raqam surat ichida",
+       "d": "Bosib qo'ng'iroq qilib bo'lmaydi, mijoz keyingi saytga o'tadi."
+      },
+      {
+       "t": "Kaska kiygan chet ellik usta surati",
+       "d": "Stok surat darhol bilinadi; o'zingiz yig'gan shchit surati undan ishonchliroq."
+      },
+      {
+       "t": "«Barcha elektr ishlari» degan bitta satr",
+       "d": "Odam qandil osasizmi yoki faqat montaj qilasizmi, bila olmaydi."
+      },
+      {
+       "t": "Hudud ko'rsatilmagan",
+       "d": "Shaharning narigi chetidan qilingan qo'ng'iroqlar vaqtingizni oladi va rad javobi bilan tugaydi."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Cheklov",
+     "text": "Sayt qo'ng'iroqqa javob bermaydi va o'z-o'zidan qidiruvning birinchi sahifasiga chiqmaydi: xaritadagi profillar, sharhlar va vaqt kerak. Yakka usta bo'lib, tavsiyalar bilan bir necha hafta oldinga band bo'lsangiz, sayt hozircha shart emas — xaritadagi profilni to'ldirish yetarli. Ikkinchi brigada olganingizda yoki tijorat obyektlariga chiqmoqchi bo'lganingizda sayt masalasiga qayting."
     },
     {
      "k": "h2",
-     "text": "Usta chaqirish so'rovi — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi usta chaqirish so'rovi imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"elektrik chaqirish\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"elektrik chaqirish\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Usta chaqirish so'rovi, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Elektrik xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, usta chaqirish so'rovi, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Elektrik xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, usta chaqirish so'rovi yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga usta chaqirish so'rovi imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Elektriklarning sayt bo'yicha savollari"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Elektrik xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, usta chaqirish so'rovi va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Yakka elektrikka ham sayt kerakmi?",
+       "a": "Buyurtmalaringiz faqat tavsiya bilan kelsa va vaqtingiz to'la band bo'lsa, shart emas. Yangi mijoz kerak bo'lsa yoki ofis va do'konlar bilan ishlamoqchi bo'lsangiz, kerak: tashkilotlar odatda ustaning sayti va narxlar ro'yxatiga qaraydi. Vizitka sayt 4 mln so'mdan boshlanadi, muddati — 1–2 hafta."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"elektrik chaqirish\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "OLXda e'lonim bor. Sayt nimasi bilan farq qiladi?",
+       "a": "To'liq narxlar ro'yxati, ishlar suratlari, kafolat shartlari — sizni boshqalardan ajratadigan shu narsalar uchun e'londa odatda joy kam, e'lonning o'zi esa o'nlab o'xshash e'lonlar qatorida turadi. Saytda bularning hammasi bir joyda bo'ladi. E'lonni o'chirmang: unga sayt havolasini qo'shing, shunda ikkalasi birga ishlaydi."
       },
       {
-       "q": "Saytda usta chaqirish so'rovi imkoniyati bo'ladimi?",
-       "a": "Ha, usta chaqirish so'rovi imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Har bir ish har xil. Narxlarni yozish shartmi?",
+       "a": "Aniq summani emas, boshlang'ich narxni yozing: chaqiruv, rozetka o'rnatish, avtomat almashtirish, bir nuqta uchun sim tortish. Mijoz taxminiy xarajatni ko'radi va ikkilanmasdan qo'ng'iroq qiladi. Murakkab ishlar uchun «joyida ko'rib, smeta tuziladi» deb qo'shing — bu halol va tushunarli."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt ochilgach, qo'ng'iroqlar darhol ko'payadimi?",
+       "a": "Darhol emas: yangi sayt qidiruvda asta-sekin ko'rina boshlaydi. Jarayonni tezlatish uchun xaritalardagi profillarni to'ldiring, mijozlardan sharh so'rang va sayt havolasini e'lonlaringizga qo'ying. Shoshilinch chaqiruvlar uchun Google Ads reklamasidan ham foydalanish mumkin; uning byudjeti alohida hisoblanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Elektrik sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Kontekst reklama",
+       "href": "/uz/xizmatlar/kontekst-reklama"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Elektrik xizmati uchun sayt",
-    "Elektrik xizmati sayt yasash",
-    "Elektrik xizmati veb-sayt",
-    "elektrik chaqirish",
-    "Elektrik xizmati SEO"
+    "elektrik uchun sayt",
+    "elektrik xizmati sayti",
+    "elektrik uchun vizitka sayt",
+    "elektr montaj xizmati sayti narxi",
+    "elektrikka sayt yaratish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт электромонтажной службе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт электромонтажной службе? Доверие клиентов, вызов электрика онлайн, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт электромонтажной службе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт электромонтажной службе? Доверие клиентов, вызов электрика онлайн, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем электрику и электромонтажной службе сайт?",
+   "excerpt": "Как клиент ищет электрика, когда погас свет, и что делает сайт на каждом шаге: районы выезда, цена вызова, кнопка звонка. Сайт-визитка — от 4 млн сум.",
+   "metaTitle": "Зачем электрику сайт: путь клиента и цены",
+   "metaDescription": "Зачем сайт службе электрика: путь клиента, прайс на работы, районы выезда, заявка через Telegram. Сайт-визитка — от 4 млн сум, срок 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт электромонтажной службе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Электромонтажные услуги» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «вызов электрика» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт электромонтажной службе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем электрику и электромонтажной службе сайт",
+   "lead": "В девять вечера в половине квартиры гаснет свет, автомат в щитке не включается. Хозяин берёт телефон и набирает «вызов электрика». За следующие пять минут он звонит по двум-трём номерам и вызывает того мастера, который первым ответил внятно. Ниже — путь этого клиента от поиска до оплаты и то, что на каждом шаге делает сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен электромонтажной службе для того, чтобы человек, который ищет мастера в срочной ситуации, нашёл вас, с первого взгляда увидел, в какие районы вы выезжаете и сколько стоит вызов, и позвонил одним нажатием. Электрика не выбирают заранее: его ищут, когда погас свет или нагрелась розетка, и звонят по первому номеру, который внушает доверие. Большой сайт для этого не нужен: достаточно страницы с перечнем услуг и цен, районами выезда, примерами работ и кнопками связи, то есть [сайта-визитки для электрика](/ru/uslugi/sayt-vizitka). Innosoft Systems делает его от 4 млн сум за 1–2 недели. Если у вас несколько бригад и каждому виду работ нужна отдельная страница, оправдан корпоративный сайт от 8 млн сум. Трубку за вас сайт не возьмёт: пропущенный звонок всё равно уйдёт к другому мастеру."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Погас свет: где клиент ищет электрика"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Электромонтажные услуги» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "В срочной ситуации человек ищет с телефона. Запросы короткие: «вызов электрика Ташкент», «электрик на дом срочно», «электрик Чиланзар», по-узбекски — «elektrik chaqirish». Второй путь — карта: в Google Maps, Яндекс Картах или 2GIS видны мастера поблизости, их рейтинг и часы работы. Третий — объявления на OLX и вопрос «есть знакомый электрик?» в Telegram-группе дома или махалли. Мастера для плановых работ, например для проводки в новостройке, ищут иначе: человек несколько дней сравнивает цены и хочет видеть фотографии работ. Без сайта вам нечего предложить для такого сравнения."
+    },
+    {
+     "k": "h2",
+     "text": "Первый экран: куда выезжаете, когда работаете, сколько стоит вызов"
+    },
+    {
+     "k": "p",
+     "text": "Когда страница открылась, клиент принимает решение за несколько секунд. Ему нужны три ответа: приедете ли вы в его район, работаете ли сейчас и сколько стоит выезд мастера. Напишите это в самом верху: «По всему Ташкенту, ежедневно с 8:00 до 23:00, цена вызова и диагностики». Если вы не работаете круглосуточно, не пишите «24/7»: после ночного звонка без ответа на карте может появиться плохой отзыв. Рядом поставьте две крупные кнопки — звонок и Telegram. Номер телефона должен быть не картинкой, а текстом, на который можно нажать: набирать цифры вручную в тёмной комнате неудобно."
+    },
+    {
+     "k": "h2",
+     "text": "Звонок или Telegram: заявка с фотографией щитка"
+    },
+    {
+     "k": "p",
+     "text": "Звонить хотят не все, а некоторые неисправности трудно описать словами. Если клиент пришлёт в Telegram фотографию щитка или оплавленной розетки, вы ещё до выезда поймёте, какой автомат или кабель взять, и не поедете в магазин второй раз. Для начала хватит обычной ссылки на Telegram. Когда заявок станет больше, удобнее [Telegram-бот для заявок на вызов мастера](/ru/uslugi/telegram-boty): он запрашивает адрес, описание проблемы и фото, а готовую заявку отправляет мастеру или диспетчеру. Заявка не теряется, даже если вы на объекте и руки заняты."
+    },
+    {
+     "k": "h2",
+     "text": "Мастер в пути: кто приедет и сколько это будет стоить"
+    },
+    {
+     "k": "p",
+     "text": "Пустить в дом незнакомого человека — вопрос доверия. Разместите на сайте имя и фотографию мастера, а если есть документы, подтверждающие квалификацию, — их копии. Второй вопрос — цена: клиент опасается, что в итоговом счёте окажется неожиданная сумма. Поэтому дайте прайс на типовые работы."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Вызов и диагностика",
+       "d": "Сколько стоит выезд мастера и засчитывается ли эта сумма в стоимость выполненной работы."
+      },
+      {
+       "t": "Мелкие работы",
+       "d": "Установка розетки и выключателя, замена автомата, монтаж люстры — цена за штуку."
+      },
+      {
+       "t": "Прокладка проводки",
+       "d": "Как считается цена: за точку или за квадратный метр."
+      },
+      {
+       "t": "Материалы и гарантия",
+       "d": "Кто покупает кабель и автоматы и сколько времени вы отвечаете за выполненную работу."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "После работы: отзыв, примеры работ и плановый монтаж"
+    },
+    {
+     "k": "p",
+     "text": "Когда авария устранена, связь с клиентом не должна обрываться. Попросите его оставить отзыв на карте: следующий человек выберет вас именно по этим отзывам. На сайте нужен раздел с выполненными работами — крупные снимки собранных щитков, аккуратно уложенные кабели, короткая подпись с типом объекта. Хозяин, которому сегодня заменили один автомат, позже может начать ремонт и снова обратиться к вам — уже за электромонтажом всей квартиры. Для этого нужен отдельный блок: этапы работ, порядок составления сметы и форма, через которую можно отправить план квартиры. Для владельцев магазинов, офисов и кафе напишите, что работаете по договору."
+    },
+    {
+     "k": "h2",
+     "text": "Что подключать к сайту электрика, а что лишнее"
+    },
+    {
+     "k": "p",
+     "text": "В первую очередь подключите карты. Заведите профили в Google Maps, Яндекс Картах и 2GIS, укажите везде одинаковые название, номер и часы работы, поставьте ссылку на сайт. На самом сайте достаточно зоны обслуживания, кнопки звонка и Telegram. Google Analytics или Яндекс Метрика покажут, с какой страницы обращаются чаще. Онлайн-оплата не обязательна: клиент обычно платит на месте, когда работа закончена. Корзина и календарь онлайн-записи тоже лишние — авария не приходит по расписанию. CRM нужна не мастеру-одиночке, а службе с несколькими бригадами и диспетчером."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт-визитка электрика и когда он будет готов"
+    },
+    {
+     "k": "p",
+     "text": "Сайт-визитка стоит от 4 млн сум и готов через 1–2 недели. На нём помещаются первый экран, перечень услуг с ценами, выполненные работы, районы выезда и контакты — мастеру-одиночке или одной бригаде этого достаточно. Если у вас несколько бригад и вы работаете по всему городу, понадобятся отдельные страницы для аварийного вызова, монтажа в квартирах и коммерческих объектов; это корпоративный сайт от 8 млн сум, срок — 2–3 недели. Что входит в каждый вариант, смотрите [на странице с видами сайтов и ценами](/ru/tseny). От вас потребуются прайс, фотографии своих работ и список районов. Консультация бесплатная, конкретное предложение Innosoft Systems даёт в течение дня."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах электриков"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Номер телефона картинкой",
+       "d": "По нему нельзя позвонить нажатием, и клиент уходит на следующий сайт."
+      },
+      {
+       "t": "Фото иностранного мастера в каске",
+       "d": "Стоковый снимок узнаётся сразу; фотография собранного вами щитка вызывает больше доверия."
+      },
+      {
+       "t": "Одна строка «Все виды электромонтажных работ»",
+       "d": "Человек не понимает, повесите ли вы люстру или занимаетесь только монтажом."
+      },
+      {
+       "t": "Не указаны районы",
+       "d": "Звонки с другого конца города отнимают время и заканчиваются отказом."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Ограничение",
+     "text": "Сайт не отвечает на звонки и сам по себе не выходит на первую страницу поиска: нужны профили на картах, отзывы и время. Если вы работаете один и по рекомендациям заняты на несколько недель вперёд, сайт пока не обязателен — достаточно заполнить профиль на карте. Вернитесь к вопросу о сайте, когда наймёте вторую бригаду или решите выйти на коммерческие объекты."
     },
     {
      "k": "h2",
-     "text": "Вызов электрика онлайн — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «вызов электрика онлайн» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «вызов электрика»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «вызов электрика» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Вызов электрика онлайн», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Электромонтажные услуги», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, вызов электрика онлайн, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, вызов электрика онлайн или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «вызов электрика онлайн»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Вопросы электриков о сайте"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт электромонтажной службе?",
-       "a": "Цена зависит от числа страниц, функции «вызов электрика онлайн» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Нужен ли сайт мастеру-одиночке?",
+       "a": "Если заказы приходят только по рекомендациям и время расписано полностью, не обязателен. Если нужны новые клиенты или вы хотите работать с офисами и магазинами, нужен: организации обычно смотрят на сайт мастера и его прайс. Сайт-визитка стоит от 4 млн сум, срок — 1–2 недели."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «вызов электрика» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У меня есть объявление на OLX. Чем сайт отличается?",
+       "a": "В объявлении обычно мало места для того, что отличает вас от других: полного прайса, фотографий работ, условий гарантии, — а само оно стоит в ряду десятков похожих. На сайте всё это собрано в одном месте. Объявление не убирайте: добавьте в него ссылку на сайт, и они будут работать вместе."
       },
       {
-       "q": "Будет ли на сайте «вызов электрика онлайн»?",
-       "a": "Да, мы подключим «вызов электрика онлайн» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Каждая работа разная. Обязательно ли писать цены?",
+       "a": "Пишите не точную сумму, а стартовую цену на типовые работы: вызов, установку розетки, замену автомата, прокладку проводки за одну точку. Клиент видит примерные расходы и звонит без колебаний. Для сложных работ добавьте: «смета составляется после осмотра» — это честно и понятно."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Звонков станет больше сразу после запуска сайта?",
+       "a": "Не сразу: новый сайт появляется в поиске постепенно. Чтобы ускорить процесс, заполните профили на картах, просите клиентов оставлять отзывы и добавьте ссылку на сайт в свои объявления. Для срочных вызовов можно использовать и рекламу в Google Ads; её бюджет считается отдельно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "Услуги для сайта электрика",
+     "items": [
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Контекстная реклама",
+       "href": "/ru/uslugi/kontekstnaya-reklama"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт электромонтажной службе",
-    "создание сайта электромонтажной службе",
-    "Электромонтажные услуги сайт",
-    "вызов электрика",
-    "SEO электромонтажной службе"
+    "сайт для электрика",
+    "сайт электромонтажной службы",
+    "сайт-визитка для электрика",
+    "сайт для вызова электрика цена",
+    "создание сайта для электрика Ташкент"
    ]
   },
   "en": {
    "title": "Why does an electrician service need a website?",
-   "excerpt": "Why does an electrician service need a website? Customer trust, online electrician request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an electrician service need a website?",
-   "metaDescription": "Why does an electrician service need a website? Customer trust, online electrician request, customers from Google and process automation — what a website gives…",
+   "excerpt": "How a customer looks for an electrician when the lights go out and what a website does at each step: areas covered, call-out price, a call button. From 4 million UZS.",
+   "metaTitle": "Why an electrician service needs a website",
+   "metaDescription": "Why an electrician needs a website: the customer's path, a price list, areas covered, requests via Telegram. A business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an electrician service need a website?",
-   "lead": "Owners of an electrician service often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"electrician Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an electrician service and why it is essential today.",
+   "coverAlt": "Article cover: Why does an electrician service need a website",
+   "lead": "At nine in the evening the lights go out in half the flat and the breaker in the panel will not switch back on. The owner picks up their phone and types \"call an electrician\". Over the next five minutes they ring two or three numbers and call out the electrician who was first to give a clear answer. Below is that customer's path from search to payment, and what a website does at each step.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "An electrician service needs a website so that a person searching in an urgent situation finds you, sees at a glance which districts you cover and what a call-out costs, and rings you with one tap. Nobody chooses an electrician in advance: people search when the lights go out or a socket gets hot, and they ring the first number that looks trustworthy. A large site is not needed for this. A page with a list of services and prices, the areas you cover, examples of your work and contact buttons is enough, in other words [a business-card website for an electrician](/en/services/business-card-websites). Innosoft Systems builds one from 4 million UZS in 1–2 weeks. If you run several crews and each type of work needs its own page, a corporate website from 8 million UZS is justified. A website will not pick up the phone for you: a missed call still goes to another electrician."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The lights go out: where a customer looks for an electrician"
     },
     {
      "k": "p",
-     "text": "Before choosing an electrician service, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "In an emergency people search from their phones. The queries are short: \"elektrik chaqirish Toshkent\" (call an electrician in Tashkent), \"vyzov elektrika na dom\" (electrician home visit), \"srochno elektrik Chilanzar\" (urgent electrician in Chilanzar). The second route is a map: Google Maps, Yandex Maps and 2GIS show nearby electricians with their ratings and opening hours. The third is adverts on OLX and the question \"does anyone know an electrician?\" in the Telegram group of a building or neighbourhood. Planned work, such as wiring a newly built flat, is searched for differently: people compare prices for several days and want to see photos of finished jobs. Without a website you have nothing to offer for that comparison."
+    },
+    {
+     "k": "h2",
+     "text": "First screen: which areas you cover, when you work and what a call-out costs"
+    },
+    {
+     "k": "p",
+     "text": "Once the page opens, the customer decides within a few seconds. They need three answers: will you come to my district, are you working right now and what does the visit cost. Put this at the very top: \"All of Tashkent, daily from 8:00 to 23:00, price of a call-out with diagnostics\". If you do not work round the clock, do not write \"24/7\": after an unanswered call at night a bad review may appear on the map. Next to it place two large buttons, one to call and one for Telegram. The phone number must be tappable text, not an image: typing digits by hand in a dark room is awkward."
+    },
+    {
+     "k": "h2",
+     "text": "A call or Telegram: a request with a photo of the panel"
+    },
+    {
+     "k": "p",
+     "text": "Not everyone wants to ring, and some faults are hard to describe in words. If the customer sends a photo of the panel or a scorched socket on Telegram, you know which breaker or cable to bring before you set off and avoid a second trip to the shop. To begin with, an ordinary Telegram link is enough. When the number of requests grows, [a Telegram bot for call-out requests](/en/services/telegram-bots) is more convenient: it asks for the address, a description of the problem and a photo, and sends the finished request to the electrician or the dispatcher. The request is not lost even when you are on a job with your hands full."
+    },
+    {
+     "k": "h2",
+     "text": "The electrician is on the way: who is coming and what it will cost"
+    },
+    {
+     "k": "p",
+     "text": "Letting a stranger into the home is a matter of trust. Put the electrician's name and photo on the site and, if you have documents confirming your qualifications, copies of them. The second question is the price: customers worry about an unexpected sum on the final bill. So give a price list for typical jobs."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Call-out and diagnostics",
+       "d": "What the visit costs and whether that sum is deducted if the repair goes ahead."
+      },
+      {
+       "t": "Small jobs",
+       "d": "Fitting a socket or a switch, replacing a breaker, hanging a light fitting: the price per item."
+      },
+      {
+       "t": "Wiring",
+       "d": "How the price is calculated: per point or per square metre."
+      },
+      {
+       "t": "Materials and guarantee",
+       "d": "Who buys the cable and breakers, and how long you stand behind the finished work."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "After the job: a review, examples of work and planned installation"
+    },
+    {
+     "k": "p",
+     "text": "Once the fault is fixed, contact with the customer should not end. Ask them to leave a review on the map: the next person will choose you on the strength of those reviews. The site needs a section with completed work: close-up photos of assembled panels, neatly laid cables and a short caption naming the type of property. An owner who had one breaker replaced today may start a renovation later and come back to you for the wiring of the whole flat. That calls for a separate block: the stages of work, how the estimate is drawn up and a form for sending the floor plan. For owners of shops, offices and cafés, state that you work under a contract."
+    },
+    {
+     "k": "h2",
+     "text": "What to add to an electrician's website and what is unnecessary"
+    },
+    {
+     "k": "p",
+     "text": "Start with the maps. Create profiles on Google Maps, Yandex Maps and 2GIS, give the same name, number and opening hours everywhere, and add a link to the site. On the site itself the service area, a call button and Telegram are enough. Google Analytics or Yandex Metrika will show which page brings in the most enquiries. Online payment is not essential: customers usually pay on the spot when the work is done. A cart and an online booking calendar are unnecessary too, because an emergency does not follow a schedule. A CRM is not for an electrician working alone; it is for a service with several crews and a dispatcher."
+    },
+    {
+     "k": "h2",
+     "text": "What a business-card website for an electrician costs and when it is ready"
+    },
+    {
+     "k": "p",
+     "text": "A business-card website starts at 4 million UZS and is ready in 1–2 weeks. It holds the first screen, the list of services with prices, completed work, the districts you cover and contact details, which is enough for an electrician working alone or a single crew. If you have several crews and work across the whole city, you will need separate pages for emergency call-outs, installation in flats and commercial premises; that is a corporate website from 8 million UZS, with a timeline of 2–3 weeks. See what each option includes on [the page with website types and prices](/en/pricing). You will need to provide the price list, photos of your own work and the list of districts. The consultation is free, and Innosoft Systems sends a proposal within one day."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on electricians' websites"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "The phone number as an image",
+       "d": "It cannot be tapped to call, and the customer moves on to the next site."
+      },
+      {
+       "t": "A photo of a foreign electrician in a hard hat",
+       "d": "A stock picture is recognised at once; a photo of a panel you assembled earns more trust."
+      },
+      {
+       "t": "A single line saying \"All types of electrical work\"",
+       "d": "People cannot tell whether you will hang a light fitting or only do installations."
+      },
+      {
+       "t": "No districts listed",
+       "d": "Calls from the other side of the city take up time and end in a refusal."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Limitation",
+     "text": "A website does not answer calls and does not reach the first page of search results by itself: that takes map profiles, reviews and time. If you work alone and recommendations keep you busy several weeks ahead, a site is not essential yet; filling in your map profile is enough. Come back to the idea of a website when you take on a second crew or decide to go after commercial premises."
     },
     {
      "k": "h2",
-     "text": "Online electrician request — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online electrician request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"electrician Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"electrician Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online electrician request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an electrician service that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online electrician request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online electrician request or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online electrician request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "Electricians' questions about a website"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for an electrician service cost?",
-       "a": "The price depends on the number of pages, the \"online electrician request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Does an electrician who works alone need a website?",
+       "a": "If your orders come only through recommendations and your time is fully booked, it is not essential. If you need new customers or want to work with offices and shops, you do: organisations usually look at an electrician's website and price list. A business-card website starts at 4 million UZS, with a timeline of 1–2 weeks."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"electrician Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "I have an advert on OLX. How is a website different?",
+       "a": "An advert usually has little room for what sets you apart: a full price list, photos of your work, guarantee terms. It also sits among dozens of similar adverts. On a website all of this is gathered in one place. Do not remove the advert: add a link to the site so that the two work together."
       },
       {
-       "q": "Will the site have online electrician request?",
-       "a": "Yes, we add online electrician request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Every job is different. Do I have to publish prices?",
+       "a": "Publish a starting price rather than an exact sum: a call-out, fitting a socket, replacing a breaker, wiring per point. The customer sees the approximate cost and rings without hesitating. For complex jobs add \"an estimate is drawn up after inspection\"; that is honest and clear."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Will calls increase straight after the site is launched?",
+       "a": "Not straight away: a new site appears in search gradually. To speed things up, complete your map profiles, ask customers for reviews and add the site link to your adverts. For urgent call-outs you can also use Google Ads; the advertising budget is separate."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Services for an electrician's website",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Google Ads",
+       "href": "/en/services/google-ads"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
+    "electrician website",
     "website for an electrician service",
-    "electrician service website",
-    "electrician Tashkent",
-    "electrician service SEO",
-    "electrician service online"
+    "business-card website for an electrician",
+    "electrician website cost Uzbekistan",
+    "electrical services website Tashkent"
    ]
   }
  }

@@ -6,7 +6,8 @@
   "en": "why-cosmetics-store-needs-a-website"
  },
  "date": "2026-02-23",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,516 @@
  ],
  "content": {
   "uz": {
-   "title": "Kosmetika do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Kosmetika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Kosmetika do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Kosmetika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Kosmetika do'koniga nega veb-sayt kerak?",
+   "excerpt": "Kosmetika do'koni javobsiz so'rovlar, qaytmagan mijozlar, qaytarilgan tovar va muddati o'tgan mahsulot tufayli qancha yo'qotadi hamda internet-do'kon buni qanday o'zgartiradi.",
+   "metaTitle": "Kosmetika do'koniga nega sayt kerak?",
+   "metaDescription": "Kosmetika do'konida pul qayerda yo'qoladi va internet-do'kon uni qanday qaytaradi: tus va muddat ko'rsatilgan katalog, to'lov, narx 15 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Kosmetika do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Kosmetika do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"kosmetika do'koni onlayn\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Kosmetika do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Kosmetika do'koniga nega veb-sayt kerak",
+   "lead": "Kosmetika do'konining kuni Instagram direktidagi bir xil savollardan boshlanadi: «narxi qancha», «originalmi», «qaysi tusi bor», «yetkazib berasizmi». Sotuvchi javob yozguncha xaridor boshqa sahifadan buyurtma berib bo'ladi. Bu orada omborda muddati tugayotgan kremlar turibdi, doimiy mijoz esa shampuni tugaganda eng yaqin do'konga kiradi. Bularning har biri — pul, uni esa sanab chiqish mumkin.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Kosmetika do'koniga sayt pul yo'qotilayotgan to'rt joyni tartibga solish uchun kerak: javobsiz qolgan so'rovlar, qaytib kelmagan doimiy mijozlar, tusi yoki teri turi noto'g'ri tanlangani uchun qaytarilgan tovar va muddati o'tib hisobdan chiqarilgan mahsulot. Buning uchun vizitka emas, [kosmetika sotadigan internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak: brend, teri turi va narx bo'yicha filtrli katalog, har bir tusning surati, qoldig'i va yaroqlilik muddati ko'rsatilgan tovar sahifasi, savat hamda Payme, Click yoki Uzum orqali to'lov bilan. Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi; kengaytirilgan variant 30 mln so'mdan. Sayt Instagram o'rnini bosmaydi: Instagram xaridorni qiziqtiradi, sayt esa buyurtma va to'lovni qabul qiladi hamda mijozni keyingi xaridga qaytaradi. Quyida har bir yo'qotishni o'z raqamlaringiz bilan hisoblash yo'li berilgan."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Direktdagi «narxi qancha?» savoli do'konga qanchaga tushadi?"
+    },
+    {
+     "k": "p",
+     "text": "Kechqurun kelgan xabarga javob ertalab yoziladi, xaridor esa kutmaydi. Yo'qotishni shunday hisoblang: bir kunda kech javob berilgan yoki javobsiz qolgan so'rovlar sonini oling, shunday so'rovlarning odatda nechtasi xarid bilan tugashini o'z tajribangizdan chamalang va o'rtacha chekka ko'paytiring. Chiqqan summani o'ttiz kunga ko'paytirsangiz, bir oylik yo'qotish chiqadi. Saytda narx, qoldiq va mavjud tuslar tun-u kun ko'rinib turadi: xaridor javob kutmasdan tovarni savatga soladi va to'laydi."
+    },
+    {
+     "k": "h2",
+     "text": "Krem tugaganda doimiy mijoz kimga qaytadi?"
+    },
+    {
+     "k": "p",
+     "text": "Kosmetika — sarflanadigan tovar: shampun, krem yoki tonik odatda bir-ikki oyda tugaydi. Mijoz o'sha paytda sizni eslamasa, yo'l ustidagi do'kondan oladi. Hisobi oddiy: doimiy mijozlar sonini o'rtacha chekka ko'paytiring — har bir mijoz yiliga bitta qo'shimcha xarid qilsa, tushumga shuncha qo'shiladi. Saytdagi buyurtmalar tarixida «yana buyurtma berish» tugmasi turadi. Unga [eslatma yuboradigan Telegram bot](/uz/xizmatlar/telegram-botlar) ulanishi mumkin: mahsulot tugashiga yaqin mijozga xabar boradi. Botning narxi kelishuv asosida belgilanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Noto'g'ri tanlangan tus va teri turi: har bir qaytarilgan buyurtmaning narxi"
+    },
+    {
+     "k": "p",
+     "text": "Tonal krem tusi ekranda bir xil, yuzda boshqacha ko'rinadi; quruq teriga mo'ljallangan krem yog'li teri egasiga to'g'ri kelmaydi. Har bir qaytarish — ikki tomonga yetkazib berish, sotuvchining vaqti va ochilgani uchun qayta sotib bo'lmaydigan tovar. Oyiga nechta buyurtma qaytarilishi yoki almashtirilishini sanang va shu xarajatlarga ko'paytiring. Tovar sahifasida har bir tusning teriga surtilgan holdagi surati, hajmi, teri turi va ishlab chiqaruvchi ko'rsatgan tarkib tursa, xaridor kamroq adashadi. Mahsulot ta'sirini ishlab chiqaruvchi yozganidan ortiq va'da qilmang: davolash haqidagi gaplar do'konga muammo keltiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Yaroqlilik muddati tugayotgan tovar: hisobdan chiqarish o'rniga sotish"
+    },
+    {
+     "k": "p",
+     "text": "Kosmetikaning yaroqlilik muddati bor, sekin sotiladigan partiya esa omborda turib qoladi. O'tgan chorakda muddati o'tgani uchun hisobdan chiqarilgan tovar summasini oling: bu to'g'ridan-to'g'ri zarar. Saytda «muddati yaqin» bo'limi ochiladi: tovar chegirma bilan va muddati aniq ko'rsatilgan holda sotiladi, xaridor nima olayotganini biladi. Hisobni 1C dasturida yuritsangiz, qoldiqlarni sayt bilan sinxronlash mumkin: tugagan tovar o'zi yashiriladi, sotilmay turgani esa hisobotda ko'rinadi."
+    },
+    {
+     "k": "h2",
+     "text": "Xaridor kosmetikani qayerdan qidiradi va originalligiga nega ishonadi?"
+    },
+    {
+     "k": "p",
+     "text": "Yangi mahsulotni odamlar ko'pincha Instagramda va Telegram kanallarida ko'radi, keyin Google yoki Yandex'ga yozadi: «koreya kosmetikasi Toshkent», «SPF 50 quyoshdan himoya kremi narxi», «original atir sotib olish», «yuz uchun serum buyurtma». Shu paytda odam narxlarni solishtiradi va do'konni tekshiradi. Kosmetikadagi asosiy shubha — qalbaki tovar. Yetkazib beruvchi yoki rasmiy distribyutor haqidagi ma'lumot, sifat hujjatlari, qadoqdagi partiya kodi va muddat suratlari bu shubhani kamaytiradi. Marketpleysda ham sotish mumkin, lekin u yerda komissiya to'laysiz, xaridor bilan aloqa esa odatda maydonchaning o'zida qoladi; o'z saytingizdagi mijozlar bazasi sizniki."
+    },
+    {
+     "k": "h2",
+     "text": "Kosmetika do'koni saytida qaysi sahifa va funksiyalar bo'lishi kerak?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Filtrli katalog",
+       "d": "Brend, mahsulot turi, teri yoki soch turi, hajm va narx bo'yicha saralash."
       },
       {
-       "t": "Katalog va yetkazib berish — mijoz uchun qulaylik"
+       "t": "Tovar sahifasi",
+       "d": "Tus suratlari, hajm, tarkib, qo'llash usuli, yaroqlilik muddati va qoldiq."
       },
       {
-       "t": "Google'da \"kosmetika do'koni onlayn\" bo'yicha topilish"
+       "t": "To'plamlar va «birga olinadi» bloki",
+       "d": "Bir seriyadagi tozalovchi vosita, tonik va krem birga taklif qilinadi; bayram oldidan sovg'a to'plamlari alohida turadi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Savat va to'lov",
+       "d": "Payme, Click, Uzum yoki tovarni olganda to'lash; bepul yetkazib berish chegarasi darhol ko'rinadi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Yetkazib berish va qaytarish shartlari",
+       "d": "Toshkent va viloyatlar bo'yicha muddatlar hamda ochilgan mahsulot qaytarib olinishi yoki olinmasligi."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Originallik sahifasi",
+       "d": "Yetkazib beruvchilar va hujjatlar haqida ochiq ma'lumot."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
      "k": "p",
-     "text": "Kosmetika do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Shu sahifalardagi tipik xatolar ham pulga tushadi: barcha tuslar bitta umumiy surat bilan ko'rsatiladi, tugagan tovar «mavjud» deb turadi, mahsulot nomi faqat ruscha yozilgani uchun o'zbekcha so'rovlarda topilmaydi, tavsif o'rnida esa «narxi direktda» degan yozuv turadi."
     },
     {
      "k": "h2",
-     "text": "Katalog va yetkazib berish — mijoz uchun qulaylik"
+     "text": "To'lov, 1C, yetkazib berish: kosmetika do'konida qaysi integratsiya o'zini oqlaydi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog va yetkazib berish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"kosmetika do'koni onlayn\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"kosmetika do'koni onlayn\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog va yetkazib berish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Kosmetika do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog va yetkazib berish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Kosmetika do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Onlayn to'lov kerak: xaridor buyurtma paytida to'laydi va kuryer naqd pul tashib yurmaydi. Buyurtma haqida sotuvchilarning Telegram guruhiga xabar yuborish ham kerak. Qoldiqlarni 1C bilan sinxronlash yuzlab nomdagi assortimentda o'zini oqlaydi; mahsulot ellikta bo'lsa, qoldiqni qo'lda yangilash arzonroq. Yetkazib berish xizmati bilan bog'lash buyurtmalar ko'payganda qo'shiladi. CRM va mobil ilova boshida kerak emas: avval sayt orqali buyurtmalar oqimi shakllansin. Google Analytics va Yandex Metrika esa birinchi kundan ulanadi, aks holda yuqoridagi hisoblarni tekshirib bo'lmaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Saytni ochishdan oldin eng yaxshi sotilayotgan yuzta mahsulotni tanlang va aynan ularni to'liq to'ldiring: suratlar, tuslar, tarkib, yaroqlilik muddati. Bu yarim bo'sh mingta kartochkadan foydaliroq."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog va yetkazib berish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga katalog va yetkazib berish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
+     "text": "Internet-do'kon narxi nechta buyurtmada qoplanadi?"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+     "text": "Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi: katalog, savat hamda Payme, Click va Uzum orqali to'lov shu narxga kiradi. Assortiment katta bo'lib, 1C bilan sinxronlash yoki bonus tizimi kabi qo'shimcha imkoniyatlar kerak bo'lsa, kengaytirilgan variantga o'ting, u 30 mln so'mdan. Sayt o'zini qachon oqlashini shunday hisoblang: sayt narxini bitta buyurtmadan qoladigan sof foydaga bo'ling. Chiqqan son — sayt o'zini oqlashi uchun kerak bo'ladigan buyurtmalar soni. Uni yuqoridagi to'rt yo'qotish bo'yicha chiqargan oylik summangiz bilan solishtiring. [Boshqa turdagi saytlar narxi](/uz/narxlar) alohida sahifada berilgan; maslahat bepul, aniq taklif bir kun ichida tayyorlanadi."
     },
     {
      "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
+     "text": "Qachon kosmetika do'koniga internet-do'kon ochish hali erta?"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Assortimentingiz o'ttiz-qirqta mahsulotdan iborat bo'lsa va buyurtmalarni bir kishi bemalol eplayotgan bo'lsa, Instagram va Telegram yetarli; bu holda 4 mln so'mdan boshlanadigan landing bilan cheklanish mumkin. Sayt o'zi xaridor olib kelmaydi: unga odamlar Instagram, reklama va SEO orqali keladi, SEO natijasi esa odatda bir necha oydan keyin ko'rinadi. Narxlaringiz bozordagidan baland bo'lsa yoki yetkazib berish kechiksa, sayt buni ham tuzatmaydi — aksincha, solishtirishni osonlashtiradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Kosmetika do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog va yetkazib berish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Kosmetika do'koni uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi; bu narxga katalog, savat hamda Payme, Click va Uzum orqali to'lov kiradi. Kengaytirilgan variant 30 mln so'mdan. Yakuniy narx mahsulotlar soni, tillar va integratsiyalarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"kosmetika do'koni onlayn\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Instagramda savdo yaxshi ketyapti, sayt nimani o'zgartiradi?",
+       "a": "Instagram qiziqtiradi, lekin har bir savolga sotuvchi qo'lda javob beradi, buyurtmalar esa yozishmalar ichida qolib ketadi. Saytda narx, qoldiq va tuslar doim ko'rinadi, to'lov darhol qabul qilinadi, buyurtmalar tarixi saqlanadi. Instagram profilidagi havola saytga olib boradi va ikkala kanal birga ishlaydi."
       },
       {
-       "q": "Saytda katalog va yetkazib berish imkoniyati bo'ladimi?",
-       "a": "Ha, katalog va yetkazib berish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Marketpleysda sotsam, o'z saytim kerakmi?",
+       "a": "Marketpleys tayyor xaridorlar oqimini beradi, lekin u yerda komissiya to'laysiz, do'koningiz esa boshqa sotuvchilar bilan bir javonda turadi. O'z saytingizda narx, aksiya va mijozlar bazasini o'zingiz boshqarasiz, doimiy mijozga o'zingizni eslatib tura olasiz. Ikkalasidan birga foydalanish mumkin: marketpleys yangi xaridor uchun, sayt takroriy xarid uchun."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Sayt necha tilda bo'lishi kerak?",
+       "a": "O'zbek va rus tillarida. Mahsulot nomlari va tavsiflari ikkala tilda yozilsa, sayt har ikki tildagi so'rovlarda ko'rinadi: bir xaridor «quyoshdan himoya kremi» deb qidiradi, boshqasi shu mahsulotni ruscha nomi bilan yozadi. Xorijiy brend nomlarini asl yozuvida ham qoldiring, chunki odamlar ularni lotin harflarida teradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Internet-do'kon haqida batafsil",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Kosmetika do'koni uchun sayt",
-    "Kosmetika do'koni sayt yasash",
-    "Kosmetika do'koni veb-sayt",
-    "kosmetika do'koni onlayn",
-    "Kosmetika do'koni SEO"
+    "kosmetika do'koni uchun sayt",
+    "kosmetika internet-do'koni ochish",
+    "internet-do'kon narxi",
+    "kosmetikani onlayn sotish",
+    "internet-do'kon yaratish Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину косметики? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину косметики? Доверие клиентов, каталог и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину косметики? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину косметики? Доверие клиентов, каталог и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем магазину косметики сайт?",
+   "excerpt": "Сколько магазин косметики теряет на вопросах без ответа, ушедших постоянных клиентах, возвратах и просроченном товаре и как это меняет интернет-магазин.",
+   "metaTitle": "Зачем магазину косметики сайт: считаем деньги",
+   "metaDescription": "Где магазин косметики теряет деньги и как их возвращает интернет-магазин: каталог с оттенками и сроками годности, оплата, цена от 15 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину косметики? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин косметики» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «магазин косметики онлайн» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину косметики и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем магазину косметики сайт",
+   "lead": "День магазина косметики начинается с одинаковых вопросов в директе Instagram: «сколько стоит», «это оригинал», «какие есть оттенки», «доставляете ли». Пока продавец пишет ответ, покупатель успевает заказать на другой странице. Тем временем на складе лежат кремы, у которых истекает срок годности, а постоянная клиентка, когда у неё заканчивается шампунь, заходит в ближайший магазин. Всё это деньги, и их можно посчитать.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен магазину косметики, чтобы навести порядок в четырёх местах, где теряются деньги: вопросы без ответа, постоянные клиенты, которые не вернулись, возвраты из-за неверно выбранного оттенка или типа кожи и товар, списанный по истечении срока годности. Для этого нужна не визитка, а [интернет-магазин косметики](/ru/uslugi/internet-magazini): каталог с фильтрами по бренду, типу кожи и цене, страница товара с фотографией каждого оттенка, остатком и сроком годности, корзина и оплата через Payme, Click или Uzum. В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели; расширенный вариант — от 30 млн сум. Сайт не заменяет Instagram: Instagram вызывает интерес, а сайт принимает заказ и оплату и возвращает клиента за следующей покупкой. Ниже показано, как посчитать каждую потерю на своих цифрах."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Во сколько магазину обходится вопрос «сколько стоит?» в директе?"
+    },
+    {
+     "k": "p",
+     "text": "На сообщение, которое пришло вечером, отвечают утром, а покупатель не ждёт. Потерю считают так: возьмите число обращений в день, на которые ответили поздно или не ответили вовсе, по своему опыту прикиньте, сколько таких обращений обычно заканчиваются покупкой, и умножьте на средний чек. Результат умножьте на тридцать дней — получится потеря за месяц. На сайте цена, остаток и доступные оттенки видны круглосуточно: покупатель кладёт товар в корзину и платит, не дожидаясь ответа."
+    },
+    {
+     "k": "h2",
+     "text": "К кому возвращается постоянный клиент, когда крем закончился?"
+    },
+    {
+     "k": "p",
+     "text": "Косметика — расходный товар: шампунь, крем или тоник обычно заканчиваются за месяц-два. Если в этот момент клиент о вас не вспомнил, он купит в магазине по дороге. Расчёт простой: умножьте число постоянных клиентов на средний чек — столько выручки добавит одна дополнительная покупка каждого клиента в год. На сайте в истории заказов есть кнопка «повторить заказ». К ней можно подключить [Telegram-бота с напоминаниями](/ru/uslugi/telegram-boty): ближе к тому времени, когда средство заканчивается, клиент получает сообщение. Стоимость бота определяется по договорённости."
+    },
+    {
+     "k": "h2",
+     "text": "Не тот оттенок и не тот тип кожи: сколько стоит каждый возврат"
+    },
+    {
+     "k": "p",
+     "text": "Оттенок тонального крема на экране выглядит одним, а на лице — другим; крем для сухой кожи не подойдёт человеку с жирной. Каждый возврат — это доставка в обе стороны, время продавца и вскрытый товар, который уже не продать. Посчитайте, сколько заказов в месяц возвращают или меняют, и умножьте на эти расходы. Если на странице товара есть фотография каждого оттенка на коже, объём, тип кожи и состав, указанный производителем, покупатель ошибается реже. Не обещайте от средства больше, чем написано у производителя: слова о лечении создают магазину проблемы."
+    },
+    {
+     "k": "h2",
+     "text": "Товар, у которого истекает срок годности: продать, а не списать"
+    },
+    {
+     "k": "p",
+     "text": "У косметики есть срок годности, а партия, которая продаётся медленно, залёживается на складе. Возьмите стоимость товара, списанного за прошлый квартал из-за истёкшего срока: это прямой убыток. На сайте открывают раздел «срок на исходе»: товар продаётся со скидкой и с точно указанным сроком, и покупатель понимает, что берёт. Если вы ведёте учёт в 1С, остатки можно синхронизировать с сайтом: закончившийся товар скрывается сам, а тот, что не продаётся, виден в отчёте."
+    },
+    {
+     "k": "h2",
+     "text": "Где покупатель ищет косметику и почему верит, что это оригинал?"
+    },
+    {
+     "k": "p",
+     "text": "Новое средство люди часто видят в Instagram и Telegram-каналах, а потом пишут в Google или Яндексе: «корейская косметика Ташкент», «солнцезащитный крем SPF 50 цена», «купить оригинальные духи», «сыворотка для лица с доставкой». В этот момент человек сравнивает цены и проверяет магазин. Главное сомнение в косметике — подделка. Его снимают сведения о поставщике или официальном дистрибьюторе, документы о качестве, фотографии кода партии и срока годности на упаковке. Продавать можно и на маркетплейсе, но там вы платите комиссию, а связь с покупателем обычно остаётся внутри площадки; база клиентов на своём сайте — ваша."
+    },
+    {
+     "k": "h2",
+     "text": "Какие страницы и функции нужны сайту магазина косметики?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Каталог с фильтрами",
+       "d": "Отбор по бренду, виду средства, типу кожи или волос, объёму и цене."
       },
       {
-       "t": "Каталог и доставка — удобство для клиента"
+       "t": "Страница товара",
+       "d": "Фотографии оттенков, объём, состав, способ применения, срок годности и остаток."
       },
       {
-       "t": "Поиск в Google по запросу «магазин косметики онлайн»"
+       "t": "Наборы и блок «с этим покупают»",
+       "d": "Очищающее средство, тоник и крем одной серии предлагаются вместе; подарочные наборы перед праздниками показываются отдельно."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Корзина и оплата",
+       "d": "Payme, Click, Uzum или оплата при получении; порог бесплатной доставки виден сразу."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Условия доставки и возврата",
+       "d": "Сроки по Ташкенту и областям и правило о том, принимается ли обратно вскрытое средство."
       },
       {
-       "t": "С чего начать?"
+       "t": "Страница об оригинальности",
+       "d": "Открытая информация о поставщиках и документах."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин косметики» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Типичные ошибки на этих страницах тоже стоят денег: все оттенки показаны одной общей фотографией, закончившийся товар значится «в наличии», название написано только по-русски и поэтому не находится по узбекским запросам, а вместо описания стоит «цена в директе»."
     },
     {
      "k": "h2",
-     "text": "Каталог и доставка — удобство для клиента"
+     "text": "Оплата, 1С, доставка: какие интеграции оправданы для магазина косметики?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог и доставка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «магазин косметики онлайн»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «магазин косметики онлайн» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог и доставка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин косметики», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог и доставка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Онлайн-оплата нужна: покупатель платит при заказе, и курьеру не нужно возить наличные. Нужно и уведомление о заказе в Telegram-группу продавцов. Синхронизация остатков с 1С оправдана при ассортименте в сотни наименований; если товаров пятьдесят, дешевле обновлять остатки вручную. Связку со службой доставки добавляют, когда заказов становится много. CRM и мобильное приложение на старте не нужны: пусть сначала сложится поток заказов через сайт. А Google Analytics и Яндекс Метрику подключают с первого дня, иначе расчёты выше нечем проверить."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Перед запуском выберите сто товаров, которые продаются лучше остальных, и заполните полностью именно их: фотографии, оттенки, состав, срок годности. Это полезнее тысячи полупустых карточек."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог и доставка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог и доставка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "За сколько заказов окупается интернет-магазин?"
     },
     {
      "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+     "text": "В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели; в эту цену входят каталог, корзина и оплата через Payme, Click и Uzum. Если ассортимент большой и нужны дополнительные возможности, например синхронизация с 1С или бонусная система, переходите к расширенному варианту — от 30 млн сум. Окупаемость считают так: разделите стоимость сайта на чистую прибыль с одного заказа. Получится число заказов, которое нужно сайту, чтобы оправдать себя. Сравните его с месячной суммой, которую вы посчитали по четырём потерям выше. [Цены на другие типы сайтов](/ru/tseny) собраны на отдельной странице; консультация бесплатная, конкретное предложение готовится в течение дня."
     },
     {
      "k": "h2",
-     "text": "Решения, проверенные практикой"
+     "text": "Когда магазину косметики ещё рано открывать интернет-магазин?"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Если в ассортименте тридцать-сорок товаров и с заказами спокойно справляется один человек, хватит Instagram и Telegram; в этом случае можно ограничиться лендингом от 4 млн сум. Сам сайт покупателей не приводит: люди приходят на него из Instagram, по рекламе и через SEO, а результат SEO обычно виден через несколько месяцев. Сайт не исправит ни цены выше рыночных, ни опоздания с доставкой — наоборот, сравнивать станет проще."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину косметики?",
-       "a": "Цена зависит от числа страниц, функции «каталог и доставка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для магазина косметики?",
+       "a": "В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели; в цену входят каталог, корзина и оплата через Payme, Click и Uzum. Расширенный вариант — от 30 млн сум. Итоговая цена зависит от числа товаров, языков и интеграций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «магазин косметики онлайн» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "В Instagram продажи идут хорошо. Что изменит сайт?",
+       "a": "Instagram вызывает интерес, но на каждый вопрос продавец отвечает вручную, а заказы остаются в переписке. На сайте цена, остаток и оттенки видны всегда, оплата принимается сразу, история заказов сохраняется. Ссылка в профиле Instagram ведёт на сайт, и оба канала работают вместе."
       },
       {
-       "q": "Будет ли на сайте «каталог и доставка»?",
-       "a": "Да, мы подключим «каталог и доставка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Если я продаю на маркетплейсе, нужен ли свой сайт?",
+       "a": "Маркетплейс даёт готовый поток покупателей, но там вы платите комиссию, а ваш магазин стоит на одной полке с другими продавцами. На своём сайте вы сами управляете ценами, акциями и базой клиентов и можете напоминать о себе постоянным покупателям. Оба канала можно совмещать: маркетплейс — для новых покупателей, сайт — для повторных покупок."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "На скольких языках делать сайт?",
+       "a": "На узбекском и русском. Если названия и описания товаров написаны на обоих языках, сайт показывается по запросам на каждом из них: один покупатель ищет «quyoshdan himoya kremi», другой — «солнцезащитный крем». Названия зарубежных брендов оставляйте и в оригинальном написании: люди набирают их латиницей."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Подробнее об интернет-магазинах",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину косметики",
-    "создание сайта магазину косметики",
-    "Магазин косметики сайт",
-    "магазин косметики онлайн",
-    "SEO магазину косметики"
+    "сайт для магазина косметики",
+    "открыть интернет-магазин косметики",
+    "интернет-магазин цена разработки",
+    "продажа косметики онлайн",
+    "создание интернет-магазина в Ташкенте"
    ]
   },
   "en": {
    "title": "Why does a cosmetics store need a website?",
-   "excerpt": "Why does a cosmetics store need a website? Customer trust, catalog and delivery, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a cosmetics store need a website?",
-   "metaDescription": "Why does a cosmetics store need a website? Customer trust, catalog and delivery, customers from Google and process automation — what a website gives your…",
+   "excerpt": "How much a cosmetics store loses on unanswered messages, lapsed regular customers, returns and expired stock, and how an online store changes each of these.",
+   "metaTitle": "Why a cosmetics store needs a website",
+   "metaDescription": "Where a cosmetics store loses money and how an online store wins it back: a catalogue with shades and expiry dates, payment, cost from 15 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a cosmetics store need a website?",
-   "lead": "Owners of a cosmetics store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"cosmetics store online\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a cosmetics store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a cosmetics store need a website",
+   "lead": "A cosmetics store's day starts with the same questions in Instagram direct messages: how much it costs, whether it is genuine, which shades there are, whether you deliver. While the seller types a reply, the shopper orders from another page. Meanwhile creams close to their expiry date sit in the stockroom, and a regular customer who runs out of shampoo walks into the nearest shop. All of this is money, and it can be counted.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A cosmetics store needs a website to bring order to four places where money is lost: unanswered messages, regular customers who did not come back, returns caused by the wrong shade or skin type, and stock written off after its expiry date. That takes not a business-card site but [an online store for cosmetics](/en/services/e-commerce): a catalogue with filters by brand, skin type and price, a product page with a photo of every shade, the stock level and the expiry date, a cart, and payment through Payme, Click or Uzum. At Innosoft Systems an online store starts from 15 million UZS and takes 3–4 weeks; the extended version starts from 30 million UZS. The site does not replace Instagram: Instagram creates interest, while the site takes the order and the payment and brings the customer back for the next purchase. Below is a way to estimate each loss with your own numbers."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "What does a 'how much is it?' message cost a cosmetics store?"
+    },
+    {
+     "k": "p",
+     "text": "A message that arrives in the evening is answered in the morning, and the shopper does not wait. Estimate the loss like this: take the number of messages per day that were answered late or not at all, judge from your own experience how many such messages usually end in a purchase, and multiply by the average order value. Multiply the result by thirty days to get the monthly loss. On a website the price, the stock and the available shades are visible round the clock, so the shopper adds the product to the cart and pays without waiting for a reply."
+    },
+    {
+     "k": "h2",
+     "text": "Who does a regular customer return to when the cream runs out?"
+    },
+    {
+     "k": "p",
+     "text": "Cosmetics are consumables: a shampoo, cream or toner usually runs out in a month or two. If the customer does not think of you at that moment, they buy from a shop on the way. The sum is simple: multiply the number of regular customers by the average order value; that is the revenue one extra purchase per customer per year adds. On the site, the order history has a 'repeat order' button. [A Telegram bot with reminders](/en/services/telegram-bots) can be connected to it: the customer gets a message around the time the product runs out. The bot is priced individually."
+    },
+    {
+     "k": "h2",
+     "text": "The wrong shade and the wrong skin type: what each return costs"
+    },
+    {
+     "k": "p",
+     "text": "A foundation shade looks one way on a screen and another on the face; a cream for dry skin will not suit someone with oily skin. Every return means delivery in both directions, the seller's time and an opened product that cannot be sold again. Count how many orders a month are returned or exchanged and multiply by these costs. When the product page shows each shade on skin, the volume, the skin type and the ingredients stated by the manufacturer, shoppers make fewer mistakes. Do not promise more than the manufacturer does: claims about treatment cause trouble for the store."
+    },
+    {
+     "k": "h2",
+     "text": "Stock close to its expiry date: sell it instead of writing it off"
+    },
+    {
+     "k": "p",
+     "text": "Cosmetics have an expiry date, and a slow-selling batch lingers in the stockroom. Take the value of the goods written off last quarter because they expired: that is a direct loss. A site can have a 'short-dated' section, where products are sold at a discount with the exact date shown, so the shopper knows what they are buying. If you keep your accounts in 1C, stock levels can be synchronised with the site: sold-out products are hidden automatically, and products that do not move show up in a report."
+    },
+    {
+     "k": "h2",
+     "text": "Where do shoppers look for cosmetics and why do they believe a product is genuine?"
+    },
+    {
+     "k": "p",
+     "text": "People often first see a new product on Instagram or in a Telegram channel and then type into Google or Yandex: 'koreya kosmetikasi Toshkent' (Korean cosmetics Tashkent) or 'solntsezashchitny krem SPF 50 tsena' (SPF 50 sunscreen price). At that point they compare prices and check the store. The main worry with cosmetics is counterfeits. Information about the supplier or official distributor, quality documents, and photos of the batch code and expiry date on the packaging reduce it. You can sell on a marketplace too, but there you pay a commission and contact with the buyer usually stays inside the platform; the customer base on your own site is yours."
+    },
+    {
+     "k": "h2",
+     "text": "Which pages and features does a cosmetics store website need?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Catalogue with filters",
+       "d": "By brand, product type, skin or hair type, volume and price."
       },
       {
-       "t": "Catalog and delivery — convenience for the client"
+       "t": "Product page",
+       "d": "Shade photos, volume, ingredients, directions for use, expiry date and stock level."
       },
       {
-       "t": "Being found on Google for \"cosmetics store online\""
+       "t": "Sets and a 'bought together' block",
+       "d": "A cleanser, toner and cream from one line are offered together; gift sets before holidays are shown separately."
       },
       {
-       "t": "Process automation"
+       "t": "Cart and payment",
+       "d": "Payme, Click, Uzum or payment on delivery; the free-delivery threshold is shown at once."
       },
       {
-       "t": "An edge over competitors"
+       "t": "Delivery and returns terms",
+       "d": "Delivery times for Tashkent and the regions, and whether an opened product can be returned."
       },
       {
-       "t": "Where to start?"
+       "t": "Authenticity page",
+       "d": "Open information about suppliers and documents."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
      "k": "p",
-     "text": "Before choosing a cosmetics store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "Typical mistakes on these pages cost money too: all shades are shown in one shared photo, a sold-out product is listed as 'in stock', the product name is written only in Russian and so is not found by Uzbek searches, and 'DM for price' stands in place of a description."
     },
     {
      "k": "h2",
-     "text": "Catalog and delivery — convenience for the client"
+     "text": "Payment, 1C, delivery: which integrations pay off for a cosmetics store?"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog and delivery\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"cosmetics store online\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"cosmetics store online\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog and delivery, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a cosmetics store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog and delivery, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "Online payment is needed: the buyer pays when ordering and the courier does not have to carry cash. An order notification to the sellers' Telegram group is needed too. Stock synchronisation with 1C is justified for a range of hundreds of items; with fifty products it is cheaper to update stock by hand. A delivery service is integrated later, when order numbers grow. A CRM and a mobile app are not needed at the start: let a steady flow of orders through the site build up first. Google Analytics and Yandex Metrika are connected from day one; otherwise the estimates above cannot be checked."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "Before the launch, pick the hundred products that sell best and complete those in full: photos, shades, ingredients, expiry date. That is more useful than a thousand half-empty product pages."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, catalog and delivery or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add catalog and delivery on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
+     "text": "How many orders does it take for an online store to pay for itself?"
     },
     {
      "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+     "text": "At Innosoft Systems an online store starts from 15 million UZS and takes 3–4 weeks; this price includes the catalogue, the cart and payment through Payme, Click and Uzum. If the range is large and you need extras such as synchronisation with 1C or a bonus scheme, move to the extended version, from 30 million UZS. Work out the payback like this: divide the cost of the site by the net profit from one order. The result is the number of orders the site needs to pay for itself. Compare it with the monthly sum you estimated for the four losses above. [Prices for other types of site](/en/pricing) are listed on a separate page; the consultation is free, and a proposal is prepared within one day."
     },
     {
      "k": "h2",
-     "text": "Solutions proven in practice"
+     "text": "When is it too early for a cosmetics store to open an online store?"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "If your range is thirty or forty products and one person handles the orders comfortably, Instagram and Telegram are enough; in that case a landing page from 4 million UZS will do. A site does not bring shoppers by itself: people come to it from Instagram, advertising and SEO, and SEO usually shows results after several months. Nor will a site fix prices above the market or late deliveries; on the contrary, it makes comparison easier."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a cosmetics store cost?",
-       "a": "The price depends on the number of pages, the \"catalog and delivery\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems an online store starts from 15 million UZS and is ready in 3–4 weeks; the price includes the catalogue, the cart and payment through Payme, Click and Uzum. The extended version starts from 30 million UZS. The final price depends on the number of products, languages and integrations."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"cosmetics store online\" and isn't yours. A website gives full control and trust."
+       "q": "Sales on Instagram are going well. What will a site change?",
+       "a": "Instagram creates interest, but the seller answers every question by hand and the orders stay in the chat. On a site the price, stock and shades are always visible, payment is taken at once, and the order history is kept. The link in your Instagram profile leads to the site, and the two channels work together."
       },
       {
-       "q": "Will the site have catalog and delivery?",
-       "a": "Yes, we add catalog and delivery on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "If I sell on a marketplace, do I need my own site?",
+       "a": "A marketplace gives you a ready-made flow of shoppers, but you pay a commission there and your store sits on the same shelf as other sellers. On your own site you control the prices, the promotions and the customer base, and can send reminders to regular customers. The two can be combined: the marketplace for new shoppers, the site for repeat purchases."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "How many languages should the site have?",
+       "a": "Uzbek and Russian. When product names and descriptions are written in both, the site appears for searches in each language: one shopper looks for 'quyoshdan himoya kremi', another for the same sunscreen under its Russian name. Keep foreign brand names in their original spelling as well, because people type them in Latin letters."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "More about online stores",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a cosmetics store",
-    "cosmetics store website",
-    "cosmetics store online",
-    "cosmetics store SEO",
-    "cosmetics store online"
+    "online cosmetics store development",
+    "online store cost Uzbekistan",
+    "selling cosmetics online",
+    "e-commerce website Tashkent"
    ]
   }
  }

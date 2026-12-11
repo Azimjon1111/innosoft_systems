@@ -6,795 +6,488 @@
   "en": "why-plov-center-needs-a-website"
  },
  "date": "2026-01-22",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Osh markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Osh markazi uchun veb-sayt nega zarur? Mijoz ishonchi, menyu, manzil va stol bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Osh markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Osh markazi uchun veb-sayt nega zarur? Mijoz ishonchi, menyu, manzil va stol bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Osh markaziga nega veb-sayt kerak?",
+   "excerpt": "Osh markazi sayti sahifama-sahifa: osh tayyor bo'ladigan vaqt, menyu va kilolab narx, katta buyurtma shartlari, zal, manzil. Integratsiyalar, narx va muddat.",
+   "metaTitle": "Osh markaziga nega sayt kerak: sahifalar va narx",
+   "metaDescription": "Osh markazi saytida nima bo'lishi kerak: osh tayyor bo'ladigan vaqt, menyu, to'y va ma'rakaga buyurtma, zal, xarita. Vizitka sayt 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Osh markazi biznesiga nega veb-sayt kerak?",
-   "lead": "Osh markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"osh markazi Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Osh markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Osh markaziga nega veb-sayt kerak",
+   "lead": "Osh markazining kuni qozonga bog'liq: osh tushga yaqin suziladi va tugaguncha sotiladi. Mehmonning savollari ham shunga yarasha: bugun osh bormi, soat nechagacha yetadi, o'n kishiga joy topiladimi, juma kungi ma'rakaga yigirma kiloli osh buyurtma qilsa bo'ladimi. Hozir bu savollarga telefon orqali javob beriladi — aynan oshpaz qozon boshida, administrator esa zalda band bo'lgan paytda.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Osh markaziga sayt ikki xil mehmon uchun kerak. Birinchisi tushlikka kelmoqchi: u osh soat nechada tayyor bo'lishini, narxni, manzilni va to'xtash joyi bor-yo'qligini bilmoqchi. Ikkinchisi katta buyurtma bermoqchi: uni to'y, ma'raka yoki jamoa tushligiga necha kilo osh kerakligi, necha kun oldin aytish lozimligi va yetkazib berish bor-yo'qligi qiziqtiradi. Ikkalasiga ham besh-olti sahifali [osh markazi uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi: bosh sahifa, menyu, katta buyurtma, zal va manzil. Bunday sayt Innosoft Systems'da 4 mln so'mdan boshlanadi, muddati — 1–2 hafta. Savat va onlayn to'lovli internet-do'kon faqat har kuni ko'plab yetkazib berish buyurtmasini o'zingiz qabul qilsangizgina kerak bo'ladi — u 15 mln so'mdan boshlanadi. Quyida har bir sahifada nima turishi va nega kerakligini birma-bir ko'rib chiqamiz."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Bosh sahifa: osh soat nechada tayyor va nechagacha yetadi?"
     },
     {
      "k": "p",
-     "text": "Osh markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "text": "Osh markaziga otlangan odamning birinchi savoli menyu emas, vaqt: qozon soat nechada ochiladi va osh qachongacha bo'ladi. Kech qolgan mehmon bo'sh qozon ustiga keladi va hafsalasi pir bo'lib ketadi. Shuning uchun bosh sahifaning eng yuqorisida ish vaqti emas, osh vaqti turishi kerak, masalan: «Osh har kuni soat 11:30 dan suziladi, odatda 15:00 gacha yetadi». Shu yerning o'zida telefon, «Yo'l ko'rsatish» tugmasi va bugungi osh turlari bo'ladi. Dam olish yoki bayram kunlari vaqt o'zgarsa, shu bitta qatorni yangilash kifoya."
     },
     {
      "k": "h2",
-     "text": "Menyu, manzil va stol bron — mijoz uchun qulaylik"
+     "text": "Menyu sahifasi: osh turlari, porsiya va kilolab narx"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi menyu, manzil va stol bron imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Osh markazining menyusi qisqa, lekin savol ko'p. To'y oshimi yoki choyxona palovmi, qo'y go'shtidanmi yoki mol go'shtidanmi, porsiya necha gramm, qazi va bedana tuxumi alohida olinadimi, achchiq-chuchuk, non va choy narxga kiradimi? Uyga olib ketadiganlar uchun kilolab narx ham kerak. Har bir tur uchun o'z qozoningizdan olingan bitta aniq surat yetadi. Narx o'zgarganda menyuni yangilashni unutmang: mehmon kassada boshqa raqam ko'rsa, saytga ishonmay qo'yadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"osh markazi Toshkent\" bo'yicha topilish"
+     "text": "«Katta buyurtma» sahifasi: to'y, ma'raka va jamoa tushligi uchun"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"osh markazi Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Katta buyurtmalar — osh markazining alohida daromad yo'nalishi, shuning uchun ularga alohida sahifa kerak. Buyurtmachi oshni guruch kilosi bilan o'lchaydi: «o'n kiloli osh», «yigirma kiloli osh». Sahifada bir kilo guruchdan damlangan osh taxminan necha kishiga yetishi, eng kam buyurtma hajmi, necha kun oldin aytish kerakligi, oldindan to'lov shartlari, yetkazib berish va idish masalasi yozilishi kerak. Oshpaz mijozning hovlisiga yoki to'yxonaga borib osh damlab bersa, bu xizmatni ham shu yerda ko'rsating. Pastda qisqa shakl turadi: sana, kilo, manzil, telefon. Ariza administratorga [katta buyurtmalar uchun Telegram bot](/uz/xizmatlar/telegram-botlar) orqali keladi, u qo'ng'iroq qilib tafsilotlarni kelishib oladi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Zal sahifasi: nechta mehmon sig'adi va joy qanday band qilinadi?"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Menyu, manzil va stol bron, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Ko'pchilik bo'lib keladiganlar joyni oldindan bilmoqchi: zalda nechta o'rin bor, alohida xona yoki so'ri bormi, yozda hovlida o'tirsa bo'ladimi. Har bir zalning surati va sig'imi ko'rsatilgan bo'lsa, yigirma kishilik tug'ilgan kun yoki hamkasblar tushligiga joy tanlash oson. Joy band qilish uchun murakkab tizim shart emas: telefon va «Telegramga yozish» tugmasi yetadi. Muhimi — necha kishidan boshlab oldindan aytish kerakligini va stol necha daqiqa ushlab turilishini yozib qo'yish."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "Manzil sahifasi: xarita, mo'ljal va to'xtash joyi"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Osh markazi uchun muhim."
+     "text": "Osh markaziga birinchi marta kelayotgan mehmonga manzil sahifasida xarita, taniqli mo'ljal («falon bozorning orqa darvozasi ro'parasida») va to'xtash joyi haqida ma'lumot kerak. Google Maps, Yandex Maps va 2GISdagi kartochkalarda ham xuddi shu manzil, telefon va osh vaqti turishi lozim: sizni xaritadan topgan odam saytga kirmasligi ham mumkin. Filiallar bir nechta bo'lsa, har biriga alohida blok ajrating: manzil, telefon, osh vaqti."
     },
     {
      "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
+     "text": "Mehmon osh markazini qanday qidiradi?"
     },
     {
      "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, menyu, manzil va stol bron, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Osh markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
+     "text": "So'rovlar ikki guruhga bo'linadi. Tushlik uchun: «osh markazi Toshkent», «yaqin atrofda osh», «to'y oshi Chilonzor». Buyurtma uchun: «ma'rakaga osh buyurtma», «osh yetkazib berish», «20 kiloli osh narxi». Birinchi guruhda xaritalar va sharhlar katta ahamiyatga ega, Instagram esa qozon ochilishi videolarini ko'rsatishga qulay. Ikkinchi guruhdagi odam shartlar va narxni solishtiradi — bu yerda saytning o'rni katta. Sayyohlar oshni rus va ingliz tillarida qidiradi, shuning uchun markazingiz sayyohlar yuradigan joyda bo'lsa, saytni uch tilda qiling."
     },
     {
      "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
+     "text": "Osh markazi saytiga nimani ulash kerak, nimasi ortiqcha?"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Keraklilari: xarita va «Yo'l ko'rsatish» tugmasi, bir bosishda qo'ng'iroq qilinadigan telefon raqami, katta buyurtma shakli va uni Telegramga yetkazadigan bot (bot narxi kelishuv asosida belgilanadi). Payme, Click yoki Uzum orqali to'lov katta buyurtma uchun oldindan to'lov olishda foydali: buyurtmachi kelmay qolsa, yigirma kiloli osh o'zingizda qoladi. Ortiqchalari: stol band qilishning onlayn tizimi (osh markazida mehmon tez almashadi, telefon yetadi), CRM va mobil ilova. Savatli onlayn buyurtma faqat o'z kuryerlaringiz va doimiy yetkazib berish oqimi bo'lganda o'zini oqlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Vizitka sayt qancha turadi va qachon kattarog'i kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Bitta filialli osh markaziga vizitka sayt yetadi: 4 mln so'mdan, 1–2 haftada tayyor bo'ladi. Filiallar bir nechta, banket zali bor va menyu keng bo'lsa, korporativ sayt (8 mln so'mdan, 2–3 hafta) kerak bo'ladi; bunday loyihalar haqida [restoranlar uchun yechimlar sahifasida](/uz/sohalar/restoranlar) o'qish mumkin. Yetkazib berishni savat va onlayn to'lov bilan o'zingiz yuritmoqchi bo'lsangiz, internet-do'kon 15 mln so'mdan boshlanadi, muddati — 3–4 hafta. Hajm bepul konsultatsiyada aniqlanadi, shundan keyin Innosoft Systems bir kun ichida aniq taklif yuboradi. Sizdan qozon, zal va taomlarning o'zingiz olgan suratlari, narxlar va katta buyurtma shartlari kerak bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Osh markazi saytlaridagi xatolar va sayt qila olmaydigan ish"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Osh vaqti yozilmagan",
+       "d": "Faqat «09:00–18:00» degan ish vaqti turadi, osh qachon tayyor bo'lishi esa noma'lum."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Menyu PDF yoki rasm holida",
+       "d": "Telefonda o'qish qiyin, narx o'zgarganda almashtirish noqulay."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Katta buyurtma shartlari yo'q",
+       "d": "Eng kam hajm va muddat yozilmagani uchun odamlar tadbirdan bir kun oldin qo'ng'iroq qiladi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Begona suratlar",
+       "d": "Internetdan olingan osh surati o'rniga o'z qozoningiz va o'z zalingiz ko'rinishi kerak."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, menyu, manzil va stol bron yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga menyu, manzil va stol bron imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt oshning ta'mini o'zgartirmaydi va tushlik paytida zalni kengaytirmaydi. Markazingiz kichik bo'lib, osh har kuni tushgacha tugasa va katta buyurtma olmasangiz, saytga shoshilmang — xaritadagi kartochkada osh vaqti va telefonni to'g'ri ko'rsatish yetadi. Sayt buyurtma asosida ishlay boshlaganingizda yoki ikkinchi zal yoxud filial ochganingizda kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Osh markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, menyu, manzil va stol bron va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Osh markaziga sayt shartmi yoki xaritadagi kartochka yetadimi?",
+       "a": "Faqat tushlikka keladigan mehmonlar uchun ishlasangiz, kartochka yetishi mumkin. To'y, ma'raka va jamoa tushliklariga buyurtma olsangiz, sayt kerak: buyurtmachi eng kam hajm, narx, muddat va yetkazib berish shartlarini oldindan ko'rmoqchi bo'ladi, kartochkada esa buncha ma'lumotni tartib bilan ko'rsatish qiyin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"osh markazi Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Osh markazi uchun sayt qancha turadi?",
+       "a": "Osh markazi uchun vizitka sayt Innosoft Systems'da 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filiali va banket zali bor markaz uchun korporativ sayt 8 mln so'mdan, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi. Aniq summa sahifalar soni va kerakli funksiyalarga qarab belgilanadi."
       },
       {
-       "q": "Saytda menyu, manzil va stol bron imkoniyati bo'ladimi?",
-       "a": "Ha, menyu, manzil va stol bron imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda oshga onlayn buyurtma qabul qilish kerakmi?",
+       "a": "Katta buyurtmalar uchun — ha, lekin oddiy shakl orqali: sana, kilo, manzil, telefon. Tafsilotlar baribir telefonda kelishiladi. Porsiyalab yetkazib berishda savat va onlayn to'lov faqat o'z kuryerlaringiz bo'lgandagina kerak bo'ladi; boshqa hollarda ovqat yetkazib berish ilovalari bilan ishlash va saytda ularga havola berish yetarli."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt necha tilda bo'lishi kerak?",
+       "a": "Kamida o'zbek va rus tillarida: mehmonlar ikkala tilda ham qidiradi. Markazingiz sayyohlar ko'p keladigan joyda bo'lsa, ingliz tilini ham qo'shing — menyu, osh vaqti va manzil sahifasini tarjima qilish yetadi. Tuzilmani keyin qayta ishlamaslik uchun saytni boshidanoq uch tilda qilish mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Yana o'qing",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Restoranlar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Osh markazi uchun sayt",
-    "Osh markazi sayt yasash",
-    "Osh markazi veb-sayt",
-    "osh markazi Toshkent",
-    "Osh markazi SEO"
+    "osh markazi uchun sayt",
+    "osh markazi sayti narxi",
+    "ma'rakaga osh buyurtma",
+    "to'y oshi buyurtma",
+    "osh yetkazib berish Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт ошхане? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт ошхане? Доверие клиентов, меню, адрес и бронь стола, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт ошхане? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт ошхане? Доверие клиентов, меню, адрес и бронь стола, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем центру плова сайт?",
+   "excerpt": "Сайт центра плова по страницам: когда готов плов, меню и цена за килограмм, условия крупного заказа, зал, адрес. Какие интеграции нужны, цена и сроки.",
+   "metaTitle": "Зачем центру плова сайт: страницы и цена",
+   "metaDescription": "Что должно быть на сайте центра плова: время готовности плова, меню, заказ на свадьбу и мероприятие, зал, карта. Сайт-визитка от 4 млн сум, 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт ошхане? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Центр плова» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «ошхана Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт ошхане и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем центру плова сайт",
+   "lead": "День центра плова зависит от казана: плов открывают ближе к обеду и продают, пока он не закончится. Вопросы у гостей соответствующие: есть ли сегодня плов, до которого часа его хватит, найдётся ли стол на десять человек, можно ли заказать плов на двадцать килограммов риса к пятничному мероприятию. Сейчас на эти вопросы отвечает телефон — как раз тогда, когда повар стоит у казана, а администратор занят в зале.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен центру плова для двух разных гостей. Первый собирается на обед: ему нужно знать, к которому часу готов плов, сколько он стоит, где вы находитесь и есть ли парковка. Второй хочет сделать крупный заказ: узнать, сколько килограммов плова нужно на свадьбу, мероприятие или обед для коллектива, за сколько дней предупреждать и есть ли доставка. Обоим хватит [сайта-визитки для центра плова](/ru/uslugi/sayt-vizitka) из пяти-шести страниц: главная, меню, крупный заказ, зал и адрес. В Innosoft Systems такой сайт стоит от 4 млн сум, срок — 1–2 недели. Интернет-магазин с корзиной и онлайн-оплатой нужен, только если вы сами каждый день принимаете много заказов на доставку, — он стоит от 15 млн сум. Ниже по порядку разберём, что должно быть на каждой странице и зачем."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Главная страница: когда готов плов и до которого часа его хватает"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Центр плова» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "text": "Первый вопрос человека, который собирается в центр плова, — не меню, а время: когда открывают казан и до которого часа будет плов. Опоздавший гость приезжает к пустому казану и уезжает разочарованным. Поэтому в самом верху главной страницы должно стоять не время работы, а время плова, например: «Плов подаём каждый день с 11:30, обычно его хватает до 15:00». Здесь же — телефон, кнопка «Построить маршрут» и сегодняшние виды плова. Если в выходные или праздники время меняется, достаточно обновить одну эту строку."
     },
     {
      "k": "h2",
-     "text": "Меню, адрес и бронь стола — удобство для клиента"
+     "text": "Страница меню: виды плова, порция и цена за килограмм"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «меню, адрес и бронь стола» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Меню у центра плова короткое, а вопросов много. Свадебный плов или чайханский, баранина или говядина, сколько граммов в порции, заказывают ли казы и перепелиные яйца отдельно, входят ли в цену салат аччик-чучук, лепёшка и чай. Тем, кто берёт плов с собой, нужна и цена за килограмм. Для каждого вида достаточно одной чёткой фотографии из вашего казана. Когда цена меняется, не забудьте обновить меню: если гость увидит на кассе другую цифру, сайту он верить перестанет."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «ошхана Ташкент»"
+     "text": "Страница «Крупный заказ»: на свадьбу, мероприятие и обед для коллектива"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «ошхана Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Крупные заказы — отдельное направление дохода центра плова, поэтому им нужна своя страница. Заказчик измеряет плов килограммами риса: «плов на десять килограммов», «плов на двадцать». На странице нужно написать, на сколько человек примерно хватает плова из одного килограмма риса, каков минимальный объём заказа, за сколько дней предупреждать, каковы условия предоплаты, как решается вопрос с доставкой и посудой. Если повар выезжает готовить во двор к заказчику или в зал торжеств, укажите здесь и эту услугу. Внизу размещается короткая форма: дата, килограммы, адрес, телефон. Заявка через [Telegram-бота для крупных заказов](/ru/uslugi/telegram-boty) приходит администратору — он перезванивает и согласовывает детали."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Страница зала: сколько гостей помещается и как занять место"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Меню, адрес и бронь стола», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Те, кто приходит компанией, хотят знать о месте заранее: сколько в зале мест, есть ли отдельная комната или топчан, можно ли летом сидеть во дворе. Когда у каждого зала есть фото и указана вместимость, выбрать место для дня рождения на двадцать человек или обеда с коллегами легко. Сложная система бронирования не нужна: хватит телефона и кнопки «Написать в Telegram». Главное — указать, начиная со скольких человек нужно предупреждать заранее и сколько минут стол держат за гостем."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Страница адреса: карта, ориентир и парковка"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Центр плова», который хочет стать лидером в своём районе."
+     "text": "Гостю, который едет в центр плова впервые, на странице адреса нужны карта, известный ориентир («напротив задних ворот такого-то базара») и сведения о парковке. В карточках Google Maps, Яндекс Карт и 2GIS должны стоять те же адрес, телефон и время плова: человек, который нашёл вас на карте, может и не зайти на сайт. Если филиалов несколько, каждому выделите отдельный блок: адрес, телефон, время плова."
     },
     {
      "k": "h2",
-     "text": "С чего начать?"
+     "text": "Как гости ищут центр плова"
     },
     {
      "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, меню, адрес и бронь стола, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
+     "text": "Запросы делятся на две группы. На обед: «центр плова Ташкент», «плов рядом», «свадебный плов Чиланзар». На заказ: «плов на заказ», «доставка плова», «плов на 20 кг цена». В первой группе большую роль играют карты и отзывы, а Instagram удобен для видео с открытием казана. Во второй человек сравнивает условия и цены — здесь роль сайта велика. Туристы ищут плов на русском и английском, поэтому, если ваш центр находится там, где бывают туристы, делайте сайт на трёх языках."
     },
     {
      "k": "h2",
-     "text": "Практическая польза для предпринимателя"
+     "text": "Что подключить к сайту центра плова, а что лишнее"
     },
     {
      "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Нужное: карта и кнопка «Построить маршрут», номер телефона, по которому можно позвонить одним нажатием, форма крупного заказа и бот, который передаёт её в Telegram (стоимость бота определяется по договорённости). Оплата через Payme, Click или Uzum полезна, чтобы брать предоплату за крупный заказ: если заказчик не приедет, плов на двадцать килограммов останется у вас. Лишнее: онлайн-система бронирования столов (в центре плова гости сменяются быстро, хватит телефона), CRM и мобильное приложение. Онлайн-заказ с корзиной оправдан, только если у вас свои курьеры и постоянный поток доставки."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт-визитка и когда нужен сайт побольше"
+    },
+    {
+     "k": "p",
+     "text": "Центру плова с одним филиалом хватит сайта-визитки: от 4 млн сум, срок — 1–2 недели. Если филиалов несколько, есть банкетный зал и большое меню, понадобится корпоративный сайт (от 8 млн сум, 2–3 недели); о таких проектах можно прочитать [на странице решений для ресторанов](/ru/otrasli/restorany). Если вы хотите сами вести доставку с корзиной и онлайн-оплатой, нужен интернет-магазин: от 15 млн сум, срок — 3–4 недели. Объём уточняется на бесплатной консультации; после неё Innosoft Systems в течение дня присылает конкретное предложение. От вас потребуются собственные фотографии казана, зала и блюд, цены и условия крупного заказа."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах центров плова и то, чего сайт не сделает"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Не указано время плова",
+       "d": "Стоит только время работы «09:00–18:00», а когда готов плов — неизвестно."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Меню в PDF или картинкой",
+       "d": "С телефона его трудно читать, а при смене цены неудобно заменять."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Нет условий крупного заказа",
+       "d": "Минимальный объём и срок не указаны, поэтому люди звонят за день до события."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Чужие фотографии",
+       "d": "Вместо снимка плова из интернета должны быть ваш казан и ваш зал."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, меню, адрес и бронь стола или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «меню, адрес и бронь стола»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не изменит вкус плова и не расширит зал в обеденное время. Если центр небольшой, плов каждый день заканчивается к обеду, а крупных заказов вы не берёте, с сайтом не спешите — достаточно верно указать время плова и телефон в карточке на картах. Сайт понадобится, когда вы начнёте работать на заказ или откроете второй зал или филиал."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт ошхане?",
-       "a": "Цена зависит от числа страниц, функции «меню, адрес и бронь стола» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Центру плова обязательно нужен сайт или хватит карточки на картах?",
+       "a": "Если вы работаете только на обеденных гостей, карточки может хватить. Если берёте заказы на свадьбы, мероприятия и обеды для коллективов, сайт нужен: заказчик хочет заранее увидеть минимальный объём, цену, сроки и условия доставки, а упорядоченно показать столько сведений в карточке трудно."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «ошхана Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для центра плова?",
+       "a": "Сайт-визитка для центра плова стоит в Innosoft Systems от 4 млн сум и готов за 1–2 недели. Корпоративный сайт для центра с несколькими филиалами и банкетным залом — от 8 млн сум, интернет-магазин с корзиной и онлайн-оплатой — от 15 млн сум. Точная сумма определяется числом страниц и нужными функциями."
       },
       {
-       "q": "Будет ли на сайте «меню, адрес и бронь стола»?",
-       "a": "Да, мы подключим «меню, адрес и бронь стола» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли принимать на сайте онлайн-заказы на плов?",
+       "a": "Крупные заказы — да, но через простую форму: дата, килограммы, адрес, телефон. Детали всё равно согласовывают по телефону. Для доставки порциями корзина и онлайн-оплата нужны, только если у вас свои курьеры; в остальных случаях достаточно работать с приложениями доставки еды и дать на них ссылку на сайте."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "На скольких языках делать сайт?",
+       "a": "Минимум на узбекском и русском: гости ищут на обоих языках. Если центр находится там, где много туристов, добавьте английский — достаточно перевести меню, время плова и страницу адреса. Сайт можно сразу сделать на трёх языках, чтобы потом не переделывать структуру."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Читайте также",
+     "items": [
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Решения для ресторанов",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт ошхане",
-    "создание сайта ошхане",
-    "Центр плова сайт",
-    "ошхана Ташкент",
-    "SEO ошхане"
+    "сайт для центра плова",
+    "сколько стоит сайт центра плова",
+    "плов на заказ Ташкент",
+    "заказать плов на мероприятие",
+    "доставка плова"
    ]
   },
   "en": {
-   "title": "Why does a plov center need a website?",
-   "excerpt": "Why does a plov center need a website? Customer trust, menu, address and table booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a plov center need a website?",
-   "metaDescription": "Why does a plov center need a website? Customer trust, menu, address and table booking, customers from Google and process automation — what a website gives…",
+   "title": "Why does a plov centre need a website?",
+   "excerpt": "A plov centre's website page by page: when the plov is ready, the menu and price per kilo, terms for large orders, the hall, the address. Integrations and cost.",
+   "metaTitle": "Why a plov centre needs a website: pages and cost",
+   "metaDescription": "What a plov centre website must contain: when the plov is ready, the menu, wedding and event orders, the hall, a map. Business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a plov center need a website?",
-   "lead": "Owners of a plov center often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"osh center Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a plov center and why it is essential today.",
+   "coverAlt": "Article cover: Why does a plov centre need a website",
+   "lead": "A plov centre's day depends on the kazan, the big cauldron: the plov is served towards midday and sold until it runs out. Guests' questions follow from that: is there plov today, how long will it last, is there a table for ten, can a twenty-kilo plov be ordered for Friday's gathering. At present these questions are answered by phone, just when the cook is at the kazan and the administrator is busy in the hall.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A plov centre needs a website for two different guests. The first is coming for lunch and needs to know when the plov is ready, the price, the address and whether there is parking. The second wants to place a large order: how many kilos of plov a wedding, a family gathering or a staff lunch requires, how many days' notice to give and whether there is delivery. For both, [a business-card website for a plov centre](/en/services/business-card-websites) of five or six pages is enough: home, menu, large orders, hall and address. At Innosoft Systems such a site starts from 4 million UZS and takes 1–2 weeks. An online store with a cart and online payment is needed only if you yourself take many delivery orders every day; it starts from 15 million UZS. Below we go page by page through what each one should hold and why."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Home page: when the plov is ready and how long it lasts"
     },
     {
      "k": "p",
-     "text": "Before choosing a plov center, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "text": "The first question from someone heading to a plov centre is not about the menu but about the time: when the kazan is opened and how long the plov will last. A guest who arrives late finds an empty kazan and leaves disappointed. So the very top of the home page should show not the opening hours but the plov time, for example: \"Plov is served every day from 11:30 and usually lasts until 15:00\". Next to it go the phone number, a \"Get directions\" button and today's kinds of plov. If the time changes at weekends or on holidays, updating this one line is enough."
     },
     {
      "k": "h2",
-     "text": "Menu, address and table booking — convenience for the client"
+     "text": "Menu page: kinds of plov, the portion and the price per kilo"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"menu, address and table booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A plov centre's menu is short, but the questions are many. Wedding plov or teahouse plov, lamb or beef, how many grams in a portion, whether kazy (horse sausage) and quail eggs are ordered separately, whether achichuk salad, bread and tea are included in the price. Those who take plov home also need the price per kilo. One clear photo from your own kazan is enough for each kind. When a price changes, remember to update the menu: a guest who sees a different figure at the till stops trusting the site."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"osh center Tashkent\""
+     "text": "\"Large orders\" page: for a wedding, a gathering or a staff lunch"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"osh center Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Large orders are a separate line of income for a plov centre, so they need a page of their own. The customer measures plov in kilos of rice: \"a ten-kilo plov\", \"a twenty-kilo plov\". The page should say roughly how many people a plov made from one kilo of rice feeds, the minimum order, how many days' notice is needed, the deposit terms, and how delivery and dishes are handled. If your cook travels to prepare plov in the customer's courtyard or at a banquet hall, list that service here too. At the bottom goes a short form: date, kilos, address, phone. The request reaches the administrator through [a Telegram bot for large orders](/en/services/telegram-bots), and a return call settles the details."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Hall page: how many guests it seats and how to reserve a place"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Menu, address and table booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "Those who come as a group want to know about the place in advance: how many seats the hall has, whether there is a separate room or a tapchan (a raised seating platform), whether they can sit in the courtyard in summer. When each hall has a photo and its capacity stated, choosing a place for a birthday for twenty or a lunch with colleagues is easy. No complex booking system is needed: a phone number and a \"Message on Telegram\" button will do. Just state the group size from which advance notice is required and how many minutes a table is held."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "Address page: map, landmark and parking"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a plov center that wants to lead in its area."
+     "text": "A guest travelling to a plov centre for the first time needs a map on the address page, a well-known landmark (\"opposite the back gate of such-and-such bazaar\") and information about parking. Your listings on Google Maps, Yandex Maps and 2GIS should show the same address, phone number and plov time: someone who finds you on the map may never visit the site. If there are several branches, give each its own block: address, phone, plov time."
     },
     {
      "k": "h2",
-     "text": "Where to start?"
+     "text": "How guests look for a plov centre"
     },
     {
      "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, menu, address and table booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
+     "text": "Queries fall into two groups. For lunch: \"osh markazi Toshkent\" (plov centre in Tashkent), \"plov ryadom\" (plov nearby), \"to'y oshi Chilonzor\" (wedding plov in Chilanzar). For an order: \"ma'rakaga osh buyurtma\" (order plov for a gathering), \"dostavka plova\" (plov delivery), \"plov na 20 kg tsena\" (price of a twenty-kilo plov). In the first group maps and reviews play a large part, and Instagram is handy for videos of the kazan being opened. In the second the person compares terms and prices, and here the site matters a great deal. Tourists search for plov in Russian and English, so if your centre is where tourists go, build the site in three languages."
     },
     {
      "k": "h2",
-     "text": "The practical payoff for a business owner"
+     "text": "What to add to a plov centre website and what is unnecessary"
     },
     {
      "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Needed: a map and a \"Get directions\" button, a phone number that dials at a tap, a large-order form and a bot that passes it to Telegram (the bot is priced individually). Payment through Payme, Click or Uzum is useful for taking a deposit on a large order: if the customer does not turn up, you are left with a twenty-kilo plov. Unnecessary: an online table booking system (tables at a plov centre turn over quickly, and the phone is enough), a CRM and a mobile app. Online ordering with a cart is justified only if you have your own couriers and a steady flow of deliveries."
+    },
+    {
+     "k": "h2",
+     "text": "What a business-card site costs and when a larger one is needed"
+    },
+    {
+     "k": "p",
+     "text": "A plov centre with one branch needs no more than a business-card site: from 4 million UZS, ready in 1–2 weeks. With several branches, a banquet hall and a large menu you will need a corporate website (from 8 million UZS, 2–3 weeks); such projects are described on [the restaurant solutions page](/en/industries/restaurants). If you want to run delivery yourself with a cart and online payment, an online store starts from 15 million UZS and takes 3–4 weeks. The scope is agreed at a free consultation, and Innosoft Systems sends a proposal within one day of it. You will need to supply your own photos of the kazan, the hall and the dishes, the prices and the terms for large orders."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on plov centre websites and what a site will not do"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "No plov time",
+       "d": "Only the opening hours \"09:00–18:00\" are given; when the plov is ready is unknown."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "The menu as a PDF or an image",
+       "d": "It is hard to read on a phone and awkward to replace when a price changes."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No terms for large orders",
+       "d": "The minimum quantity and notice are not stated, so people call the day before the event."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Someone else's photos",
+       "d": "Instead of a picture of plov from the internet, show your own kazan and your own hall."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, menu, address and table booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add menu, address and table booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site will not change the taste of the plov or enlarge the hall at lunchtime. If the centre is small, the plov runs out by midday every day and you take no large orders, do not rush into a site: it is enough to give the correct plov time and phone number in your map listing. You will need a site when you start cooking to order or open a second hall or branch."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a plov center cost?",
-       "a": "The price depends on the number of pages, the \"menu, address and table booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Does a plov centre really need a website, or is a map listing enough?",
+       "a": "If you serve only lunchtime guests, a listing may be enough. If you take orders for weddings, gatherings and staff lunches, you need a site: the customer wants to see the minimum order, the price, the notice period and the delivery terms in advance, and a listing has little room to set all that out in order."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"osh center Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a website for a plov centre cost?",
+       "a": "A business-card site for a plov centre starts from 4 million UZS at Innosoft Systems and is ready in 1–2 weeks. A corporate website for a centre with several branches and a banquet hall starts from 8 million UZS, and an online store with a cart and online payment from 15 million UZS. The exact sum is set by the number of pages and the functions required."
       },
       {
-       "q": "Will the site have menu, address and table booking?",
-       "a": "Yes, we add menu, address and table booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should the site take online orders for plov?",
+       "a": "For large orders, yes, but through a simple form: date, kilos, address, phone. The details are settled by phone anyway. For delivery by the portion, a cart and online payment are needed only if you have your own couriers; otherwise it is enough to work with food delivery apps and link to them from the site."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "In how many languages should the site be built?",
+       "a": "In Uzbek and Russian at least: guests search in both. If the centre is in a place with many tourists, add English; translating the menu, the plov time and the address page is enough. Building the site in three languages from the start saves reworking the structure later."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "See also",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Solutions for restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a plov center",
-    "plov center website",
-    "osh center Tashkent",
-    "plov center SEO",
-    "plov center online"
+    "plov centre website",
+    "website for a plov centre in Tashkent",
+    "order plov for an event",
+    "plov delivery Tashkent",
+    "restaurant website cost Uzbekistan"
    ]
   }
  }

@@ -6,7 +6,8 @@
   "en": "why-accounting-firm-needs-a-website"
  },
  "date": "2026-06-15",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,603 @@
  ],
  "content": {
   "uz": {
-   "title": "Buxgalteriya xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Buxgalteriya xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn maslahat va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Buxgalteriya xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Buxgalteriya xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn maslahat va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Buxgalteriya firmasiga nega veb-sayt kerak?",
+   "excerpt": "Buxgalteriya firmasining daromadi abonent mijozlar soniga bog'liq. Sayt tariflarni qanday ko'rsatadi, ishonchni qanday uyg'otadi, qancha turadi va nimani hal qilmaydi.",
+   "metaTitle": "Buxgalteriya firmasiga nega sayt kerak? Hisob va narx",
+   "metaDescription": "Buxgalteriya firmasi qayerda mijoz va vaqt yo'qotadi, tariflar sahifasi nima beradi, tadbirkor buxgalterni qanday qidiradi va sayt qancha turadi.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Buxgalteriya xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Buxgalteriya xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"buxgalter xizmati\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Buxgalteriya xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Buxgalteriya firmasiga nega veb-sayt kerak",
+   "lead": "Buxgalteriya firmasiga mijoz odatda tavsiya bilan keladi: bir tadbirkor boshqasiga «mening buxgalterim bilan gaplashib ko'r» deydi. Bu ishonchli, lekin boshqarib bo'lmaydigan kanal — keyingi tavsiya qachon bo'lishini bilmaysiz. Bosh buxgalterning vaqti esa «oyiga qancha olasiz?» degan qo'ng'iroqlarga ketadi. Quyida firma pul va vaqtni qayerda yo'qotishi hamda sayt har bir nuqtada nimani o'zgartirishi ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Buxgalteriya firmasiga sayt uch vazifa uchun kerak: tavsiyasiz buxgalter qidirayotgan tadbirkor sizni topsin, narx nimaga bog'liqligini qo'ng'iroq qilmasdan tushunsin va hujjatlarini kimga topshirayotganini ko'rsin. Bunday firmaga [buxgalteriya firmasi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir xizmatga alohida sahifa, tariflar, jamoa, ish tartibi va ariza shakli. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; tarif va maqolalarni o'zingiz yangilaydigan boshqaruv panelli variant — 18 mln so'mdan. Abonent xizmatida mijoz odatda uzoq qoladi, shuning uchun saytdan kelgan bitta shartnoma ham uzoq muddatli daromad degani. Lekin sayt tavsiya o'rnini bosmaydi: u tavsiya bilan kelgan odam sizni tekshirib ko'radigan va o'zi qidirayotgan odam sizni topadigan joy."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Bitta abonent mijoz buxgalteriya firmasiga qancha daromad keltiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Buxgalteriya firmasining asosiy daromadi bir martalik ishlardan emas, oylik abonent to'lovidan keladi. Saytga pul sarflash kerakmi, buni shunday hisoblang: bitta mijozning oylik to'lovini mijozlar siz bilan odatda necha oy ishlashiga ko'paytiring — bu bitta mijozning qiymati. Uni sayt narxi bilan solishtiring va yiliga saytdan nechta shunday mijoz kelsa, xarajat qoplanishini ko'ring. Raqamlarni o'z shartnomalaringizdan oling. Sayt nechta mijoz olib kelishini hech kim oldindan ayta olmaydi, lekin bu hisob qaror uchun aniq mezon beradi."
+    },
+    {
+     "k": "h2",
+     "text": "«Oyiga qancha olasiz?» degan qo'ng'iroqlar va tariflar sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "Bosh buxgalterning bir soati qimmat turadi, lekin u birinchi suhbatlarga ketadi: tadbirkor narxni so'raydi, buxgalter esa unga javoban savol beradi. Narx soliq rejimiga, xodimlar soniga, oylik operatsiyalar hajmiga va tashqi savdo bor-yo'qligiga bog'liq. Tariflar sahifasi shu mantiqni oldindan ko'rsatadi: bir nechta paket va har biri kimga mos kelishi. Qolganini ariza shaklidagi to'rtta savol aniqlaydi — bosh buxgalter suhbatni noldan boshlamaydi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Tashkiliy shakl",
+       "d": "YaTT, MChJ yoki boshqa shakl."
       },
       {
-       "t": "Onlayn maslahat va narxlar — mijoz uchun qulaylik"
+       "t": "Soliq rejimi",
+       "d": "Korxona QQS to'lovchisimi yoki yo'qmi."
       },
       {
-       "t": "Google'da \"buxgalter xizmati\" bo'yicha topilish"
+       "t": "Xodimlar soni",
+       "d": "Ish haqi va kadrlar hujjatlari bo'yicha ish hajmi shunga bog'liq."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Oylik operatsiyalar",
+       "d": "Hisobvaraq-fakturalar va to'lovlarning taxminiy soni."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Hisobot mavsumi: telefonga hech kim javob bermaydigan kunlar"
     },
     {
      "k": "p",
-     "text": "Buxgalteriya xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Hisobot topshirish muddatlari yaqinlashganda butun jamoa mijozlar hisobi bilan band bo'ladi va yangi qo'ng'iroqlar javobsiz qoladi. Yangi mijoz esa ko'pincha aynan shu paytda buxgalter qidiradi: oldingi buxgalteri ketgan, hisobot muddati yaqin. Saytdagi ariza shakli so'rovni yo'qotmaydi — u Telegramga yoki pochtaga keladi va siz bo'shashingiz bilan qo'ng'iroq qilasiz. Shakl ostiga qachon javob berishingizni yozib qo'ying: «bir ish kuni ichida» degan va'da javobsiz qolgan qo'ng'iroqdan yaxshiroq."
     },
     {
      "k": "h2",
-     "text": "Onlayn maslahat va narxlar — mijoz uchun qulaylik"
+     "text": "Tadbirkor buxgalterni qanday qidiradi va qaysi xizmatdan boshlaydi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn maslahat va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Tavsiyasi yo'q tadbirkor Google yoki Yandex qidiruviga «buxgalteriya xizmatlari Toshkent», «YaTT uchun buxgalter», «buxgalteriya autsorsing narxi» yoki «MChJ ochish» deb yozadi. E'tibor bering: u ko'pincha abonent xizmatini emas, bitta aniq ishni qidiradi — firma ochish, hisobni tiklash, nol hisobot, tugatish. Shuning uchun har bir xizmatga alohida sahifa kerak: bir martalik ish bilan kelgan mijoz keyinchalik abonent xizmatiga o'tishi mumkin. Xaritadagi kartochka ofisingiz borligini ko'rsatadi, soliq yangiliklari sharhlanadigan Telegram kanal esa tajribangizni namoyish qiladi. Xizmat sahifalari qidiruvda ko'rinishi uchun [buxgalteriya sayti uchun SEO](/uz/xizmatlar/seo-xizmatlar) kerak bo'ladi. Chet ellik ta'sischilar bilan ishlasangiz, ingliz tilidagi versiya ham zarur."
     },
     {
      "k": "h2",
-     "text": "Google'da \"buxgalter xizmati\" bo'yicha topilish"
+     "text": "Hujjatlarim va hisobotlarimni kimga topshiryapman: ishonch sahifalari"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"buxgalter xizmati\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn maslahat va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Buxgalteriya xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn maslahat va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Buxgalteriya xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Tadbirkor buxgalterga moliyaviy hujjatlari va hisobotlarini ishonib topshiradi. Bunday qaror oldidan u firma ortida kim turganini bilmoqchi bo'ladi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Jamoa",
+       "d": "Bosh buxgalter va mutaxassislarning ismi, surati, tajribasi va malaka hujjatlari."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Ish tartibi",
+       "d": "Hujjatlar qanday topshiriladi, savollarga kim javob beradi, hisobotlar qachon yuboriladi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Javobgarlik",
+       "d": "Buxgalterning xatosi sababli jarima solinsa nima bo'lishi — shartnomaning tegishli bandi bilan."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn maslahat va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn maslahat va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Maxfiylik va rekvizitlar",
+       "d": "Mijoz ma'lumotlari qanday saqlanishi va firmaning o'zi ro'yxatdan o'tgani haqidagi ma'lumot."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Buxgalteriya firmasiga qaysi integratsiyalar kerak, qaysilari ortiqcha?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Zarur minimum — ariza haqida Telegramga keladigan xabarnoma va bosilganda qo'ng'iroq boshlanadigan telefon raqami. Mijozlar hujjatlarni ko'pincha Telegram orqali yuboradi; arizalarni qabul qiladigan yoki hujjat topshirish muddatini eslatadigan Telegram botni kelishuv asosida ishlab chiqish mumkin. Arizalar ko'p bo'lib, ular bilan bir nechta xodim ishlasa, CRM o'rinli. Payme yoki Click orqali onlayn to'lov va savat esa deyarli kerak emas: yuridik shaxslar shartnoma bo'yicha bank orqali to'laydi. Hujjat almashish va hisobotlar holatini ko'rish uchun mijoz kabineti — alohida veb-ilova, u ham kelishuv asosida baholanadi."
     },
     {
      "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
+     "text": "Buxgalteriya firmasi saytida tadbirkorni cho'chitadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+       "t": "O'ttiz banddan iborat xizmatlar ro'yxati",
+       "d": "Har bir xizmat kimga va qachon kerakligi tushuntirilmagan."
       },
       {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+       "t": "«Narx individual» degan yozuv",
+       "d": "Hech bo'lmasa narx nimaga bog'liqligini va boshlang'ich paket narxini ko'rsating."
       },
       {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+       "t": "Eskirgan soliq maqolalari",
+       "d": "O'zgarib ketgan qoidalar yozilgan matn — buxgalter uchun yomon tavsiyanoma."
       },
       {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+       "t": "Ismsiz va suratsiz jamoa",
+       "d": "Fotobankdan olingan kalkulyator va qog'oz uyumi surati ishonch uyg'otmaydi."
       },
       {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+       "t": "«Jarimasiz ishlash kafolati»",
+       "d": "Bajarib bo'lmaydigan va'da tajribali tadbirkorni hushyor torttiradi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Savol-javob"
+     "text": "Buxgalteriya firmasi sayti qancha turadi?"
+    },
+    {
+     "k": "p",
+     "text": "Xizmat sahifalari, tariflar, jamoa va ariza shakli bo'lgan korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Soliq o'zgarishlari haqida muntazam maqola chiqarmoqchi va tariflarni o'zingiz yangilamoqchi bo'lsangiz, boshqaruv panelli variant kerak — 18 mln so'mdan. Yakka o'zi ishlaydigan buxgalter 4 mln so'mdan boshlanadigan vizitka saytdan boshlashi mumkin. Arizalar oqimi katta firma uchun CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda ishlab chiqiladi. Barcha variantlar [sayt va CRM narxlari sahifasida](/uz/narxlar) keltirilgan. Bepul maslahatdan boshlash mumkin: Innosoft Systems undan keyin bir kun ichida aniq taklif beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Sayt tavsiyaning o'rnini bosmaydi: buxgalteriya firmasi qachon kutib tursa bo'ladi?"
+    },
+    {
+     "k": "p",
+     "text": "Sayt tavsiyaning o'rnini bosmaydi: yirik mijozlar baribir tanishlar orqali keladi va shartnomadan oldin siz bilan shaxsan uchrashadi. U birinchi haftalarda arizalar oqimini ham bermaydi — qidiruvda ko'rinish uchun vaqt va muntazam yangilanadigan matnlar kerak. Agar yakka o'zingiz ishlasangiz, mijozlaringiz soni o'zingiz ulgura oladigan chegaraga yetgan bo'lsa va xodim olish rejangiz bo'lmasa, sayt sizga hozircha kerak emas. Jamoasini kengaytirayotgan yoki yangi yo'nalish ochayotgan firma uchun esa sayt — tavsiyalar yonidagi ikkinchi kanal."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Buxgalteriya xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn maslahat va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Buxgalteriya firmasi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da buxgalteriya firmasi uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Maqola va tariflarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Yakka o'zi ishlaydigan buxgalterga 4 mln so'mdan boshlanadigan vizitka sayt yetadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"buxgalter xizmati\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Har bir mijoz uchun narx har xil bo'lsa, saytga narx yozish kerakmi?",
+       "a": "Aniq summani emas, mantiqni yozing: boshlang'ich paket narxi va uni oshiradigan omillar — xodimlar soni, operatsiyalar hajmi, QQS, tashqi savdo. Shunda tadbirkor qaysi paketga yaqinligini tushunadi, siz esa byudjeti mos kelmaydiganlarning qo'ng'iroqlariga vaqt sarflamaysiz. Yakuniy narxni baribir suhbatdan keyin aytasiz."
       },
       {
-       "q": "Saytda onlayn maslahat va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn maslahat va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Soliq mavzusida maqola yozish shartmi?",
+       "a": "Shart emas, lekin foydali: tadbirkorlar aniq savollarga javob qidiradi va javob bergan firmani eslab qoladi. Bitta shart bor — matnlar yangilanib turishi kerak. Qoidalar o'zgarib, eski maqola tuzatilmasa, u sizga qarshi ishlaydi. Yangilashga vaqtingiz bo'lmasa, kamroq, lekin dolzarb yozgan ma'qul."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Mijozlar hujjatlarni sayt orqali yubora oladimi?",
+       "a": "Oddiy korporativ saytda bunday funksiya yo'q: unda ariza shakli va aloqa ma'lumotlari bo'ladi. Hujjat almashish uchun mijoz kabineti yoki Telegram bot kerak; ikkalasi ham alohida, kelishuv asosida ishlab chiqiladi. Avval saytni ishga tushirib, kabinetni mijozlar ko'payganda qo'shish mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Buxgalteriya firmasi sayti uchun sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Buxgalteriya xizmati uchun sayt",
-    "Buxgalteriya xizmati sayt yasash",
-    "Buxgalteriya xizmati veb-sayt",
-    "buxgalter xizmati",
-    "Buxgalteriya xizmati SEO"
+    "buxgalteriya firmasi uchun sayt",
+    "buxgalteriya xizmatlari sayti",
+    "buxgalter uchun vizitka sayt",
+    "buxgalteriya firmasi sayti narxi",
+    "buxgalteriya kompaniyasiga sayt yaratish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт бухгалтерской фирме? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт бухгалтерской фирме? Доверие клиентов, онлайн-консультация и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт бухгалтерской фирме? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт бухгалтерской фирме? Доверие клиентов, онлайн-консультация и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем бухгалтерской фирме сайт?",
+   "excerpt": "Доход бухгалтерской фирмы зависит от числа клиентов на абонентском обслуживании. Как сайт показывает тарифы и вызывает доверие, сколько он стоит и чего не решит.",
+   "metaTitle": "Зачем бухгалтерской фирме сайт: расчёт и цены",
+   "metaDescription": "Где бухгалтерская фирма теряет клиентов и время, что даёт страница тарифов, как предприниматель ищет бухгалтера и сколько стоит такой сайт.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт бухгалтерской фирме? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Бухгалтерская фирма» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «бухгалтерские услуги» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт бухгалтерской фирме и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем бухгалтерской фирме сайт",
+   "lead": "В бухгалтерскую фирму клиенты обычно приходят по рекомендации: один предприниматель говорит другому: «Поговори с моим бухгалтером». Канал надёжный, но неуправляемый — когда будет следующая рекомендация, неизвестно. А на звонки с вопросом «сколько берёте в месяц?» уходит время главного бухгалтера. Ниже показано, где фирма теряет деньги и время и что в каждой точке меняет сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен бухгалтерской фирме для трёх задач: чтобы предприниматель, который ищет бухгалтера без рекомендации, нашёл вас, чтобы он ещё до звонка понял, от чего зависит цена, и чтобы увидел, кому передаёт документы. Такой фирме подходит [корпоративный сайт для бухгалтерской фирмы](/ru/uslugi/korporativnye-sayty): отдельная страница для каждой услуги, тарифы, команда, порядок работы и форма заявки. В Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели; вариант с админ-панелью, где тарифы и статьи вы обновляете сами, — от 18 млн сум. На абонентском обслуживании клиент обычно остаётся надолго, поэтому даже один договор с сайта — это доход на долгий срок. Но рекомендацию сайт не заменит: это место, где вас проверяет тот, кто пришёл по совету, и находит тот, кто ищет сам."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Сколько приносит бухгалтерской фирме один клиент на абонентском обслуживании?"
+    },
+    {
+     "k": "p",
+     "text": "Основной доход бухгалтерской фирмы — не разовые работы, а ежемесячная абонентская плата. Оправдан ли сайт, считайте так: умножьте месячную плату одного клиента на число месяцев, в течение которых клиенты обычно с вами работают, — это ценность одного клиента. Сравните её со стоимостью сайта и посмотрите, сколько таких клиентов в год должно прийти с сайта, чтобы расходы окупились. Цифры возьмите из своих договоров. Сколько клиентов приведёт сайт, заранее не скажет никто, но такой расчёт даёт ясный критерий для решения."
+    },
+    {
+     "k": "h2",
+     "text": "Звонки «сколько берёте в месяц?» и страница тарифов"
+    },
+    {
+     "k": "p",
+     "text": "Час главного бухгалтера стоит дорого, а уходит он на первые разговоры: предприниматель спрашивает цену, бухгалтер задаёт встречные вопросы. Цена зависит от налогового режима, числа сотрудников, объёма операций в месяц и наличия внешней торговли. Страница тарифов показывает эту логику заранее: несколько пакетов и пояснение, кому подходит каждый. Остальное уточняют четыре вопроса в форме заявки — и главный бухгалтер не начинает разговор с нуля."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Организационная форма",
+       "d": "ИП, ООО или другая форма."
       },
       {
-       "t": "Онлайн-консультация и цены — удобство для клиента"
+       "t": "Налоговый режим",
+       "d": "Является ли компания плательщиком НДС."
       },
       {
-       "t": "Поиск в Google по запросу «бухгалтерские услуги»"
+       "t": "Число сотрудников",
+       "d": "От него зависит объём работы по зарплате и кадровым документам."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Операции в месяц",
+       "d": "Примерное число счетов-фактур и платежей."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Отчётный период: дни, когда на звонки никто не отвечает"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Бухгалтерская фирма» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Когда подходят сроки сдачи отчётности, вся команда занята учётом клиентов, и новые звонки остаются без ответа. А новый клиент нередко ищет бухгалтера именно в это время: прежний ушёл, срок отчёта близко. Форма заявки на сайте запрос не теряет — он приходит в Telegram или на почту, и вы перезваниваете, как только освободитесь. Под формой напишите, когда ответите: обещание «в течение одного рабочего дня» лучше звонка, на который никто не ответил."
     },
     {
      "k": "h2",
-     "text": "Онлайн-консультация и цены — удобство для клиента"
+     "text": "Как предприниматель ищет бухгалтера и с какой услуги начинает?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-консультация и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Предприниматель без рекомендации пишет в Google или Яндексе «бухгалтерские услуги Ташкент», «бухгалтер для ИП», «бухгалтерский аутсорсинг цена» или «открыть ООО». Обратите внимание: часто он ищет не абонентское обслуживание, а одну конкретную услугу — регистрацию фирмы, восстановление учёта, нулевую отчётность, ликвидацию. Поэтому каждой услуге нужна отдельная страница: клиент, пришедший с разовой задачей, позже может перейти на абонентское обслуживание. Карточка на картах показывает, что у вас есть офис, а Telegram-канал с разбором налоговых новостей — ваш опыт. Чтобы страницы услуг появлялись в поиске, потребуется [SEO-продвижение сайта бухгалтерской фирмы](/ru/uslugi/seo-uslugi). Если вы работаете с иностранными учредителями, нужна и английская версия."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «бухгалтерские услуги»"
+     "text": "Кому я доверяю документы и отчётность: страницы доверия"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «бухгалтерские услуги» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-консультация и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Бухгалтерская фирма», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-консультация и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Предприниматель доверяет бухгалтеру финансовые документы и отчётность. Перед таким решением он хочет знать, кто стоит за фирмой."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Команда",
+       "d": "Имена, фотографии, опыт и квалификационные документы главного бухгалтера и специалистов."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Порядок работы",
+       "d": "Как передаются документы, кто отвечает на вопросы, когда приходят отчёты."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Ответственность",
+       "d": "Что будет, если из-за ошибки бухгалтера придёт штраф, — со ссылкой на пункт договора."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-консультация и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-консультация и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Конфиденциальность и реквизиты",
+       "d": "Порядок хранения данных клиентов и сведения о регистрации самой фирмы."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Какие интеграции нужны бухгалтерской фирме, а какие лишние?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Необходимый минимум — уведомление о заявке в Telegram и номер телефона, который набирается по нажатию. Клиенты часто присылают документы через Telegram; Telegram-бота, который принимает заявки или напоминает о сроке сдачи документов, можно разработать по договорённости. Если заявок много и с ними работают несколько сотрудников, уместна CRM. А онлайн-оплата через Payme или Click и корзина почти не нужны: юридические лица платят по договору через банк. Кабинет клиента для обмена документами и просмотра статуса отчётов — это отдельное веб-приложение; оно тоже оценивается по договорённости."
     },
     {
      "k": "h2",
-     "text": "Чего ждать от сотрудничества"
+     "text": "Ошибки, которые отпугивают предпринимателя на сайте бухгалтерской фирмы"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+       "t": "Список услуг из тридцати пунктов",
+       "d": "Не объяснено, кому и когда нужна каждая услуга."
       },
       {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+       "t": "Надпись «цена индивидуальна»",
+       "d": "Покажите хотя бы, от чего зависит цена, и стоимость начального пакета."
       },
       {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+       "t": "Устаревшие статьи о налогах",
+       "d": "Текст с правилами, которые уже изменились, — плохая рекомендация для бухгалтера."
       },
       {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+       "t": "Команда без имён и фотографий",
+       "d": "Снимок калькулятора и стопки бумаг из фотобанка доверия не вызывает."
       },
       {
-       "t": "Техническое обслуживание и развитие после запуска"
+       "t": "«Гарантия работы без штрафов»",
+       "d": "Невыполнимое обещание настораживает опытного предпринимателя."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сколько стоит сайт бухгалтерской фирмы?"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт со страницами услуг, тарифами, командой и формой заявки стоит от 8 млн сум и готов за 2–3 недели. Если вы хотите регулярно публиковать статьи об изменениях в налогах и сами обновлять тарифы, нужен вариант с админ-панелью — от 18 млн сум. Бухгалтер, который работает один, может начать с сайта-визитки от 4 млн сум. Фирме с большим потоком заявок пригодится CRM-система: она стоит от 25 млн сум и разрабатывается за 1,5–3 месяца. Все варианты приведены [на странице с ценами на сайты и CRM](/ru/tseny). Начать можно с бесплатной консультации в Innosoft Systems: конкретное предложение вы получите в течение дня после неё."
+    },
+    {
+     "k": "h2",
+     "text": "Рекомендацию сайт не заменит: когда бухгалтерской фирме можно подождать?"
+    },
+    {
+     "k": "p",
+     "text": "Рекомендацию сайт не заменит: крупные клиенты всё равно приходят через знакомых и до договора встречаются с вами лично. Не даст он и потока заявок в первые недели — чтобы появиться в поиске, нужны время и регулярно обновляемые тексты. Если вы работаете в одиночку, клиентов у вас уже столько, сколько вы успеваете вести, а нанимать сотрудников не планируете, сайт вам пока не нужен. А для фирмы, которая расширяет команду или открывает новое направление, сайт — второй канал наряду с рекомендациями."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт бухгалтерской фирме?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-консультация и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для бухгалтерской фирмы?",
+       "a": "В Innosoft Systems корпоративный сайт для бухгалтерской фирмы стоит от 8 млн сум и готов за 2–3 недели. Вариант с админ-панелью, где статьи и тарифы вы обновляете сами, — от 18 млн сум. Бухгалтеру, который работает один, достаточно сайта-визитки от 4 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «бухгалтерские услуги» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Нужно ли писать цены на сайте, если у каждого клиента они разные?",
+       "a": "Пишите не точную сумму, а логику: стоимость начального пакета и то, что её увеличивает, — число сотрудников, объём операций, НДС, внешняя торговля. Так предприниматель поймёт, к какому пакету он ближе, а вы не будете тратить время на звонки тех, кому бюджет не подходит. Итоговую цену вы всё равно назовёте после разговора."
       },
       {
-       "q": "Будет ли на сайте «онлайн-консультация и цены»?",
-       "a": "Да, мы подключим «онлайн-консультация и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли писать статьи о налогах?",
+       "a": "Не обязательно, но полезно: предприниматели ищут ответы на конкретные вопросы и запоминают фирму, которая ответила. Условие одно — тексты нужно обновлять. Если правила изменились, а старую статью не исправили, она работает против вас. Если времени на обновление нет, лучше писать меньше, но актуально."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Смогут ли клиенты присылать документы через сайт?",
+       "a": "На обычном корпоративном сайте такой функции нет: там есть форма заявки и контакты. Для обмена документами нужен кабинет клиента или Telegram-бот; и то и другое разрабатывается отдельно, по договорённости. Можно сначала запустить сайт, а кабинет добавить, когда клиентов станет больше."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы для сайта бухгалтерской фирмы",
+     "items": [
+      {
+       "label": "Разработка корпоративных сайтов",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт бухгалтерской фирме",
-    "создание сайта бухгалтерской фирме",
-    "Бухгалтерская фирма сайт",
-    "бухгалтерские услуги",
-    "SEO бухгалтерской фирме"
+    "сайт для бухгалтерской фирмы",
+    "сайт бухгалтерских услуг",
+    "создание сайта для бухгалтера",
+    "сайт бухгалтерской компании цена",
+    "зачем бухгалтеру сайт"
    ]
   },
   "en": {
    "title": "Why does an accounting firm need a website?",
-   "excerpt": "Why does an accounting firm need a website? Customer trust, online consultation and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an accounting firm need a website?",
-   "metaDescription": "Why does an accounting firm need a website? Customer trust, online consultation and prices, customers from Google and process automation — what a website gives…",
+   "excerpt": "An accounting firm's income depends on the number of clients on a monthly retainer. How a site shows fees and builds trust, what it costs and what it will not solve.",
+   "metaTitle": "Why an accounting firm needs a website",
+   "metaDescription": "Where an accounting firm loses clients and time, what a fees page does, how a business owner looks for an accountant and what such a website costs.",
    "category": "Business & digital",
-   "coverAlt": "Why does an accounting firm need a website?",
-   "lead": "Owners of an accounting firm often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"accounting services\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an accounting firm and why it is essential today.",
+   "coverAlt": "Article cover: Why does an accounting firm need a website",
+   "lead": "Clients usually come to an accounting firm through recommendations: one business owner tells another to talk to his accountant. The channel is reliable but cannot be managed, because nobody knows when the next recommendation will come. Meanwhile the chief accountant's time goes on calls asking how much the firm charges per month. Below you can see where the firm loses money and time, and what a website changes at each point.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "An accounting firm needs a website for three reasons: so that a business owner looking for an accountant without a recommendation can find you, can understand what the fee depends on before calling, and can see who will be handling the documents. The right format is [a corporate website for an accounting firm](/en/services/corporate-websites): a separate page for each service, fees, the team, the working procedure and a request form. At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where you update fees and articles yourself, starts from 18 million UZS. A client on a monthly retainer usually stays for a long time, so even one contract from the site means income over a long period. But a site does not replace recommendations: it is the place where a referred client looks you up and where someone searching on their own finds you."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "How much does one retainer client bring an accounting firm?"
+    },
+    {
+     "k": "p",
+     "text": "The main income of an accounting firm comes not from one-off jobs but from the monthly retainer. To judge whether a site is worth it, multiply one client's monthly fee by the number of months clients usually stay with you: that is the value of one client. Compare it with the cost of the site and see how many such clients a year would have to come from the site to cover the expense. Take the figures from your own contracts. Nobody can say in advance how many clients a site will bring, but this calculation gives a clear criterion for the decision."
+    },
+    {
+     "k": "h2",
+     "text": "\"How much do you charge per month?\" calls and the fees page"
+    },
+    {
+     "k": "p",
+     "text": "The chief accountant's time is expensive, yet it is spent on first conversations: the business owner asks the price, and the accountant asks questions in return. The fee depends on the tax regime, the number of employees, the monthly volume of transactions and whether there is foreign trade. A fees page shows this logic in advance: several packages and a note on who each one suits. Four questions in the request form clarify the rest, so the chief accountant does not start the conversation from scratch."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Legal form",
+       "d": "A sole proprietor, an LLC or another form."
       },
       {
-       "t": "Online consultation and prices — convenience for the client"
+       "t": "Tax regime",
+       "d": "Whether the company is a VAT payer."
       },
       {
-       "t": "Being found on Google for \"accounting services\""
+       "t": "Number of employees",
+       "d": "The volume of payroll and HR paperwork depends on it."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Transactions per month",
+       "d": "The approximate number of invoices and payments."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Reporting season: the days when nobody answers the phone"
     },
     {
      "k": "p",
-     "text": "Before choosing an accounting firm, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "When reporting deadlines approach, the whole team is busy with clients' books, and new calls go unanswered. Yet a new client often looks for an accountant at exactly this time: the previous one has left and the deadline is close. A request form on the site does not lose the enquiry; it arrives on Telegram or by email, and you call back as soon as you are free. Under the form, say when you will reply: a promise of \"within one working day\" is better than a call that nobody answered."
     },
     {
      "k": "h2",
-     "text": "Online consultation and prices — convenience for the client"
+     "text": "How does a business owner look for an accountant, and which service comes first?"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online consultation and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A business owner without a recommendation types into Google or Yandex \"buxgalteriya xizmatlari Toshkent\" (accounting services in Tashkent), \"bukhgalter dlya IP\" (accountant for a sole proprietor), \"bukhgalterskiy autsorsing tsena\" (accounting outsourcing price) or \"accounting services Tashkent\". Note that the search is often not for a monthly retainer but for one specific job: company registration, restoring the accounts, nil returns or liquidation. So each service needs its own page: a client who came with a one-off task may later move to a retainer. A map listing shows that you have an office, and a Telegram channel that explains tax news shows your expertise. For the service pages to appear in search you will need [SEO for the accounting firm's website](/en/services/seo-services). If you work with foreign founders, an English version is needed too."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"accounting services\""
+     "text": "Who am I trusting with my documents and reporting: the trust pages"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"accounting services\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online consultation and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an accounting firm that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online consultation and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "A business owner trusts the accountant with financial documents and reporting. Before such a decision he or she wants to know who is behind the firm."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Team",
+       "d": "Names, photographs, experience and professional certificates of the chief accountant and the specialists."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Working procedure",
+       "d": "How documents are handed over, who answers questions and when reports arrive."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Liability",
+       "d": "What happens if a fine results from the accountant's mistake, with reference to the contract clause."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online consultation and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online consultation and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Confidentiality and company details",
+       "d": "How client data is stored, and the registration details of the firm itself."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "Which integrations does an accounting firm need, and which are unnecessary?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "The necessary minimum is a Telegram notification about each request and a phone number that dials when tapped. Clients often send documents through Telegram; a Telegram bot that accepts requests or reminds clients of the document deadline can be developed and is priced individually. If there are many requests and several employees handle them, a CRM makes sense. Online payment through Payme or Click and a cart are hardly needed: legal entities pay by bank transfer under a contract. A client account for exchanging documents and viewing the status of reports is a separate web application, also priced individually."
     },
     {
      "k": "h2",
-     "text": "What to expect from the partnership"
+     "text": "Mistakes on an accounting firm's website that put business owners off"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A clear specification tailored to your business"
+       "t": "A list of thirty services",
+       "d": "With no explanation of who needs each service and when."
       },
       {
-       "t": "A fast, secure and mobile-friendly solution"
+       "t": "\"Price on request\"",
+       "d": "At least show what the fee depends on and the cost of the starting package."
       },
       {
-       "t": "An SEO-optimized structure for high Google rankings"
+       "t": "Outdated tax articles",
+       "d": "A text with rules that have already changed is a poor reference for an accountant."
       },
       {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+       "t": "A team without names or photographs",
+       "d": "A stock picture of a calculator and a pile of papers does not inspire trust."
       },
       {
-       "t": "Maintenance and growth after launch"
+       "t": "\"No fines, guaranteed\"",
+       "d": "A promise that cannot be kept puts an experienced business owner on guard."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Questions & answers"
+     "text": "How much does an accounting firm's website cost?"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website with service pages, fees, the team and a request form starts from 8 million UZS and takes 2–3 weeks. If you want to publish articles on tax changes regularly and update the fees yourself, you need the version with an admin panel, from 18 million UZS. An accountant who works alone can start with a business-card site from 4 million UZS. For a firm with a large volume of requests, a CRM system starts from 25 million UZS and takes 1.5–3 months to develop. All options are listed on [the page with website and CRM prices](/en/pricing). You can start with a free consultation at Innosoft Systems: a proposal follows within one day."
+    },
+    {
+     "k": "h2",
+     "text": "A site does not replace recommendations: when can an accounting firm wait?"
+    },
+    {
+     "k": "p",
+     "text": "A site does not replace recommendations: large clients still come through acquaintances and meet you in person before signing. Nor will it bring a stream of requests in the first weeks; appearing in search takes time and regularly updated texts. If you work alone, already have as many clients as you can handle and do not plan to hire, you do not need a site for now. For a firm that is expanding its team or opening a new line of service, a site is a second channel alongside recommendations."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an accounting firm cost?",
-       "a": "The price depends on the number of pages, the \"online consultation and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website for an accounting firm starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update articles and fees yourself, starts from 18 million UZS. For an accountant who works alone, a business-card site from 4 million UZS is enough."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"accounting services\" and isn't yours. A website gives full control and trust."
+       "q": "Should we state fees on the site if every client is different?",
+       "a": "State the logic rather than an exact amount: the cost of the starting package and what increases it, such as the number of employees, the volume of transactions, VAT and foreign trade. The business owner will see which package is closest, and you will not spend time on calls from those whose budget does not fit. You will still name the final fee after a conversation."
       },
       {
-       "q": "Will the site have online consultation and prices?",
-       "a": "Yes, we add online consultation and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Do we have to write articles about taxes?",
+       "a": "You do not have to, but it helps: business owners search for answers to specific questions and remember the firm that answered. There is one condition: the texts must be kept up to date. If the rules have changed and an old article has not been corrected, it works against you. If you have no time for updates, write less but keep it current."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Can clients send documents through the site?",
+       "a": "An ordinary corporate website has no such feature: it has a request form and contact details. Document exchange needs a client account or a Telegram bot; both are developed separately and priced individually. You can launch the site first and add the client account when the number of clients grows."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Pages for an accounting firm's website",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an accounting firm",
     "accounting firm website",
-    "accounting services",
-    "accounting firm SEO",
-    "accounting firm online"
+    "website for an accountant",
+    "accounting services website Uzbekistan",
+    "accounting firm website cost",
+    "bookkeeping firm website development"
    ]
   }
  }

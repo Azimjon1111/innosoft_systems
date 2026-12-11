@@ -6,807 +6,476 @@
   "en": "why-car-dealership-needs-a-website"
  },
  "date": "2026-03-15",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 6,
  "cover": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "korporativ-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Avtosalon biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avtosalon uchun veb-sayt nega zarur? Mijoz ishonchi, avtomobillar katalogi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avtosalon biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avtosalon uchun veb-sayt nega zarur? Mijoz ishonchi, avtomobillar katalogi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Avtosalonga nega veb-sayt kerak?",
+   "excerpt": "Avtosalon saytlari qayerda xaridor yo'qotadi va to'g'ri sayt qanday tuziladi: avtomobil kartochkasi, kredit kalkulyatori, test-drayv. Narx va muddat.",
+   "metaTitle": "Avtosalonga nega sayt kerak: xatolar va narx",
+   "metaDescription": "Avtosalon saytidagi tipik xatolar va to'g'ri tuzilma: mavjud avtomobillar, kalkulyator, test-drayv. Korporativ sayt 8 mln so'mdan, 2–3 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avtosalon biznesiga nega veb-sayt kerak?",
-   "lead": "Avtosalon egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avtosalon Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avtosalon biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avtosalonga nega veb-sayt kerak",
+   "lead": "Mashina olmoqchi bo'lgan odam salonga kelguncha bir necha hafta internetda izlanadi: modellarni solishtiradi, narxlarni so'raydi, bo'lib to'lash shartlarini hisoblaydi. Ko'p avtosalonlarning sayti bor, lekin unda eskirgan narx, sotilib ketgan mashinalar va hech kim javob bermaydigan ariza shakli turadi. Shuning uchun avval tipik xatolarni, keyin esa xaridorni salonga olib keladigan sayt qanday tuzilishini ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Avtosalonga sayt xaridor salonga kelishidan oldin mavjud avtomobillarni, ularning narxi va komplektatsiyasini ko'rishi, oylik to'lovni taxminan hisoblashi hamda test-drayvga yozilishi uchun kerak. Mashina savat orqali sotilmaydi, shuning uchun bu yerda internet-do'kon emas, [avtosalon uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: filtrli katalog, har bir avtomobil uchun kartochka, kredit kalkulyatori, trade-in va test-drayv arizalari. Innosoft Systems'da avtosalon sayti 8 mln so'mdan boshlanadi, tayyor bo'lish muddati — 2–3 hafta. Avtosalonda mavjud mashinalar ro'yxati va narxlar tez-tez o'zgaradi, shu sababli boshqaruv panelli variantni tanlagan ma'qul — u 18 mln so'mdan turadi. O'nga yaqin mashinasi bor kichik maydoncha vizitka saytdan (4 mln so'mdan) boshlashi mumkin. Sayt ariza olib keladi, bitimni esa menejer salonda tuzadi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
-     "k": "p",
-     "text": "Avtosalon xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Avtomobillar katalogi — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi avtomobillar katalogi imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avtosalon Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avtosalon Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Avtomobillar katalogi, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avtosalon uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, avtomobillar katalogi, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avtosalon biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Avtosalon saytidagi beshta xato: xaridor shu yerda chiqib ketadi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "«Narxi kelishiladi»",
+       "d": "Xaridor narxi yozilgan boshqa e'longa o'tib ketadi. Narx tez-tez o'zgarsa, uni panel orqali yangilang va yangilangan sanani ko'rsating."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Sotilgan mashinalar katalogda turibdi",
+       "d": "Odam aynan shu avtomobil uchun keladi, u esa bir hafta oldin sotilgan bo'ladi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Bukletdagi bitta surat",
+       "d": "Ishlab chiqaruvchining reklama rasmi maydonchangizda turgan aniq avtomobilni ko'rsatmaydi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "«Qulay shartlar» degan umumiy gap",
+       "d": "Boshlang'ich to'lov, muddat va oylik to'lov yozilmagan, kalkulyator yo'q."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, avtomobillar katalogi yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga avtomobillar katalogi imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ariza hech kimga yetib bormaydi",
+       "d": "Shakl xatni hech kim ochmaydigan pochtaga yuboradi, menejer esa ertasi kuni qo'ng'iroq qiladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Xaridor mashinani qayerdan qidiradi va saytga qachon keladi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Qidiruv odatda model va narxdan boshlanadi: «krossover narxi Toshkent», «avtosalon bo'lib to'lash», «elektromobil avtosalon», «avtokredit kalkulyator». Xaridor OLX kabi e'lonlar saytlarini, avtomobil savdosiga oid Telegram kanallarni, Instagram va video sharhlarni ko'radi. E'lonlar saytida va Telegram kanalda siz boshqa sotuvchilar qatorida turasiz. O'z saytingizga esa odam tanlov ikki-uchta salongacha qisqarganda keladi: u komplektatsiyani, mavjud ranglarni va to'lov shartlarini aniqlashtirmoqchi bo'ladi. Shu sababli e'lonlardan voz kechmang — har bir e'londa saytdagi kartochkaga havola bering."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Avtomobil kartochkasi: komplektatsiya, haqiqiy suratlar, narx va holat"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
+     "k": "p",
+     "text": "Kartochka — avtosalon saytining asosiy sahifasi. Unda aniq komplektatsiya va jihozlar ro'yxati, rang, ishlab chiqarilgan yil, narx hamda holat ko'rsatiladi: «salonda bor», «yo'lda» yoki «buyurtma asosida». Yurgan avtomobil uchun bosib o'tgan masofa hamda salon, odometr va kuzovning yaqindan olingan suratlari qo'shiladi. Katalogda kuzov turi, narx oralig'i, uzatmalar qutisi va yoqilg'i turi bo'yicha filtr bo'lsin. Har bir kartochkada uchta tugma turadi: «narxni aniqlashtirish», «test-drayvga yozilish» va «to'lovni hisoblash»."
     },
     {
      "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Kredit va bo'lib to'lash kalkulyatori"
+    },
+    {
+     "k": "p",
+     "text": "Mashina olayotgan odamni umumiy narxdan ko'ra oyiga qancha to'lashi ko'proq qiziqtiradi. Kalkulyatorda u boshlang'ich to'lov va muddatni tanlaydi hamda taxminiy oylik to'lovni ko'radi. Stavka va shartlarni hamkor bank yoki lizing kompaniyasi ma'lumotiga ko'ra o'zingiz kiritasiz va ular o'zgarganda yangilaysiz. Kalkulyator yoniga hisob taxminiy ekanini, yakuniy shartlarni esa bank yoki lizing kompaniyasi belgilashini yozib qo'ying. Hisobdan keyin «shu shartlar bilan ariza qoldirish» tugmasi tursa, menejer suhbatni tayyor raqamlardan boshlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Test-drayv va trade-in: xaridorni salonga olib keladigan ikki shakl"
+    },
+    {
+     "k": "p",
+     "text": "Test-drayv shaklida xaridor modelni, kunni va qulay vaqtni tanlaydi, menejer esa yozilishni tasdiqlaydi. Shakl aniq modelga bog'langan bo'lsin, aks holda menejerning hammasini qaytadan so'rashiga to'g'ri keladi. Trade-in shaklida mijoz o'z mashinasining markasi, yili va bosib o'tgan masofasini yozadi, suratlarini ilova qiladi, salon esa dastlabki bahoni aytadi; yakuniy baho ko'rikdan keyin qo'yilishini shu yerda yozing. Ikkala shakl ham qisqa bo'lishi kerak: ism, telefon va eng zarur ma'lumot."
+    },
+    {
+     "k": "h2",
+     "text": "Arizalar qayerga tushadi: Telegram, CRM va menejerlar"
+    },
+    {
+     "k": "p",
+     "text": "Ariza menejerga bir necha daqiqada yetib borishi kerak: uni sotuv bo'limining Telegram guruhiga yuborishni sozlash mumkin. Menejerlar bir nechta va arizalar ko'p bo'lsa, [avtosalon uchun CRM tizimi](/uz/xizmatlar/crm-tizimlar) o'zini oqlaydi: mashina sotish haftalab davom etadi va har bir mijoz bilan nima kelishilgani yozib borilishi kerak. CRM individual ishlab chiqiladi, 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Avtomobillar hisobi 1C dasturida yuritilsa, katalogni u bilan sinxronlashni sozlash mumkin. Savat va butun mashina uchun onlayn to'lov kerak emas; bron uchun oldindan to'lovni Payme yoki Click orqali qabul qilishni esa xohishga ko'ra qo'shsa bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtosalon sayti qancha turadi va qachon ishga tushadi"
+    },
+    {
+     "k": "p",
+     "text": "Katalog, kartochkalar, kalkulyator va ariza shakllariga ega korporativ sayt 8 mln so'mdan boshlanadi, muddati — 2–3 hafta. Boshqaruv paneli bilan u 18 mln so'mdan turadi: mashina qo'shish, narxni o'zgartirish va sotilgan avtomobilni belgilashni xodimingiz o'zi bajaradi. Individual dizayn narxi alohida kelishiladi. Boshlang'ich narxlar [narxlar jadvalida](/uz/narxlar) keltirilgan. Sizdan mavjud avtomobillar ro'yxati, har birining suratlari, komplektatsiyalar tavsifi va to'lov shartlari kerak bo'ladi. Bepul konsultatsiyada ish hajmi aniqlanadi, shundan so'ng Innosoft Systems bir kun ichida aniq taklif tayyorlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Sayt nimani qila olmaydi: bitim baribir salonda tuziladi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt mashinani o'zi sotmaydi. U xaridorni tayyorlaydi va salonga olib keladi, qolganini menejer, narx va avtomobilning o'zi hal qiladi. Menejer arizaga o'sha kuniyoq javob bermasa, eng yaxshi katalog ham yordam bermaydi. Sizda bir nechta mashina bo'lib, ular e'lonlar orqali tez sotilayotgan bo'lsa, katta saytga shoshilmang: manzil, telefon va mavjud mashinalar ro'yxati ko'rsatilgan vizitka sayt yetadi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtosalon rahbarlari ko'p beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avtosalon biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, avtomobillar katalogi va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Avtosalon uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da avtosalon uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Avtomobillar va narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan turadi. Individual dizayn va qo'shimcha funksiyalar alohida kelishiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avtosalon Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Nega internet-do'kon emas, korporativ sayt?",
+       "a": "Internet-do'kon savat va onlayn to'lov atrofida quriladi, avtomobil esa bunday sotilmaydi: xaridor avval mashinani ko'radi, test-drayvdan o'tadi, to'lov shartlarini kelishib oladi. Avtosalon saytining vazifasi — ariza va tashrif olib kelish. Buning uchun katalog, kalkulyator va ariza shakllariga ega korporativ sayt yetarli."
       },
       {
-       "q": "Saytda avtomobillar katalogi imkoniyati bo'ladimi?",
-       "a": "Ha, avtomobillar katalogi imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "OLX saytida e'lon beramiz. Sayt nimaga kerak?",
+       "a": "E'lon bitta mashinani ko'rsatadi va u sotilgach olib tashlanadi. Sayt esa mavjud avtomobillarning to'liq ro'yxatini, komplektatsiyalarni, kalkulyatorni va salon haqidagi ma'lumotni doimiy saqlaydi. Ikkalasi birga yaxshiroq ishlaydi: e'lon e'tiborni tortadi, undagi havola esa xaridorni saytdagi to'liq kartochkaga olib boradi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Kredit kalkulyatoridagi raqamlar qayerdan olinadi?",
+       "a": "Stavka, muddat va boshlang'ich to'lov chegaralarini hamkor bank yoki lizing kompaniyasi shartlariga ko'ra o'zingiz kiritasiz. Boshqaruv panelli saytda ularni xodimingiz o'zgartiradi. Kalkulyator faqat taxminiy oylik to'lovni ko'rsatadi; yakuniy shartlarni moliya tashkiloti belgilaydi va bu sahifada yozib qo'yiladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Shu mavzudagi xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ sayt yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "CRM tizimlar",
+       "href": "/uz/xizmatlar/crm-tizimlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avtosalon uchun sayt",
-    "Avtosalon sayt yasash",
-    "Avtosalon veb-sayt",
-    "avtosalon Toshkent",
-    "Avtosalon SEO"
+    "avtosalon uchun sayt",
+    "avtosalon sayti yaratish",
+    "avtomobil katalogi sayti",
+    "avtokredit kalkulyatori saytga",
+    "test-drayvga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт автосалону? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт автосалону? Доверие клиентов, каталог автомобилей, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт автосалону? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт автосалону? Доверие клиентов, каталог автомобилей, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем автосалону сайт?",
+   "excerpt": "Где сайты автосалонов теряют покупателей и как устроен правильный сайт: карточка автомобиля, кредитный калькулятор, тест-драйв. Стоимость и сроки.",
+   "metaTitle": "Зачем автосалону сайт: ошибки, структура и цена",
+   "metaDescription": "Типичные ошибки сайтов автосалонов и правильная структура: авто в наличии, калькулятор, тест-драйв. Корпоративный сайт — от 8 млн сум, 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт автосалону? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Автосалон» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «автосалон Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт автосалону и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем автосалону сайт",
+   "lead": "Человек, который собирается купить машину, до визита в салон несколько недель проводит в интернете: сравнивает модели, узнаёт цены, считает рассрочку. У многих автосалонов сайт есть, но на нём устаревшая цена, проданные машины и форма заявки, на которую никто не отвечает. Поэтому сначала разберём типичные ошибки, а потом — как устроен сайт, который приводит покупателя в салон.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен автосалону, чтобы покупатель ещё до визита увидел автомобили в наличии, их цены и комплектации, оценил ежемесячный платёж и записался на тест-драйв. Машину не покупают через корзину, поэтому здесь подходит не интернет-магазин, а [корпоративный сайт для автосалона](/ru/uslugi/korporativnye-sayty): каталог с фильтрами, карточка каждого автомобиля, кредитный калькулятор, заявки на трейд-ин и тест-драйв. В Innosoft Systems сайт автосалона стоит от 8 млн сум, срок разработки — 2–3 недели. Список машин в наличии и цены в автосалоне меняются часто, поэтому лучше выбрать вариант с панелью управления — от 18 млн сум. Небольшая площадка с десятком машин может начать с сайта-визитки — от 4 млн сум. Сайт приносит заявку, а сделку закрывает менеджер в салоне."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
-     "k": "p",
-     "text": "Перед выбором услуги в сфере «Автосалон» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Каталог автомобилей — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог автомобилей» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «автосалон Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «автосалон Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог автомобилей», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Автосалон», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог автомобилей, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Пять ошибок на сайте автосалона, из-за которых покупатель уходит"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "«Цена по запросу»",
+       "d": "Покупатель переходит к объявлению, где цена указана. Если цена часто меняется, обновляйте её через панель и показывайте дату обновления."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Проданные машины в каталоге",
+       "d": "Человек приезжает за конкретным автомобилем, а его продали неделю назад."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Одна картинка из буклета",
+       "d": "Рекламное фото производителя не показывает тот автомобиль, который стоит у вас на площадке."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Общие слова про «выгодные условия»",
+       "d": "Не указаны первоначальный взнос, срок и ежемесячный платёж, нет калькулятора."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог автомобилей или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог автомобилей»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Заявка, которая ни до кого не доходит",
+       "d": "Форма отправляет письмо на почту, которую никто не открывает, и менеджер перезванивает на следующий день."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Где покупатель ищет машину и когда он приходит на сайт"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Поиск обычно начинается с модели и цены: «кроссовер цена Ташкент», «автосалон в рассрочку», «автосалон электромобилей», «калькулятор автокредита». Покупатель смотрит сайты объявлений вроде OLX, Telegram-каналы о продаже автомобилей, Instagram и видеообзоры. На сайте объявлений и в Telegram-канале вы стоите в одном ряду с другими продавцами. А на ваш сайт человек приходит, когда выбор сузился до двух-трёх салонов: он хочет уточнить комплектацию, доступные цвета и условия оплаты. Поэтому от объявлений не отказывайтесь — в каждом давайте ссылку на карточку на сайте."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Карточка автомобиля: комплектация, реальные фото, цена и статус"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
+     "k": "p",
+     "text": "Карточка — главная страница сайта автосалона. В ней указаны точная комплектация со списком оснащения, цвет, год выпуска, цена и статус: «в салоне», «в пути» или «под заказ». Для автомобиля с пробегом добавляются пробег и крупные фотографии салона, одометра и кузова. В каталоге нужен фильтр по типу кузова, диапазону цен, коробке передач и виду топлива. В каждой карточке три кнопки: «уточнить цену», «записаться на тест-драйв» и «рассчитать платёж»."
     },
     {
      "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Калькулятор кредита и рассрочки"
+    },
+    {
+     "k": "p",
+     "text": "Покупателя машины больше интересует не общая цена, а сумма в месяц. В калькуляторе он выбирает первоначальный взнос и срок и видит примерный ежемесячный платёж. Ставку и условия вы вносите сами по данным банка-партнёра или лизинговой компании и обновляете, когда они меняются. Рядом с калькулятором напишите, что расчёт предварительный, а окончательные условия определяет банк или лизинговая компания. Если после расчёта стоит кнопка «оставить заявку на этих условиях», менеджер начинает разговор с готовых цифр."
+    },
+    {
+     "k": "h2",
+     "text": "Тест-драйв и трейд-ин: две формы, которые приводят покупателя в салон"
+    },
+    {
+     "k": "p",
+     "text": "В форме тест-драйва покупатель выбирает модель, день и удобное время, а менеджер подтверждает запись. Форма должна быть привязана к конкретной модели, иначе менеджеру придётся всё выяснять заново. В форме трейд-ин клиент указывает марку, год и пробег своей машины и прикладывает фотографии, а салон называет предварительную оценку; здесь же напишите, что окончательная оценка делается после осмотра. Обе формы должны быть короткими: имя, телефон и самое необходимое."
+    },
+    {
+     "k": "h2",
+     "text": "Куда попадают заявки: Telegram, CRM и менеджеры"
+    },
+    {
+     "k": "p",
+     "text": "Заявка должна дойти до менеджера за несколько минут: можно настроить её отправку в Telegram-группу отдела продаж. Если менеджеров несколько и заявок много, себя оправдывает [CRM-система для автосалона](/ru/uslugi/crm-sistemy): продажа машины длится неделями, и договорённости с каждым клиентом нужно записывать. CRM разрабатывается индивидуально, стоит от 25 млн сум и делается за 1,5–3 месяца. Если учёт автомобилей ведётся в 1С, можно настроить синхронизацию каталога с ней. Корзина и онлайн-оплата полной стоимости машины не нужны; приём предоплаты за бронь через Payme или Click при желании можно добавить."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт автосалона и когда он заработает"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт с каталогом, карточками, калькулятором и формами заявок стоит от 8 млн сум, срок — 2–3 недели. С панелью управления он стоит от 18 млн сум: добавить машину, изменить цену и отметить проданный автомобиль ваш сотрудник может сам. Стоимость индивидуального дизайна обсуждается отдельно. Стартовые цены приведены в [таблице цен](/ru/tseny). От вас понадобятся список автомобилей в наличии, фотографии каждого, описание комплектаций и условия оплаты. На бесплатной консультации уточняется объём работ, после чего Innosoft Systems за день готовит конкретное предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Чего сайт не сделает: сделка всё равно закрывается в салоне"
+    },
+    {
+     "k": "p",
+     "text": "Сайт сам машину не продаёт. Он готовит покупателя и приводит его в салон, а остальное решают менеджер, цена и сам автомобиль. Если менеджер не отвечает на заявку в тот же день, не поможет и лучший каталог. Если у вас несколько машин и они быстро продаются через объявления, с большим сайтом не спешите: хватит сайта-визитки с адресом, телефоном и списком машин в наличии."
+    },
+    {
+     "k": "h2",
+     "text": "Вопросы, которые задают руководители автосалонов"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт автосалону?",
-       "a": "Цена зависит от числа страниц, функции «каталог автомобилей» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для автосалона?",
+       "a": "В Innosoft Systems корпоративный сайт для автосалона стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете автомобили и цены, — от 18 млн сум. Индивидуальный дизайн и дополнительные функции согласовываются отдельно."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «автосалон Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Почему корпоративный сайт, а не интернет-магазин?",
+       "a": "Интернет-магазин строится вокруг корзины и онлайн-оплаты, а автомобиль так не продаётся: покупатель сначала смотрит машину, проходит тест-драйв, согласовывает условия оплаты. Задача сайта автосалона — заявка и визит в салон. Для этого достаточно корпоративного сайта с каталогом, калькулятором и формами заявок."
       },
       {
-       "q": "Будет ли на сайте «каталог автомобилей»?",
-       "a": "Да, мы подключим «каталог автомобилей» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Мы размещаем объявления на OLX. Зачем нам сайт?",
+       "a": "Объявление показывает одну машину, и после продажи его снимают. Сайт постоянно хранит полный список автомобилей в наличии, комплектации, калькулятор и сведения о салоне. Вместе они работают лучше: объявление привлекает внимание, а ссылка из него ведёт покупателя к полной карточке на сайте."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Откуда берутся цифры в кредитном калькуляторе?",
+       "a": "Ставку, срок и границы первоначального взноса вы вносите сами по условиям банка-партнёра или лизинговой компании. На сайте с панелью управления их меняет ваш сотрудник. Калькулятор показывает только примерный ежемесячный платёж; окончательные условия определяет финансовая организация, и это написано на странице."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги по теме",
+     "items": [
+      {
+       "label": "Разработка корпоративного сайта",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "CRM-системы",
+       "href": "/ru/uslugi/crm-sistemy"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт автосалону",
-    "создание сайта автосалону",
-    "Автосалон сайт",
-    "автосалон Ташкент",
-    "SEO автосалону"
+    "сайт для автосалона",
+    "создание сайта автосалона",
+    "каталог автомобилей на сайте",
+    "кредитный калькулятор для автосалона",
+    "онлайн-запись на тест-драйв"
    ]
   },
   "en": {
    "title": "Why does a car dealership need a website?",
-   "excerpt": "Why does a car dealership need a website? Customer trust, car catalog, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a car dealership need a website?",
-   "metaDescription": "Why does a car dealership need a website? Customer trust, car catalog, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "Where dealership websites lose buyers and how the right site is built: the car page, the finance calculator and the test-drive form, with costs and timelines.",
+   "metaTitle": "Why a car dealership needs a website: mistakes, cost",
+   "metaDescription": "Typical mistakes on dealership websites and the right structure: cars in stock, a calculator, test drives. A corporate site starts from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a car dealership need a website?",
-   "lead": "Owners of a car dealership often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"car dealership Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a car dealership and why it is essential today.",
+   "coverAlt": "Article cover: Why does a car dealership need a website",
+   "lead": "A person planning to buy a car spends several weeks online before visiting a showroom: comparing models, checking prices, working out instalments. Many dealerships do have a site, but it shows an outdated price, cars that have already been sold and an enquiry form that nobody answers. So we start with the typical mistakes and then look at how a site that brings buyers to the showroom is built.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A car dealership needs a website so that, before visiting, a buyer can see the cars in stock with their prices and trim levels, estimate a monthly payment and book a test drive. A car is not bought through a cart, so the right fit here is not an online store but [a corporate website for a car dealership](/en/services/corporate-websites): a catalogue with filters, a page for each car, a finance calculator, and trade-in and test-drive forms. At Innosoft Systems a dealership site starts from 8 million UZS, with a timeline of 2–3 weeks. Stock and prices at a dealership change often, so it is better to choose the version with an admin panel, from 18 million UZS. A small lot with about ten cars can start with a business-card site from 4 million UZS. The site brings in the enquiry; the sales manager closes the deal in the showroom."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
-     "k": "p",
-     "text": "Before choosing a car dealership, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Car catalog — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"car catalog\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"car dealership Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"car dealership Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Car catalog, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a car dealership that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, car catalog, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Five mistakes on a dealership website that make buyers leave"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "\"Price on request\"",
+       "d": "The buyer moves on to a listing that states the price. If the price changes often, update it through the panel and show the date of the update."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Sold cars stay in the catalogue",
+       "d": "A person comes for a particular car, and it was sold a week ago."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "One picture from the brochure",
+       "d": "The manufacturer's promotional photo does not show the actual car standing on your lot."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Vague talk of \"favourable terms\"",
+       "d": "No down payment, term or monthly payment is stated, and there is no calculator."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, car catalog or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add car catalog on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "The enquiry reaches nobody",
+       "d": "The form sends an email to an inbox nobody opens, and the sales manager calls back the next day."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "Where a buyer looks for a car and when they come to your site"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "The search usually starts with a model and a price: \"krossover narxi Toshkent\" (crossover price in Tashkent), \"avtosalon v rassrochku\" (dealership with instalments), \"avtosalon elektromobiley\" (electric car dealership), \"kalkulyator avtokredita\" (car loan calculator). The buyer looks at classifieds sites such as OLX, Telegram channels about car sales, Instagram and video reviews. On a classifieds site or in a Telegram channel you are one of many sellers. People come to your own site when the choice has narrowed to two or three dealerships: they want to check the trim level, the available colours and the payment terms. So do not give up classifieds; in each advert, link to the car's page on your site."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "The car page: trim level, real photos, price and status"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
+     "k": "p",
+     "text": "The car page is the key page of a dealership website. It states the exact trim level with a list of equipment, the colour, the year of manufacture, the price and the status: \"in the showroom\", \"in transit\" or \"on order\". For a used car, add the mileage and close-up photos of the interior, the odometer and the body. The catalogue needs filters by body type, price range, gearbox and fuel type. Each car page has three buttons: \"check the price\", \"book a test drive\" and \"calculate the payment\"."
     },
     {
      "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "The loan and instalment calculator"
+    },
+    {
+     "k": "p",
+     "text": "A car buyer is more interested in the monthly amount than in the total price. In the calculator they choose a down payment and a term and see an approximate monthly payment. You enter the rate and terms yourself, based on figures from your partner bank or leasing company, and update them when they change. State next to the calculator that the result is preliminary and that the final terms are set by the bank or leasing company. If the calculation is followed by an \"apply on these terms\" button, the sales manager starts the conversation with figures already on the table."
+    },
+    {
+     "k": "h2",
+     "text": "Test drive and trade-in: two forms that bring the buyer to the showroom"
+    },
+    {
+     "k": "p",
+     "text": "In the test-drive form the buyer chooses a model, a day and a convenient time, and the sales manager confirms the booking. The form must be tied to a specific model, otherwise the manager has to ask everything again. In the trade-in form the customer enters the make, year and mileage of their car and attaches photos, and the dealership gives a preliminary valuation; state here that the final valuation is made after an inspection. Both forms must be short: name, phone number and only the essentials."
+    },
+    {
+     "k": "h2",
+     "text": "Where enquiries go: Telegram, CRM and the sales managers"
+    },
+    {
+     "k": "p",
+     "text": "An enquiry must reach a sales manager within a few minutes: it can be set up to go to the sales department's Telegram group. With several managers and many enquiries, [a CRM system for a car dealership](/en/services/crm-development) is justified: selling a car takes weeks, and what was agreed with each customer has to be recorded. A CRM is built to order, starts from 25 million UZS and takes 1.5–3 months. If your stock is kept in 1C, the catalogue can be synchronised with it. A cart and online payment for the whole car are not needed; taking a reservation deposit through Payme or Click can be added if you wish."
+    },
+    {
+     "k": "h2",
+     "text": "How much a dealership website costs and when it goes live"
+    },
+    {
+     "k": "p",
+     "text": "A corporate site with a catalogue, car pages, a calculator and enquiry forms starts from 8 million UZS and takes 2–3 weeks. With an admin panel it starts from 18 million UZS: your employee can add a car, change a price and mark a car as sold without a developer. A custom design is quoted separately. The starting prices are given in [the price table](/en/pricing). We will need your list of cars in stock, photos of each one, descriptions of the trim levels and the payment terms. The scope is clarified at a free consultation, and Innosoft Systems prepares a proposal within one day of it."
+    },
+    {
+     "k": "h2",
+     "text": "What a website will not do: the deal is still closed in the showroom"
+    },
+    {
+     "k": "p",
+     "text": "A website does not sell a car by itself. It prepares the buyer and brings them to the showroom; the rest is decided by the sales manager, the price and the car itself. If the manager does not answer an enquiry the same day, even the best catalogue will not help. If you have only a few cars and they sell quickly through adverts, do not rush into a large site: a business-card site with the address, phone number and list of cars in stock is enough."
+    },
+    {
+     "k": "h2",
+     "text": "Questions dealership managers often ask"
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a car dealership cost?",
-       "a": "The price depends on the number of pages, the \"car catalog\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website for a car dealership starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update cars and prices yourself, starts from 18 million UZS. A custom design and additional features are agreed separately."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"car dealership Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Why a corporate website and not an online store?",
+       "a": "An online store is built around a cart and online payment, and a car is not sold that way: the buyer first sees the car, takes a test drive and agrees the payment terms. The job of a dealership website is to bring in an enquiry and a visit. A corporate site with a catalogue, a calculator and enquiry forms is enough for that."
       },
       {
-       "q": "Will the site have car catalog?",
-       "a": "Yes, we add car catalog on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "We post adverts on OLX. Why do we need a website?",
+       "a": "An advert shows one car and is taken down after the sale. A website permanently keeps the full list of cars in stock, the trim levels, the calculator and information about the dealership. They work better together: the advert attracts attention, and the link in it takes the buyer to the full page on the site."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Where do the figures in the loan calculator come from?",
+       "a": "You enter the rate, the term and the down payment limits yourself, according to the terms of your partner bank or leasing company. On a site with an admin panel your employee changes them. The calculator shows only an approximate monthly payment; the final terms are set by the financial institution, and the page says so."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related services",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "CRM systems",
+       "href": "/en/services/crm-development"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a car dealership",
     "car dealership website",
-    "car dealership Tashkent",
-    "car dealership SEO",
-    "car dealership online"
+    "website for a car dealership in Tashkent",
+    "car catalogue website development",
+    "car loan calculator for a dealership site",
+    "online test drive booking"
    ]
   }
  }

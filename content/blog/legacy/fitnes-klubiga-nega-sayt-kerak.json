@@ -6,7 +6,8 @@
   "en": "why-fitness-club-needs-a-website"
  },
  "date": "2026-01-16",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,874 +17,552 @@
  ],
  "content": {
   "uz": {
-   "title": "Fitnes klubi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Fitnes klubi uchun veb-sayt nega zarur? Mijoz ishonchi, abonement va mashg'ulotlarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Fitnes klubi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Fitnes klubi uchun veb-sayt nega zarur? Mijoz ishonchi, abonement va mashg'ulotlarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Fitnes klubiga nega sayt kerak?",
+   "excerpt": "Fitnes klubini uyga yaqinligi, abonement narxi va zal suratlariga qarab tanlashadi. Qarordan birinchi arizalargacha bo'lgan rejani, sahifalarni va sayt narxini bosqichma-bosqich ko'rib chiqamiz.",
+   "metaTitle": "Fitnes klubiga nega sayt kerak: ishga tushirish rejasi",
+   "metaDescription": "Fitnes klubi saytini uch haftada ishga tushirish rejasi: abonement narxlari, mashg'ulotlar jadvali, murabbiylar, sinov mashg'ulotiga yozilish. 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Fitnes klubi biznesiga nega veb-sayt kerak?",
-   "lead": "Fitnes klubi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"fitnes klub Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Fitnes klubi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Fitnes klubiga nega sayt kerak",
+   "lead": "Yanvarda yoki yoz oldidan odam «endi boshlayman» deydi va telefonidan uyiga yaqin zallarni qidiradi. Uchta klubni ochadi: birida abonement narxlari va jadval bor, ikkinchisida faqat Instagram havolasi, uchinchisida «narxni telefon orqali aniqlang» deb yozilgan. Ko'pincha u qo'ng'iroq qilmaydi — narxi ko'rinib turgan klubning sinov mashg'ulotiga yoziladi. Quyida shunday saytni qanday tayyorlash kerakligi bosqichma-bosqich ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Fitnes klubiga sayt yaqin atrofdan zal izlayotgan odam abonement narxini, mashg'ulotlar jadvalini va zalning haqiqiy suratlarini ko'rib, sinov mashg'ulotiga yozilishi uchun kerak. Instagramda bu ma'lumotlar postlar orasida sochilib yotadi, saytda esa bir joyga jamlangan va qidiruv orqali topiladi. Klubga [fitnes klubi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: abonementlar, yo'nalishlar, murabbiylar, jadval va ariza formasi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; jadval va narxlarni administratorning o'zi o'zgartiradigan boshqaruv panelli versiya 18 mln so'mdan boshlanadi. Bitta zalli kichik studiyaga 4 mln so'mdan boshlanadigan landing yetadi. Sayt zalni to'ldirib bermaydi: u odamni resepshngacha olib keladi, abonementni esa administrator, murabbiy va zalning o'zi sotadi. Quyidagi reja qarordan birinchi arizalargacha bo'lgan uch haftani qamraydi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Fitnes klubini qanday tanlashadi: yaqinlik, narx va jadval"
+    },
+    {
+     "k": "p",
+     "text": "Zal odatda uyga yoki ish joyiga yaqinligiga qarab tanlanadi, shuning uchun so'rovlarda ko'pincha tuman nomi bo'ladi: «fitnes klub Chilonzor», «trenajyor zali Yunusobod narxlari», «ayollar uchun fitnes», «basseynli fitnes klub Toshkent». Google va Yandex'dan tashqari, odamlar Google Maps, Yandex Maps va 2GISga qaraydi: u yerda masofa, sharhlar va suratlar ko'rinadi. Instagram zal muhitini va murabbiylarni ko'rsatadi, Telegram kanal esa a'zolarga jadvaldagi o'zgarishlarni yetkazadi. Shu kanallarning istalganidan kelgan odamga sayt uch narsani beradi: narx, jadval va yozilish tugmasi."
+    },
+    {
+     "k": "h2",
+     "text": "Boshlashdan oldin: klubga qaysi turdagi sayt kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi qaror — sayt qanday vazifani bajarishi. Odatda vazifa bitta: sinov mashg'ulotiga arizalar yig'ish. Buning uchun 8 mln so'mdan boshlanadigan korporativ sayt yetarli. Guruh mashg'ulotlari ko'p bo'lsa va jadval tez-tez o'zgarsa, boshqaruv panelli versiyani (18 mln so'mdan) oling, aks holda har bir o'zgarish uchun dasturchiga murojaat qilishga to'g'ri keladi. Bitta yo'nalishli studiya — masalan, faqat yoga yoki pilates — landingdan boshlashi mumkin. Variantlar [saytlar narxi sahifasida](/uz/narxlar) solishtirilgan. A'zolar uchun shaxsiy kabinet, mobil ilova yoki abonementlar hisobini yuritadigan CRM (25 mln so'mdan) — keyingi bosqich, u odatda bir nechta filialli tarmoqlarga kerak bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi hafta: tariflar, jadval va zal suratlari"
+    },
+    {
+     "k": "p",
+     "text": "Ishlab chiquvchi tuzilma va dizayn bilan shug'ullanayotgan paytda siz kontentni yig'asiz. Muddat ko'pincha aynan shu materiallar sababli cho'ziladi, shuning uchun birinchi kundan boshlang."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Abonementlar jadvali",
+       "d": "Muddat, tashriflar soni, kunduzgi va to'liq tarif, muzlatish shartlari, bir martalik tashrif narxi."
       },
       {
-       "t": "Abonement va mashg'ulotlarga yozilish — mijoz uchun qulaylik"
+       "t": "Mashg'ulotlar jadvali",
+       "d": "Guruh mashg'ulotlari: kun, soat, murabbiy, zal va daraja."
       },
       {
-       "t": "Google'da \"fitnes klub Toshkent\" bo'yicha topilish"
+       "t": "Murabbiylar",
+       "d": "Surat, ixtisoslik, sertifikatlar va shaxsiy mashg'ulot narxi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Zal suratlari",
+       "d": "Trenajyorlar, guruh zali, kiyinish xonasi va dushxonalar — o'z klubingizda, odam kam paytda olingan."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Klub qoidalari",
+       "d": "Abonementni muzlatish va pulni qaytarish tartibi, mehmon tashriflari."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Ikkinchi hafta: abonementlar, yo'nalishlar va murabbiylar sahifalari"
     },
     {
      "k": "p",
-     "text": "Fitnes klubi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Dizayn tasdiqlangach, sahifalar to'ldiriladi. Bosh sahifaning birinchi ekranida manzil, ish vaqti va «Sinov mashg'ulotiga yozilish» tugmasi turadi. Abonementlar sahifasida narxlar jadval ko'rinishida, yashirin shartlarsiz beriladi. Har bir yo'nalishga — trenajyor zali, yoga, pilates, krossfit, boks, basseyn — o'z sahifasi kerak: kimlar uchun, mashg'ulot qanday o'tadi, o'zi bilan nima olib kelish kerak. Ayollar uchun alohida zal yoki alohida soatlar bo'lsa, buni alohida sahifaga chiqaring: uni alohida so'rov bilan qidirishadi. Murabbiy sahifasida uning jadvali va unga yozilish tugmasi bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Abonement va mashg'ulotlarga yozilish — mijoz uchun qulaylik"
+     "text": "Uchinchi hafta: sinov mashg'ulotiga yozilish, to'lov va Telegram"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi abonement va mashg'ulotlarga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Endi sayt klubning kundalik ishiga ulanadi. Ariza formasi qisqa: ism, telefon raqami, yo'nalish va qulay vaqt. Ariza administratorlarning Telegram guruhiga tushadi va resepshndagi telefonda darhol ko'rinadi. Keyingi qadam — [a'zolarga eslatma yuboradigan Telegram bot](/uz/xizmatlar/telegram-botlar): uni abonement tugayotgani yoki mashg'ulot ko'chirilgani haqida xabar beradigan qilib sozlash mumkin; u kelishuv asosida ishlab chiqiladi. Abonementni Payme, Click yoki Uzum orqali onlayn sotish shart emas: yangi mijoz odatda avval zalni ko'rishni xohlaydi va shundan keyin to'laydi. Xarita va marshrut tuzish tugmasi esa albatta bo'lishi kerak. Savat va murakkab bron tizimi oddiy klubga kerak emas."
     },
     {
      "k": "h2",
-     "text": "Google'da \"fitnes klub Toshkent\" bo'yicha topilish"
+     "text": "Ishga tushirish kuni: xaritalar, Instagram va resepshn"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"fitnes klub Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Sayt ochilgan kuni uni odamlar ko'radigan joylarga ulang. Google Maps, Yandex Maps va 2GISdagi profillaringizga sayt manzilini qo'shing, ish vaqti va telefon raqamini solishtirib chiqing — uch joyda uch xil ma'lumot bo'lmasin. Instagram profilidagi havolani abonementlar sahifasiga yo'naltiring. Resepshnga jadval sahifasiga olib boradigan QR-kod qo'ying: a'zolar jadvalni administratordan so'ramasdan, o'zlari ko'radi. Eng muhimi — administratorlar bilan kelishib oling: arizalarga kim va qancha vaqt ichida javob beradi. Ertasi kuni javob berilgan ariza ko'pincha allaqachon boy berilgan bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Birinchi oy: arizalar, o'lchov va tuman bo'yicha sahifalar"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Abonement va mashg'ulotlarga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Birinchi oyda sayt qanday ishlayotganini raqamlar bilan tekshiring. Yandex Metrika yoki Google Analytics qaysi sahifalar ochilayotganini va odamlar qayerdan kelayotganini ko'rsatadi. O'zingiz uchun oddiy hisob yuriting: saytdan nechta ariza tushdi, nechta odam sinov mashg'ulotiga keldi va nechtasi abonement sotib oldi. Ariza ko'p, kelganlar kam bo'lsa, muammo saytda emas, javob tezligida. Qidiruvdan kam odam kelayotgan bo'lsa, tuman va yo'nalishlar bo'yicha sahifalarni kuchaytirish kerak — bu SEO ishi, u alohida, oyma-oy bajariladi."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Fitnes klubi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, abonement va mashg'ulotlarga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Fitnes klubi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Narx yashirilgan, jadval rasmda: klub saytlaridagi xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Narxlar yashirilgan",
+       "d": "«Narxni telefon orqali aniqlang» yozuvi klublarni solishtirayotgan odamni qo'shni klubga yuborishi mumkin."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Jadval rasm ko'rinishida",
+       "d": "Telefonda o'qib bo'lmaydi va birinchi o'zgarishdayoq eskiradi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Stok suratlar",
+       "d": "Zal rasmdagidek bo'lib chiqmasa, ishonch yo'qoladi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Murabbiylar ko'rsatilmagan",
+       "d": "Shaxsiy mashg'ulot izlayotgan mijoz kimga yozilishni bilmaydi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, abonement va mashg'ulotlarga yozilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga abonement va mashg'ulotlarga yozilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Eski aksiya",
+       "d": "Bosh sahifada o'tgan mavsumning chegirmasi tursa, sayt tashlab qo'yilgandek taassurot qoldiradi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Sayt abonement sotib bermaydigan holatlar"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Sayt odamni faqat eshikkacha olib keladi. Kiyinish xonasi tor, dushda suv sovuq, kechqurun esa trenajyorlarga navbat bo'lsa, sinov mashg'ulotidan keyin abonement sotib olinmaydi — buni hech qanday dizayn tuzatmaydi. Sayt a'zolarni ushlab ham turmaydi: bu murabbiylar va muhitning ishi. Agar klubingiz hovlidagi kichik zal bo'lsa, a'zolarning deyarli hammasi shu mahallada yashasa va bo'sh joy bo'lmasa, sayt bilan kutib tursa bo'ladi: xaritalardagi to'ldirilgan profil va Telegram kanal yetarli. Sayt bo'sh soatlar, yangi yo'nalish yoki ikkinchi filial paydo bo'lganda kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Fitnes klubi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, abonement va mashg'ulotlarga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Fitnes klubi uchun sayt qancha turadi?",
+       "a": "Fitnes klubi uchun korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Jadval va narxlarni o'zingiz o'zgartiradigan boshqaruv panelli versiya 18 mln so'mdan boshlanadi. Bitta yo'nalishli studiyaga 4 mln so'mdan boshlanadigan landing yetadi. Yakuniy narx sahifalar soni va ulanishlarga bog'liq; bepul maslahatdan keyin bir kun ichida aniq taklif beriladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"fitnes klub Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Saytda abonement narxlarini ochiq yozish kerakmi?",
+       "a": "Ha. Abonement narxi — klub tanlayotgan odam beradigan birinchi savollardan biri. Narxni ko'rmagan odam uni bilish uchun qo'ng'iroq qilishi mumkin, lekin shu orada narxi ko'rsatilgan klubga yozilib qo'yishi ham mumkin. Tariflarni jadval ko'rinishida bering, yoniga muzlatish, pulni qaytarish va bir martalik tashrif shartlarini yozing."
       },
       {
-       "q": "Saytda abonement va mashg'ulotlarga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, abonement va mashg'ulotlarga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Abonementni saytda onlayn sotsa bo'ladimi?",
+       "a": "Bo'ladi: Payme, Click yoki Uzum orqali to'lovni ulash mumkin. Bu ko'proq abonementini uzaytirayotgan amaldagi a'zolar uchun qulay. Yangi mijoz odatda avval zalni ko'rishni xohlaydi, shuning uchun unga asosiy tugma — sinov mashg'ulotiga yozilish. Onlayn to'lovni birinchi kundan emas, sayt ishlay boshlagandan keyin qo'shish ham mumkin."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Mashg'ulotlar jadvalini kim yangilaydi?",
+       "a": "Boshqaruv panelli versiyada buni administrator qiladi: mashg'ulot qo'shadi, vaqtini o'zgartiradi yoki murabbiyni almashtiradi. Panelsiz versiyada o'zgarishlar texnik qo'llab-quvvatlash doirasida kiritiladi; bu xizmat alohida kelishiladi. Guruh mashg'ulotlari ko'p bo'lsa, panelni tanlagan ma'qul: eskirgan jadval mijozni bekor qilingan mashg'ulotga olib kelishi mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Klub sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Saytlar narxi",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Fitnes klubi uchun sayt",
-    "Fitnes klubi sayt yasash",
-    "Fitnes klubi veb-sayt",
-    "fitnes klub Toshkent",
-    "Fitnes klubi SEO"
+    "fitnes klubi uchun sayt",
+    "fitnes klub sayti yaratish",
+    "trenajyor zali sayti",
+    "fitnes klub abonement narxlari",
+    "sinov mashg'ulotiga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт фитнес-клубу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт фитнес-клубу? Доверие клиентов, абонементы и запись на занятия, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт фитнес-клубу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт фитнес-клубу? Доверие клиентов, абонементы и запись на занятия, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем фитнес-клубу свой сайт?",
+   "excerpt": "Фитнес-клуб выбирают по близости к дому, цене абонемента и фотографиям зала. Разбираем по этапам план от решения до первых заявок, нужные страницы и стоимость сайта.",
+   "metaTitle": "Зачем сайт фитнес-клубу: план запуска и цена",
+   "metaDescription": "План запуска сайта фитнес-клуба за три недели: цены абонементов, расписание, тренеры, запись на пробную тренировку. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт фитнес-клубу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Фитнес-клуб» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «фитнес клуб Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт фитнес-клубу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем фитнес-клубу свой сайт",
+   "lead": "В январе или перед летом человек говорит себе «пора начинать» и ищет в телефоне залы рядом с домом. Открывает три клуба: у одного есть цены абонементов и расписание, у второго только ссылка на Instagram, у третьего написано «цену уточняйте по телефону». Звонить он чаще всего не станет — запишется на пробную тренировку туда, где цена видна. Ниже по этапам описано, как подготовить такой сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен фитнес-клубу, чтобы человек, который ищет зал поблизости, увидел цену абонемента, расписание и настоящие фотографии зала и записался на пробную тренировку. В Instagram эти сведения разбросаны по публикациям, а на сайте они собраны в одном месте и находятся через поиск. Клубу подходит [корпоративный сайт для фитнес-клуба](/ru/uslugi/korporativnye-sayty): абонементы, направления, тренеры, расписание и форма заявки. В Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели; версия с админ-панелью, где расписание и цены меняет сам администратор, — от 18 млн сум. Небольшой студии с одним залом хватит лендинга от 4 млн сум. Сайт не заполнит зал: он доводит человека до ресепшена, а абонемент продают администратор, тренер и сам зал. План ниже охватывает три недели от решения до первых заявок."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Как выбирают фитнес-клуб: близость, цена и расписание"
+    },
+    {
+     "k": "p",
+     "text": "Зал обычно выбирают по близости к дому или работе, поэтому в запросах часто стоит название района: «фитнес-клуб Чиланзар», «тренажёрный зал Юнусабад цены», «фитнес для женщин», «фитнес-клуб с бассейном Ташкент». Кроме Google и Яндекса, люди смотрят Google Maps, Яндекс Карты и 2GIS: там видны расстояние, отзывы и фотографии. Instagram показывает атмосферу зала и тренеров, а Telegram-канал сообщает членам клуба об изменениях в расписании. Человеку, пришедшему из любого из этих каналов, сайт даёт три вещи: цену, расписание и кнопку записи."
+    },
+    {
+     "k": "h2",
+     "text": "До старта: какой тип сайта нужен клубу?"
+    },
+    {
+     "k": "p",
+     "text": "Первое решение — что должен делать сайт. Обычно задача одна: собирать заявки на пробную тренировку. Для этого хватит корпоративного сайта от 8 млн сум. Если групповых занятий много и расписание часто меняется, берите версию с админ-панелью (от 18 млн сум), иначе с каждой правкой придётся обращаться к программисту. Студия одного направления — например, только йога или пилатес — может начать с лендинга. Варианты сопоставлены [на странице цен на сайты](/ru/tseny). Личный кабинет для членов клуба, мобильное приложение или CRM для учёта абонементов (от 25 млн сум) — это следующий этап, обычно он нужен сетям с несколькими филиалами."
+    },
+    {
+     "k": "h2",
+     "text": "Первая неделя: тарифы, расписание и фотографии зала"
+    },
+    {
+     "k": "p",
+     "text": "Пока разработчик занимается структурой и дизайном, вы собираете содержание. Срок нередко растягивается именно из-за этих материалов, поэтому начните с первого дня."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Таблица абонементов",
+       "d": "Срок, число посещений, дневной и полный тариф, условия заморозки, цена разового визита."
       },
       {
-       "t": "Абонементы и запись на занятия — удобство для клиента"
+       "t": "Расписание занятий",
+       "d": "Групповые занятия: день, время, тренер, зал и уровень подготовки."
       },
       {
-       "t": "Поиск в Google по запросу «фитнес клуб Ташкент»"
+       "t": "Тренеры",
+       "d": "Фотография, специализация, сертификаты и цена персональной тренировки."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Фотографии зала",
+       "d": "Тренажёры, зал групповых программ, раздевалка и душевые — снятые в вашем клубе, когда людей мало."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Правила клуба",
+       "d": "Порядок заморозки абонемента и возврата денег, гостевые визиты."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Вторая неделя: страницы абонементов, направлений и тренеров"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Фитнес-клуб» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Когда дизайн утверждён, страницы наполняются. На первом экране главной страницы стоят адрес, часы работы и кнопка «Записаться на пробную тренировку». На странице абонементов цены даны таблицей, без скрытых условий. Каждому направлению — тренажёрный зал, йога, пилатес, кроссфит, бокс, бассейн — нужна своя страница: для кого оно, как проходит занятие, что взять с собой. Если есть отдельный женский зал или женские часы, вынесите это на отдельную страницу: такое ищут отдельным запросом. На странице тренера есть его расписание и кнопка записи к нему."
     },
     {
      "k": "h2",
-     "text": "Абонементы и запись на занятия — удобство для клиента"
+     "text": "Третья неделя: запись на пробную тренировку, оплата и Telegram"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «абонементы и запись на занятия» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Теперь сайт подключается к повседневной работе клуба. Форма заявки короткая: имя, номер телефона, направление и удобное время. Заявка попадает в Telegram-группу администраторов и сразу видна на телефоне на ресепшене. Следующий шаг — [Telegram-бот с напоминаниями для членов клуба](/ru/uslugi/telegram-boty): его можно настроить так, чтобы он сообщал об окончании абонемента или переносе занятия; он разрабатывается по договорённости. Продавать абонементы онлайн через Payme, Click или Uzum не обязательно: новый клиент обычно хочет сначала увидеть зал и только потом платит. А вот карта и кнопка построения маршрута нужны обязательно. Корзина и сложная система бронирования обычному клубу ни к чему."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «фитнес клуб Ташкент»"
+     "text": "День запуска: карты, Instagram и ресепшен"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «фитнес клуб Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "В день открытия разместите ссылку на сайт там, где её увидят. Добавьте адрес сайта в профили в Google Maps, Яндекс Картах и 2GIS, сверьте часы работы и номер телефона — в трёх местах не должно быть трёх разных вариантов. Ссылку в профиле Instagram направьте на страницу абонементов. На ресепшене поставьте QR-код, который ведёт на страницу расписания: члены клуба смотрят его сами, не спрашивая администратора. Главное — договоритесь с администраторами, кто отвечает на заявки и в течение какого времени. Заявка, на которую ответили на следующий день, часто уже потеряна."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Первый месяц: заявки, измерения и страницы по районам"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Абонементы и запись на занятия», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "В первый месяц проверьте цифрами, как работает сайт. Яндекс Метрика или Google Analytics показывают, какие страницы открывают и откуда приходят люди. Ведите для себя простой учёт: сколько заявок пришло с сайта, сколько человек пришло на пробную тренировку и сколько купило абонемент. Если заявок много, а приходят немногие, проблема не в сайте, а в скорости ответа. Если из поиска приходит мало людей, нужно усиливать страницы по району и направлениям — это работа по SEO, она выполняется отдельно, помесячно."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Фитнес-клуб», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, абонементы и запись на занятия, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Скрытые цены и расписание картинкой: ошибки сайтов клубов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Цены скрыты",
+       "d": "Надпись «цену уточняйте по телефону» может отправить человека, который сравнивает клубы, к соседям."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Расписание картинкой",
+       "d": "На телефоне оно не читается и устаревает при первом же изменении."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Стоковые фотографии",
+       "d": "Если зал окажется не таким, как на картинке, доверие пропадёт."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Не показаны тренеры",
+       "d": "Клиент, который ищет персональные тренировки, не понимает, к кому записываться."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, абонементы и запись на занятия или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «абонементы и запись на занятия»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Старая акция",
+       "d": "Скидка прошлого сезона на главной странице создаёт впечатление, что сайт заброшен."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Когда сайт не продаст абонемент"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Сайт только доводит человека до двери. Если раздевалка тесная, вода в душе холодная, а вечером к тренажёрам очередь, после пробной тренировки абонемент не купят — и никакой дизайн этого не исправит. Не удерживает сайт и членов клуба: это делают тренеры и атмосфера. Если ваш клуб — небольшой зал во дворе, почти все посетители живут в этой же махалле и свободных мест нет, с сайтом можно подождать: хватит заполненного профиля на картах и Telegram-канала. Сайт понадобится, когда появятся свободные часы, новое направление или второй филиал."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт фитнес-клубу?",
-       "a": "Цена зависит от числа страниц, функции «абонементы и запись на занятия» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для фитнес-клуба?",
+       "a": "Корпоративный сайт для фитнес-клуба в Innosoft Systems стоит от 8 млн сум и готов за 2–3 недели. Версия с админ-панелью, в которой вы сами меняете расписание и цены, — от 18 млн сум. Студии одного направления хватит лендинга от 4 млн сум. Итоговая цена зависит от числа страниц и подключений; после бесплатной консультации конкретное предложение даётся в течение дня."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «фитнес клуб Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Нужно ли открыто писать на сайте цены абонементов?",
+       "a": "Да. Цена абонемента — один из первых вопросов человека, который выбирает клуб. Не увидев цену, он может позвонить, чтобы её узнать, а может за это время записаться в клуб, где цена указана. Дайте тарифы таблицей, а рядом напишите условия заморозки, возврата денег и разового визита."
       },
       {
-       "q": "Будет ли на сайте «абонементы и запись на занятия»?",
-       "a": "Да, мы подключим «абонементы и запись на занятия» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли продавать абонементы на сайте онлайн?",
+       "a": "Можно: оплата подключается через Payme, Click или Uzum. Это удобно прежде всего действующим членам клуба, которые продлевают абонемент. Новый клиент обычно хочет сначала увидеть зал, поэтому для него главная кнопка — запись на пробную тренировку. Онлайн-оплату можно добавить не с первого дня, а когда сайт уже заработает."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Кто обновляет расписание занятий?",
+       "a": "В версии с админ-панелью это делает администратор: добавляет занятие, меняет время или заменяет тренера. В версии без панели изменения вносятся в рамках технической поддержки; эта услуга оговаривается отдельно. Если групповых занятий много, лучше выбрать панель: устаревшее расписание может привести клиента на отменённое занятие."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта клуба",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены на сайты",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт фитнес-клубу",
-    "создание сайта фитнес-клубу",
-    "Фитнес-клуб сайт",
-    "фитнес клуб Ташкент",
-    "SEO фитнес-клубу"
+    "сайт для фитнес-клуба",
+    "создание сайта фитнес-клуба",
+    "сайт тренажёрного зала",
+    "запись на пробную тренировку онлайн",
+    "фитнес-клуб Ташкент цены абонементов"
    ]
   },
   "en": {
    "title": "Why does a fitness club need a website?",
-   "excerpt": "Why does a fitness club need a website? Customer trust, memberships and class booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a fitness club need a website?",
-   "metaDescription": "Why does a fitness club need a website? Customer trust, memberships and class booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "People choose a fitness club by distance from home, membership price and photos of the gym. Here is a stage-by-stage plan from decision to first enquiries, and the cost.",
+   "metaTitle": "Why a fitness club needs a website: launch plan and cost",
+   "metaDescription": "A three-week launch plan for a fitness club website: membership prices, timetable, trainers, trial session sign-up. A corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a fitness club need a website?",
-   "lead": "Owners of a fitness club often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"gym Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a fitness club and why it is essential today.",
+   "coverAlt": "Article cover: Why does a fitness club need a website",
+   "lead": "In January or before summer a person decides it is time to start and searches on a phone for gyms near home. They open three clubs: one shows membership prices and a timetable, the second has only an Instagram link, the third says 'call for prices'. Most likely there will be no call — the person signs up for a trial session where the price is visible. Below is a stage-by-stage plan for preparing such a site.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A fitness club needs a website so that a person looking for a gym nearby can see the membership price, the timetable and real photos of the gym, and sign up for a trial session. On Instagram this information is scattered across posts; on a site it is gathered in one place and can be found through search. [A corporate website for a fitness club](/en/services/corporate-websites) is the right type: memberships, class types, trainers, a timetable and a request form. At Innosoft Systems it starts at 8 million UZS and is ready in 2–3 weeks; a version with an admin panel, where the administrator changes the timetable and prices, starts at 18 million UZS. A small studio with one room can manage with a landing page from 4 million UZS. A site will not fill the gym: it brings a person to the reception desk, while the membership is sold by the administrator, the trainer and the gym itself. The plan below covers the three weeks from decision to first enquiries."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "How people choose a fitness club: distance, price and timetable"
+    },
+    {
+     "k": "p",
+     "text": "A gym is usually chosen for being close to home or work, so queries often include a district name: 'fitnes klub Chilonzor', 'trenazherniy zal Yunusabad tseny' (gym in Yunusabad, prices), 'ayollar uchun fitnes' (fitness for women), 'fitnes klub s basseynom Tashkent' (fitness club with a pool in Tashkent). Besides Google and Yandex, people check Google Maps, Yandex Maps and 2GIS, where distance, reviews and photos are visible. Instagram shows the atmosphere and the trainers, while a Telegram channel tells members about timetable changes. To a person coming from any of these channels the site gives three things: the price, the timetable and a sign-up button."
+    },
+    {
+     "k": "h2",
+     "text": "Before you start: which type of site does a club need?"
+    },
+    {
+     "k": "p",
+     "text": "The first decision is what the site should do. Usually there is one task: collecting requests for a trial session. A corporate website from 8 million UZS is enough for that. If you have many group classes and the timetable changes often, take the version with an admin panel (from 18 million UZS); otherwise every change means a request to a developer. A studio with a single discipline, for example only yoga or Pilates, can start with a landing page. The options are compared on [the website pricing page](/en/pricing). A member account, a mobile app or a CRM for tracking memberships (from 25 million UZS) is the next stage, usually needed by chains with several branches."
+    },
+    {
+     "k": "h2",
+     "text": "Week one: prices, timetable and photos of the gym"
+    },
+    {
+     "k": "p",
+     "text": "While the developer works on the structure and design, you gather the content. Timelines often slip precisely because of this content, so start on day one."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Membership table",
+       "d": "Duration, number of visits, daytime and full rates, freeze terms and the price of a single visit."
       },
       {
-       "t": "Memberships and class booking — convenience for the client"
+       "t": "Class timetable",
+       "d": "Group classes: day, time, trainer, room and level."
       },
       {
-       "t": "Being found on Google for \"gym Tashkent\""
+       "t": "Trainers",
+       "d": "Photo, specialism, certificates and the price of a personal session."
       },
       {
-       "t": "Process automation"
+       "t": "Photos of the gym",
+       "d": "The equipment, the group studio, the changing rooms and showers, taken in your own club when it is quiet."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Club rules",
+       "d": "How a membership is frozen, how money is refunded and how guest visits work."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Week two: pages for memberships, class types and trainers"
     },
     {
      "k": "p",
-     "text": "Before choosing a fitness club, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "Once the design is approved, the pages are filled in. The first screen of the home page carries the address, the opening hours and a 'Book a trial session' button. On the memberships page the prices are given as a table, with no hidden terms. Each class type — gym floor, yoga, Pilates, CrossFit, boxing, pool — needs its own page: who it is for, how a session runs and what to bring. If you have a separate women's gym or women-only hours, give this a page of its own: people search for it with a separate query. A trainer's page has that trainer's timetable and a button to book with them."
     },
     {
      "k": "h2",
-     "text": "Memberships and class booking — convenience for the client"
+     "text": "Week three: trial session sign-up, payment and Telegram"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"memberships and class booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Now the site is connected to the club's daily work. The request form is short: name, phone number, class type and a convenient time. The request lands in the administrators' Telegram group and is seen at once on the phone at reception. The next step is [a Telegram bot with reminders for members](/en/services/telegram-bots): it can be set up to announce that a membership is ending or a class has been moved; it is priced individually. Selling memberships online through Payme, Click or Uzum is optional: a new customer usually wants to see the gym first and pays afterwards. A map and a directions button, however, are essential. A cart and a complex booking system are unnecessary for an ordinary club."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"gym Tashkent\""
+     "text": "Launch day: maps, Instagram and the reception desk"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"gym Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "On launch day, link to the site wherever people will see it. Add the site address to your profiles on Google Maps, Yandex Maps and 2GIS, and check the opening hours and phone number — three places should not show three different versions. Point the link in the Instagram profile to the memberships page. Put a QR code at reception that leads to the timetable page: members look it up themselves without asking the administrator. Above all, agree with the administrators who answers requests and how quickly. A request answered the next day is often already lost."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "The first month: requests, measurement and district pages"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Memberships and class booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "In the first month, check with numbers how the site is working. Yandex Metrika or Google Analytics shows which pages are opened and where people come from. Keep a simple record for yourself: how many requests came from the site, how many people came to a trial session and how many bought a membership. If there are many requests but few visits, the problem is not the site but the speed of reply. If few people come from search, the pages for your district and class types need strengthening — that is SEO work, done separately on a monthly basis."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a fitness club that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, memberships and class booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Hidden prices and a timetable as an image: club site mistakes"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Prices are hidden",
+       "d": "'Call for prices' may send a person who is comparing clubs to the one next door."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "The timetable is an image",
+       "d": "It cannot be read on a phone and is out of date after the first change."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Stock photos",
+       "d": "If the gym turns out to be different from the picture, trust is lost."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "No trainers shown",
+       "d": "A customer looking for personal training does not know whom to book with."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, memberships and class booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add memberships and class booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "An old promotion",
+       "d": "Last season's discount on the home page makes the site look abandoned."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "When a website will not sell a membership"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "A site only brings a person to the door. If the changing room is cramped, the shower is cold and there is a queue for the machines in the evening, no membership will be bought after the trial session, and no design will fix that. Nor does a site retain members: that is the work of the trainers and the atmosphere. If your club is a small neighbourhood gym, nearly all the members live nearby and there are no free places, the site can wait: a completed map profile and a Telegram channel are enough. A site becomes necessary when free hours, a new class type or a second branch appears."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a fitness club cost?",
-       "a": "The price depends on the number of pages, the \"memberships and class booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate website for a fitness club starts at 8 million UZS at Innosoft Systems and is ready in 2–3 weeks. A version with an admin panel, in which you change the timetable and prices yourself, starts at 18 million UZS. A single-discipline studio can manage with a landing page from 4 million UZS. The final price depends on the number of pages and integrations; a proposal follows within one day of a free consultation."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"gym Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Should membership prices be shown openly on the site?",
+       "a": "Yes. The membership price is one of the first questions a person choosing a club asks. Without seeing it, they may call to find out, or in the meantime they may sign up with a club that states its price. Give the prices as a table and add the terms for freezing, refunds and single visits next to it."
       },
       {
-       "q": "Will the site have memberships and class booking?",
-       "a": "Yes, we add memberships and class booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can memberships be sold online on the site?",
+       "a": "Yes: payment can be set up through Payme, Click or Uzum. It is convenient mainly for current members renewing a membership. A new customer usually wants to see the gym first, so for them the main button is the trial session sign-up. Online payment does not have to be there from day one; it can be added once the site is running."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Who updates the class timetable?",
+       "a": "In the version with an admin panel the administrator does it: adds a class, changes the time or replaces the trainer. In the version without a panel, changes are made as part of technical support; that service is agreed separately. If you have many group classes, the panel is the better choice: an out-of-date timetable may bring a customer to a cancelled class."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a club website",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Website prices",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a fitness club",
     "fitness club website",
-    "gym Tashkent",
-    "fitness club SEO",
-    "fitness club online"
+    "gym website Tashkent",
+    "trial session online booking",
+    "gym membership prices page"
    ]
   }
  }

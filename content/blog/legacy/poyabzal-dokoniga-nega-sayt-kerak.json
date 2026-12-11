@@ -6,7 +6,8 @@
   "en": "why-shoe-store-needs-a-website"
  },
  "date": "2026-02-26",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Poyabzal do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Poyabzal do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn katalog va o'lcham tanlash, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Poyabzal do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Poyabzal do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn katalog va o'lcham tanlash, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Poyabzal do'koniga nega sayt kerak?",
+   "excerpt": "Poyabzal xaridorining qidiruvdan xaridgacha bo'lgan yo'li: o'lcham bo'yicha filtr, patak uzunligi yozilgan jadval, kiyib ko'rish, almashtirish, narx va muddat.",
+   "metaTitle": "Poyabzal do'koniga nega sayt kerak: xaridor yo'li",
+   "metaDescription": "Poyabzal do'koni uchun sayt: o'lcham bo'yicha filtr, o'lchamlar jadvali, Payme va Click to'lovi, qoldiqlar hisobi. Internet-do'kon 15 mln so'mdan, 3–4 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Poyabzal do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Poyabzal do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"poyabzal do'koni\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Poyabzal do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Poyabzal do'koniga nega sayt kerak",
+   "lead": "Sovuq tushdi, xaridorga qishki etik kerak. U Instagramda o'ziga yoqqan modelni topib, post ostiga «38 bormi?» deb yozdi. Javob uch soatdan keyin keldi: «Directga yozing». Directda narxni aytishdi, lekin patak uzunligini hech kim bilmadi. Kechqurun u etikni boshqa do'kondan — o'lcham va narx darhol ko'rinib turgan saytdan buyurtma qildi. Poyabzal do'konida savdoni ko'pincha aynan shu bitta savol hal qiladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Poyabzal do'koniga sayt xaridorning asosiy savoliga — «mening o'lchamim bormi va bu juft oyog'imga to'g'ri keladimi?» — sotuvchisiz javob berish uchun kerak. Saytda har bir modelning mavjud o'lchamlari, santimetrda ko'rsatilgan patak uzunligi, bir necha tomondan olingan suratlari va narxi ko'rinadi; xaridor juftni savatga soladi va Payme, Click yoki Uzum orqali yoki kiyib ko'rgach, kuryerga to'laydi. Buning uchun [o'lcham bo'yicha filtrli internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak: Innosoft Systems'da u 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Quyida bitta xaridorning yo'lini — ehtiyoj paydo bo'lgan paytdan to keyingi mavsumdagi takroriy xaridgacha — qadam-baqadam kuzatamiz va har bir qadamda sayt nima qilishini, usiz nima buzilishini ko'rsatamiz."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Birinchi qadam: xaridor poyabzalni qayerdan qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Poyabzalga ehtiyoj mavsum bilan keladi: sovuq tushganda etik, maktab oldidan bolalar tuflisi, to'y arafasida klassik model. Odam qidiruvga yozadi: «ayollar qishki etigi Toshkent», «bolalar krossovkasi 32 razmer», «erkaklar tuflisi narxi», ruschada esa «zhenskie botinki Tashkent kupit». So'rovlar Google va Yandex qidiruvida teriladi, eng yaqin do'kon esa Google Maps, Yandex Maps va 2GIS xaritalaridan izlanadi. Instagram va Telegram kanal yangi kolleksiyani ko'rsatish uchun, marketpleys esa tayyor xaridorlar oqimi uchun yaxshi, lekin u yerda modelingiz o'nlab o'xshash tovar yonida turadi. Saytda esa har bir toifa va mavsumga alohida sahifa ochiladi, [SEO xizmati](/uz/xizmatlar/seo-xizmatlar) esa ularni shunday so'rovlarga moslaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Katalogda: «38 bormi?» degan savolga sayt o'zi javob beradi"
+    },
+    {
+     "k": "p",
+     "text": "Instagramdagi poyabzal do'konining kuni bitta savol bilan o'tadi: «razmer bormi?» Sotuvchi omborga qaraydi, javob yozadi, bir soatdan keyin o'sha juft sotilib ketadi va hammasi qaytadan boshlanadi. Saytda xaridor avval o'z o'lchamini tanlaydi va faqat shu o'lchamda bor modellarni ko'radi. Tugagan o'lcham kulrang bo'lib turadi yoki umuman ko'rsatilmaydi. Filtrga mavsum, material, rang va narx oralig'i ham qo'shiladi. Xaridor yo'q modelni yoqtirib qolib xafa bo'lmaydi, sotuvchi esa kun bo'yi bir xil javobni yozib o'tirmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Tovar sahifasida: surat, material va o'lchamlar jadvali"
+    },
+    {
+     "k": "p",
+     "text": "Do'konda xaridor poyabzalni qo'liga oladi, tagcharmini bukib ko'radi, ichiga qaraydi. Saytda bu ishni tovar sahifasi bajarishi kerak. Bitta chiroyli surat yetarli emas — sahifada quyidagilar bo'lsin:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Bir necha tomondan olingan suratlar",
+       "d": "Yon tomon, old qism, tagcharm, ichki qism va oyoqqa kiyilgan holat."
       },
       {
-       "t": "Onlayn katalog va o'lcham tanlash — mijoz uchun qulaylik"
+       "t": "Material",
+       "d": "Ustki qism (charm, zamsha yoki sun'iy charm), astar (mo'yna, bayka) va tagcharm nimadan tayyorlangani."
       },
       {
-       "t": "Google'da \"poyabzal do'koni\" bo'yicha topilish"
+       "t": "O'lchamlar jadvali",
+       "d": "Har bir o'lcham uchun patak uzunligi santimetrda hamda «kichik keladi» yoki «keng qolipli» kabi izoh."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Mavjud o'lchamlar va ranglar",
+       "d": "Bitta modelning barcha ranglari bir sahifada, har birida qolgan o'lchamlar ko'rsatilgan."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Narx va yetkazib berish sharti",
+       "d": "Chegirma bo'lsa, eski va yangi narx; yetkazib berish muddati va narxi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Ikkilanish bosqichi: «oyog'imga to'g'ri kelmasa-chi?»"
     },
     {
      "k": "p",
-     "text": "Poyabzal do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Onlayn katalog va o'lcham tanlash — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn katalog va o'lcham tanlash imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"poyabzal do'koni\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"poyabzal do'koni\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn katalog va o'lcham tanlash, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Poyabzal do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn katalog va o'lcham tanlash, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Poyabzal do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Poyabzalni onlayn sotib olishdagi asosiy to'siq — o'lchamda adashib qolishdan qo'rqish. Sayt bu qo'rquvni ikki yo'l bilan kamaytiradi. Birinchisi — «o'lchamni qanday aniqlash mumkin» degan qisqa yo'riqnoma: oyoq izini qog'ozga chizib, uzunligini o'lchash va jadval bilan solishtirish. Ikkinchisi — aniq yozilgan shartlar: kuryer oldida kiyib ko'rish mumkinmi, juft necha kun ichida va qanday holatda almashtiriladi, yetkazib berish haqi qaytariladimi. Bu shartlarni o'zingiz belgilaysiz; muhimi, ular har bir tovar sahifasidan bir bosishda ochilsin."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Almashtirish shartlarini saytning eng pastiga, mayda harflar orasiga yashirmang. Savat tugmasi yonidagi «to'lashdan oldin kiyib ko'ring» degan birgina satr ikkilanayotgan xaridorga qaror qilishda yordam beradi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Buyurtma va to'lov: savatdan kuryergacha"
+    },
+    {
+     "k": "p",
+     "text": "Xaridor qaror qildi — endi unga xalaqit bermaslik kerak. Buyurtma uchun ism, telefon raqami va manzil yetarli. To'lov uchun Payme, Click va Uzum ulanadi; kiyib ko'rgandan keyin to'lash sharti bo'lsa, kuryerga to'lash varianti ham qoladi. Yangi buyurtma sotuvchilarning Telegram guruhiga darhol tushishi uchun Telegram bot sozlanadi, uning narxi kelishuv asosida belgilanadi. Eng muhim integratsiya — qoldiqlar: do'konda oxirgi 38-o'lcham sotilgan zahoti u saytdan ham yo'qolishi kerak. Hisob 1C dasturida yuritilsa, qoldiqlarni u bilan sinxronlashtirish mumkin, bu alohida kelishiladi; modellar kam bo'lsa, boshqaruv panelida qo'lda yangilash ham yetarli. Mobil ilova va murakkab CRM boshida kerak emas."
+    },
+    {
+     "k": "h2",
+     "text": "Xariddan keyin: almashtirish, parvarish va keyingi mavsum"
+    },
+    {
+     "k": "p",
+     "text": "Poyabzal savdosi qutini topshirish bilan tugamaydi. O'lchami to'g'ri kelmagan xaridor saytdagi almashtirish formasini to'ldiradi yoki ko'rsatilgan raqamga yozadi, sotuvchi esa buyurtmani yozishmalar ichidan qidirib o'tirmaydi — u bazada turibdi. Charm yoki zamshani parvarish qilish bo'yicha qutiga solingan qisqa eslatma juftning uzoqroq xizmat qilishiga yordam beradi. Eng qimmatlisi esa — xaridorlar bazasi: kuzda etik olgan odamga bahorda yangi kolleksiya haqida Telegram kanal yoki bot orqali xabar berishingiz mumkin. Instagramda bu odam shunchaki obunachilardan biri bo'lib qolaverardi."
+    },
+    {
+     "k": "h2",
+     "text": "Xaridorni yo'lda yo'qotadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn katalog va o'lcham tanlash yoki avtomatlashtirish"
+       "t": "O'lchamlar bo'yicha qoldiq ko'rsatilmagan",
+       "d": "Xaridor buyurtma beradi, keyin unga qo'ng'iroq qilib, bu o'lcham tugaganini aytishadi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Har bir rang alohida tovar qilib kiritilgan",
+       "d": "Bitta model katalogda besh marta takrorlanadi, xaridor esa ranglar orasida adashadi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn katalog va o'lcham tanlash imkoniyatini ulang"
+       "t": "O'lchamlar jadvali yo'q yoki hamma modelga bitta",
+       "d": "Umumiy jadval qolipi har xil bo'lgan poyabzalda xaridorni adashtiradi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Bosh sahifada mavsumi o'tgan tovar turibdi",
+       "d": "Dekabrda birinchi ekranida shippak turgan do'kon tashlab qo'yilgandek ko'rinadi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Almashtirish shartlari yashirilgan",
+       "d": "Ularni topa olmagan xaridor tavakkal qilmaydi va buyurtmani oxiriga yetkazmaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Poyabzal do'koni sayti qancha turadi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Katalog, o'lcham bo'yicha filtr, savat hamda Payme, Click va Uzum to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Filiallar bir nechta bo'lib, har birining qoldig'ini alohida ko'rsatish, bonus tizimi yoki shaxsiy kabinet kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Qoldiqlarni hisob dasturi bilan sinxronlashtirish kerak bo'lsa, bu ham narxga ta'sir qiladi. Barcha variantlar [narxlar sahifasida](/uz/narxlar) keltirilgan. Sizdan suratlar, o'lchamlar jadvali va almashtirish shartlari kerak bo'ladi; bepul maslahatdan so'ng Innosoft Systems bir kun ichida aniq taklif tayyorlaydi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Kiyib ko'rishning o'rnini sayt bosa olmaydi"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "k": "p",
+     "text": "Eng yaxshi jadval ham oyoqning kengligi va oyoq ustining balandligini to'liq hisobga ola olmaydi, shuning uchun onlayn savdoda almashtirishlar bo'ladi — ularni xarajatlarga oldindan kiritib qo'ying. Sifatsiz tovarni sayt ham yashira olmaydi: tagcharmi bir oyda ko'chgan juft haqida xaridor baribir yozadi. Do'koningizda o'n-o'n beshta model bo'lib, ular bir oyda sotilib ketsa, internet-do'konga shoshilmang: Instagram va marketpleys yetarli. Sayt assortimenti doimiy yangilanib turadigan va «razmer bormi?» degan savollarga javob berishga sotuvchining butun kuni ketadigan do'konda o'zini oqlaydi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Poyabzal do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn katalog va o'lcham tanlash va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Poyabzal internet-do'koni qancha turadi?",
+       "a": "Katalog, o'lcham bo'yicha filtr, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Bir nechta filial qoldig'i yoki bonus tizimi qo'shilsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Yakuniy narx modellar soni va integratsiyalarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"poyabzal do'koni\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Marketpleysda sotyapmiz, sayt nimaga kerak?",
+       "a": "Marketpleys tayyor xaridorlar oqimini beradi, lekin modelingiz u yerda o'xshash tovarlar orasida turadi va xaridor bilan aloqa odatda platformada qoladi. Saytda o'lchamlar jadvali, almashtirish shartlari va narxni o'zingiz belgilaysiz, xaridorlar bazasi esa sizda yig'iladi. Ikkala kanalni birga yuritish mumkin."
       },
       {
-       "q": "Saytda onlayn katalog va o'lcham tanlash imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn katalog va o'lcham tanlash imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytdagi qoldiq do'kondagisi bilan qanday mos tushadi?",
+       "a": "Ikki yo'l bor. Modellar kam bo'lsa, sotuvchi sotilgan o'lchamni boshqaruv panelida qo'lda belgilaydi. Assortiment katta bo'lsa yoki bir nechta filial ishlasa, qoldiqlarni 1C yoki boshqa hisob dasturi bilan sinxronlashtirish sozlanadi. Bu ishning hajmi alohida kelishiladi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Poyabzalni sayt uchun qanday suratga olish kerak?",
+       "a": "Har bir modelga kamida beshta surat kerak: yon tomon, old qism, tagcharm, ichki qism va oyoqqa kiyilgan holat. Bir xil fon va kunduzgi yorug'lik yetarli, studiya shart emas. Ekrandagi rang haqiqiysiga yaqin chiqqanini tekshiring: rangning mos kelmasligi almashtirish sabablaridan biri."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Yana ko'ring",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Poyabzal do'koni uchun sayt",
-    "Poyabzal do'koni sayt yasash",
-    "Poyabzal do'koni veb-sayt",
-    "poyabzal do'koni",
-    "Poyabzal do'koni SEO"
+    "poyabzal do'koni uchun sayt",
+    "poyabzal internet-do'koni yaratish",
+    "oyoq kiyim onlayn do'koni",
+    "o'lchamlar jadvali bilan internet-do'kon",
+    "internet-do'kon narxi Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину обуви? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину обуви? Доверие клиентов, онлайн-каталог и подбор размера, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину обуви? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину обуви? Доверие клиентов, онлайн-каталог и подбор размера, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем обувному магазину нужен сайт?",
+   "excerpt": "Путь покупателя обуви от поиска до покупки: фильтр по размеру, таблица с длиной стельки, доставка с примеркой, обмен, цена и сроки интернет-магазина.",
+   "metaTitle": "Зачем обувному магазину сайт: путь покупателя",
+   "metaDescription": "Сайт для магазина обуви: фильтр по размеру, размерная таблица, оплата через Payme и Click, учёт остатков. Интернет-магазин от 15 млн сум за 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину обуви? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин обуви» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «магазин обуви» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину обуви и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем обувному магазину нужен сайт",
+   "lead": "Похолодало, покупательнице нужны зимние сапоги. В Instagram она нашла понравившуюся модель и написала под постом: «38 есть?» Ответ пришёл через три часа: «Напишите в Direct». В Direct назвали цену, но длину стельки не знал никто. Вечером она заказала сапоги в другом магазине — на сайте, где размер и цена были видны сразу. В обувном магазине продажу часто решает именно этот вопрос.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Обувному магазину сайт нужен, чтобы без продавца отвечать на главный вопрос покупателя: «Есть ли мой размер и подойдёт ли мне эта пара?» На сайте у каждой модели видны размеры в наличии, длина стельки в сантиметрах, фотографии с нескольких сторон и цена; покупатель кладёт пару в корзину и платит через Payme, Click или Uzum либо курьеру после примерки. Для этого нужен [интернет-магазин с фильтром по размеру](/ru/uslugi/internet-magazini): в Innosoft Systems он стоит от 15 млн сум и делается за 3–4 недели. Ниже шаг за шагом пройдём путь одного покупателя — от появления потребности до повторной покупки в следующем сезоне — и покажем, что на каждом шаге делает сайт и что без него ломается."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Первый шаг: где покупатель ищет обувь"
+    },
+    {
+     "k": "p",
+     "text": "Потребность в обуви приходит с сезоном: сапоги — с холодами, детские туфли — перед школой, классическая модель — накануне свадьбы. Человек пишет в поиске: «женские зимние сапоги Ташкент», «детские кроссовки 32 размер», «мужские туфли цена», на узбекском — «ayollar qishki etigi». Запросы вводят в Google и Яндексе, а ближайший магазин ищут в Google Maps, Яндекс Картах и 2GIS. Instagram и Telegram-канал хороши, чтобы показать новую коллекцию, маркетплейс — чтобы получить готовый поток покупателей, но там ваша модель стоит рядом с десятками похожих. На сайте же под каждую категорию и сезон создаётся отдельная страница, а [SEO-продвижение сайта](/ru/uslugi/seo-uslugi) настраивает эти страницы под такие запросы."
+    },
+    {
+     "k": "h2",
+     "text": "В каталоге: на вопрос «38 есть?» сайт отвечает сам"
+    },
+    {
+     "k": "p",
+     "text": "День обувного магазина в Instagram сводится к одному вопросу: «Размер есть?» Продавец проверяет склад, отвечает, через час эту пару продают, и всё начинается заново. На сайте покупатель сначала выбирает свой размер и видит только модели, которые есть в этом размере. Закончившийся размер показан серым или не показан вовсе. В фильтр добавляются сезон, материал, цвет и диапазон цен. Покупатель не расстраивается из-за модели, которой уже нет, а продавец не пишет весь день один и тот же ответ."
+    },
+    {
+     "k": "h2",
+     "text": "На странице товара: фото, материал и размерная таблица"
+    },
+    {
+     "k": "p",
+     "text": "В магазине покупатель берёт обувь в руки, сгибает подошву, заглядывает внутрь. На сайте эту работу должна выполнить страница товара. Одного красивого снимка мало — на странице должны быть:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Фото с нескольких сторон",
+       "d": "Вид сбоку и спереди, подошва, внутренняя часть и пара на ноге."
       },
       {
-       "t": "Онлайн-каталог и подбор размера — удобство для клиента"
+       "t": "Материал",
+       "d": "Из чего сделаны верх (кожа, замша или искусственная кожа), подкладка (мех, байка) и подошва."
       },
       {
-       "t": "Поиск в Google по запросу «магазин обуви»"
+       "t": "Размерная таблица",
+       "d": "Длина стельки в сантиметрах для каждого размера и пометка вроде «маломерит» или «широкая колодка»."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Размеры и цвета в наличии",
+       "d": "Все цвета одной модели на одной странице, у каждого указаны оставшиеся размеры."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Цена и условия доставки",
+       "d": "При скидке — старая и новая цена; срок и стоимость доставки."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Этап сомнений: «А если не подойдёт?»"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин обуви» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Онлайн-каталог и подбор размера — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-каталог и подбор размера» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «магазин обуви»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «магазин обуви» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-каталог и подбор размера», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин обуви», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-каталог и подбор размера, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Главное препятствие при покупке обуви онлайн — страх ошибиться с размером. Сайт снижает его двумя способами. Первый — короткая инструкция «Как определить размер»: обвести стопу на листе бумаги, измерить длину и сравнить с таблицей. Второй — чётко прописанные условия: можно ли примерить при курьере, в течение скольких дней и в каком состоянии пару обменяют, возвращается ли плата за доставку. Эти условия задаёте вы; важно, чтобы они открывались одним нажатием с любой страницы товара."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Не прячьте условия обмена в самый низ сайта, в мелкий шрифт. Одна строка «примерьте перед оплатой» рядом с кнопкой корзины помогает сомневающемуся покупателю решиться."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Заказ и оплата: от корзины до курьера"
+    },
+    {
+     "k": "p",
+     "text": "Покупатель решился, и теперь главное — не мешать ему. Для заказа достаточно имени, телефона и адреса. Для оплаты подключаются Payme, Click и Uzum, а если предусмотрена оплата после примерки, остаётся и оплата курьеру. Чтобы новый заказ сразу попадал в Telegram-группу продавцов, настраивается Telegram-бот; его стоимость определяется по договорённости. Самая важная интеграция — остатки: как только в магазине продали последний 38-й размер, он должен исчезнуть и с сайта. Если учёт ведётся в 1С, остатки можно синхронизировать с ней — это обсуждается отдельно; если моделей немного, хватит и ручного обновления в панели управления. Мобильное приложение и сложная CRM на старте не нужны."
+    },
+    {
+     "k": "h2",
+     "text": "После покупки: обмен, уход и следующий сезон"
+    },
+    {
+     "k": "p",
+     "text": "Продажа обуви не заканчивается передачей коробки. Покупатель, которому не подошёл размер, заполняет форму обмена на сайте или пишет на указанный номер, и продавцу не нужно искать заказ в переписке — он есть в базе. Короткая памятка по уходу за кожей или замшей, вложенная в коробку, помогает паре прослужить дольше. Но самое ценное — база покупателей: тому, кто купил сапоги осенью, весной можно сообщить о новой коллекции через Telegram-канал или бота. В Instagram этот человек так и остался бы одним из подписчиков."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки, из-за которых покупатель теряется по пути"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-каталог и подбор размера или автоматизация"
+       "t": "Не показаны остатки по размерам",
+       "d": "Покупатель оформляет заказ, а потом ему звонят и сообщают, что этот размер закончился."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Каждый цвет заведён отдельным товаром",
+       "d": "Одна модель повторяется в каталоге пять раз, и покупатель путается в цветах."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-каталог и подбор размера»"
+       "t": "Размерной таблицы нет или она одна на все модели",
+       "d": "Общая таблица подводит покупателя на обуви с разной колодкой."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "На главной странице товар не по сезону",
+       "d": "Магазин, у которого в декабре на первом экране шлёпанцы, выглядит заброшенным."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Условия обмена спрятаны",
+       "d": "Не найдя их, покупатель не рискует и не доводит заказ до конца."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сколько стоит сайт обувного магазина"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Интернет-магазин с каталогом, фильтром по размеру, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум и делается за 3–4 недели. Если филиалов несколько и остатки каждого нужно показывать отдельно либо нужны бонусная система или личный кабинет, расширенный вариант стоит от 30 млн сум. Если нужна синхронизация остатков с учётной программой, она тоже влияет на цену. Все варианты приведены [на странице цен](/ru/tseny). От вас потребуются фотографии, размерная таблица и условия обмена; после бесплатной консультации Innosoft Systems за один день готовит конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Примерку сайт не заменит"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "k": "p",
+     "text": "Даже лучшая таблица не учитывает полностью ширину стопы и подъём, поэтому обмены при онлайн-продаже будут — заложите их в расходы заранее. Некачественный товар сайт тоже не спрячет: о паре, у которой через месяц отклеилась подошва, покупатель всё равно напишет. Если в магазине десять-пятнадцать моделей и они расходятся за месяц, не спешите с интернет-магазином: хватит Instagram и маркетплейса. Сайт оправдывает себя там, где ассортимент постоянно обновляется, а на ответы на вопрос «размер есть?» у продавца уходит весь день."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину обуви?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-каталог и подбор размера» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит интернет-магазин обуви?",
+       "a": "Интернет-магазин с каталогом, фильтром по размеру, корзиной и онлайн-оплатой стоит от 15 млн сум и делается за 3–4 недели. С остатками по нескольким филиалам или бонусной системой расширенный вариант стоит от 30 млн сум. Итоговая цена зависит от числа моделей и интеграций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «магазин обуви» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы продаём на маркетплейсе. Зачем нам сайт?",
+       "a": "Маркетплейс даёт готовый поток покупателей, но ваша модель стоит там среди похожих товаров, а общение с покупателем обычно остаётся на площадке. На сайте размерную таблицу, условия обмена и цену задаёте вы, а база покупателей собирается у вас. Оба канала можно вести одновременно."
       },
       {
-       "q": "Будет ли на сайте «онлайн-каталог и подбор размера»?",
-       "a": "Да, мы подключим «онлайн-каталог и подбор размера» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Как остатки на сайте будут совпадать с остатками в магазине?",
+       "a": "Есть два пути. Если моделей немного, продавец вручную отмечает проданный размер в панели управления. Если ассортимент большой или работает несколько филиалов, настраивается синхронизация остатков с 1С или другой учётной программой. Объём этой работы обсуждается отдельно."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Как фотографировать обувь для сайта?",
+       "a": "На каждую модель нужно не меньше пяти снимков: вид сбоку, вид спереди, подошва, внутренняя часть и пара на ноге. Достаточно одинакового фона и дневного света — студия не обязательна. Убедитесь, что цвет на экране близок к настоящему: несовпадение цвета — одна из причин обменов."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Что ещё посмотреть",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину обуви",
-    "создание сайта магазину обуви",
-    "Магазин обуви сайт",
-    "магазин обуви",
-    "SEO магазину обуви"
+    "сайт для магазина обуви",
+    "интернет-магазин обуви создать",
+    "обувной интернет-магазин с размерной таблицей",
+    "сайт обувного магазина Ташкент",
+    "сколько стоит интернет-магазин"
    ]
   },
   "en": {
-   "title": "Why does a shoe store need a website?",
-   "excerpt": "Why does a shoe store need a website? Customer trust, online catalog and size guide, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a shoe store need a website?",
-   "metaDescription": "Why does a shoe store need a website? Customer trust, online catalog and size guide, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a shoe shop need a website?",
+   "excerpt": "A shoe buyer's path from search to purchase: a size filter, a size chart with insole length, delivery with try-on, exchanges, and the cost of an online store.",
+   "metaTitle": "Why does a shoe shop need a website? The buyer's path",
+   "metaDescription": "A website for a shoe shop: size filter, size chart, Payme and Click payment, stock by size. An online store from 15 million UZS, ready in 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a shoe store need a website?",
-   "lead": "Owners of a shoe store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"shoe store online\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a shoe store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a shoe shop need a website",
+   "lead": "It has turned cold, and a shopper needs winter boots. She finds a model she likes on Instagram and comments under the post: \"Do you have 38?\" Three hours later the answer comes: \"Send us a direct message.\" There she is told the price, but nobody knows the insole length. That evening she orders from another shop, whose site shows the size and the price at once. In a shoe shop this one question often decides the sale.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A shoe shop needs a website to answer the buyer's main question without a salesperson: \"Do you have my size, and will this pair fit me?\" On the site every model shows the sizes in stock, the insole length in centimetres, photos from several angles and the price; the buyer adds the pair to the basket and pays through Payme, Click or Uzum, or pays the courier after trying it on. This calls for [an online store with a size filter](/en/services/e-commerce): at Innosoft Systems it starts from 15 million UZS and takes 3–4 weeks. Below we follow one buyer step by step, from the moment the need appears to a repeat purchase next season, and show what the site does at each step and what breaks without it."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "Step one: where the buyer looks for shoes"
+    },
+    {
+     "k": "p",
+     "text": "The need for shoes comes with the season: boots when it turns cold, children's shoes before school, a classic pair ahead of a wedding. The person types into a search engine: \"ayollar qishki etigi Toshkent\" (women's winter boots in Tashkent), \"bolalar krossovkasi 32 razmer\" (children's trainers, size 32), \"zhenskie botinki Tashkent kupit\" (buy women's boots in Tashkent). People search on Google and Yandex and look for the nearest shop on Google Maps, Yandex Maps and 2GIS. Instagram and a Telegram channel are good for showing a new collection, and a marketplace for a ready-made stream of buyers, but there your model sits next to dozens of similar ones. On the site, each category and season gets its own page, and [search engine optimisation](/en/services/seo-services) tunes those pages to such searches."
+    },
+    {
+     "k": "h2",
+     "text": "In the catalogue: the site answers \"Do you have 38?\" by itself"
+    },
+    {
+     "k": "p",
+     "text": "A shoe shop's day on Instagram revolves around one question: \"Is my size in stock?\" The salesperson checks the stockroom and replies, an hour later that pair is sold, and it all starts again. On the site the buyer first chooses a size and sees only the models available in it. A sold-out size is greyed out or not shown at all. The filter also includes season, material, colour and price range. The buyer is not disappointed by a model that is already gone, and the salesperson does not type the same answer all day."
+    },
+    {
+     "k": "h2",
+     "text": "On the product page: photos, material and size chart"
+    },
+    {
+     "k": "p",
+     "text": "In a shop the buyer picks the shoe up, bends the sole and looks inside. On the site the product page has to do this job. One attractive photo is not enough; the page should have:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Photos from several angles",
+       "d": "The side, the front, the sole, the inside and the pair on a foot."
       },
       {
-       "t": "Online catalog and size guide — convenience for the client"
+       "t": "Material",
+       "d": "What the upper (leather, suede or artificial leather), the lining (fur, fleece) and the sole are made of."
       },
       {
-       "t": "Being found on Google for \"shoe store online\""
+       "t": "Size chart",
+       "d": "The insole length in centimetres for each size and a note such as \"runs small\" or \"wide fit\"."
       },
       {
-       "t": "Process automation"
+       "t": "Sizes and colours in stock",
+       "d": "All colours of one model on one page, each with the sizes still available."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Price and delivery terms",
+       "d": "The old and the new price if there is a discount; the delivery time and fee."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The stage of doubt: \"What if they do not fit?\""
     },
     {
      "k": "p",
-     "text": "Before choosing a shoe store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Online catalog and size guide — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online catalog and size guide\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"shoe store online\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"shoe store online\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online catalog and size guide, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a shoe store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online catalog and size guide, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "The main obstacle to buying shoes online is the fear of getting the size wrong. The site reduces it in two ways. The first is a short guide on how to find your size: trace the foot on a sheet of paper, measure its length and compare it with the chart. The second is clearly written terms: whether the pair can be tried on while the courier waits, within how many days and in what condition it can be exchanged, whether the delivery fee is refunded. You set these terms; what matters is that they open in one tap from any product page."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "Do not hide the exchange terms in small print at the very bottom of the site. A single line, \"try before you pay\", next to the basket button helps a hesitant buyer decide."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Order and payment: from the basket to the courier"
+    },
+    {
+     "k": "p",
+     "text": "The buyer has decided, and now the main thing is not to get in the way. A name, a phone number and an address are enough for an order. Payme, Click and Uzum are connected for payment, and if you offer payment after try-on, paying the courier remains an option. A Telegram bot, priced individually, is set up so that a new order lands in the sales team's Telegram group at once. The most important integration is stock: as soon as the last size 38 is sold in the shop, it should disappear from the site too. If your accounts are kept in 1C, stock can be synchronised with it, which is agreed separately; with few models, updating by hand in the admin panel is enough. A mobile app and a complex CRM are not needed at the start."
+    },
+    {
+     "k": "h2",
+     "text": "After the purchase: exchange, care and the next season"
+    },
+    {
+     "k": "p",
+     "text": "A shoe sale does not end when the box is handed over. A buyer whose size did not fit fills in the exchange form on the site or messages the number given, and the salesperson does not have to dig the order out of a chat, because it is in the database. A short care leaflet for leather or suede in the box helps the pair last longer. The most valuable thing, though, is the customer base: someone who bought boots in autumn can be told about the new collection in spring through a Telegram channel or bot. On Instagram that person would have remained just another follower."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes that lose the buyer along the way"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online catalog and size guide or automation"
+       "t": "Stock by size is not shown",
+       "d": "The buyer places an order and then gets a call saying that this size has sold out."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Each colour is entered as a separate product",
+       "d": "One model appears in the catalogue five times, and the buyer gets lost among the colours."
       },
       {
-       "t": "Add online catalog and size guide on the website or in a Telegram bot"
+       "t": "The size chart is missing or the same for all models",
+       "d": "A generic chart lets the buyer down on shoes built on different lasts."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Out-of-season goods on the home page",
+       "d": "A shop with flip-flops on the first screen in December looks abandoned."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "The exchange terms are hidden",
+       "d": "Unable to find them, the buyer does not take the risk and does not complete the order."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "How much a shoe shop website costs"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "An online store with a catalogue, a size filter, a basket and payment through Payme, Click and Uzum starts from 15 million UZS and takes 3–4 weeks. If you have several branches whose stock must be shown separately, or need a bonus scheme or a client account, the extended version starts from 30 million UZS. If stock has to be synchronised with your accounting software, that also affects the price. All the options are listed on [the pricing page](/en/pricing). You will need to provide photos, a size chart and exchange terms; after a free consultation, Innosoft Systems prepares a quote within one day."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "A site cannot replace trying shoes on"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "k": "p",
+     "text": "Even the best chart does not fully account for the width of the foot and the instep, so there will be exchanges when you sell online; budget for them in advance. Nor will a site hide poor goods: a buyer will still write about a pair whose sole came unstuck after a month. If the shop has ten to fifteen models and they sell out within a month, do not rush into an online store: Instagram and a marketplace are enough. A site pays off where the range is constantly renewed and answering \"Is my size in stock?\" takes up the salesperson's whole day."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a shoe store cost?",
-       "a": "The price depends on the number of pages, the \"online catalog and size guide\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does an online shoe store cost?",
+       "a": "An online store with a catalogue, a size filter, a basket and online payment starts from 15 million UZS and takes 3–4 weeks. With stock for several branches or a bonus scheme, the extended version starts from 30 million UZS. The final price depends on the number of models and the integrations."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"shoe store online\" and isn't yours. A website gives full control and trust."
+       "q": "We sell on a marketplace. Why do we need a site?",
+       "a": "A marketplace gives a ready-made stream of buyers, but your model sits among similar goods there, and communication with the buyer usually stays on the platform. On your site you set the size chart, the exchange terms and the price, and the customer base stays with you. Nothing stops you from keeping both."
       },
       {
-       "q": "Will the site have online catalog and size guide?",
-       "a": "Yes, we add online catalog and size guide on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "How will stock on the site match stock in the shop?",
+       "a": "There are two ways. With few models, the salesperson marks a sold size by hand in the admin panel. With a large range or several branches, stock synchronisation with 1C or other accounting software is set up. The scope of this work is agreed separately."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "How should shoes be photographed for the site?",
+       "a": "Each model needs at least five photos: the side, the front, the sole, the inside and the pair on a foot. A uniform background and daylight are enough; a studio is not essential. Check that the colour on screen is close to the real one: a colour mismatch is one of the reasons for exchanges."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "See also",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a shoe store",
-    "shoe store website",
-    "shoe store online",
-    "shoe store SEO",
-    "shoe store online"
+    "website for a shoe shop",
+    "online shoe store development",
+    "shoe store with size chart",
+    "shoe shop website Tashkent",
+    "online store cost Uzbekistan"
    ]
   }
  }

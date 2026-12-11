@@ -6,880 +6,557 @@
   "en": "why-teahouse-needs-a-website"
  },
  "date": "2026-06-06",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Choyxona biznesiga nega veb-sayt kerak?",
-   "excerpt": "Choyxona uchun veb-sayt nega zarur? Mijoz ishonchi, menyu va stol bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Choyxona biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Choyxona uchun veb-sayt nega zarur? Mijoz ishonchi, menyu va stol bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Choyxonaga nega veb-sayt kerak?",
+   "excerpt": "Choyxona sayti mehmonga taomnoma va narxlarni, xonalar sig'imini va yo'lni ko'rsatadi, joy band qilish arizasini qabul qiladi. Ikki haftalik ishga tushirish rejasi va narxlar.",
+   "metaTitle": "Choyxonaga nega sayt kerak? Ikki haftalik reja va narx",
+   "metaDescription": "Mehmon choyxonani qanday qidiradi, saytda nimalar bo'lishi kerak, uni ikki haftada qanday ishga tushirish mumkin, qancha turadi va nimani hal qilmaydi.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Choyxona biznesiga nega veb-sayt kerak?",
-   "lead": "Choyxona egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"choyxona Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Choyxona biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Choyxonaga nega veb-sayt kerak",
+   "lead": "Juma kuni o'n besh kishilik ulfatlar davrasi yig'ilmoqchi. Kimdir telefonda «kabinali choyxona» deb qidiradi, xaritada uchta joyni ochadi va xona sig'imi, taomnoma va narxi yozilgan joyga qo'ng'iroq qiladi. Choyxona sayti aynan shu daqiqa uchun kerak. Quyida uni ikki haftada ishga tushirish rejasi bosqichma-bosqich berilgan: har bir bosqichda nimani tayyorlash kerakligi bilan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Choyxonaga sayt mehmon qo'ng'iroq qilishdan oldin bilmoqchi bo'lgan narsalarni ko'rsatish uchun kerak: taomnoma va narxlar, so'ri va xonalar necha kishilik ekani, osh soat nechada tayyor bo'lishi, manzil, mo'ljal va mashina qo'yish joyi. Katta davra, tug'ilgan kun yoki hamkasblar o'tirishi uchun joy izlayotgan odam shu ma'lumotni ko'rib, joy band qilish arizasini qoldiradi; ariza ma'murning Telegramiga keladi. Choyxonaga murakkab sayt shart emas — [choyxona uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi: bir-ikki sahifa, taomnoma, suratlar, xarita va band qilish shakli. Innosoft Systems'da vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial yoki alohida banket zali bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'rinli. Sayt xaritalardagi kartochkaning o'rnini bosmaydi, balki uni to'ldiradi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Mehmon choyxonani qanday qidiradi va nimaga qarab tanlaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Doimiy mehmon choyxonani qidirmaydi — u yo'lni biladi. Sayt yangi mehmon uchun kerak: boshqa tumandan kelayotgan davra, shahar mehmonlari, tadbir uchun joy izlayotgan kompaniya. Ular «choyxona Toshkent», «kabinali choyxona», «osh buyurtma», «yaqin atrofdagi choyxona» deb yozadi va ko'pincha Google Maps, Yandex Maps yoki 2GIS xaritasidan tanlaydi: yaqinmi, hozir ochiqmi, suratlarda qanday ko'rinadi. Instagram qozon va dasturxonni ko'rsatish uchun yaxshi, Telegram kanal esa doimiy mehmonlarga yangiliklarni yetkazadi. Xaritadagi kartochka va Instagram profilidagi havola mehmonni saytga olib keladi — u yerda mehmon narxlar va xonalar sig'imini ko'radi."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi bosqich: taomnoma, xonalar ro'yxati va suratlarni yig'ish"
+    },
+    {
+     "k": "p",
+     "text": "Dastlabki uch-to'rt kunda materiallarni siz berasiz. Vizitka sayt tez tayyor bo'ladi, lekin buning uchun matn va suratlar o'z vaqtida kelishi kerak."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Narxlari yozilgan taomnoma",
+       "d": "Osh turlari, kabob, salatlar, choy; porsiya va kilogramm narxi alohida."
       },
       {
-       "t": "Menyu va stol bron qilish — mijoz uchun qulaylik"
+       "t": "So'ri va xonalar ro'yxati",
+       "d": "Har biri necha kishilik, konditsioner yoki isitish, alohida kirish bormi."
       },
       {
-       "t": "Google'da \"choyxona Toshkent\" bo'yicha topilish"
+       "t": "Suratlar",
+       "d": "Qozon, dasturxon, hovli va xonalar — kunduzi ham, kechqurun ham; fotobank suratlari kerak emas."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Ish tartibi",
+       "d": "Ish vaqti, osh tayyor bo'ladigan soat, dam olish kuni."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Yo'l",
+       "d": "Aniq manzil, mo'ljal va mashina qo'yish joyi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Ikkinchi bosqich: choyxona sayti nimalardan iborat bo'ladi?"
     },
     {
      "k": "p",
-     "text": "Choyxona xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Birinchi hafta oxirigacha dizayn va tuzilma tayyor bo'ladi. Choyxona saytida mehmonning har bir savoliga alohida blok javob beradi. Taomnoma — rasm yoki PDF emas, telefonda o'qiladigan matn: taom nomi, tarkibi va narxi. Xonalar bloki — surat, sig'im va shartlar: minimal buyurtma bormi, o'z masallig'i bilan kelsa bo'ladimi, musiqa qo'yish mumkinmi. Tadbirlar bloki — tug'ilgan kun, buyurtma osh yoki hamkasblar o'tirishi uchun nima taklif qilishingiz. Aloqa bloki — bosilganda qo'ng'iroq boshlanadigan telefon raqami, xarita va marshrut tugmasi. Choyxona, kafe va restoranlar uchun nimalar qilinishi [restoranlar uchun yechimlar sahifasida](/uz/sohalar/restoranlar) yozilgan."
     },
     {
      "k": "h2",
-     "text": "Menyu va stol bron qilish — mijoz uchun qulaylik"
+     "text": "So'ri yoki xonani band qilish va oshga oldindan buyurtma"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi menyu va stol bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"choyxona Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"choyxona Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Menyu va stol bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Choyxona uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, menyu va stol bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Choyxona biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Choyxona saytidagi asosiy harakat — joy band qilish. Shakl qisqa: ism, telefon raqami, sana va vaqt, necha kishi, so'ri yoki xona. Katta davra uchun yana bitta maydon foydali — oshga oldindan buyurtma: necha kilogramm va soat nechaga. Ariza ma'murning Telegramiga keladi, u qo'ng'iroq qilib tasdiqlaydi. Bo'sh xonalarni onlayn ko'rsatadigan band qilish taqvimi choyxona uchun ortiqcha: xonalar kam, ma'mur ularni yoddan biladi. Onlayn to'lov ham shart emas — hisob joyida to'lanadi. Savat va Payme yoki Click orqali to'lov faqat yetkazib berish alohida yo'nalish bo'lgandagina kerak; bu endi onlayn do'kon, u 15 mln so'mdan boshlanadi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Tushlik payti ma'mur band bo'ladi. Arizalarga kim va qancha vaqt ichida javob berishini oldindan belgilang, aks holda band qilish shakli javobsiz qolgan qo'ng'iroqdan farq qilmaydi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Uchinchi bosqich: tillar, xaritalar va stoldagi QR-kod"
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi haftada sayt to'ldiriladi va tekshiriladi. O'zbek va rus tillari kerak; choyxonangiz sayyohlar ko'p yuradigan joyda bo'lsa, ingliz tili ham foydali — taom nomlarining izohi bilan. Saytni telefonda ochib, taomnomani o'qib ko'ring va band qilish shaklini o'zingiz to'ldiring. Keyin Google Maps, Yandex Maps va 2GIS xaritalaridagi kartochkalarga sayt manzilini qo'shing, Instagram profilidagi havolani yangilang. Yana bir foydali qadam — taomnoma sahifasiga olib boradigan QR-kodni stollarga qo'yish. Narx o'zgarganda qog'oz taomnomani qayta chop etmaysiz, sahifani yangilaysiz. Narxlar qanday yangilanishini — o'zingiz boshqaruv panelida yoki texnik xizmat orqali — shartnomadan oldin kelishib oling."
+    },
+    {
+     "k": "h2",
+     "text": "Choyxona saytlaridagi xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, menyu va stol bron qilish yoki avtomatlashtirish"
+       "t": "Taomnoma rasm yoki PDF ko'rinishida",
+       "d": "Telefonda o'qish qiyin, narx o'zgarganda esa yangilanmay qolib ketadi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Xonalar sig'imi yozilmagan",
+       "d": "O'n besh kishilik davra sig'ish-sig'masligini bilish uchun mehmon baribir qo'ng'iroq qiladi."
       },
       {
-       "t": "Saytga yoki Telegram botga menyu va stol bron qilish imkoniyatini ulang"
+       "t": "Narxlar yo'q yoki eskirgan",
+       "d": "Hisob mehmonni hayron qoldirmasligi kerak."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Mo'ljalsiz manzil",
+       "d": "Ko'cha nomi va uy raqamining o'zi bilan topish qiyin; taniqli mo'ljalni yozing."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Bosilmaydigan telefon raqami",
+       "d": "Raqamni ko'chirib terishga majbur bo'lgan mehmon boshqa joyga qo'ng'iroq qilishi mumkin."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Choyxona sayti qancha turadi va qachon kattarog'i kerak?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Bitta choyxona uchun 4 mln so'mdan boshlanadigan vizitka sayt yetarli; u 1–2 haftada tayyor bo'ladi. Bir nechta filial, alohida banket zali yoki suratli, uch tildagi katta taomnoma bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'rinli; u 2–3 haftada tayyor bo'ladi, boshqaruv panelli varianti esa 18 mln so'mdan boshlanadi. Yetkazib berishni savat va onlayn to'lov bilan yo'lga qo'ymoqchi bo'lsangiz, bu onlayn do'kon — 15 mln so'mdan. Barcha variantlar [narxlar ro'yxatida](/uz/narxlar) bor. Aniq summani bepul maslahatdan keyin bir kun ichida bilasiz."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Sayt oshni mazali qilmaydi: choyxona qachon kutib tursa bo'ladi?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "k": "p",
+     "text": "Sayt oshni mazali qilmaydi va xizmatni tezlashtirmaydi; mehmonning qaytib kelishi oshpaz va xodimlarga bog'liq. U xaritalardagi kartochkaning o'rnini ham bosmaydi: «yaqin atrofda» deb qidirgan odam ko'pincha avval xaritaga qaraydi, shuning uchun kartochka va sharhlarga javob berish birinchi o'rinda turadi. Agar choyxonangiz mahalla ichida bo'lsa, tushlikda bo'sh joy qolmasa va xona yoki tadbirlar taklif qilmasangiz, hozircha kartochkaning o'zi yetadi. Xonalar, banket yoki oldindan buyurtma paydo bo'lganda sayt kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Choyxona biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, menyu va stol bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Choyxona uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da choyxona uchun vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial yoki alohida banket zali bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Aniq summa sahifalar soni, tillar va suratlar hajmiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"choyxona Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Xaritada kartochkamiz bor, sayt nimaga kerak?",
+       "a": "Kartochka manzil, ish vaqti va sharhlarni ko'rsatadi, lekin to'liq taomnoma, xonalar sig'imi va tadbir shartlarini unga sig'dirish qiyin. Sayt shu ma'lumotni beradi va joy band qilish arizasini qabul qiladi. Ikkalasi birga ishlaydi: kartochkadagi havola mehmonni saytga olib keladi."
       },
       {
-       "q": "Saytda menyu va stol bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, menyu va stol bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda onlayn buyurtma va to'lov bo'lishi kerakmi?",
+       "a": "Mehmonlarga zalda xizmat ko'rsatadigan choyxonaga kerak emas: mehmon joyida buyurtma beradi va to'laydi. Band qilish shakli va oshga oldindan buyurtma maydoni yetadi. Savat va Payme yoki Click orqali to'lov yetkazib berish alohida yo'nalishga aylanganda kerak bo'ladi; bu onlayn do'kon bo'lib, 15 mln so'mdan boshlanadi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Taomnoma narxlari o'zgarsa, saytni kim yangilaydi?",
+       "a": "Buni shartnomadan oldin kelishib oling. Ikki yo'l bor: narxlarni boshqaruv panelida o'zingiz o'zgartirasiz yoki o'zgarishlar texnik xizmat doirasida kiritiladi, uning narxi alohida kelishiladi. Narxlar tez-tez o'zgarsa, panelli variant qulayroq. Muhimi — saytda eski narx qolib ketmasin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Choyxona sayti uchun sahifalar",
+     "items": [
+      {
+       "label": "Vizitka saytlar yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Restoranlar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Choyxona uchun sayt",
-    "Choyxona sayt yasash",
-    "Choyxona veb-sayt",
-    "choyxona Toshkent",
-    "Choyxona SEO"
+    "choyxona uchun sayt",
+    "choyxona sayti narxi",
+    "choyxonaga vizitka sayt",
+    "osh markazi uchun sayt",
+    "choyxonada joy band qilish onlayn"
    ]
   },
   "ru": {
-   "title": "Зачем сайт чайхане? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт чайхане? Доверие клиентов, меню и бронь столика, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт чайхане? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт чайхане? Доверие клиентов, меню и бронь столика, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем чайхане сайт?",
+   "excerpt": "Сайт чайханы показывает гостю меню и цены, вместимость комнат и дорогу и принимает заявку на бронь. План запуска на две недели, стоимость и типичные ошибки.",
+   "metaTitle": "Зачем чайхане сайт: план на две недели и цены",
+   "metaDescription": "Как гость ищет чайхану, что должно быть на сайте, как запустить его за две недели, сколько это стоит и чего сайт для чайханы не решит.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт чайхане? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Чайхана» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «чайхана Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт чайхане и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем чайхане сайт",
+   "lead": "В пятницу собирается компания друзей из пятнадцати человек. Кто-то набирает в телефоне «чайхана с кабинками», открывает на карте три места и звонит туда, где указаны вместимость комнаты, меню и цены. Сайт чайханы нужен именно для этой минуты. Ниже — план запуска за две недели по этапам: что готовить на каждом из них.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен чайхане, чтобы показать то, что гость хочет узнать до звонка: меню и цены, вместимость топчанов и комнат, время, к которому готов плов, адрес, ориентир и парковку. Тот, кто ищет место для большой компании, дня рождения или встречи коллег, видит эти сведения и оставляет заявку на бронь; она приходит администратору в Telegram. Сложный сайт чайхане не нужен — достаточно [сайта-визитки для чайханы](/ru/uslugi/sayt-vizitka): одна-две страницы, меню, фотографии, карта и форма брони. В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Если филиалов несколько или есть отдельный банкетный зал, уместен корпоративный сайт от 8 млн сум. Карточку на картах сайт не заменяет, а дополняет."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как гость ищет чайхану и на что смотрит при выборе?"
+    },
+    {
+     "k": "p",
+     "text": "Постоянный гость чайхану не ищет — он знает дорогу. Сайт нужен новому гостю: компании из другого района, приезжим, фирме, которая подбирает место для мероприятия. Они пишут «чайхана Ташкент», «чайхана с кабинками», «плов на заказ», «чайхана рядом» и чаще всего выбирают в Google Maps, Яндекс Картах или 2GIS: близко ли, открыто ли сейчас, как место выглядит на фотографиях. Instagram хорошо показывает казан и дастархан, а Telegram-канал доносит новости до постоянных гостей. По ссылке из карточки на карте и из профиля Instagram гость попадает на сайт — там он видит цены и вместимость комнат."
+    },
+    {
+     "k": "h2",
+     "text": "Первый этап: меню, список комнат и фотографии"
+    },
+    {
+     "k": "p",
+     "text": "В первые три-четыре дня материалы нужны от вас. Сайт-визитку делают быстро, но только если тексты и фотографии приходят вовремя."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Меню с ценами",
+       "d": "Виды плова, шашлык, салаты, чай; цена порции и килограмма — отдельно."
       },
       {
-       "t": "Меню и бронь столика — удобство для клиента"
+       "t": "Список топчанов и комнат",
+       "d": "На сколько человек рассчитано каждое место, есть ли кондиционер или отопление, отдельный вход."
       },
       {
-       "t": "Поиск в Google по запросу «чайхана Ташкент»"
+       "t": "Фотографии",
+       "d": "Казан, дастархан, двор и комнаты — днём и вечером; снимки из фотобанка не нужны."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Режим работы",
+       "d": "Часы работы, время, к которому готов плов, выходной день."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Дорога",
+       "d": "Точный адрес, ориентир и место для парковки."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Второй этап: из чего состоит сайт чайханы?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Чайхана» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "К концу первой недели готовы дизайн и структура. На сайте чайханы на каждый вопрос гостя отвечает отдельный блок. Меню — не картинка и не PDF, а текст, который читается с телефона: название блюда, состав и цена. Блок комнат — фотография, вместимость и условия: есть ли минимальный заказ, можно ли прийти со своими продуктами, разрешена ли музыка. Блок мероприятий — что вы предлагаете для дня рождения, плова на заказ или встречи коллег. Блок контактов — номер телефона, который набирается по нажатию, карта и кнопка маршрута. О том, что делают для чайхан, кафе и ресторанов, рассказано [на странице решений для ресторанов](/ru/otrasli/restorany)."
     },
     {
      "k": "h2",
-     "text": "Меню и бронь столика — удобство для клиента"
+     "text": "Бронь топчана или комнаты и предзаказ плова"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «меню и бронь столика» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «чайхана Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «чайхана Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Меню и бронь столика», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Чайхана», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, меню и бронь столика, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Главное действие на сайте чайханы — бронь. Форма короткая: имя, номер телефона, дата и время, число гостей, топчан или комната. Для большой компании полезно ещё одно поле — предзаказ плова: сколько килограммов и к которому часу. Заявка приходит администратору в Telegram, он перезванивает и подтверждает бронь. Календарь брони, который показывает свободные комнаты онлайн, для чайханы лишний: комнат немного, администратор помнит их наизусть. Онлайн-оплата тоже не обязательна — счёт оплачивают на месте. Корзина и оплата через Payme или Click нужны, только если доставка — отдельное направление; это уже интернет-магазин стоимостью от 15 млн сум."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "В обеденное время администратор занят. Заранее решите, кто отвечает на заявки и за какое время, иначе форма брони ничем не лучше звонка, на который не ответили."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Третий этап: языки, карты и QR-код на столе"
+    },
+    {
+     "k": "p",
+     "text": "На второй неделе сайт наполняют и проверяют. Нужны узбекский и русский языки; если чайхана стоит там, где много туристов, пригодится и английский — с пояснениями к названиям блюд. Откройте сайт на телефоне, прочитайте меню и сами заполните форму брони. Затем добавьте адрес сайта в карточки в Google Maps, Яндекс Картах и 2GIS и обновите ссылку в профиле Instagram. Ещё один полезный шаг — поставить на столы QR-код, который ведёт на страницу меню. Когда цены меняются, вы не перепечатываете бумажное меню, а обновляете страницу. Как будут обновляться цены — вами в админ-панели или через техническую поддержку, — обсудите до подписания договора."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах чайхан"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, меню и бронь столика или автоматизация"
+       "t": "Меню в виде картинки или PDF",
+       "d": "С телефона его трудно читать, а при смене цен его забывают обновить."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Комнаты без указания вместимости",
+       "d": "Чтобы узнать, поместится ли компания из пятнадцати человек, гостю всё равно приходится звонить."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «меню и бронь столика»"
+       "t": "Отсутствующие или устаревшие цены",
+       "d": "Счёт не должен удивлять гостя."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Адрес без ориентира",
+       "d": "По названию улицы и номеру дома найти место трудно; укажите известный ориентир."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Телефон, который не набирается по нажатию",
+       "d": "Гость, которому приходится переписывать номер, может позвонить в другое место."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сколько стоит сайт чайханы и когда нужен более дорогой вариант?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Одной чайхане достаточно сайта-визитки от 4 млн сум; он готов за 1–2 недели. Если филиалов несколько, есть отдельный банкетный зал или большое меню с фотографиями на трёх языках, уместен корпоративный сайт от 8 млн сум; он готов за 2–3 недели, а вариант с админ-панелью стоит от 18 млн сум. Если вы хотите наладить доставку с корзиной и онлайн-оплатой, это интернет-магазин — от 15 млн сум. Все варианты есть [в списке цен](/ru/tseny). Точную сумму вы узнаете в течение дня после бесплатной консультации."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Плов сайт вкуснее не сделает: когда чайхана может подождать?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "k": "p",
+     "text": "Сайт не сделает плов вкуснее, а обслуживание — быстрее; вернётся ли гость, зависит от ошпаза и персонала. Не заменит он и карточку на картах: тот, кто ищет «рядом», чаще сначала смотрит карту, поэтому карточка и ответы на отзывы стоят на первом месте. Если ваша чайхана находится в махалле, в обед свободных мест не остаётся, а комнат и мероприятий вы не предлагаете, пока достаточно одной карточки. Сайт понадобится, когда появятся комнаты, банкеты или предзаказ."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт чайхане?",
-       "a": "Цена зависит от числа страниц, функции «меню и бронь столика» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для чайханы?",
+       "a": "В Innosoft Systems сайт-визитка для чайханы стоит от 4 млн сум и готов за 1–2 недели. Если филиалов несколько или есть отдельный банкетный зал, подойдёт корпоративный сайт от 8 млн сум. Точная сумма зависит от числа страниц, языков и объёма фотографий."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «чайхана Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У нас есть карточка на картах. Зачем сайт?",
+       "a": "Карточка показывает адрес, часы работы и отзывы, но полное меню, вместимость комнат и условия проведения мероприятий в неё уместить трудно. Сайт даёт эти сведения и принимает заявку на бронь. Карточка и сайт работают вместе: ссылка из карточки приводит гостя на сайт."
       },
       {
-       "q": "Будет ли на сайте «меню и бронь столика»?",
-       "a": "Да, мы подключим «меню и бронь столика» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужны ли на сайте онлайн-заказ и оплата?",
+       "a": "Чайхане, которая обслуживает гостей в зале, они не нужны: гость заказывает и платит на месте. Достаточно формы брони и поля для предзаказа плова. Корзина и оплата через Payme или Click понадобятся, когда доставка станет отдельным направлением; это интернет-магазин стоимостью от 15 млн сум."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Кто обновляет сайт, когда меняются цены в меню?",
+       "a": "Обсудите это до подписания договора. Есть два пути: вы сами меняете цены в админ-панели или изменения вносятся в рамках технической поддержки, стоимость которой обсуждается отдельно. Если цены меняются часто, удобнее вариант с панелью. Главное — чтобы на сайте не оставались старые цены."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы для сайта чайханы",
+     "items": [
+      {
+       "label": "Разработка сайтов-визиток",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Решения для ресторанов",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт чайхане",
-    "создание сайта чайхане",
-    "Чайхана сайт",
-    "чайхана Ташкент",
-    "SEO чайхане"
+    "сайт для чайханы",
+    "сайт чайханы цена",
+    "сайт-визитка для чайханы",
+    "сайт для кафе Ташкент",
+    "зачем чайхане сайт"
    ]
   },
   "en": {
    "title": "Why does a teahouse need a website?",
-   "excerpt": "Why does a teahouse need a website? Customer trust, menu and table booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a teahouse need a website?",
-   "metaDescription": "Why does a teahouse need a website? Customer trust, menu and table booking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "A teahouse website shows guests the menu and prices, room capacity and directions, and takes booking requests. A two-week launch plan with costs and common mistakes.",
+   "metaTitle": "Why a teahouse needs a website: two-week plan",
+   "metaDescription": "How guests look for a teahouse (choyxona), what its website must contain, how to launch it in two weeks, what it costs and what it will not solve.",
    "category": "Business & digital",
-   "coverAlt": "Why does a teahouse need a website?",
-   "lead": "Owners of a teahouse often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"chaikhana Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a teahouse and why it is essential today.",
+   "coverAlt": "Article cover: Why does a teahouse need a website",
+   "lead": "On Friday a group of fifteen friends wants to get together. Someone types \"teahouse with private rooms\" into a phone, opens three places on the map and calls the one that states the room capacity, the menu and the prices. A teahouse website is needed for exactly that moment. Below is a stage-by-stage plan for launching it in two weeks, with what to prepare at each stage.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A teahouse (choyxona) needs a website to show what a guest wants to know before calling: the menu and prices, how many people the tapchans (raised seating platforms) and rooms seat, what time the plov is ready, the address, a landmark and parking. Someone looking for a place for a large group, a birthday or a get-together with colleagues sees this information and sends a booking request, which reaches the administrator on Telegram. A teahouse does not need a complex site; [a business-card website for a teahouse](/en/services/business-card-websites) is enough: one or two pages, the menu, photographs, a map and a booking form. At Innosoft Systems a business-card site starts from 4 million UZS and takes 1–2 weeks. If there are several branches or a separate banquet hall, a corporate website from 8 million UZS makes sense. The site does not replace the map listing; it complements it."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How do guests look for a teahouse and what do they go by?"
+    },
+    {
+     "k": "p",
+     "text": "A regular guest does not search for a teahouse; regulars know the way. The site is for a new guest: a group from another district, visitors to the city, a company choosing a venue for an event. They type \"choyxona Toshkent\" (teahouse in Tashkent), \"chaykhana s kabinkami\" (teahouse with private rooms), \"plov na zakaz\" (plov to order) or \"teahouse near me\" and most often choose on Google Maps, Yandex Maps or 2GIS: is it close, is it open now, what does it look like in the photographs. Instagram is good for showing the kazan (cauldron) and the laid table, and a Telegram channel brings news to regular guests. The link in the map listing and in the Instagram profile takes the guest to the site, where the prices and room capacity are shown."
+    },
+    {
+     "k": "h2",
+     "text": "Stage one: the menu, the list of rooms and photographs"
+    },
+    {
+     "k": "p",
+     "text": "In the first three or four days the materials have to come from you. A business-card site is built quickly, but only if the texts and photographs arrive on time."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Menu with prices",
+       "d": "Types of plov, shashlik, salads, tea; the price per portion and per kilogram listed separately."
       },
       {
-       "t": "Menu and table booking — convenience for the client"
+       "t": "List of tapchans and rooms",
+       "d": "How many people each seats, whether there is air conditioning or heating, and a separate entrance."
       },
       {
-       "t": "Being found on Google for \"chaikhana Tashkent\""
+       "t": "Photographs",
+       "d": "The kazan, the laid table, the courtyard and the rooms, by day and in the evening; no stock pictures."
       },
       {
-       "t": "Process automation"
+       "t": "Schedule",
+       "d": "Opening hours, the time the plov is ready, the day you are closed."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Directions",
+       "d": "The exact address, a landmark and the parking area."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Stage two: what does a teahouse website consist of?"
     },
     {
      "k": "p",
-     "text": "Before choosing a teahouse, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "By the end of the first week the design and structure are ready. On a teahouse website each of the guest's questions is answered by a separate section. The menu is not a picture or a PDF but text that can be read on a phone: the name of the dish, the ingredients and the price. The rooms section has a photograph, the capacity and the terms: whether there is a minimum order, whether guests may bring their own ingredients, whether music is allowed. The events section says what you offer for a birthday, plov to order or a get-together with colleagues. The contact section has a phone number that dials when tapped, a map and a directions button. What is built for teahouses, cafes and restaurants is described on [the restaurant solutions page](/en/industries/restaurants)."
     },
     {
      "k": "h2",
-     "text": "Menu and table booking — convenience for the client"
+     "text": "Booking a tapchan or a room and pre-ordering plov"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"menu and table booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"chaikhana Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"chaikhana Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Menu and table booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a teahouse that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, menu and table booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "The main action on a teahouse website is booking. The form is short: name, phone number, date and time, number of guests, a tapchan or a room. For a large group one more field is useful, a plov pre-order: how many kilograms and for what time. The request reaches the administrator on Telegram, who calls back and confirms. A booking calendar that shows free rooms online is unnecessary for a teahouse: there are few rooms, and the administrator knows them by heart. Online payment is not essential either, since the bill is paid on the spot. A cart and payment through Payme or Click are needed only if delivery is a separate line of business; that is effectively an online store, which starts from 15 million UZS."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "At lunchtime the administrator is busy. Decide in advance who answers requests and how quickly, otherwise the booking form is no better than a call that nobody picked up."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Stage three: languages, map listings and a QR code on the table"
+    },
+    {
+     "k": "p",
+     "text": "In the second week the site is filled with content and tested. Uzbek and Russian are needed; if the teahouse is in a place with many tourists, English is useful too, with explanations of the dish names. Open the site on a phone, read the menu and fill in the booking form yourself. Then add the site address to the listings on Google Maps, Yandex Maps and 2GIS and update the link in the Instagram profile. One more useful step is to put a QR code on the tables that leads to the menu page. When prices change, you do not reprint the paper menu; you update the page. Agree before signing the contract how prices will be updated: by you in an admin panel or through technical support."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on teahouse websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, menu and table booking or automation"
+       "t": "Menu as a picture or a PDF",
+       "d": "It is hard to read on a phone and tends not to be updated when prices change."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Room capacity not stated",
+       "d": "To find out whether a group of fifteen will fit, the guest still has to call."
       },
       {
-       "t": "Add menu and table booking on the website or in a Telegram bot"
+       "t": "Prices missing or out of date",
+       "d": "The bill should not surprise the guest."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Address without a landmark",
+       "d": "A place is hard to find by street name and house number alone; name a well-known landmark."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Phone number that does not dial when tapped",
+       "d": "A guest who has to copy the number may call another place."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "How much does a teahouse website cost, and when is a bigger one needed?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "For a single teahouse a business-card site from 4 million UZS is enough; it is ready in 1–2 weeks. If there are several branches, a separate banquet hall or a large menu with photographs in three languages, a corporate website from 8 million UZS makes sense; it takes 2–3 weeks, and the version with an admin panel starts from 18 million UZS. If you want to run delivery with a cart and online payment, that is an online store, from 15 million UZS. All options are in [the price list](/en/pricing). You will know the exact amount within one day of the free consultation."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "A site will not make the plov tastier: when can a teahouse wait?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "k": "p",
+     "text": "A site will not make the plov tastier or the service faster; whether a guest returns depends on the cook and the staff. Nor does it replace the map listing: someone searching for a place nearby more often looks at the map first, so the listing and replies to reviews come first. If your teahouse is in a residential neighbourhood, has no free seats at lunchtime and offers no rooms or events, the listing alone is enough for now. A site will be needed when you add rooms, banquets or pre-orders."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a teahouse cost?",
-       "a": "The price depends on the number of pages, the \"menu and table booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a business-card website for a teahouse starts from 4 million UZS and takes 1–2 weeks. If there are several branches or a separate banquet hall, a corporate website from 8 million UZS is a better fit. The exact amount depends on the number of pages, the languages and the number of photographs."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"chaikhana Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We have a map listing. Why do we need a website?",
+       "a": "A listing shows the address, opening hours and reviews, but it is hard to fit the full menu, room capacity and event terms into it. A site gives this information and takes booking requests. The two work together: the link in the listing brings the guest to the site."
       },
       {
-       "q": "Will the site have menu and table booking?",
-       "a": "Yes, we add menu and table booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Does the site need online ordering and payment?",
+       "a": "A teahouse that serves guests on the premises does not need them: the guest orders and pays on the spot. A booking form and a field for pre-ordering plov are enough. A cart and payment through Payme or Click will be needed when delivery becomes a separate line of business; that is an online store, which starts from 15 million UZS."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Who updates the site when menu prices change?",
+       "a": "Agree on this before signing the contract. There are two ways: you change the prices yourself in an admin panel, or the changes are made as part of technical support, the cost of which is agreed separately. If prices change often, the version with a panel is more convenient. The main thing is that old prices do not stay on the site."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Pages for a teahouse website",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Solutions for restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a teahouse",
     "teahouse website",
-    "chaikhana Tashkent",
-    "teahouse SEO",
-    "teahouse online"
+    "choyxona website",
+    "website for a teahouse in Tashkent",
+    "restaurant business-card website",
+    "teahouse website cost"
    ]
   }
  }

@@ -6,7 +6,8 @@
   "en": "why-optical-store-needs-a-website"
  },
  "date": "2026-03-27",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,781 +17,504 @@
  ],
  "content": {
   "uz": {
-   "title": "Optika do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Optika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, ko'zoynak katalogi va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Optika do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Optika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, ko'zoynak katalogi va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Optikaga nega veb-sayt kerak?",
+   "excerpt": "Optika saytlaridagi tipik xatolar: o'lchamsiz oprava katalogi, retsept maydoni yo'qligi, eskirgan qoldiq. To'g'ri internet-do'kon tarkibi, narxi va muddati.",
+   "metaTitle": "Optikaga nega sayt kerak: xatolar va to'g'ri yechim",
+   "metaDescription": "Optika sayti qayerda xato qiladi va qanday qurilishi kerak: oprava filtri, retsept maydoni, linzani qayta buyurtma, ko'rishni tekshirishga yozilish.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Optika do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Optika do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"ko'zoynak do'koni\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Optika do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Optikaga nega veb-sayt kerak",
+   "lead": "Ko'zoynak taqadigan odam yangi opravani avval telefonda ko'radi: shakli, rangi, narxi, o'ziga yarashadimi. Kontakt linza ishlatadigan mijoz esa bir xil qutini muntazam oladi va buni uydan chiqmasdan qilishni xohlaydi. Optika sayti shu ikkalasiga ham xizmat qilishi kerak. Lekin u oddiy kiyim do'koni kabi qurilsa, optikaning o'ziga xos tomonlari hisobga olinmay qoladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Optikaga sayt ikki ish uchun kerak: mijozga do'konga kelishdan oldin oprava tanlash imkonini berish va kontakt linza, eritma kabi takroriy xaridlarni onlayn qabul qilish. Buning uchun eng mos tur — katalog, savat va onlayn to'lovga ega [optika uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar). Unda opravalar o'lcham va shakl bo'yicha saralanadi, retseptli ko'zoynak uchun retsept ma'lumotlari alohida so'raladi, linza parametrlar bo'yicha tanlanadi, ko'rishni tekshirishga esa onlayn yozilish mumkin. Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi; bir nechta filial qoldig'i va shaxsiy kabinetni o'z ichiga olgan kengaytirilgan variant — 30 mln so'm. Quyida avval optika saytlarida uchraydigan xatolarni, keyin to'g'ri tuzilmani ko'rib chiqamiz. Ko'rishni tekshirish va tibbiy buyumlarga oid ma'lumotlar bu faoliyat uchun amaldagi talablarga mos bo'lishi kerak — ularni o'zingiz aniqlab oling."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Oprava katalogida o'lcham va filtr yo'q"
     },
     {
      "k": "p",
-     "text": "Optika do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Opravaning o'lchamlari bor: linza kengligi, burun ustidagi ko'prikcha kengligi va quloq bandi uzunligi odatda bandning ichki tomoniga yozib qo'yiladi. Eski ko'zoynagi qulay bo'lgan odam yangisini shu raqamlarga qarab izlaydi. Saytda faqat bitta surat va narx tursa, u tanlay olmaydi. To'g'ri katalogda har bir opravaning o'lchamlari, materiali, shakli va rangi ko'rsatiladi, bir necha tomondan olingan suratlar bo'ladi, filtrlar esa shakl, material, kimga mo'ljallangani (erkaklar, ayollar, bolalar) va narx bo'yicha ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Retseptli ko'zoynak oddiy tovar kabi savatga tushadi"
+    },
+    {
+     "k": "p",
+     "text": "Ko'rish uchun ko'zoynak tayyor tovar emas: opravaga retsept bo'yicha linza tanlanadi va o'rnatiladi. Sayt opravani savatga solib, darhol to'lov so'rasa, mijoz linza qancha turishini, ko'zoynak qachon tayyor bo'lishini va retseptni qayerga yozishni bilmay qoladi. To'g'ri yo'l bunday: oprava tanlangach, sayt retsept ma'lumotlarini kiritishni yoki retsept suratini yuklashni, linza turini (masalan, qoplamali yoki yupqalashtirilgan) tanlashni taklif qiladi, yakuniy narx va muddatni esa mutaxassis tasdiqlaydi. Retsepti yo'q mijozga shu sahifaning o'zida ko'rishni tekshirishga yozilish taklif etiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Kontakt linzani qayta buyurtma qilish noqulay"
+    },
+    {
+     "k": "p",
+     "text": "Kontakt linza oladigan mijoz odatda o'ziga nima kerakligini aniq biladi: brend, optik kuch, egrilik radiusi, almashtirish muddati. U bir xil mahsulotni muntazam oladi. Saytda shu parametrlar bo'yicha tanlov bo'lmasa yoki har safar hammasini qaytadan kiritish kerak bo'lsa, u operatorga yozadi yoki boshqa joydan oladi. To'g'ri qurilgan do'konda linza sahifasidagi parametrlar ro'yxatdan tanlanadi, oldingi buyurtma shaxsiy kabinetda saqlanadi va qayta buyurtma bitta tugma bilan beriladi. Linza tugashiga oz qolganda Telegram bot orqali eslatma yuborishni ham sozlash mumkin."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Diqqat",
+     "text": "Kontakt linza va retseptli ko'zoynak sahifalarida buyum shifokor yoki optometrist ko'rsatmasi bo'yicha tanlanishini yozib qo'ying. Sayt maslahat bermaydi, u buyurtma qabul qiladi."
     },
     {
      "k": "h2",
-     "text": "Ko'zoynak katalogi va onlayn buyurtma — mijoz uchun qulaylik"
+     "text": "Saytdagi qoldiq va narx do'kondagidan farq qiladi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi ko'zoynak katalogi va onlayn buyurtma imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Mijoz saytda tanlagan opravasini ko'rgani keladi, u esa sotilib ketgan. Yoki saytdagi narx vitrinadagidan boshqa. Optikada bunday xavf katta, chunki ko'p modellar odatda bir-ikki donadan turadi. Yechim ikki xil: kichik do'konda qoldiq boshqaruv paneli orqali qo'lda yangilanadi, filiallari bor va hisobi 1C dasturida yuritiladigan optikada esa sayt 1C dasturidagi qoldiqlar bilan sinxronlanadi. Ikkinchi yo'l qimmatroq, lekin bir nechta filialda qo'lda yangilash amalda ishlamaydi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"ko'zoynak do'koni\" bo'yicha topilish"
+     "text": "Mijoz optikani qayerdan qidiradi?"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"ko'zoynak do'koni\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "So'rovlar uch xil bo'ladi. Joy bo'yicha: «optika Chilonzor», «yaqin atrofdagi optika». Tovar bo'yicha: «kontakt linza narxi», «ko'zoynak buyurtma Toshkent». Xizmat bo'yicha: «ko'rishni tekshirish». Joy bo'yicha so'rovlarda Google Maps, Yandex Maps va 2GISdagi kartochka muhim — manzil, ish vaqti va sharhlar o'sha yerda ko'rinadi. Tovar so'rovlarida esa odam aniq sahifaga tushishi kerak, shuning uchun linza va opravalarning har bir toifasiga alohida sahifa hamda [saytni qidiruv tizimlariga moslash](/uz/xizmatlar/seo-xizmatlar) kerak. Instagram yangi opravalarni ko'rsatishga qulay. Quyoshdan saqlovchi ko'zoynak va eritmalar marketpleyslarda ham sotiladi, lekin retsept bo'yicha buyurtma va ko'rishni tekshirishga yozilish o'z saytingizda qoladi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Ko'zoynak katalogi va onlayn buyurtma, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Optika do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, ko'zoynak katalogi va onlayn buyurtma, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Optika do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "To'g'ri qurilgan optika sayti: bo'limlar va ularning vazifasi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Opravalar katalogi",
+       "d": "O'lcham, shakl va material bo'yicha filtr, turli tomondan olingan suratlar."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Kontakt linzalar va eritmalar",
+       "d": "Parametrlar bo'yicha tanlov, mavjudligi va qayta buyurtma tugmasi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Retseptli ko'zoynak buyurtmasi",
+       "d": "Retseptni kiritish yoki suratini yuklash, linza turini tanlash, mutaxassis tasdig'i."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Ko'rishni tekshirishga yozilish",
+       "d": "Filial, kun va vaqtni tanlash; tekshiruvni kim o'tkazishi va qancha davom etishi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Xizmatlar",
+       "d": "Ko'zoynak tayyorlash muddati, ta'mirlash, kafolat va qaytarish shartlari."
+      },
+      {
+       "t": "Filiallar",
+       "d": "Har bir filialning manzili, xaritasi, ish vaqti va telefoni."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, ko'zoynak katalogi va onlayn buyurtma yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga ko'zoynak katalogi va onlayn buyurtma imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+     "text": "Optika internet-do'koniga nimani ulash kerak?"
     },
     {
      "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
+     "text": "Payme, Click va Uzum orqali onlayn to'lov kerak: linza va eritma olayotgan mijoz darhol to'lamoqchi bo'ladi. Yetkazib berish linza, eritma va quyoshdan saqlovchi ko'zoynak uchun o'rinli; retseptli ko'zoynakni esa odatda do'konda taqib ko'rib, moslatib olgan ma'qul. Ko'rishni tekshirishga yozilish taqvimi va tashrifni eslatadigan Telegram bot foydali — bot narxi kelishuv asosida belgilanadi. 1C bilan qoldiq sinxronizatsiyasi bir nechta filial bo'lganda o'zini oqlaydi. Alohida CRM tizimi bitta do'konga shart emas: buyurtmalar tarixini internet-do'konning boshqaruv panelida yuritish mumkin."
     },
     {
      "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+     "text": "Optika internet-do'koni qancha turadi va qachon tayyor bo'ladi?"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
+     "text": "Katalog, savat hamda Payme, Click, Uzum to'lovlariga ega internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Kengaytirilgan variant — 30 mln so'm: u bir nechta filial qoldig'i, 1C bilan sinxronizatsiya, retsept va buyurtmalar saqlanadigan shaxsiy kabinet kerak bo'lganda o'zini oqlaydi. Faqat ko'rishni tekshirib, buyurtma asosida ko'zoynak tayyorlasangiz va onlayn sotish niyatingiz bo'lmasa, [yozilish shakli bor vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi — 4 mln so'mdan, 1–2 hafta. Konsultatsiya bepul; undan keyin Innosoft Systems bir kun ichida aniq taklif yuboradi. Har bir opravaning surati va o'lchamlari oldindan tayyorlab qo'yilsa, ish tezroq bitadi."
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Sayt optikada nimaning o'rnini bosa olmaydi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Sayt ko'rishni tekshirmaydi va opravani yuzga taqib ko'rsatmaydi. Murakkab retseptli ko'zoynak uchun o'lchovlarni mutaxassis do'konda oladi, shuning uchun bunday mijoz baribir keladi. Sayt uning yo'lini qisqartiradi: u uch-to'rtta opravani oldindan tanlab, tayyor holda keladi. Saytda davolash haqida va'dalar bo'lmasligi kerak — buyum nimaga mo'ljallanganini yozing, natijani va'da qilmang. Do'kon kichik, tovar oz va mijozlar asosan yaqin atrofdan kelsa, to'liq internet-do'konni keyinga qoldirib, xaritadagi kartochka va vizitka saytdan boshlash mumkin."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Optika do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, ko'zoynak katalogi va onlayn buyurtma va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Optikaga internet-do'kon kerakmi yoki oddiy sayt yetadimi?",
+       "a": "Kontakt linza, eritma va tayyor ko'zoynaklarni onlayn sotmoqchi bo'lsangiz, katalog, savat va to'lovga ega internet-do'kon kerak. Faqat ko'rishni tekshirib, buyurtma asosida ko'zoynak tayyorlaydigan kichik optikaga yozilish shakli bor vizitka sayt yetadi. Qaror assortiment hajmiga va takroriy xaridlar ulushiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"ko'zoynak do'koni\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Optika uchun internet-do'kon qancha turadi?",
+       "a": "Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Filiallar bo'yicha qoldiq, 1C bilan sinxronizatsiya va shaxsiy kabinetni o'z ichiga olgan kengaytirilgan variant — 30 mln so'm. Vizitka sayt 4 mln so'mdan boshlanadi. Yakuniy narx tovarlar soni va funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda ko'zoynak katalogi va onlayn buyurtma imkoniyati bo'ladimi?",
-       "a": "Ha, ko'zoynak katalogi va onlayn buyurtma imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Retseptli ko'zoynakni sayt orqali sotish mumkinmi?",
+       "a": "Buyurtmani sayt orqali qabul qilish mumkin: mijoz opravani tanlaydi, retsept ma'lumotlarini kiritadi yoki suratini yuklaydi, mutaxassis esa linza, narx va muddatni tasdiqlaydi. Tayyor ko'zoynakni do'konda taqib ko'rib, moslatib olgan ma'qul. Retsept va tibbiy buyumlar bilan ishlashda bu faoliyat uchun amaldagi talablarga rioya qilish kerak — ularni aniqlab oling."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Har bir opravani saytga kiritish juda ko'p vaqt talab qilmaydimi?",
+       "a": "Birinchi to'ldirish vaqt talab qiladi: har bir model uchun surat, o'lchamlar va narx kerak. Shuning uchun bosqichma-bosqich boshlash mumkin: avval kontakt linzalar va xaridorgir opravalar, keyin qolganlari. Keyinchalik yangi tovar boshqaruv paneli orqali qo'shiladi; 1C bilan sinxronizatsiya bo'lsa, qoldiq va narx avtomatik yangilanadigan qilib sozlanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Bog'liq sahifalar",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Optika do'koni uchun sayt",
-    "Optika do'koni sayt yasash",
-    "Optika do'koni veb-sayt",
-    "ko'zoynak do'koni",
-    "Optika do'koni SEO"
+    "optika uchun sayt",
+    "optika internet-do'koni",
+    "kontakt linza onlayn buyurtma",
+    "ko'rishni tekshirishga onlayn yozilish",
+    "optika sayti narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт оптике? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт оптике? Доверие клиентов, каталог очков и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт оптике? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт оптике? Доверие клиентов, каталог очков и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем оптике сайт?",
+   "excerpt": "Типичные ошибки сайтов оптики: каталог оправ без размеров, отсутствие поля для рецепта, устаревшие остатки. Как устроен правильный интернет-магазин, цена и сроки.",
+   "metaTitle": "Зачем оптике сайт: ошибки и правильное решение",
+   "metaDescription": "Где ошибаются сайты оптики и как их строить: фильтр оправ, поле для рецепта, повторный заказ линз, запись на проверку зрения. Магазин от 15 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт оптике? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Оптика» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «магазин оптики» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт оптике и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем оптике сайт",
+   "lead": "Человек, который носит очки, сначала смотрит новую оправу в телефоне: форму, цвет, цену — и прикидывает, подойдёт ли она. Покупатель контактных линз регулярно берёт одну и ту же упаковку и хочет делать это не выходя из дома. Сайт оптики должен работать для них обоих. Но если построить его как обычный магазин одежды, особенности оптики останутся неучтёнными.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен оптике для двух задач: дать покупателю выбрать оправу до визита в салон и принимать онлайн повторные заказы контактных линз и растворов. Лучше всего для этого подходит [интернет-магазин для оптики](/ru/uslugi/internet-magazini) с каталогом, корзиной и онлайн-оплатой. В нём оправы фильтруются по размеру и форме, для очков по рецепту данные рецепта запрашиваются отдельно, линзы подбираются по параметрам, а на проверку зрения можно записаться онлайн. В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели; расширенный вариант с остатками по нескольким филиалам и личным кабинетом — 30 млн сум. Ниже сначала разберём ошибки, которые встречаются на сайтах оптики, затем правильную структуру. Сведения о проверке зрения и медицинских изделиях должны соответствовать действующим требованиям к этой деятельности — уточните их сами."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "В каталоге оправ нет размеров и фильтров"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Оптика» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "У оправы есть размеры: ширина линзы, ширина мостика и длина заушника обычно указаны на внутренней стороне заушника. Человек, которому удобны старые очки, ищет новые по этим цифрам. Если на сайте только одно фото и цена, выбрать он не может. В правильном каталоге у каждой оправы указаны размеры, материал, форма и цвет, есть фотографии с нескольких сторон, а фильтры работают по форме, материалу, назначению (мужские, женские, детские) и цене."
+    },
+    {
+     "k": "h2",
+     "text": "Очки по рецепту попадают в корзину как обычный товар"
+    },
+    {
+     "k": "p",
+     "text": "Очки для зрения — не готовый товар: в оправу подбирают и устанавливают линзы по рецепту. Если сайт кладёт оправу в корзину и сразу просит оплату, покупатель не понимает, сколько стоят линзы, когда очки будут готовы и куда вписать рецепт. Правильный путь такой: после выбора оправы сайт предлагает ввести данные рецепта или загрузить его фото и выбрать тип линз (например, с покрытием или утончённые), а итоговую цену и срок подтверждает специалист. Покупателю без рецепта на той же странице предлагают записаться на проверку зрения."
+    },
+    {
+     "k": "h2",
+     "text": "Повторно заказать контактные линзы неудобно"
+    },
+    {
+     "k": "p",
+     "text": "Покупатель контактных линз обычно точно знает, что ему нужно: бренд, оптическая сила, радиус кривизны, срок замены. Он регулярно берёт одно и то же. Если на сайте нет выбора по этим параметрам или каждый раз приходится вводить всё заново, он пишет оператору или покупает в другом месте. В правильно построенном магазине параметры на странице линз выбираются из списка, предыдущий заказ хранится в личном кабинете, а повторный оформляется одной кнопкой. Можно настроить и напоминание через Telegram-бота, когда линзы подходят к концу."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Внимание",
+     "text": "На страницах контактных линз и очков по рецепту напишите, что изделие подбирается по назначению врача или оптометриста. Сайт не консультирует — он принимает заказ."
     },
     {
      "k": "h2",
-     "text": "Каталог очков и онлайн-заказ — удобство для клиента"
+     "text": "Остатки и цены на сайте не совпадают с салоном"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог очков и онлайн-заказ» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Покупатель приезжает посмотреть оправу, выбранную на сайте, а она уже продана. Или цена на сайте не та, что на витрине. В оптике такой риск велик, потому что многие модели обычно представлены в одном-двух экземплярах. Решений два: в небольшом салоне остатки обновляют вручную через админ-панель, а в оптике с филиалами и учётом в 1С сайт синхронизируют с остатками в 1С. Второй вариант дороже, но при нескольких филиалах ручное обновление на практике не работает."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «магазин оптики»"
+     "text": "Где покупатель ищет оптику"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «магазин оптики» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Запросы бывают трёх видов. По месту: «оптика Чиланзар», «оптика рядом». По товару: «контактные линзы купить», «очки для зрения Ташкент». По услуге: «проверка зрения». Для запросов по месту важна карточка в Google Maps, Яндекс Картах и 2GIS — там видны адрес, часы работы и отзывы. А по товарным запросам человек должен попасть на конкретную страницу, поэтому каждой категории линз и оправ нужны своя страница и [поисковое продвижение сайта](/ru/uslugi/seo-uslugi). Instagram удобен для показа новых оправ. Солнцезащитные очки и растворы продают и на маркетплейсах, но заказ по рецепту и запись на проверку зрения остаются на вашем сайте."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог очков и онлайн-заказ», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Оптика», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог очков и онлайн-заказ, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Правильный сайт оптики: разделы и их задачи"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Каталог оправ",
+       "d": "Фильтр по размеру, форме и материалу, фотографии с разных сторон."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Контактные линзы и растворы",
+       "d": "Выбор по параметрам, наличие и кнопка повторного заказа."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Заказ очков по рецепту",
+       "d": "Ввод рецепта или загрузка его фото, выбор типа линз, подтверждение специалистом."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Запись на проверку зрения",
+       "d": "Выбор филиала, дня и времени; кто проводит проверку и сколько она длится."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Услуги",
+       "d": "Срок изготовления очков, ремонт, гарантия и условия возврата."
+      },
+      {
+       "t": "Филиалы",
+       "d": "Адрес, карта, часы работы и телефон каждого филиала."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог очков и онлайн-заказ или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог очков и онлайн-заказ»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
+     "text": "Что подключить к интернет-магазину оптики"
     },
     {
      "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
+     "text": "Онлайн-оплата через Payme, Click и Uzum нужна: покупатель линз и растворов хочет оплатить сразу. Доставка уместна для линз, растворов и солнцезащитных очков; очки по рецепту обычно лучше примерить и подогнать в салоне. Полезны календарь записи на проверку зрения и Telegram-бот, который напоминает о записи, — стоимость бота определяется по договорённости. Синхронизация остатков с 1С оправдана при нескольких филиалах. А отдельная CRM-система одному салону не обязательна: историю заказов можно вести в админ-панели интернет-магазина."
     },
     {
      "k": "h2",
-     "text": "Что мы используем в 2026 году"
+     "text": "Сколько стоит интернет-магазин оптики и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
+     "text": "Интернет-магазин с каталогом, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум и готов за 3–4 недели. Расширенный вариант — 30 млн сум: он оправдан, когда нужны остатки по нескольким филиалам, синхронизация с 1С и личный кабинет, где хранятся рецепт и заказы. Если вы только проверяете зрение и делаете очки на заказ, а продавать онлайн не планируете, хватит [сайта-визитки с формой записи](/ru/uslugi/sayt-vizitka) — от 4 млн сум, 1–2 недели. Консультация бесплатная; после неё Innosoft Systems в течение дня присылает конкретное предложение. Работа идёт быстрее, если фотографии и размеры каждой оправы подготовлены заранее."
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Чего сайт в оптике не заменит"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Сайт не проверит зрение и не примерит оправу на лицо. Для очков по сложному рецепту замеры делает специалист в салоне, поэтому такой покупатель всё равно придёт. Сайт сокращает его путь: человек заранее выбирает три-четыре оправы и приходит подготовленным. Обещаний лечения на сайте быть не должно — пишите, для чего предназначено изделие, и не обещайте результат. Если салон небольшой, товара немного, а покупатели приходят в основном из соседних домов, полный интернет-магазин можно отложить и начать с карточки на картах и сайта-визитки."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт оптике?",
-       "a": "Цена зависит от числа страниц, функции «каталог очков и онлайн-заказ» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Оптике нужен интернет-магазин или хватит обычного сайта?",
+       "a": "Если вы хотите продавать онлайн контактные линзы, растворы и готовые очки, нужен интернет-магазин с каталогом, корзиной и оплатой. Небольшой оптике, которая только проверяет зрение и делает очки на заказ, хватит сайта-визитки с формой записи. Решение зависит от размера ассортимента и доли повторных покупок."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «магазин оптики» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит интернет-магазин для оптики?",
+       "a": "В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели. Расширенный вариант с остатками по филиалам, синхронизацией с 1С и личным кабинетом — 30 млн сум. Сайт-визитка стоит от 4 млн сум. Итоговая цена зависит от количества товаров и функций."
       },
       {
-       "q": "Будет ли на сайте «каталог очков и онлайн-заказ»?",
-       "a": "Да, мы подключим «каталог очков и онлайн-заказ» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли продавать очки по рецепту через сайт?",
+       "a": "Принимать заказ через сайт можно: покупатель выбирает оправу, вводит данные рецепта или загружает его фото, а специалист подтверждает линзы, цену и срок. Готовые очки лучше примерить и подогнать в салоне. При работе с рецептами и медицинскими изделиями нужно соблюдать действующие требования к этой деятельности — уточните их."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Не слишком ли долго вносить на сайт каждую оправу?",
+       "a": "Первое наполнение требует времени: для каждой модели нужны фото, размеры и цена. Поэтому можно начинать поэтапно: сначала контактные линзы и ходовые оправы, затем остальное. Дальше новый товар добавляют через админ-панель, а при синхронизации с 1С обновление остатков и цен можно настроить автоматически."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Связанные страницы",
+     "items": [
+      {
+       "label": "Разработка интернет-магазина",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт оптике",
-    "создание сайта оптике",
-    "Оптика сайт",
-    "магазин оптики",
-    "SEO оптике"
+    "сайт для оптики",
+    "интернет-магазин оптики",
+    "контактные линзы заказать онлайн",
+    "онлайн-запись на проверку зрения",
+    "сколько стоит сайт оптики"
    ]
   },
   "en": {
-   "title": "Why does an optical store need a website?",
-   "excerpt": "Why does an optical store need a website? Customer trust, glasses catalog and online order, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an optical store need a website?",
-   "metaDescription": "Why does an optical store need a website? Customer trust, glasses catalog and online order, customers from Google and process automation — what a website gives…",
+   "title": "Why does an optical shop need a website?",
+   "excerpt": "Typical mistakes on optical shop websites: a frame catalogue without sizes, no prescription field, outdated stock. How a proper online store is built and what it costs.",
+   "metaTitle": "Why an optical shop needs a website: mistakes to avoid",
+   "metaDescription": "Where optical shop websites go wrong and how to build one: frame filters, a prescription field, lens reorders, eye test booking. From 15 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an optical store need a website?",
-   "lead": "Owners of an optical store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"optics shop\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an optical store and why it is essential today.",
+   "coverAlt": "Article cover: Why does an optical shop need a website",
+   "lead": "Someone who wears glasses looks at a new frame on their phone first: the shape, the colour, the price, whether it will suit them. A contact lens wearer buys the same box regularly and wants to do so without leaving home. An optical shop's website has to serve both. But if it is built like an ordinary online clothes shop, the things that make an optical shop different are left out.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "An optical shop needs a website for two jobs: to let customers choose a frame before they visit, and to take repeat purchases online, such as contact lenses and solutions. The type that fits best is [an online store for an optical shop](/en/services/e-commerce) with a catalogue, a cart and online payment. In it frames are filtered by size and shape, prescription details are collected separately for prescription glasses, lenses are chosen by parameters, and an eye test can be booked online. At Innosoft Systems an online store starts from 15 million UZS and is ready in 3–4 weeks; the extended version, with stock across several branches and a client account, costs 30 million UZS. Below we first go through the mistakes found on optical shop websites, then the correct structure. Information about eye tests and medical products must comply with the regulations currently in force; check them yourself."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The frame catalogue has no sizes and no filters"
     },
     {
      "k": "p",
-     "text": "Before choosing an optical store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "A frame has dimensions: the lens width, bridge width and temple length are usually printed on the inside of the temple. Someone whose old glasses are comfortable looks for new ones by these numbers. If the site shows only one photo and a price, they cannot choose. In a proper catalogue every frame has its dimensions, material, shape and colour, with photos from several angles, and the filters work by shape, material, wearer (men, women, children) and price."
+    },
+    {
+     "k": "h2",
+     "text": "Prescription glasses go into the cart like an ordinary product"
+    },
+    {
+     "k": "p",
+     "text": "Prescription glasses are not a finished product: lenses are selected to match the prescription and fitted into the frame. If the site puts the frame in the cart and asks for payment at once, the customer does not know what the lenses cost, when the glasses will be ready or where to enter the prescription. The right flow is this: once a frame is chosen, the site asks for the prescription details or a photo of the prescription and for the type of lens (for example, coated or thinner), and a specialist confirms the final price and lead time. A customer without a prescription is offered an eye test booking on the same page."
+    },
+    {
+     "k": "h2",
+     "text": "Reordering contact lenses is awkward"
+    },
+    {
+     "k": "p",
+     "text": "A contact lens buyer usually knows exactly what they need: the brand, power, base curve and replacement period. They buy the same thing regularly. If the site offers no selection by these parameters, or everything has to be entered again each time, they message an operator or buy elsewhere. In a properly built store the parameters on the lens page are chosen from a list, the previous order is kept in the client account, and a reorder takes one click. A reminder through a Telegram bot when the lenses are about to run out can also be set up."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Note",
+     "text": "On the contact lens and prescription glasses pages, state that the product is selected as prescribed by a doctor or optometrist. The site does not give advice; it takes the order."
     },
     {
      "k": "h2",
-     "text": "Glasses catalog and online order — convenience for the client"
+     "text": "Stock and prices on the site differ from those in the shop"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"glasses catalog and online order\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A customer comes in to see a frame chosen on the site, and it has already been sold. Or the price on the site is not the one in the display case. In an optical shop this risk is high, because often only one or two of each model are in stock. There are two solutions: a small shop updates stock by hand through the admin panel, while an optical chain with branches and accounting in 1C synchronises the site with its 1C stock. The second costs more, but across several branches manual updating does not work in practice."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"optics shop\""
+     "text": "Where customers look for an optical shop"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"optics shop\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Queries come in three kinds. By place: \"optika Chilonzor\" (optical shop in Chilanzar), \"optika ryadom\" (optical shop nearby). By product: \"kontakt linza narxi\" (contact lens price), \"ochki dlya zreniya Tashkent\" (prescription glasses in Tashkent). By service: \"proverka zreniya\" (eye test). For queries by place the listing on Google Maps, Yandex Maps and 2GIS matters: it shows the address, opening hours and reviews. For product queries the person should land on a specific page, so each category of lenses and frames needs its own page and [search engine optimisation of the site](/en/services/seo-services). Instagram is handy for showing new frames. Sunglasses and solutions are sold on marketplaces too, but prescription orders and eye test bookings stay on your own site."
     },
     {
      "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Glasses catalog and online order, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an optical store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, glasses catalog and online order, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "A properly built optical shop website: sections and what each does"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Frame catalogue",
+       "d": "Filters by size, shape and material, and photos from several angles."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Contact lenses and solutions",
+       "d": "Selection by parameters, availability and a reorder button."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Prescription glasses order",
+       "d": "Entering the prescription or uploading a photo of it, choosing the lens type, confirmation by a specialist."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Eye test booking",
+       "d": "Choice of branch, day and time; who carries out the test and how long it takes."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Services",
+       "d": "Lead time for making glasses, repairs, warranty and return terms."
+      },
+      {
+       "t": "Branches",
+       "d": "The address, map, opening hours and phone of each branch."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, glasses catalog and online order or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add glasses catalog and online order on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
+     "text": "What to add to an optical shop's online store"
     },
     {
      "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
+     "text": "Online payment through Payme, Click and Uzum is needed: someone buying lenses and solution wants to pay at once. Delivery makes sense for lenses, solutions and sunglasses; prescription glasses are usually better tried on and adjusted in the shop. A booking calendar for eye tests and a Telegram bot that reminds customers of their appointment are useful; the bot is priced individually. Stock synchronisation with 1C is justified when there are several branches. A separate CRM system is not essential for a single shop: order history can be kept in the store's admin panel."
     },
     {
      "k": "h2",
-     "text": "What we use in 2026"
+     "text": "What an online store for an optical shop costs and when it will be ready"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
+     "text": "An online store with a catalogue, a cart and payment through Payme, Click and Uzum starts from 15 million UZS and is ready in 3–4 weeks. The extended version costs 30 million UZS; it is justified when you need stock across several branches, synchronisation with 1C and a client account that keeps the prescription and past orders. If you only test eyesight and make glasses to order, with no plans to sell online, [a business-card site with a booking form](/en/services/business-card-websites) is enough: from 4 million UZS, 1–2 weeks. The consultation is free, and Innosoft Systems sends a proposal within one day of it. The work goes faster if the photos and dimensions of every frame are prepared in advance."
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "What a website cannot replace in an optical shop"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "A site will not test eyesight or try a frame on a face. For glasses with a complex prescription the measurements are taken by a specialist in the shop, so that customer will come in anyway. The site shortens the visit: they pick three or four frames beforehand and arrive prepared. There should be no promises of treatment on the site: say what the product is intended for and do not promise a result. If the shop is small, stock is limited and customers come mainly from the neighbourhood, the full online store can be postponed; start with a map listing and a business-card site."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for an optical store cost?",
-       "a": "The price depends on the number of pages, the \"glasses catalog and online order\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Does an optical shop need an online store, or is an ordinary site enough?",
+       "a": "If you want to sell contact lenses, solutions and ready-made glasses online, you need an online store with a catalogue, a cart and payment. A small shop that only tests eyesight and makes glasses to order can manage with a business-card site and a booking form. The decision depends on the size of the range and the share of repeat purchases."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"optics shop\" and isn't yours. A website gives full control and trust."
+       "q": "How much does an online store for an optical shop cost?",
+       "a": "At Innosoft Systems an online store starts from 15 million UZS and is ready in 3–4 weeks. The extended version, with stock by branch, synchronisation with 1C and a client account, costs 30 million UZS. A business-card site starts from 4 million UZS. The final price depends on the number of products and functions."
       },
       {
-       "q": "Will the site have glasses catalog and online order?",
-       "a": "Yes, we add glasses catalog and online order on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can prescription glasses be sold through the site?",
+       "a": "The order can be taken through the site: the customer chooses a frame, enters the prescription details or uploads a photo, and a specialist confirms the lenses, the price and the lead time. The finished glasses are better tried on and adjusted in the shop. Handling prescriptions and medical products must comply with the regulations currently in force; check them."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Will entering every frame on the site take too long?",
+       "a": "The first upload takes time: each model needs photos, dimensions and a price. You can therefore start in stages: contact lenses and the best-selling frames first, the rest later. After that, new products are added through the admin panel, and with 1C synchronisation the updating of stock and prices can be set up to run automatically."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an optical store",
-    "optical store website",
-    "optics shop",
-    "optical store SEO",
-    "optical store online"
+    "optical shop website",
+    "online store for an optician",
+    "order contact lenses online Tashkent",
+    "online eye test booking",
+    "optical shop website cost"
    ]
   }
  }

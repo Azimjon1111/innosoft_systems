@@ -6,7 +6,8 @@
   "en": "why-electronics-store-needs-a-website"
  },
  "date": "2026-04-25",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,866 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Elektronika do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Elektronika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog, narx va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Elektronika do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Elektronika do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog, narx va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Elektronika do'koniga nega sayt kerak?",
+   "excerpt": "Elektronika do'koni saytida nimalar bo'lishi kerak: filtrli katalog, tovar kartochkasi, muddatli to'lov, qoldiq va yetkazib berish. Internet-do'kon 15 mln so'mdan.",
+   "metaTitle": "Elektronika do'koniga nega sayt kerak: tarkib, narx",
+   "metaDescription": "Elektronika do'koni sayti qanday tuziladi: katalog, kartochka, muddatli to'lov kalkulyatori, 1C bilan qoldiq. Internet-do'kon 15 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Elektronika do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Elektronika do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"elektronika do'koni\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Elektronika do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Elektronika do'koniga nega sayt kerak",
+   "lead": "Xaridor aniq model bilan keladi: «Samsung Galaxy A55, 256 GB». U sizdan maslahat emas, uchta javob kutadi: narxi qancha, hozir bormi, bo'lib to'lasa oyiga qancha chiqadi. Do'koningiz bu savollarga faqat telefon orqali yoki Telegram kanalidagi kechagi post bilan javob bersa, xaridor javobni boshqa do'kon saytidan topadi. Quyida elektronika do'koni saytining har bir sahifasida nima bo'lishi kerakligi yozilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Elektronika do'koniga sayt xaridor model, narx, mavjudlik va muddatli to'lov shartlarini do'konga kelmasdan solishtirishi hamda buyurtmani kecha-yu kunduz rasmiylashtira olishi uchun kerak. Telefon yoki televizor olmoqchi bo'lgan odam avval internetda model nomini yozib qidiradi, bir nechta do'kon narxini yonma-yon qo'yadi va shundan keyingina yo'lga chiqadi yoki yetkazib berishga buyurtma beradi. Bunday vazifaga vizitka yoki landing to'g'ri kelmaydi: filtrli katalog, tovar kartochkalari, savat va Payme, Click, Uzum orqali to'lovi bor [elektronika savdosi uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak. Innosoft Systems uni 15 mln so'mdan boshlab, 3–4 haftada tayyorlaydi; 1C bilan sinxronlash yoki muddatli to'lov kalkulyatori kabi qo'shimcha funksiyalar kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Sayt narxingizni arzonlashtirmaydi, lekin kafolat, servis va shartlaringizni narx yonida ko'rsatadi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Xaridor telefon yoki noutbukni qayerdan qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Elektronika xaridori turkumni emas, modelni qidiradi: «iPhone 15 narxi Toshkent», «Samsung A55 muddatli to'lovga», rus tilida «noutbuk dlya ucheby kupit Tashkent», «televizor 55 dyuymov tsena». Qidiruvdan tashqari, u do'konlarning Telegram kanallaridagi narx postlarini, Instagramdagi sharhlarni va marketpleyslarni ko'radi. Uzum Market va OLXda tovaringiz bo'lishi foydali, lekin u yerda boshqa sotuvchilar bilan bir ro'yxatda turasiz. Xaritalar — Google Maps, Yandex Maps, 2GIS — oxirgi qadamda kerak bo'ladi: odam eng yaqin filial va uning ish vaqtini qidiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Katalog sahifasi: model nomi bo'yicha qidiruv va filtrlar"
+    },
+    {
+     "k": "p",
+     "text": "Katalogning vazifasi — yuzlab tovar orasidan keragini uch-to'rt bosishda topishga yordam berish. Qidiruv maydoni model nomining turlicha yozilishini tushunishi kerak: «a55», «galaxy a 55», «ayfon». Filtrlar har bir turkumda o'ziga xos bo'ladi: telefonda xotira hajmi va brend, televizorda diagonal va Smart TV, noutbukda protsessor, ekran o'lchami va vazn. Narx oralig'i va «mavjud» belgisi hamma turkumda turadi. Ikki-uchta modelni yonma-yon solishtirish funksiyasi ham foydali: xaridor baribir solishtiradi, buni sizning saytingizda qilgani ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Tovar kartochkasi: xotira, rang, kafolat va quti ichidagi jihozlar"
+    },
+    {
+     "k": "p",
+     "text": "Kartochka sotuvchining o'rnini bosadi, shuning uchun unda xaridor do'konda so'raydigan hamma narsa yozilgan bo'lishi kerak."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "To'liq model nomi va varianti",
+       "d": "Xotira hajmi va rang alohida tanlanadi, har bir variantning o'z narxi va qoldig'i ko'rinadi."
       },
       {
-       "t": "Katalog, narx va yetkazib berish — mijoz uchun qulaylik"
+       "t": "Narx va oylik to'lov",
+       "d": "Naqd narx yonida muddatli to'lovdagi oylik summa turadi."
       },
       {
-       "t": "Google'da \"elektronika do'koni\" bo'yicha topilish"
+       "t": "Kafolat",
+       "d": "Necha oy va kim xizmat ko'rsatadi: servis markazimi yoki do'konning o'zimi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Quti ichidagi jihozlar",
+       "d": "Quvvatlagich, kabel, quloqchin bormi; yo'q bo'lsa, shu yerda aksessuar taklif qilinadi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Asosiy xususiyatlar",
+       "d": "Ishlab chiqaruvchi tavsifidan ko'chirilgan uzun matn emas, o'nga yaqin muhim satr."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Muddatli to'lov sahifasi: oylik to'lov kalkulyatori va shartlar"
     },
     {
      "k": "p",
-     "text": "Elektronika do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Qimmat texnikani bo'lib to'lab olmoqchi bo'lgan xaridor to'liq narxga emas, oylik to'lovga qaraydi. Alohida sahifada shartlarni ochiq yozing: muddatlar, boshlang'ich to'lov kerakmi, qanday hujjat so'raladi, rasmiylashtirish do'kondami yoki onlaynmi. Kalkulyator muddat tanlanganda oylik summani ko'rsatadi; xuddi shu hisob har bir tovar kartochkasida ham chiqadi. Ustama bo'lsa, uni yashirmang: mijoz yakuniy summani baribir shartnomada ko'radi va o'sha yerda fikridan qaytishi mumkin. Muddatli to'lov hamkor tashkilot orqali berilsa, sahifadagi matnni u bilan kelishib oling, chunki shartlar uning talablariga bog'liq."
+    },
+    {
+     "k": "h2",
+     "text": "Mavjudlik: 1C bilan sinxronlash va filiallardagi qoldiq"
+    },
+    {
+     "k": "p",
+     "text": "Xaridor buyurtma berganidan keyin «bu model tugagan ekan» degan javobni eshitsa, saytingizga ikkinchi marta ishonishi qiyin. Narx va qoldiqlar 1C yoki boshqa ombor dasturida yuritilsa, saytni ular bilan sinxronlanadigan qilib sozlash mumkin: narx o'zgarsa yoki oxirgi dona sotilsa, kartochka o'zi yangilanadi. Filiallar bir nechta bo'lsa, tovar qaysi filialda borligi kartochkada ko'rinsin — xaridor shahar bo'ylab bekorga yurmaydi. Hisob daftarda yoki tarqoq jadvallarda yuritilsa, avval shuni tartibga soling: qo'lda yangilanadigan yuzlab kartochka tez eskiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Savat, to'lov, yetkazib berish va kafolat sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "Buyurtma uch-to'rt qadamda rasmiylashtirilishi kerak: savat, aloqa ma'lumotlari, yetkazib berish yoki olib ketish, to'lov. Payme, Click va Uzum orqali onlayn to'lov bu yerda o'rinli; «kuryerga to'lash» va «do'kondan olib ketish» variantlarini ham qoldiring, chunki ayrim xaridorlar qimmat texnikani avval qo'lga olib ko'rmoqchi bo'ladi. Yetkazib berish sahifasida muddat va hududlarni yozing: Toshkent bo'yicha qachon, viloyatlarga qanday. [Buyurtmalar haqida xabar beradigan Telegram bot](/uz/xizmatlar/telegram-botlar) yangi buyurtmani darhol menejerga yuboradi, shunda u tezroq tasdiqlanadi."
+    },
+    {
+     "k": "p",
+     "text": "Kafolat va qaytarish sahifasi alohida bo'lsin: nosozlik chiqsa qayerga murojaat qilinadi, ta'mir qancha davom etadi, quti va chekni saqlash kerakmi. Hamma integratsiya ham birdaniga kerak emas. AI chatbot katalog katta bo'lib, bir xil savollar ko'payganda foyda beradi; mobil ilova — doimiy xaridorlar bazasi shakllangandan keyingi qadam. Onlayn yozilish taqvimi esa elektronika do'koniga kerak emas."
+    },
+    {
+     "k": "h2",
+     "text": "Elektronika internet-do'koni qancha turadi va qachon ishga tushadi"
+    },
+    {
+     "k": "p",
+     "text": "Katalog, savat va onlayn to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi, muddati — 3–4 hafta. Bitta filial va bir necha yuz tovar uchun shu variant yetarli. 1C bilan sinxronlash, muddatli to'lov kalkulyatori, filiallar bo'yicha qoldiq yoki tovarlarni solishtirish kerak bo'lsa, kengaytirilgan variantga o'tasiz: u 30 mln so'mdan boshlanadi. Tarkibdagi farqni [internet-do'kon narxlari sahifasida](/uz/narxlar) ko'ring; bepul konsultatsiyadan keyin Innosoft Systems aniq taklifni bir kun ichida beradi. Sayt ishga tushgach ham narx va qoldiqni har kuni kimdir kuzatishi kerak — bu vazifani oldindan bitta xodimga biriktiring."
+    },
+    {
+     "k": "h2",
+     "text": "Elektronika do'konlari saytlaridagi tipik xatolar"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "«Narxini so'rang» tugmasi",
+       "d": "Narxsiz kartochka solishtiruvda qatnashmaydi: xaridor narxi yozilgan do'konga o'tadi."
+      },
+      {
+       "t": "Barcha variantlar bitta narxda",
+       "d": "128 va 256 GB uchun bitta summa ko'rsatilsa, do'konda «saytda boshqacha edi» degan tortishuv chiqadi."
+      },
+      {
+       "t": "Kechagi narx",
+       "d": "Narx o'zgarib, sayt yangilanmasa, menejerga har bir buyurtmada uzr so'rashga to'g'ri keladi."
+      },
+      {
+       "t": "Muddatli to'lov shartlari yashirilgan",
+       "d": "«Batafsil ma'lumot uchun qo'ng'iroq qiling» degan satr xaridorni kalkulyatori bor saytga yuboradi."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Cheklov",
+     "text": "Sayt narxingizni raqobatbardosh qilmaydi: aynan shu model qo'shni do'konda arzonroq bo'lsa, xaridor buni bir daqiqada ko'radi. Sayt faqat narxdan boshqa ustunliklaringizni — kafolat, servis, tez yetkazib berish, qulay muddatli to'lovni — ko'rsatish imkonini beradi. Bozordagi kichik do'koningizda bir necha o'n turdagi aksessuar sotilsa, internet-do'kon bilan shoshilmang: Telegram kanal va xaritadagi profil hozircha yetarli."
     },
     {
      "k": "h2",
-     "text": "Katalog, narx va yetkazib berish — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog, narx va yetkazib berish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"elektronika do'koni\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"elektronika do'koni\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog, narx va yetkazib berish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Elektronika do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog, narx va yetkazib berish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Elektronika do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog, narx va yetkazib berish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga katalog, narx va yetkazib berish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Do'kon egalari internet-do'kon haqida nimalarni so'raydi"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Elektronika do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog, narx va yetkazib berish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Elektronika do'koniga internet-do'kon qancha turadi?",
+       "a": "Katalog, savat va Payme, Click, Uzum orqali to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. 1C bilan sinxronlash yoki muddatli to'lov kalkulyatori kabi qo'shimcha funksiyalar kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Yakuniy narx tovarlar soni va funksiyalarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"elektronika do'koni\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Marketpleysda sotyapmiz. O'z saytimiz nega kerak?",
+       "a": "Marketpleys — qo'shimcha savdo kanali, uni tashlash shart emas. O'z saytingizda esa shartlarni o'zingiz belgilaysiz: muddatli to'lov, kafolat, aksessuar to'plamlari, doimiy mijozlarga takliflar. Xaridorlar bazasi ham sizda yig'iladi, shuning uchun keyingi xaridda ular to'g'ridan-to'g'ri sizga qaytishi mumkin."
       },
       {
-       "q": "Saytda katalog, narx va yetkazib berish imkoniyati bo'ladimi?",
-       "a": "Ha, katalog, narx va yetkazib berish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Tovarlarimiz 1C dasturida. Uni saytga ulash mumkinmi?",
+       "a": "Ha, saytni 1C bilan sinxronlanadigan qilib sozlash mumkin: narx va qoldiq dasturda o'zgarsa, saytda ham yangilanadi. Ish hajmi 1C bazasidagi ma'lumotlar tartibiga bog'liq, shuning uchun konsultatsiyada bazangiz ko'rib chiqiladi. Odatda bu 30 mln so'mdan boshlanadigan kengaytirilgan variant doirasida amalga oshiriladi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Minglab tovarni saytga kim kiritadi?",
+       "a": "Tovarlar ro'yxati jadvalda yoki 1C dasturida bo'lsa, uni katalogga avtomatik yuklash mumkin, keyin tavsif va suratlar to'ldiriladi. Yangi tovarni boshqaruv panelida xodimingiz o'zi qo'shadi. Ishni ko'p sotiladigan turkumlardan boshlang: telefonlar va televizorlar tayyor bo'lsa, qolganlarini sayt ishlab turganda qo'shib borasiz."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Elektronika do'koni uchun xizmatlar",
+     "items": [
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Elektronika do'koni uchun sayt",
-    "Elektronika do'koni sayt yasash",
-    "Elektronika do'koni veb-sayt",
-    "elektronika do'koni",
-    "Elektronika do'koni SEO"
+    "elektronika do'koni uchun sayt",
+    "elektronika internet-do'koni",
+    "telefon do'koni uchun sayt",
+    "maishiy texnika internet-do'koni narxi",
+    "elektronika do'koniga sayt yaratish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину электроники? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину электроники? Доверие клиентов, каталог, цены и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину электроники? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину электроники? Доверие клиентов, каталог, цены и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем магазину электроники сайт?",
+   "excerpt": "Что должно быть на сайте магазина электроники: каталог с фильтрами, карточка товара, рассрочка, остатки и доставка. Интернет-магазин — от 15 млн сум.",
+   "metaTitle": "Зачем магазину электроники сайт: состав и цена",
+   "metaDescription": "Как устроен сайт магазина электроники: каталог, карточка товара, калькулятор рассрочки, остатки из 1С. Интернет-магазин — от 15 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину электроники? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин электроники» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «магазин электроники» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину электроники и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем магазину электроники сайт",
+   "lead": "Покупатель приходит с точной моделью: «Samsung Galaxy A55, 256 ГБ». От вас ему нужен не совет, а три ответа: сколько стоит, есть ли в наличии и сколько выйдет в месяц в рассрочку. Если ваш магазин отвечает на эти вопросы только по телефону или вчерашним постом в Telegram-канале, покупатель найдёт ответ на сайте другого магазина. Ниже — что должно быть на каждой странице сайта магазина электроники.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен магазину электроники для того, чтобы покупатель мог сравнить модель, цену, наличие и условия рассрочки, не приезжая в магазин, и оформить заказ в любое время суток. Человек, который собирается купить телефон или телевизор, сначала ищет модель в интернете, сопоставляет цены нескольких магазинов и только потом едет за покупкой или заказывает доставку. Визитка или лендинг для такой задачи не подходят: нужен [интернет-магазин электроники](/ru/uslugi/internet-magazini) с каталогом и фильтрами, карточками товаров, корзиной и оплатой через Payme, Click и Uzum. Innosoft Systems делает его от 15 млн сум за 3–4 недели; если нужны дополнительные функции, например синхронизация с 1С или калькулятор рассрочки, расширенный вариант стоит от 30 млн сум. Сайт не сделает ваши цены ниже, но покажет рядом с ценой вашу гарантию, сервис и условия."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Где покупатель ищет телефон или ноутбук"
+    },
+    {
+     "k": "p",
+     "text": "Покупатель электроники ищет не категорию, а модель: «iPhone 15 цена Ташкент», «Samsung A55 в рассрочку», «телевизор 55 дюймов купить», по-узбекски — «noutbuk narxlari Toshkent». Кроме поиска, он смотрит посты с ценами в Telegram-каналах магазинов, обзоры в Instagram и маркетплейсы. Присутствовать на Uzum Market и OLX полезно, но там вы стоите в одном списке с другими продавцами. Карты — Google Maps, Яндекс Карты, 2GIS — нужны на последнем шаге: человек ищет ближайший филиал и часы его работы."
+    },
+    {
+     "k": "h2",
+     "text": "Страница каталога: поиск по названию модели и фильтры"
+    },
+    {
+     "k": "p",
+     "text": "Задача каталога — помочь найти нужное среди сотен товаров за три-четыре нажатия. Строка поиска должна понимать разные написания модели: «a55», «galaxy a 55», «айфон». Фильтры в каждой категории свои: у телефонов — объём памяти и бренд, у телевизоров — диагональ и Smart TV, у ноутбуков — процессор, размер экрана и вес. Диапазон цен и отметка «в наличии» есть во всех категориях. Полезна и функция сравнения двух-трёх моделей: покупатель всё равно будет сравнивать, и лучше, если он сделает это на вашем сайте."
+    },
+    {
+     "k": "h2",
+     "text": "Карточка товара: память, цвет, гарантия и комплектация"
+    },
+    {
+     "k": "p",
+     "text": "Карточка заменяет продавца, поэтому в ней должно быть написано всё, о чём покупатель спросил бы в магазине."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Полное название модели и вариант",
+       "d": "Объём памяти и цвет выбираются отдельно, у каждого варианта видны своя цена и остаток."
       },
       {
-       "t": "Каталог, цены и доставка — удобство для клиента"
+       "t": "Цена и ежемесячный платёж",
+       "d": "Рядом с ценой за наличные стоит сумма в месяц при рассрочке."
       },
       {
-       "t": "Поиск в Google по запросу «магазин электроники»"
+       "t": "Гарантия",
+       "d": "На сколько месяцев и кто обслуживает: сервисный центр или сам магазин."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Комплектация",
+       "d": "Есть ли в коробке зарядное устройство, кабель, наушники; если нет, здесь же предлагается аксессуар."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Основные характеристики",
+       "d": "Не длинный текст, скопированный у производителя, а около десяти важных строк."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Страница рассрочки: калькулятор ежемесячного платежа и условия"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин электроники» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Покупатель, который собирается брать дорогую технику в рассрочку, смотрит не на полную цену, а на ежемесячный платёж. На отдельной странице открыто напишите условия: на какие сроки даётся рассрочка, нужен ли первый взнос, какие документы потребуются, где оформляется договор — в магазине или онлайн. Калькулятор показывает сумму в месяц при выборе срока; тот же расчёт выводится в каждой карточке товара. Если есть наценка, не скрывайте её: итоговую сумму клиент всё равно увидит в договоре и может передумать уже там. Если рассрочку даёт партнёрская организация, согласуйте с ней текст страницы, потому что условия зависят от её требований."
+    },
+    {
+     "k": "h2",
+     "text": "Наличие: синхронизация с 1С и остатки по филиалам"
+    },
+    {
+     "k": "p",
+     "text": "Если после заказа покупатель слышит по телефону «эта модель закончилась», во второй раз он вашему сайту вряд ли поверит. Когда цены и остатки ведутся в 1С или другой складской программе, сайт можно настроить на синхронизацию с ней: изменилась цена или продан последний экземпляр — карточка обновляется сама. Если филиалов несколько, в карточке должно быть видно, в каком из них товар есть, — покупателю не придётся зря ездить по городу. Если учёт ведётся в тетради или в разрозненных таблицах, сначала наведите порядок там: сотни карточек, которые обновляют вручную, быстро устаревают."
+    },
+    {
+     "k": "h2",
+     "text": "Корзина, оплата, доставка и страница гарантии"
+    },
+    {
+     "k": "p",
+     "text": "Заказ должен оформляться за три-четыре шага: корзина, контактные данные, доставка или самовывоз, оплата. Онлайн-оплата через Payme, Click и Uzum здесь уместна; оставьте и варианты «оплата курьеру» и «самовывоз из магазина», потому что часть покупателей хочет сначала подержать дорогую технику в руках. На странице доставки укажите сроки и территорию: когда привозите по Ташкенту, как отправляете в области. [Telegram-бот с уведомлениями о заказах](/ru/uslugi/telegram-boty) сразу пересылает новый заказ менеджеру, и подтверждение приходит быстрее."
+    },
+    {
+     "k": "p",
+     "text": "Страницу гарантии и возврата сделайте отдельной: куда обращаться при неисправности, сколько длится ремонт, нужно ли хранить коробку и чек. Не все интеграции нужны сразу. AI-чат-бот полезен, когда каталог большой и одинаковых вопросов много; мобильное приложение — следующий шаг, когда сложилась база постоянных покупателей. А календарь онлайн-записи магазину электроники не нужен."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит интернет-магазин электроники и когда он заработает"
+    },
+    {
+     "k": "p",
+     "text": "Интернет-магазин с каталогом, корзиной и онлайн-оплатой стоит от 15 млн сум, срок — 3–4 недели. Для одного филиала и нескольких сотен товаров этого варианта достаточно. Если нужны синхронизация с 1С, калькулятор рассрочки, остатки по филиалам или сравнение товаров, переходите на расширенный вариант: он стоит от 30 млн сум. Разницу в составе смотрите [на странице цен на интернет-магазины](/ru/tseny); после бесплатной консультации Innosoft Systems даёт конкретное предложение в течение дня. После запуска кто-то должен каждый день следить за ценами и остатками — заранее закрепите эту задачу за одним сотрудником."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах магазинов электроники"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Кнопка «Уточнить цену»",
+       "d": "Карточка без цены в сравнении не участвует: покупатель уходит в магазин, где цена указана."
+      },
+      {
+       "t": "Одна цена на все варианты",
+       "d": "Если для 128 и 256 ГБ указана одна сумма, в магазине начинается спор «на сайте было по-другому»."
+      },
+      {
+       "t": "Вчерашняя цена",
+       "d": "Когда цена изменилась, а сайт не обновлён, менеджеру приходится извиняться при каждом заказе."
+      },
+      {
+       "t": "Условия рассрочки скрыты",
+       "d": "Строка «за подробностями звоните» отправляет покупателя на сайт, где есть калькулятор."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Ограничение",
+     "text": "Сайт не сделает ваши цены конкурентными: если та же модель в соседнем магазине дешевле, покупатель увидит это за минуту. Сайт лишь даёт возможность показать преимущества помимо цены — гарантию, сервис, быструю доставку, удобную рассрочку. Если у вас небольшая точка на рынке и несколько десятков видов аксессуаров, с интернет-магазином не спешите: Telegram-канала и профиля на карте пока достаточно."
     },
     {
      "k": "h2",
-     "text": "Каталог, цены и доставка — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог, цены и доставка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «магазин электроники»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «магазин электроники» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог, цены и доставка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин электроники», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог, цены и доставка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог, цены и доставка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог, цены и доставка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Кто поможет в этом деле?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Что владельцы магазинов спрашивают об интернет-магазине"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину электроники?",
-       "a": "Цена зависит от числа страниц, функции «каталог, цены и доставка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит интернет-магазин для магазина электроники?",
+       "a": "Интернет-магазин с каталогом, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум и готов через 3–4 недели. Если нужны дополнительные функции, например синхронизация с 1С или калькулятор рассрочки, расширенный вариант стоит от 30 млн сум. Итоговая цена зависит от количества товаров и набора функций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «магазин электроники» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы продаём на маркетплейсе. Зачем свой сайт?",
+       "a": "Маркетплейс — дополнительный канал продаж, отказываться от него не обязательно. Но на своём сайте условия задаёте вы: рассрочка, гарантия, комплекты с аксессуарами, предложения постоянным клиентам. База покупателей тоже остаётся у вас, поэтому за следующей покупкой они могут вернуться напрямую к вам."
       },
       {
-       "q": "Будет ли на сайте «каталог, цены и доставка»?",
-       "a": "Да, мы подключим «каталог, цены и доставка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Товары у нас в 1С. Можно ли подключить её к сайту?",
+       "a": "Да, сайт можно настроить на синхронизацию с 1С: когда в программе меняются цена и остаток, они обновляются и на сайте. Объём работ зависит от того, насколько аккуратно ведётся база, поэтому на консультации её нужно посмотреть. Обычно это делается в рамках расширенного варианта от 30 млн сум."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Кто внесёт на сайт тысячи товаров?",
+       "a": "Если список товаров ведётся в таблице или в 1С, его можно загрузить в каталог автоматически, после чего дополняются описания и фотографии. Новые товары ваш сотрудник добавляет сам через админ-панель. Начните с самых ходовых категорий: когда готовы телефоны и телевизоры, остальное добавляется уже на работающем сайте."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Услуги для магазина электроники",
+     "items": [
+      {
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину электроники",
-    "создание сайта магазину электроники",
-    "Магазин электроники сайт",
-    "магазин электроники",
-    "SEO магазину электроники"
+    "сайт для магазина электроники",
+    "интернет-магазин электроники",
+    "сайт для магазина телефонов",
+    "интернет-магазин бытовой техники цена",
+    "создание интернет-магазина электроники Ташкент"
    ]
   },
   "en": {
    "title": "Why does an electronics store need a website?",
-   "excerpt": "Why does an electronics store need a website? Customer trust, catalog, prices and delivery, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an electronics store need a website?",
-   "metaDescription": "Why does an electronics store need a website? Customer trust, catalog, prices and delivery, customers from Google and process automation — what a website gives…",
+   "excerpt": "What an electronics store website must contain: a catalogue with filters, product pages, instalment terms, stock and delivery. An online store from 15 million UZS.",
+   "metaTitle": "Why an electronics store needs a website",
+   "metaDescription": "How an electronics store website is built: catalogue, product pages, an instalment calculator, stock from 1C. Online store from 15 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an electronics store need a website?",
-   "lead": "Owners of an electronics store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"electronics store\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an electronics store and why it is essential today.",
+   "coverAlt": "Article cover: Why does an electronics store need a website",
+   "lead": "A buyer arrives with an exact model in mind: \"Samsung Galaxy A55, 256 GB\". They want three answers, not advice: what it costs, whether it is in stock and what the monthly instalment would be. If your store answers only by phone or with yesterday's post in a Telegram channel, the buyer finds the answer on another store's website. Below is what each page of an electronics store website should contain.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "An electronics store needs a website so that buyers can compare the model, price, availability and instalment terms without visiting the store, and place an order at any hour. Someone planning to buy a phone or a television first searches for the model online, puts the prices of several stores side by side and only then sets off or orders delivery. A business-card site or a landing page will not do this job. What is needed is [an online store for electronics](/en/services/e-commerce) with a filterable catalogue, product pages, a cart and payment through Payme, Click and Uzum. Innosoft Systems builds one from 15 million UZS in 3–4 weeks; if you need additional functions such as stock synchronisation with 1C or an instalment calculator, the extended version starts at 30 million UZS. A website will not make your prices lower, but it shows your warranty, service and terms next to the price."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "Where a buyer looks for a phone or a laptop"
+    },
+    {
+     "k": "p",
+     "text": "An electronics buyer searches for a model, not a category: \"iPhone 15 narxi Toshkent\" (iPhone 15 price in Tashkent), \"Samsung A55 v rassrochku\" (Samsung A55 in instalments), \"televizor 55 dyuymov kupit\" (buy a 55-inch television). Besides search, they look at price posts in stores' Telegram channels, reviews on Instagram and marketplaces. Being present on Uzum Market and OLX is useful, but there you appear in the same list as other sellers. Maps (Google Maps, Yandex Maps, 2GIS) matter at the last step, when a person looks for the nearest branch and its opening hours."
+    },
+    {
+     "k": "h2",
+     "text": "Catalogue page: search by model name and filters"
+    },
+    {
+     "k": "p",
+     "text": "The job of the catalogue is to help people find what they need among hundreds of products in three or four taps. The search box should understand different spellings of a model: \"a55\", \"galaxy a 55\", \"ayfon\". Filters differ by category: memory size and brand for phones, screen size and Smart TV for televisions, processor, screen size and weight for laptops. The price range and an \"in stock\" label appear in every category. Side-by-side comparison of two or three models is useful too: buyers will compare anyway, and it is better if they do it on your site."
+    },
+    {
+     "k": "h2",
+     "text": "Product page: memory, colour, warranty and what is in the box"
+    },
+    {
+     "k": "p",
+     "text": "The product page replaces the sales assistant, so it should state everything a buyer would ask in the store."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Full model name and variant",
+       "d": "Memory size and colour are chosen separately, and each variant shows its own price and stock."
       },
       {
-       "t": "Catalog, prices and delivery — convenience for the client"
+       "t": "Price and monthly payment",
+       "d": "Next to the cash price is the monthly amount on an instalment plan."
       },
       {
-       "t": "Being found on Google for \"electronics store\""
+       "t": "Warranty",
+       "d": "How many months, and who provides the service: a service centre or the store itself."
       },
       {
-       "t": "Process automation"
+       "t": "What is in the box",
+       "d": "Whether a charger, a cable and earphones are included; if not, an accessory is offered right there."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Key specifications",
+       "d": "Not a long text copied from the manufacturer, but about ten lines that matter."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Instalment page: a monthly payment calculator and the terms"
     },
     {
      "k": "p",
-     "text": "Before choosing an electronics store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "A buyer who intends to pay for expensive equipment in instalments looks at the monthly payment, not the full price. State the terms openly on a separate page: the repayment periods, whether a down payment is required, which documents are needed and where the agreement is signed, in the store or online. The calculator shows the monthly amount once a period is chosen; the same calculation appears on every product page. If there is a mark-up, do not hide it: the customer will see the final sum in the agreement anyway and may change their mind at that point. If the instalment plan is provided by a partner company, agree the text of the page with it, because the terms depend on its requirements."
+    },
+    {
+     "k": "h2",
+     "text": "Availability: synchronisation with 1C and stock by branch"
+    },
+    {
+     "k": "p",
+     "text": "If a buyer places an order and then hears on the phone that \"this model has sold out\", they are unlikely to trust your site a second time. When prices and stock are kept in 1C or other warehouse software, the site can be set up to synchronise with it: when a price changes or the last unit is sold, the product page updates itself. If you have several branches, the page should show which of them has the product, so that buyers do not travel across the city for nothing. If records are kept in a notebook or in scattered spreadsheets, put those in order first: hundreds of product pages updated by hand go out of date quickly."
+    },
+    {
+     "k": "h2",
+     "text": "Cart, payment, delivery and the warranty page"
+    },
+    {
+     "k": "p",
+     "text": "An order should take three or four steps: the cart, contact details, delivery or collection, and payment. Online payment through Payme, Click and Uzum belongs here; keep the options \"pay the courier\" and \"collect from the store\" as well, because some buyers want to hold expensive equipment in their hands first. On the delivery page state the times and the areas: when you deliver within Tashkent and how you send orders to the regions. [A Telegram bot with order notifications](/en/services/telegram-bots) forwards each new order to a manager at once, so confirmation comes sooner."
+    },
+    {
+     "k": "p",
+     "text": "Give warranty and returns a page of their own: where to turn if there is a fault, how long a repair takes, and whether the box and the receipt must be kept. Not every integration is needed at once. An AI chatbot is useful when the catalogue is large and the same questions keep coming up; a mobile app is the next step once you have a base of regular buyers. An online booking calendar is of no use to an electronics store."
+    },
+    {
+     "k": "h2",
+     "text": "What an online electronics store costs and when it goes live"
+    },
+    {
+     "k": "p",
+     "text": "An online store with a catalogue, a cart and online payment starts at 15 million UZS, with a timeline of 3–4 weeks. For one branch and a few hundred products that version is enough. If you need synchronisation with 1C, an instalment calculator, stock by branch or product comparison, you move up to the extended version, which starts at 30 million UZS. See the difference in scope on [the online store pricing page](/en/pricing); after a free consultation Innosoft Systems sends a proposal within one day. After launch someone has to watch prices and stock every day, so assign that task to one employee in advance."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on electronics store websites"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A \"Request the price\" button",
+       "d": "A product page without a price takes no part in the comparison: the buyer goes to a store that shows it."
+      },
+      {
+       "t": "One price for all variants",
+       "d": "If one sum is shown for both 128 and 256 GB, an argument starts in the store: \"the website said something else\"."
+      },
+      {
+       "t": "Yesterday's price",
+       "d": "When the price has changed and the site has not, the manager has to apologise with every order."
+      },
+      {
+       "t": "Hidden instalment terms",
+       "d": "The line \"call us for details\" sends the buyer to a site that has a calculator."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Limitation",
+     "text": "A website will not make your prices competitive: if the same model is cheaper in the store next door, the buyer sees that within a minute. A site only lets you show advantages other than price: warranty, service, fast delivery, convenient instalments. If you run a small stall at a market with a few dozen kinds of accessories, do not rush into an online store: a Telegram channel and a map profile are enough for now."
     },
     {
      "k": "h2",
-     "text": "Catalog, prices and delivery — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"catalog, prices and delivery\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"electronics store\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"electronics store\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog, prices and delivery, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an electronics store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog, prices and delivery, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, catalog, prices and delivery or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add catalog, prices and delivery on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Who can help with this?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "What store owners ask about an online store"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for an electronics store cost?",
-       "a": "The price depends on the number of pages, the \"catalog, prices and delivery\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does an online store cost for an electronics retailer?",
+       "a": "An online store with a catalogue, a cart and payment through Payme, Click and Uzum starts at 15 million UZS and is ready in 3–4 weeks. If you need additional functions such as synchronisation with 1C or an instalment calculator, the extended version starts at 30 million UZS. The final price depends on the number of products and the set of functions."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"electronics store\" and isn't yours. A website gives full control and trust."
+       "q": "We already sell on a marketplace. Why have our own website?",
+       "a": "A marketplace is an additional sales channel, and there is no need to give it up. On your own site, however, you set the terms: instalments, warranty, bundles with accessories, offers for regular customers. The customer base also stays with you, so for their next purchase people can come back to you directly."
       },
       {
-       "q": "Will the site have catalog, prices and delivery?",
-       "a": "Yes, we add catalog, prices and delivery on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Our products are in 1C. Can it be connected to the website?",
+       "a": "Yes, the site can be set up to synchronise with 1C: when the price and stock change there, they are updated on the site as well. The amount of work depends on how tidily the database is kept, so it is reviewed during the consultation. This is usually done as part of the extended version from 30 million UZS."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Who will enter thousands of products on the site?",
+       "a": "If the product list is kept in a spreadsheet or in 1C, it can be loaded into the catalogue automatically, after which descriptions and photos are added. Your employee adds new products through the admin panel. Start with the best-selling categories: once phones and televisions are ready, the rest is added while the site is already working."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Services for an electronics store",
+     "items": [
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an electronics store",
     "electronics store website",
-    "electronics store",
-    "electronics store SEO",
-    "electronics store online"
+    "online electronics store",
+    "website for a phone shop",
+    "online store cost Uzbekistan",
+    "electronics e-commerce website Tashkent"
    ]
   }
  }

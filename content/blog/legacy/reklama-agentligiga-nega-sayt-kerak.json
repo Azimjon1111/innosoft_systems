@@ -6,7 +6,8 @@
   "en": "why-advertising-agency-needs-a-website"
  },
  "date": "2026-02-11",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,862 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Reklama agentligi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Reklama agentligi uchun veb-sayt nega zarur? Mijoz ishonchi, xizmatlar va so'rov qoldirish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Reklama agentligi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Reklama agentligi uchun veb-sayt nega zarur? Mijoz ishonchi, xizmatlar va so'rov qoldirish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Reklama agentligiga nega veb-sayt kerak?",
+   "excerpt": "Reklama agentligi saytini uch haftada ishga tushirish rejasi: keyslarni yig'ish, xizmat sahifalari, brif shakli, narx va agentlik saytlaridagi tipik xatolar.",
+   "metaTitle": "Reklama agentligiga nega sayt kerak: 3 haftalik reja",
+   "metaDescription": "Reklama agentligi uchun korporativ sayt: keyslar, xizmat sahifalari, brif shakli. 8 mln so'mdan, 2–3 haftada tayyor bo'ladi. Haftama-hafta reja.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Reklama agentligi biznesiga nega veb-sayt kerak?",
-   "lead": "Reklama agentligi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"reklama agentligi\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Reklama agentligi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Reklama agentligiga nega veb-sayt kerak",
+   "lead": "Reklama agentligini tanlayotgan marketing rahbari odatda uch-to'rtta pudratchini solishtiradi va har biridan tijorat taklifi so'raydi. Undan oldin esa saytga kiradi: keyslarni ochadi, mijozlar ro'yxatiga qaraydi, xizmatlar orasidan o'ziga keragini qidiradi. Sayt bo'sh yoki eskirgan bo'lsa, agentlik bu ro'yxatga kirmay qolishi mumkin. Quyida saytni uch haftada ishga tushirish rejasi bosqichma-bosqich berilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Reklama agentligiga sayt o'z ishini ko'rsatish va brif qabul qilish uchun kerak. Buyurtmachi o'z sohasiga oid keysni, xizmatning aniq tarkibini va minimal byudjetni ko'rsa, taklif so'raydi; ko'rmasa, keyingi agentlikka o'tadi. Agentlik saytining yana bir vazifasi bor: uning o'zi ish namunasi hisoblanadi. Zaif dizayn ijodiy jamoa haqidagi har qanday gapni yo'qqa chiqaradi. Mos tur — [reklama agentligi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar): har bir xizmatga alohida sahifa, keyslar bo'limi va brif shakli bilan. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; keyslarni o'zingiz qo'shib borishingiz uchun boshqaruv panelli variant 18 mln so'mdan boshlanadi. Sayt tenderni yutib bermaydi va shaxsiy tanishuvning o'rnini bosmaydi, lekin tavsiya bilan kelgan mijoz ham sizni avval sayt orqali tekshiradi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Buyurtmachi reklama agentligini qanday tanlaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Agentlikning mijozi — biznes: tadbirkor, marketing bo'limi rahbari yoki O'zbekiston bozoriga kirayotgan kompaniya vakili. U tanishlaridan so'raydi, Instagram va Telegramda ishlarni ko'radi, Google va Yandex'da esa aniq xizmatni yozadi: «reklama agentligi Toshkent», «bilbord ijarasi narxi», «tashqi reklama buyurtma», «SMM xizmati». E'tibor bering: odam ko'pincha «agentlik»ni emas, bitta xizmatni qidiradi. Shuning uchun bitta umumiy sahifa yetmaydi, har bir yo'nalishga alohida sahifa kerak. Tashqi reklama va ishlab chiqarish bilan shug'ullanadiganlarga Google Maps, Yandex Maps va 2GISdagi kartochka ham yordam beradi, chunki mijoz sexga kelib, namunalarni ko'rishi mumkin."
+    },
+    {
+     "k": "h2",
+     "text": "Tayyorgarlik bosqichi: qaysi xizmat, qaysi mijoz uchun"
+    },
+    {
+     "k": "p",
+     "text": "Sayt ustida ish boshlashdan oldin agentlik nimada kuchli ekanini bir jumla bilan ayting. «To'liq siklli agentlik» degan ibora deyarli har bir saytda bor va buyurtmachiga hech narsa anglatmaydi. Yo'nalishlarni ajrating: tashqi reklama, internet-reklama va SMM, video va kreativ, poligrafiya va peshlavhalar. Har biriga bitta sahifa ajrating va unda xizmatga nima kirishini, ish qaysi bosqichlardan iboratligini va minimal byudjetni yozing. Minimal byudjet muhim: u ko'rsatilmasa, menejerlar vaqtini hajmi sizga to'g'ri kelmaydigan so'rovlarga sarflaydi."
+    },
+    {
+     "k": "h2",
+     "text": "1-hafta: keyslar yig'iladi va mijozlardan ruxsat olinadi"
+    },
+    {
+     "k": "p",
+     "text": "Agentlik saytini tayyorlashda odatda eng ko'p vaqt talab qiladigan ish — keyslar, ularni esa faqat siz tayyorlay olasiz. Birinchi haftada besh-sakkizta loyihani tanlang va har biri bo'yicha quyidagilarni yig'ing."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Vazifa",
+       "d": "Mijoz qanday vazifa bilan kelgan: yangi mahsulot, filial ochilishi, mavsumiy aksiya."
+      },
+      {
+       "t": "Bajarilgan ish",
+       "d": "Qaysi reklama vositalari, nechta joy, qanday kreativ; suratlar va video bilan."
+      },
+      {
+       "t": "Natija",
+       "d": "Faqat mijoz bilan kelishilgan raqamlar; rozilik bo'lmasa, natijani so'z bilan tasvirlang."
+      },
+      {
+       "t": "Mijozning ruxsati",
+       "d": "Logotip va loyiha tafsilotlarini e'lon qilishga yozma rozilik."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Shu haftada dizayn yo'nalishi ham tasdiqlanadi. Ijodiy agentlik [saytning individual dizayniga](/uz/xizmatlar/ux-ui-dizayn) buyurtma bergani ma'qul: shablon ko'rinish «biz boshqacha fikrlaymiz» degan gapga zid keladi."
+    },
+    {
+     "k": "h2",
+     "text": "2-hafta: xizmat sahifalari va brif shakli"
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi haftada sahifalar yig'iladi. Xizmat sahifalari va keyslardan tashqari, agentlik saytiga jamoa sahifasi kerak: buyurtmachi loyihani kim yuritishini bilmoqchi bo'ladi. Tashqi reklama bilan ishlasangiz, manzilli dasturni, ya'ni bilbordlar ro'yxatini filtrli katalog ko'rinishida chiqarish mumkin: tuman, o'lcham, tomon, joyning surati. Asosiy element — brif shakli. Unda vazifa, taxminiy byudjet oralig'i, muddat va fayl biriktirish maydoni bo'ladi. Shunda menejer birinchi qo'ng'iroqdayoq nima kerakligini so'rab o'tirmaydi, mijoz bilan aniq taklif haqida gaplashadi."
+    },
+    {
+     "k": "h2",
+     "text": "3-hafta: integratsiyalar, tekshiruv va ishga tushirish"
+    },
+    {
+     "k": "p",
+     "text": "Brif menejerlarning Telegram guruhiga kelib tushadigan qilib sozlanadi; so'rovlarni bir nechta menejer yuritsa, shaklni CRM bilan bog'lash mantiqli. Google Analytics va Yandex Metrika shart: reklama sotadigan agentlik o'z saytiga kim qayerdan kelganini bilishi kerak. Bilbordlar joylashuvini ko'rsatish uchun xarita ulanadi. Onlayn to'lov va savat kerak emas: yuridik shaxslar odatda shartnoma asosida pul o'tkazish yo'li bilan to'laydi. Ishga tushirishdan oldin taqdimot roligi va boshqa og'ir videolar telefonda sahifani sekinlashtirmayotganini tekshiring: agentlik saytlarida bu tez-tez uchraydi."
+    },
+    {
+     "k": "h2",
+     "text": "Agentlik sayti qancha turadi va qachon qimmatroq variant kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Korporativ sayt 8 mln so'mdan boshlanadi, muddati 2–3 hafta. Boshqaruv panelli variant 18 mln so'mdan boshlanadi: agentlikka u deyarli zarur, chunki yangi keyslar har oy qo'shilishi kerak, buning uchun har safar dasturchiga murojaat qilish esa noqulay. Individual dizayn narxi kelishuv asosida belgilanadi. Bitta xizmat ko'rsatadigan kichik ustaxona, masalan, peshlavha tayyorlaydigan sex, 4 mln so'mdan boshlanadigan landingdan boshlashi mumkin. So'rovlar oqimi uchun alohida CRM tizimi kerak bo'lsa, u 25 mln so'mdan boshlanadi. Hammasi [sayt narxlari sahifasida](/uz/narxlar) jamlangan; maslahat bepul."
+    },
+    {
+     "k": "h2",
+     "text": "Ishga tushgandan so'ng: birinchi so'rovlar bilan ishlash"
+    },
+    {
+     "k": "p",
+     "text": "Sayt ishga tushgach, havolani tijorat takliflariga, elektron pochta imzosiga va ijtimoiy tarmoqlardagi profillarga qo'ying: tavsiya bilan kelgan mijoz ham sizni shu yerdan tekshiradi. Xizmat sahifalari qidiruvda ko'rinishi uchun vaqt kerak; buni SEO ustida ishlash yoki kontekst reklama yordamida tezlashtirish mumkin. Birinchi oyda brifga javob berish tartibini belgilang: uni kim qabul qiladi va necha soat ichida javob beriladi. Har bir so'rov qaysi sahifadan kelganini yozib boring, shunda qaysi xizmat va qaysi keys ko'proq murojaat keltirayotgani ma'lum bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Reklama agentliklari saytidagi tipik xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Vazifasi va natijasi ko'rsatilmagan portfolio",
+       "d": "Chiroyli suratlar to'plami agentlik mijoz muammosini qanday hal qilganini ko'rsatmaydi."
       },
       {
-       "t": "Xizmatlar va so'rov qoldirish — mijoz uchun qulaylik"
+       "t": "Oxirgi keys ikki yil oldingi",
+       "d": "Buyurtmachi agentlik hozir ishlayaptimi-yo'qmi, tushuna olmaydi."
       },
       {
-       "t": "Google'da \"reklama agentligi\" bo'yicha topilish"
+       "t": "Avtomatik ishga tushadigan og'ir video",
+       "d": "Telefonda sahifa sekin ochiladi va odam keyslargacha yetib bormaydi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Ruxsatsiz qo'yilgan mijoz logotiplari",
+       "d": "Mijoz e'tiroz bildirsa, logotipni olib tashlashga to'g'ri keladi, obro'ga esa putur yetadi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Faqat telefon raqami bor, brif shakli yo'q",
+       "d": "Ish vaqtidan keyin kirgan buyurtmachi so'rov qoldira olmaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Sayt reklama agentligi uchun nimani qilmaydi?"
     },
     {
      "k": "p",
-     "text": "Reklama agentligi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Xizmatlar va so'rov qoldirish — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi xizmatlar va so'rov qoldirish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"reklama agentligi\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"reklama agentligi\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Xizmatlar va so'rov qoldirish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Reklama agentligi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, xizmatlar va so'rov qoldirish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Reklama agentligi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, xizmatlar va so'rov qoldirish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga xizmatlar va so'rov qoldirish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt yirik mijozni o'zi olib kelmaydi: katta byudjetlar odatda tavsiya, taqdimot va tender orqali taqsimlanadi. Sayt bu jarayonda tayanch bo'ladi, lekin uning o'rnini bosmaydi. Agentlik ikki-uchta doimiy mijoz bilan to'liq band bo'lib, o'sishni rejalashtirmayotgan bo'lsa, saytni keyinga qoldirsa bo'ladi. Ko'rsatishga arziydigan va mijoz e'lon qilishga rozi bo'lgan keyslar hali bo'lmasa, avval ularni to'plang: keyssiz agentlik sayti bo'sh vitrinaga o'xshaydi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Reklama agentligi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, xizmatlar va so'rov qoldirish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Reklama agentligi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Keyslarni o'zingiz qo'shib borishingiz uchun boshqaruv panelli variant 18 mln so'mdan boshlanadi. Individual dizayn narxi kelishuv asosida belgilanadi. Yakuniy summa sahifalar soni va funksiyalarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"reklama agentligi\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Keyslarda raqamlarni ko'rsatish shartmi?",
+       "a": "Shart emas, lekin raqamlarni faqat mijozning roziligi bilan e'lon qilish mumkin. Ruxsat bo'lmasa, vazifa va bajarilgan ishni tasvirlang: nechta joy, qaysi formatlar, kampaniya qancha davom etgan. Aniq tasvir umumiy maqtovdan ko'ra ishonarliroq. O'ylab topilgan natijalar esa birinchi uchrashuvdayoq fosh bo'ladi."
       },
       {
-       "q": "Saytda xizmatlar va so'rov qoldirish imkoniyati bo'ladimi?",
-       "a": "Ha, xizmatlar va so'rov qoldirish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Bilbordlar ro'yxatini saytga joylash mumkinmi?",
+       "a": "Ha. Manzilli dasturni filtrli katalog ko'rinishida chiqarish mumkin: tuman, o'lcham, tomon, joyning surati va xaritadagi nuqta. Mijoz o'ziga kerakli joylarni belgilab, so'rov yuboradi. Bu standart korporativ saytga qo'shimcha funksiya, shuning uchun uning hajmi va narxi loyiha boshida kelishiladi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Saytning ingliz tilidagi versiyasi kerakmi?",
+       "a": "Xalqaro brendlar yoki xorijiy kompaniyalar bilan ishlasangiz, kerak. Bozorga kirayotgan va mahalliy pudratchi qidirayotgan kompaniya sahifani rus yoki ingliz tilida o'qiy oladi. Innosoft Systems saytlarni o'zbek, rus va ingliz tillarida tayyorlaydi; tillarni birdaniga yoki bosqichma-bosqich qo'shish mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Keyingi qadam uchun sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "UX/UI dizayn",
+       "href": "/uz/xizmatlar/ux-ui-dizayn"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Reklama agentligi uchun sayt",
-    "Reklama agentligi sayt yasash",
-    "Reklama agentligi veb-sayt",
-    "reklama agentligi",
-    "Reklama agentligi SEO"
+    "reklama agentligi uchun sayt",
+    "reklama agentligi sayti narxi",
+    "agentlik uchun korporativ sayt",
+    "reklama agentligi portfolio sayti",
+    "tashqi reklama kompaniyasi sayti"
    ]
   },
   "ru": {
-   "title": "Зачем сайт рекламному агентству? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт рекламному агентству? Доверие клиентов, услуги и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт рекламному агентству? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт рекламному агентству? Доверие клиентов, услуги и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем рекламному агентству сайт?",
+   "excerpt": "План запуска сайта рекламного агентства за три недели: сбор кейсов, страницы услуг, форма брифа, цена и типичные ошибки агентских сайтов.",
+   "metaTitle": "Зачем рекламному агентству сайт: план на 3 недели",
+   "metaDescription": "Корпоративный сайт для рекламного агентства: кейсы, страницы услуг, форма брифа. От 8 млн сум, готов за 2–3 недели. План запуска по неделям.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт рекламному агентству? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Рекламное агентство» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «рекламное агентство» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт рекламному агентству и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем рекламному агентству сайт",
+   "lead": "Руководитель отдела маркетинга, который выбирает рекламное агентство, обычно сравнивает трёх-четырёх подрядчиков и у каждого запрашивает коммерческое предложение. Но сначала он заходит на сайт: открывает кейсы, смотрит список клиентов, ищет среди услуг нужную. Если сайт пустой или устарел, агентство может не попасть в число кандидатов. Ниже — план запуска сайта за три недели, этап за этапом.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен рекламному агентству, чтобы показывать свою работу и принимать брифы. Заказчик запрашивает предложение, когда видит кейс из своей отрасли, точный состав услуги и минимальный бюджет; если не видит — переходит к следующему агентству. У сайта агентства есть ещё одна задача: он сам служит образцом работы. Слабый дизайн сводит на нет любые слова о креативной команде. Подходящий тип — [корпоративный сайт для рекламного агентства](/ru/uslugi/korporativnye-sayty): отдельная страница для каждой услуги, раздел кейсов и форма брифа. В Innosoft Systems он стоит от 8 млн сум и готов через 2–3 недели; вариант с панелью управления, в которой вы сами добавляете кейсы, стоит от 18 млн сум. Сайт не выиграет тендер и не заменит личное знакомство, но и клиент, пришедший по рекомендации, сначала проверяет вас по сайту."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Как заказчик выбирает рекламное агентство?"
+    },
+    {
+     "k": "p",
+     "text": "Клиент агентства — бизнес: предприниматель, руководитель отдела маркетинга или представитель компании, которая выходит на рынок Узбекистана. Он спрашивает знакомых, смотрит работы в Instagram и Telegram, а в Google и Яндексе набирает конкретную услугу: «рекламное агентство Ташкент», «аренда билбордов цена», «изготовление вывески», «SMM-продвижение». Обратите внимание: человек часто ищет не «агентство», а одну услугу. Поэтому одной общей страницы мало: нужна отдельная страница под каждое направление. Тем, кто занимается наружной рекламой и производством, помогает и карточка в Google Maps, Яндекс Картах и 2GIS: клиент может приехать в цех и посмотреть образцы."
+    },
+    {
+     "k": "h2",
+     "text": "Подготовительный этап: какая услуга и для какого клиента"
+    },
+    {
+     "k": "p",
+     "text": "До начала работы над сайтом сформулируйте одной фразой, в чём агентство сильно. Слова «агентство полного цикла» есть почти на каждом сайте и заказчику ничего не говорят. Разделите направления: наружная реклама, интернет-реклама и SMM, видео и креатив, полиграфия и вывески. Каждому отведите страницу и напишите на ней, что входит в услугу, из каких этапов состоит работа и каков минимальный бюджет. Минимальный бюджет важен: если его не указать, менеджеры тратят время на запросы, объём которых вам не подходит."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 1: собираем кейсы и получаем разрешения клиентов"
+    },
+    {
+     "k": "p",
+     "text": "Больше всего времени при подготовке сайта агентства обычно занимают кейсы, а подготовить их можете только вы. В первую неделю выберите пять-восемь проектов и соберите по каждому следующее."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Задача",
+       "d": "С чем пришёл клиент: новый продукт, открытие филиала, сезонная акция."
+      },
+      {
+       "t": "Что сделано",
+       "d": "Какие рекламные носители, сколько поверхностей, какой креатив; с фотографиями и видео."
+      },
+      {
+       "t": "Результат",
+       "d": "Только цифры, согласованные с клиентом; если согласия нет, опишите результат словами."
+      },
+      {
+       "t": "Разрешение клиента",
+       "d": "Письменное согласие на публикацию логотипа и деталей проекта."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "На этой же неделе утверждается направление дизайна. Креативному агентству стоит заказать [индивидуальный дизайн сайта](/ru/uslugi/ux-ui-dizayn): шаблонный вид противоречит словам «мы думаем иначе»."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 2: страницы услуг и форма брифа"
+    },
+    {
+     "k": "p",
+     "text": "На второй неделе собирают страницы. Кроме страниц услуг и кейсов, сайту агентства нужна страница команды: заказчик хочет знать, кто будет вести проект. Если вы работаете с наружной рекламой, адресную программу, то есть список билбордов, можно вывести каталогом с фильтром: район, размер, сторона, фотография места. Главный элемент — форма брифа. В ней указываются задача, примерный диапазон бюджета и срок, есть поле для файла. Тогда уже при первом звонке менеджер не выясняет, что нужно, а обсуждает с клиентом конкретное предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 3: интеграции, проверка и запуск"
+    },
+    {
+     "k": "p",
+     "text": "Форму настраивают так, чтобы бриф приходил в Telegram-группу менеджеров; если запросы ведут несколько менеджеров, логично связать форму с CRM. Google Analytics и Яндекс Метрика обязательны: агентство, которое продаёт рекламу, должно знать, кто и откуда пришёл на его собственный сайт. Чтобы показать расположение билбордов, подключается карта. Онлайн-оплата и корзина не нужны: юридические лица обычно платят по договору и счёту. Перед запуском проверьте, не замедляют ли страницу на телефоне шоурил и другие тяжёлые видео, — на сайтах агентств это встречается часто."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт агентства и когда нужен вариант дороже?"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт стоит от 8 млн сум, срок — 2–3 недели. Вариант с панелью управления стоит от 18 млн сум: агентству он почти необходим, ведь новые кейсы должны появляться каждый месяц, а обращаться ради этого к программисту неудобно. Стоимость индивидуального дизайна определяется по договорённости. Небольшая мастерская с одной услугой, например цех по изготовлению вывесок, может начать с лендинга от 4 млн сум. Если для потока запросов нужна отдельная CRM-система, она стоит от 25 млн сум. Все варианты собраны [на странице цен](/ru/tseny); консультация бесплатная."
+    },
+    {
+     "k": "h2",
+     "text": "После запуска: работа с первыми запросами"
+    },
+    {
+     "k": "p",
+     "text": "Когда сайт запущен, поставьте ссылку в коммерческие предложения, в подпись электронной почты и в профили в соцсетях: клиент, который пришёл по рекомендации, тоже проверяет вас здесь. Страницам услуг нужно время, чтобы появиться в поиске; ускорить это помогают работа над SEO или контекстная реклама. В первый месяц установите порядок ответа на бриф: кто его принимает и в течение скольких часов даётся ответ. Записывайте, с какой страницы пришёл каждый запрос, — так станет понятно, какая услуга и какой кейс приводят больше обращений."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах рекламных агентств"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Портфолио без задачи и результата",
+       "d": "Подборка красивых картинок не показывает, как агентство решило проблему клиента."
       },
       {
-       "t": "Услуги и заявка — удобство для клиента"
+       "t": "Последний кейс двухлетней давности",
+       "d": "Заказчик не понимает, работает ли агентство сейчас."
       },
       {
-       "t": "Поиск в Google по запросу «рекламное агентство»"
+       "t": "Тяжёлое видео с автозапуском",
+       "d": "На телефоне страница открывается медленно, и до кейсов человек не доходит."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Логотипы клиентов без разрешения",
+       "d": "Если клиент возразит, логотип придётся убрать, а репутация пострадает."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Есть только телефон, формы брифа нет",
+       "d": "Заказчик, который зашёл после рабочего дня, не может оставить запрос."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Чего сайт не сделает для рекламного агентства?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Рекламное агентство» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
-    },
-    {
-     "k": "h2",
-     "text": "Услуги и заявка — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «услуги и заявка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «рекламное агентство»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «рекламное агентство» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Услуги и заявка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Рекламное агентство», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, услуги и заявка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, услуги и заявка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «услуги и заявка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт сам не приведёт крупного клиента: большие бюджеты обычно распределяются через рекомендации, презентации и тендеры. Сайт в этом процессе служит опорой, но не заменяет его. Если агентство полностью загружено двумя-тремя постоянными клиентами и расти не планирует, с сайтом можно подождать. Если кейсов, которые стоит показать и на публикацию которых клиент согласился, пока нет, сначала соберите их: сайт агентства без кейсов похож на пустую витрину."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт рекламному агентству?",
-       "a": "Цена зависит от числа страниц, функции «услуги и заявка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для рекламного агентства?",
+       "a": "В Innosoft Systems корпоративный сайт стоит от 8 млн сум и готов через 2–3 недели. Вариант с панелью управления, в которой вы сами добавляете кейсы, стоит от 18 млн сум. Стоимость индивидуального дизайна определяется по договорённости. Итоговая сумма зависит от числа страниц и функций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «рекламное агентство» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Обязательно ли показывать цифры в кейсах?",
+       "a": "Не обязательно. Публиковать цифры можно только с согласия клиента. Если разрешения нет, опишите задачу и сделанную работу: сколько поверхностей, какие форматы, сколько длилась кампания. Точное описание убеждает лучше общих похвал. А выдуманные результаты вскрываются уже на первой встрече."
       },
       {
-       "q": "Будет ли на сайте «услуги и заявка»?",
-       "a": "Да, мы подключим «услуги и заявка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли разместить на сайте список билбордов?",
+       "a": "Да. Адресную программу можно вывести в виде каталога с фильтром: район, размер, сторона, фотография места и точка на карте. Клиент отмечает нужные поверхности и отправляет запрос. Это дополнительная функция к стандартному корпоративному сайту, поэтому её объём и цена согласовываются в начале проекта."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Нужна ли сайту английская версия?",
+       "a": "Если вы работаете с международными брендами или иностранными компаниями, нужна. Компания, которая выходит на рынок и ищет местного подрядчика, сможет прочитать страницу на русском или английском. Innosoft Systems делает сайты на узбекском, русском и английском языках; языки можно добавить сразу или поэтапно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Страницы для следующего шага",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "UX/UI-дизайн",
+       "href": "/ru/uslugi/ux-ui-dizayn"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт рекламному агентству",
-    "создание сайта рекламному агентству",
-    "Рекламное агентство сайт",
-    "рекламное агентство",
-    "SEO рекламному агентству"
+    "сайт для рекламного агентства",
+    "сайт рекламного агентства цена",
+    "корпоративный сайт агентства",
+    "сайт-портфолио рекламного агентства",
+    "сайт для компании наружной рекламы"
    ]
   },
   "en": {
    "title": "Why does an advertising agency need a website?",
-   "excerpt": "Why does an advertising agency need a website? Customer trust, services and request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an advertising agency need a website?",
-   "metaDescription": "Why does an advertising agency need a website? Customer trust, services and request, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A three-week launch plan for an advertising agency website: collecting case studies, service pages, a brief form, the price and typical mistakes on agency sites.",
+   "metaTitle": "Why an advertising agency needs a website: 3-week plan",
+   "metaDescription": "A corporate website for an advertising agency: case studies, service pages, a brief form. From 8 million UZS, ready in 2–3 weeks. A week-by-week plan.",
    "category": "Business & digital",
-   "coverAlt": "Why does an advertising agency need a website?",
-   "lead": "Owners of an advertising agency often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"ad agency Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an advertising agency and why it is essential today.",
+   "coverAlt": "Article cover: Why does an advertising agency need a website",
+   "lead": "A marketing manager choosing an advertising agency usually compares three or four contractors and asks each for a proposal. Before that, they open the website: they read the case studies, look at the client list and search the services for the one they need. If the site is empty or out of date, the agency may not make the shortlist. Below is a plan for launching a site in three weeks, stage by stage.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "An advertising agency needs a website to show its work and to receive briefs. A client asks for a proposal after seeing a case study from their own industry, the exact scope of a service and a minimum budget; without these, they move on to the next agency. An agency's site has one more job: it is itself a sample of the work. Weak design cancels out anything said about a creative team. The right type is [a corporate website for an advertising agency](/en/services/corporate-websites), with a separate page for each service, a case studies section and a brief form. At Innosoft Systems it starts from 8 million UZS and is ready in 2–3 weeks; the version with an admin panel, so that you can add case studies yourself, starts from 18 million UZS. A site will not win a tender or replace a personal introduction, but even a client who comes through a recommendation checks your site first."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "How does a client choose an advertising agency?"
+    },
+    {
+     "k": "p",
+     "text": "An agency's client is a business: an owner, a head of marketing or a representative of a company entering the Uzbek market. They ask people they know, look at work on Instagram and Telegram, and type a specific service into Google and Yandex: \"reklamnoe agentstvo Tashkent\" (advertising agency in Tashkent), \"bilbord ijarasi narxi\" (billboard rental price), \"izgotovlenie vyveski\" (signage production), \"SMM services\". Note that people often search for a single service and not for \"an agency\". One general page is therefore not enough; each line of work needs its own page. For those in outdoor advertising and production, a listing on Google Maps, Yandex Maps and 2GIS helps too, because a client may visit the workshop to see samples."
+    },
+    {
+     "k": "h2",
+     "text": "The preparation stage: which service, for which client"
+    },
+    {
+     "k": "p",
+     "text": "Before work on the site begins, say in one sentence what the agency is strong at. The words \"full-service agency\" appear on almost every site and tell the client nothing. Separate the lines of work: outdoor advertising, online advertising and SMM, video and creative, printing and signage. Give each one a page and state on it what the service includes, which stages the work goes through and what the minimum budget is. The minimum budget matters: without it, managers spend time on requests whose size does not suit you."
+    },
+    {
+     "k": "h2",
+     "text": "Week 1: collecting case studies and client permissions"
+    },
+    {
+     "k": "p",
+     "text": "Case studies usually take the most time when an agency site is prepared, and only you can prepare them. In the first week, choose five to eight projects and collect the following for each."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "The task",
+       "d": "What the client came with: a new product, a branch opening, a seasonal promotion."
+      },
+      {
+       "t": "The work done",
+       "d": "Which advertising media, how many locations, what creative; with photos and video."
+      },
+      {
+       "t": "The result",
+       "d": "Only figures agreed with the client; without consent, describe the result in words."
+      },
+      {
+       "t": "The client's permission",
+       "d": "Written consent to publish the logo and the project details."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The design direction is approved in the same week. A creative agency should order [a custom website design](/en/services/ux-ui-design): a template look contradicts the words \"we think differently\"."
+    },
+    {
+     "k": "h2",
+     "text": "Week 2: service pages and the brief form"
+    },
+    {
+     "k": "p",
+     "text": "In the second week the pages are assembled. Besides service pages and case studies, an agency site needs a team page: the client wants to know who will run the project. If you work in outdoor advertising, your list of billboards can be presented as a catalogue with a filter: district, size, side and a photo of the location. The key element is the brief form. It has fields for the task, an approximate budget range, the deadline and a file attachment. On the first call the manager then discusses a specific proposal with the client instead of asking what is needed."
+    },
+    {
+     "k": "h2",
+     "text": "Week 3: integrations, testing and launch"
+    },
+    {
+     "k": "p",
+     "text": "The brief is set up to arrive in the managers' Telegram group; if several managers handle requests, it makes sense to connect the form to a CRM. Google Analytics and Yandex Metrika are a must: an agency that sells advertising should know who came to its own site and from where. A map is connected to show billboard locations. Online payment and a cart are not needed: companies usually pay under a contract and by invoice. Before launch, check that the showreel and other heavy videos do not slow the page down on a phone, which is common on agency sites."
+    },
+    {
+     "k": "h2",
+     "text": "How much does an agency website cost, and when is a higher tier needed?"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel starts from 18 million UZS; for an agency it is almost a necessity, because new case studies should appear every month and calling a developer each time is inconvenient. Custom design is quoted separately. A small workshop with one service, such as a signage maker, can start with a landing page from 4 million UZS. If the volume of requests calls for a separate CRM system, it starts from 25 million UZS. All of this is set out on [our pricing page](/en/pricing); the consultation is free."
+    },
+    {
+     "k": "h2",
+     "text": "After launch: working with the first requests"
+    },
+    {
+     "k": "p",
+     "text": "Once the site is live, put the link in your proposals, your email signature and your social media profiles: a client who comes through a recommendation checks you here too. Service pages need time to appear in search; SEO work or search advertising can speed this up. In the first month, set a routine for answering briefs: who receives them and within how many hours a reply goes out. Record which page each request came from, and you will see which service and which case study bring more enquiries."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on advertising agency websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "A portfolio with no task and no result",
+       "d": "A set of attractive pictures does not show how the agency solved the client's problem."
       },
       {
-       "t": "Services and request — convenience for the client"
+       "t": "The latest case study is two years old",
+       "d": "The client cannot tell whether the agency is still active."
       },
       {
-       "t": "Being found on Google for \"ad agency Tashkent\""
+       "t": "A heavy video that plays automatically",
+       "d": "On a phone the page opens slowly and the visitor never reaches the case studies."
       },
       {
-       "t": "Process automation"
+       "t": "Client logos used without permission",
+       "d": "If the client objects, the logo has to be removed and the agency's reputation suffers."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Only a phone number and no brief form",
+       "d": "A client who visits after working hours cannot submit a request."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "What will a website not do for an advertising agency?"
     },
     {
      "k": "p",
-     "text": "Before choosing an advertising agency, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
-    },
-    {
-     "k": "h2",
-     "text": "Services and request — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"services and request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"ad agency Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"ad agency Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Services and request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an advertising agency that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, services and request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, services and request or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add services and request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A site will not bring in a large client by itself: big budgets are usually awarded through recommendations, presentations and tenders. The site supports that process and does not replace it. If the agency is fully occupied with two or three long-term clients and does not plan to grow, the site can wait. If you do not yet have case studies that are worth showing and that clients have agreed to let you publish, collect them first: an agency site without case studies looks like an empty shop window."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an advertising agency cost?",
-       "a": "The price depends on the number of pages, the \"services and request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website starts from 8 million UZS and is ready in 2–3 weeks. The version with an admin panel, so that you can add case studies yourself, starts from 18 million UZS. Custom design is quoted separately. The final amount depends on the number of pages and functions."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"ad agency Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Do case studies have to include figures?",
+       "a": "No, and figures may be published only with the client's consent. If there is no permission, describe the task and the work done: how many locations, which formats, how long the campaign ran. A precise description is more convincing than general praise. Invented results, on the other hand, come to light at the very first meeting."
       },
       {
-       "q": "Will the site have services and request?",
-       "a": "Yes, we add services and request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can a list of billboards be placed on the site?",
+       "a": "Yes. Your billboard inventory can be presented as a catalogue with a filter: district, size, side, a photo of the location and a point on the map. The client marks the locations they need and sends a request. This is an additional function on top of a standard corporate website, so its scope and price are agreed at the start of the project."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Does the site need an English version?",
+       "a": "If you work with international brands or foreign companies, yes. A company that is entering the market and looking for a local contractor will be able to read the page in Russian or English. Innosoft Systems builds sites in Uzbek, Russian and English; the languages can be added all at once or in stages."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Pages for the next step",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "UX/UI design",
+       "href": "/en/services/ux-ui-design"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an advertising agency",
     "advertising agency website",
-    "ad agency Tashkent",
-    "advertising agency SEO",
-    "advertising agency online"
+    "website for an ad agency in Tashkent",
+    "agency portfolio website",
+    "outdoor advertising company website",
+    "advertising agency website cost"
    ]
   }
  }

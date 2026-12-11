@@ -6,7 +6,8 @@
   "en": "why-jewelry-store-needs-a-website"
  },
  "date": "2026-06-24",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,866 +17,555 @@
  ],
  "content": {
   "uz": {
-   "title": "Zargarlik do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Zargarlik do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va individual buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Zargarlik do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Zargarlik do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va individual buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Zargarlik do'koniga nega veb-sayt kerak?",
+   "excerpt": "Zargarlik do'koni sayti har bir taqinchoqni probasi, vazni va narxi bilan ko'rsatadi, onlayn buyurtma va do'konda taqib ko'rish uchun bronni qabul qiladi.",
+   "metaTitle": "Zargarlik do'koniga nega sayt kerak: sahifalar, narx",
+   "metaDescription": "Zargarlik do'koni saytida nima bo'lishi kerak: filtrli katalog, proba va vazn, to'lov, do'konda taqib ko'rish uchun bron. Internet-do'kon 15 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Zargarlik do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Zargarlik do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"zargarlik Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Zargarlik do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Zargarlik do'koniga nega veb-sayt kerak",
+   "lead": "Tilla taqinchoq olmoqchi bo'lgan odam do'konga borishdan oldin Instagramda suratlarni ko'radi va direktga «necha gramm, probasi qanaqa, narxi qancha» deb yozadi. Sotuvchi bu savollarga kuniga o'nlab marta javob beradi, peshtaxta oldidagi xaridor esa kutib turadi. Javob kechiksa, odam boshqa do'konning sahifasiga o'tib ketadi. Saytda bu ma'lumot har bir taqinchoqning yonida turadi va xaridor do'konga nimani ko'rmoqchi ekanini bilib keladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Zargarlik do'koniga sayt mahsulotni to'liq ma'lumoti bilan ko'rsatish va buyurtmani kecha-yu kunduz qabul qilish uchun kerak: har bir taqinchoqning probasi, vazni, o'lchami va narxi yozilgan bo'ladi, xaridor esa uni onlayn sotib oladi yoki do'konda taqib ko'rish uchun band qilib qo'yadi. Buning uchun [zargarlik buyumlari internet-do'koni](/uz/xizmatlar/internet-dukonlar) kerak: filtrli katalog, mahsulot kartochkasi, savat, Payme, Click yoki Uzum orqali to'lov, yetkazib berish shartlari. Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi; kengaytirilgan varianti 30 mln so'mdan. Qimmat taqinchoqni xaridorlar odatda baribir do'konda ko'rib oladi, shuning uchun saytning ikkinchi vazifasi — odamni do'konga tayyor holda olib kelish. Quyida bunday saytning har bir sahifasida nima bo'lishi kerakligini ko'rib chiqamiz."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Katalog: proba, vazn va o'lcham bo'yicha filtrlar"
+    },
+    {
+     "k": "p",
+     "text": "Zargarlik do'konida yuzlab, ba'zan minglab buyum bo'ladi va ularni bitta lentada varaqlab chiqishning iloji yo'q. Katalog avval turlarga bo'linadi: uzuklar, sirg'alar, zanjirlar, bilaguzuklar, to'plamlar. Bo'lim ichida xaridor filtrlar yordamida tanlaydi: metall va uning rangi, proba, vazn oralig'i, tosh turi, uzuk o'lchami, narx oralig'i. «Besh grammgacha sirg'a» yoki «o'n yettinchi o'lchamdagi uzuk» qidirayotgan odam yuzta keraksiz suratni ko'rmasdan o'ziga mosini topadi."
+    },
+    {
+     "k": "h2",
+     "text": "Taqinchoq kartochkasi: xaridor qo'liga olmasdan turib nimani bilishi kerak"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Proba va metall",
+       "d": "Sariq, oq yoki qizil oltin, kumush; proba raqami aniq yozilgan."
       },
       {
-       "t": "Katalog va individual buyurtma — mijoz uchun qulaylik"
+       "t": "Vazni grammda",
+       "d": "Toshli va toshsiz vazn farq qilsa, ikkalasi ham ko'rsatiladi."
       },
       {
-       "t": "Google'da \"zargarlik Toshkent\" bo'yicha topilish"
+       "t": "O'lcham",
+       "d": "Uzuk o'lchami, zanjir va bilaguzuk uzunligi; mavjud o'lchamlar ro'yxati."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Tosh haqida ma'lumot",
+       "d": "Qanday tosh, nechta, tabiiymi yoki sun'iymi — xaridor buni aniq bilishi kerak."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Qo'ldagi surat va yaqin kadr",
+       "d": "Buyumning haqiqiy kattaligini u qo'lda yoki quloqda turgan surat ko'rsatadi."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Proba tamg'asi va sertifikat haqidagi ma'lumot amaldagi talablarga mos yozilishi kerak; matnni e'lon qilishdan oldin o'zingiz tekshirib chiqing."
+    },
+    {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Narx oltin narxiga qarab o'zgaradi: uni saytda qanday yuritish kerak"
     },
     {
      "k": "p",
-     "text": "Zargarlik do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Tilla buyumning narxi ko'pincha gramm hisobida belgilanadi va oltin narxi bilan birga o'zgaradi. Shu sababli ko'p do'konlar saytga narx yozishdan qochadi va «narxini so'rang» deb qo'yadi. Xaridor esa so'ramaydi, narx ko'rinib turgan joyga o'tib ketadi. Yechim bor: boshqaruv panelida har bir proba uchun bir gramm narxi kiritiladi, sayt esa buyum narxini vazniga qarab o'zi hisoblaydigan qilib sozlanadi. Oltin narxi o'zgarganda bitta raqamni yangilaysiz va butun katalog qayta hisoblanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Nikoh uzuklari va to'y to'plamlari uchun alohida sahifa"
+    },
+    {
+     "k": "p",
+     "text": "To'yga tayyorgarlik — zargarlik do'konidan xarid qilishning asosiy sabablaridan biri: nikoh uzuklari, kelin uchun to'plam, sovg'alar. Bunday xaridorga umumiy katalog emas, tayyor tanlov kerak: juft nikoh uzuklari, sirg'a, uzuk va zanjirdan iborat to'plamlar, narx oralig'i bo'yicha guruhlangan holda. Shu sahifaning o'zida uzuk o'lchamini uyda qanday aniqlash, gravirovka qilinish-qilinmasligi va buyurtma necha kunda tayyor bo'lishi yoziladi. Qidiruvga «nikoh uzuklari Toshkent» deb yozgan odam aynan shu sahifaga tushishi kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Savat, to'lov va «Taqib ko'rish uchun band qilish» tugmasi"
+    },
+    {
+     "k": "p",
+     "text": "Arzonroq buyumlarni — kumush taqinchoq, yengil sirg'a, sovg'abop kulonni — xaridor onlayn sotib olishga tayyor. Ular uchun savat va Payme, Click yoki Uzum orqali to'lov ishlaydi. Qimmat buyumlar kartochkasiga ikkinchi tugma qo'shiladi: «Taqib ko'rish uchun band qilish». Xaridor filial va kunni tanlaydi, sotuvchi buyumni chetga olib qo'yadi. Buyurtma yoki bron haqidagi xabar sotuvchilarga [buyurtmalar uchun Telegram bot](/uz/xizmatlar/telegram-botlar) orqali darhol kelishi mumkin; bot narxi kelishuv asosida belgilanadi. Muddatli to'lov asosida sotsangiz, uning shartlarini ham shu yerda tushuntiring."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Muhim",
+     "text": "Zargarlik buyumi ko'pincha bitta nusxada bo'ladi. Do'konda sotilgan uzuk saytda qolib ketsa, uning pulini onlayn to'lagan xaridorga rad javobi berishga to'g'ri keladi. Qoldiqlarni 1C yoki ombor hisobi bilan sinxronlashni yoki sotilgan buyum shu kuniyoq saytdan olib tashlanadigan tartibni oldindan o'ylab qo'ying."
     },
     {
      "k": "h2",
-     "text": "Katalog va individual buyurtma — mijoz uchun qulaylik"
+     "text": "Eski tillani almashtirish, buyurtma asosida yasash va ta'mirlash sahifalari"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog va individual buyurtma imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Ko'p zargarlik do'konlari faqat tayyor buyum sotmaydi: eski tillani yangisiga almashtiradi, eskiz bo'yicha taqinchoq yasaydi, uzuk o'lchamini o'zgartiradi, zanjirlarni ta'mirlaydi. Instagramda bu xizmatlar ko'rinmaydi, odamlar esa ularni qidiradi. Har biriga qisqa sahifa oching: almashtirishda tilla qanday baholanadi, buyurtma necha kunda tayyor bo'ladi, ta'mirga nimalar qabul qilinadi. Sahifa ostiga so'rov shaklini qo'ying: odam buyumning suratini yuborib, dastlabki maslahat oladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"zargarlik Toshkent\" bo'yicha topilish"
+     "text": "Xaridor zargarlik do'konini qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"zargarlik Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Taqinchoq avvalo ko'z bilan tanlanadi, shuning uchun Instagram va Telegram kanal bu sohada asosiy vitrina bo'lib qoladi. Lekin aniq bir narsani qidirayotgan odam Google va Yandex'ga yozadi: «tilla uzuk narxi», «nikoh uzuklari Toshkent», «kumush sirg'a onlayn», «tilla zanjir 585 proba». Bunday so'rovlarga filtrli katalog va narxi yozilgan kartochkalar javob beradi. Do'konga bormoqchi bo'lgan odam manzil va ish vaqtini Google Maps, Yandex Maps va 2GISda tekshiradi — kartochkadagi havola saytga olib borsin. Marketpleyslarda ham sotish mumkin, lekin u yerda siz boshqa sotuvchilar bilan bir qatorda turasiz, o'z saytingizda esa xaridor faqat sizning buyumlaringizni ko'radi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Zargarlik internet-do'koni qancha turadi va qachon tayyor bo'ladi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog va individual buyurtma, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Katalog, savat va onlayn to'lovga ega internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Gramm narxi bo'yicha avtomatik hisob, qoldiqlarni 1C bilan sinxronlash, bir necha filial va uch til kerak bo'lsa, kengaytirilgan variant mos keladi — 30 mln so'mdan. Assortimenti kichik do'kon onlayn sotuvsiz, katalog va bron shakli bor korporativ saytdan boshlashi mumkin: 8 mln so'mdan, 2–3 hafta. Variantlarni [internet-do'kon va saytlar narxlari](/uz/narxlar) sahifasida solishtirish mumkin. Muddat suratlarga ham bog'liq: har bir buyumni bir xil fonda va yaqindan suratga olish vaqt talab qiladi. Bepul maslahatda assortiment hajmi va hisob yuritish usulini aniqlab olamiz, shundan so'ng Innosoft Systems bir kun ichida aniq taklif beradi."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Zargarlik do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog va individual buyurtma, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Zargarlik do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Zargarlik saytlaridagi xatolar va saytning cheklovi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Narx o'rnida «direktga yozing»",
+       "d": "Instagramdagi odat saytga ko'chirilsa, saytning ma'nosi qolmaydi: xaridor narxni ko'rish uchun kirgan."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Sotilgan buyumlar katalogda turibdi",
+       "d": "Tanlagan uzugi yo'qligini bilgan xaridor qolgan narxlarga ham ishonmay qo'yadi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Haqiqiy buyumga o'xshamaydigan surat",
+       "d": "Kuchli retush yoki kompyuterda chizilgan tasvir buyum do'konda ko'rilganda hafsalani pir qiladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog va individual buyurtma yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga katalog va individual buyurtma imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Sayt taqib ko'rishning o'rnini bosmaydi: qimmat uzukni odamlar odatda barmog'iga taqib, og'irligini his qilib ko'rgach oladi. Shuning uchun sotuvning katta qismi onlaynga o'tishini kutmang — saytning asosiy ishi xaridorni do'konga tayyor holda olib kelish. Assortiment har kuni o'zgarsa va katalogni yuritadigan odam bo'lmasa, internet-do'kon tez eskiradi: bunday holda kichikroq saytdan boshlagan ma'qul."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Zargarlik do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog va individual buyurtma va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Tilla taqinchoqlarni onlayn sotib olishadimi?",
+       "a": "Arzonroq buyumlarni — kumush, yengil sirg'a, sovg'abop kulonni — onlayn olishadi. Qimmat taqinchoqni esa xaridor odatda do'konda ko'radi, lekin uni saytda tanlab, bron bilan keladi. Shuning uchun zargarlik saytida savat ham, «Taqib ko'rish uchun band qilish» tugmasi ham bo'lishi kerak."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"zargarlik Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Zargarlik do'koni uchun internet-do'kon qancha turadi?",
+       "a": "Innosoft Systems'da internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Gramm narxi bo'yicha avtomatik hisob, 1C bilan sinxronlash va bir necha filial kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan boshlanadi. Onlayn sotuvsiz katalog-sayt esa 8 mln so'mdan."
       },
       {
-       "q": "Saytda katalog va individual buyurtma imkoniyati bo'ladimi?",
-       "a": "Ha, katalog va individual buyurtma imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Narx har kuni o'zgaradi. Saytni qanday yangilab turaman?",
+       "a": "Har bir buyum narxini qo'lda o'zgartirish shart emas. Saytni shunday sozlash mumkinki, siz boshqaruv panelida har bir proba uchun bir gramm narxini kiritasiz, tizim esa buyum narxini vazniga qarab o'zi hisoblaydi. Toshli yoki ishi murakkab buyumlarga alohida narx qo'yiladi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Instagramda savdo yaxshi ketyapti. Sayt nima qo'shadi?",
+       "a": "Instagram buyumni ko'rsatadi, lekin unda proba va vazn bo'yicha filtr, savat va onlayn to'lov yo'q, eski postlarni topish esa qiyin. Sayt butun assortimentni tartibli saqlaydi va qidiruvdan kelgan xaridorga ko'rinadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Yana nimalarni ko'rish mumkin",
+     "items": [
+      {
+       "label": "Internet-do'kon yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Zargarlik do'koni uchun sayt",
-    "Zargarlik do'koni sayt yasash",
-    "Zargarlik do'koni veb-sayt",
-    "zargarlik Toshkent",
-    "Zargarlik do'koni SEO"
+    "zargarlik do'koni uchun sayt",
+    "zargarlik buyumlari internet-do'koni",
+    "tilla taqinchoqlar onlayn",
+    "nikoh uzuklari Toshkent",
+    "internet-do'kon narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт ювелирному магазину? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт ювелирному магазину? Доверие клиентов, каталог и индивидуальный заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт ювелирному магазину? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт ювелирному магазину? Доверие клиентов, каталог и индивидуальный заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему…",
+   "title": "Зачем ювелирному магазину нужен сайт?",
+   "excerpt": "Сайт ювелирного магазина показывает каждое украшение с пробой, весом и ценой, принимает онлайн-заказы и бронь для примерки. Какие страницы нужны и сколько это стоит.",
+   "metaTitle": "Зачем ювелирному магазину сайт: страницы и цена",
+   "metaDescription": "Что должно быть на сайте ювелирного магазина: каталог с фильтрами, проба и вес, оплата, бронь для примерки. Интернет-магазин — от 15 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт ювелирному магазину? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Ювелирный магазин» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «ювелирный Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт ювелирному магазину и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем ювелирному магазину нужен сайт",
+   "lead": "Тот, кто собирается купить золотое украшение, до похода в магазин смотрит фотографии в Instagram и пишет в директ: «Сколько граммов, какая проба, какая цена?» Продавец отвечает на эти вопросы десятки раз в день, а покупатель у прилавка ждёт. Если ответ задерживается, человек уходит на страницу другого магазина. На сайте эти сведения указаны рядом с каждым украшением, и покупатель приходит в магазин, уже зная, что хочет посмотреть.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен ювелирному магазину, чтобы показывать товар с полными сведениями и принимать заказы круглосуточно: у каждого украшения указаны проба, вес, размер и цена, а покупатель либо покупает его онлайн, либо бронирует, чтобы примерить в магазине. Для этого нужен [интернет-магазин ювелирных изделий](/ru/uslugi/internet-magazini): каталог с фильтрами, карточка товара, корзина, оплата через Payme, Click или Uzum, условия доставки. В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели; расширенный вариант — от 30 млн сум. Дорогое украшение покупатели обычно всё равно смотрят в магазине, поэтому вторая задача сайта — привести человека в магазин подготовленным. Ниже разберём, что должно быть на каждой странице такого сайта."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Каталог: фильтры по пробе, весу и размеру"
+    },
+    {
+     "k": "p",
+     "text": "В ювелирном магазине сотни, а иногда тысячи изделий, и пролистать их одной лентой невозможно. Сначала каталог делится по видам: кольца, серьги, цепи, браслеты, комплекты. Внутри раздела покупатель выбирает с помощью фильтров: металл и его цвет, проба, диапазон веса, вид камня, размер кольца, диапазон цен. Тот, кто ищет «серьги до пяти граммов» или «кольцо семнадцатого размера», находит подходящее, не просматривая сотню лишних фотографий."
+    },
+    {
+     "k": "h2",
+     "text": "Карточка украшения: что покупатель должен узнать, не взяв его в руки"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Проба и металл",
+       "d": "Жёлтое, белое или красное золото, серебро; номер пробы указан точно."
       },
       {
-       "t": "Каталог и индивидуальный заказ — удобство для клиента"
+       "t": "Вес в граммах",
+       "d": "Если вес с камнем и без камня различается, указываются оба."
       },
       {
-       "t": "Поиск в Google по запросу «ювелирный Ташкент»"
+       "t": "Размер",
+       "d": "Размер кольца, длина цепи и браслета; список размеров в наличии."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Сведения о камне",
+       "d": "Какой камень, сколько камней, природные они или искусственные — покупатель должен знать это точно."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Фото на руке и крупный план",
+       "d": "Настоящий размер изделия показывает кадр, где оно на руке или в ухе."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Сведения о пробирном клейме и сертификате должны быть написаны в соответствии с действующими требованиями; перед публикацией проверьте текст сами."
+    },
+    {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Цена меняется вместе с ценой золота: как вести её на сайте"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Ювелирный магазин» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Цена золотого изделия чаще всего считается за грамм и меняется вместе с ценой золота. Поэтому многие магазины избегают писать цену на сайте и ставят «цену уточняйте». А покупатель не уточняет — он уходит туда, где цена видна. Решение есть: в админ-панели вводится цена грамма по каждой пробе, а сайт настраивается так, чтобы он сам рассчитывал цену изделия по его весу. Когда цена золота меняется, вы обновляете одну цифру, и весь каталог пересчитывается."
+    },
+    {
+     "k": "h2",
+     "text": "Отдельная страница для обручальных колец и свадебных комплектов"
+    },
+    {
+     "k": "p",
+     "text": "Подготовка к свадьбе — один из главных поводов для покупки в ювелирном магазине: обручальные кольца, комплект для невесты, подарки. Такому покупателю нужен не общий каталог, а готовая подборка: парные обручальные кольца, комплекты из серёг, кольца и цепочки, сгруппированные по диапазонам цен. На этой же странице напишите, как определить размер кольца дома, делаете ли вы гравировку и за сколько дней готов заказ. Человек, который набрал в поиске «обручальные кольца Ташкент», должен попадать именно сюда."
+    },
+    {
+     "k": "h2",
+     "text": "Корзина, оплата и кнопка «Забронировать для примерки»"
+    },
+    {
+     "k": "p",
+     "text": "Недорогие изделия — серебро, лёгкие серьги, кулон в подарок — покупатель готов купить онлайн. Для них работают корзина и оплата через Payme, Click или Uzum. В карточку дорогих изделий добавляют вторую кнопку: «Забронировать для примерки». Покупатель выбирает филиал и день, а продавец откладывает изделие. Сообщение о заказе или брони может сразу приходить продавцам через [Telegram-бота для заказов](/ru/uslugi/telegram-boty); такой бот оценивается по договорённости. Если вы продаёте в рассрочку, объясните её условия здесь же."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Важно",
+     "text": "Ювелирное изделие часто существует в одном экземпляре. Если кольцо, проданное в магазине, остаётся на сайте, покупателю, который оплатил его онлайн, придётся отказывать. Заранее продумайте синхронизацию остатков с 1С или складским учётом либо порядок, при котором проданное изделие убирают с сайта в тот же день."
     },
     {
      "k": "h2",
-     "text": "Каталог и индивидуальный заказ — удобство для клиента"
+     "text": "Страницы обмена старого золота, изготовления на заказ и ремонта"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог и индивидуальный заказ» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Многие ювелирные магазины не только продают готовые изделия: они меняют старое золото на новое, изготавливают украшения по эскизу, меняют размер кольца, чинят цепочки. В Instagram этих услуг не видно, а люди их ищут. Заведите для каждой короткую страницу: как оценивается золото при обмене, за сколько дней готов заказ, что принимается в ремонт. Внизу страницы поставьте форму заявки: человек присылает фото изделия и получает предварительную консультацию."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «ювелирный Ташкент»"
+     "text": "Где покупатель ищет ювелирный магазин"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «ювелирный Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Украшение выбирают прежде всего глазами, поэтому Instagram и Telegram-канал остаются в этой сфере главной витриной. Но тот, кто ищет конкретную вещь, идёт в Google и Яндекс: «золотое кольцо цена», «обручальные кольца Ташкент», «серебряные серьги купить онлайн», «золотая цепочка 585 проба». На такие запросы отвечают каталог с фильтрами и карточки с ценой. Тот, кто собирается в магазин, проверяет адрес и часы работы в Google Maps, Яндекс Картах и 2GIS — пусть ссылка из карточки ведёт на сайт. Продавать можно и на маркетплейсах, но там вы стоите в одном ряду с другими продавцами, а на своём сайте покупатель видит только ваши изделия."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Сколько стоит ювелирный интернет-магазин и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог и индивидуальный заказ», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Интернет-магазин с каталогом, корзиной и онлайн-оплатой стоит от 15 млн сум и готов за 3–4 недели. Если нужны автоматический расчёт по цене грамма, синхронизация остатков с 1С, несколько филиалов и три языка, подойдёт расширенный вариант — от 30 млн сум. Магазин с небольшим ассортиментом может начать без онлайн-продаж, с корпоративного сайта с каталогом и формой брони: от 8 млн сум, 2–3 недели. Сравнить варианты можно на странице [с ценами на интернет-магазины и сайты](/ru/tseny). Срок зависит и от фотографий: чтобы снять каждое изделие на одинаковом фоне и крупным планом, нужно время. На бесплатной консультации мы уточняем объём ассортимента и то, как вы ведёте учёт, после чего Innosoft Systems в течение одного дня даёт конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Ювелирный магазин», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог и индивидуальный заказ, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки ювелирных сайтов и то, чего сайт не заменит"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Вместо цены — «пишите в директ»",
+       "d": "Если перенести привычку из Instagram на сайт, он теряет смысл: покупатель зашёл, чтобы увидеть цену."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Проданные изделия остаются в каталоге",
+       "d": "Узнав, что выбранного кольца нет, покупатель перестаёт доверять и остальным ценам."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Фото не похоже на настоящее изделие",
+       "d": "Сильная ретушь или компьютерный рендер оборачиваются разочарованием, когда вещь видят в магазине."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог и индивидуальный заказ или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог и индивидуальный заказ»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Кто поможет в этом деле?"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Примерку сайт не заменит: дорогое кольцо люди обычно покупают, надев его на палец и почувствовав вес. Поэтому не ждите, что большая часть продаж уйдёт в онлайн, — главная работа сайта в том, чтобы привести покупателя в магазин подготовленным. Если ассортимент меняется каждый день, а вести каталог некому, интернет-магазин быстро устареет: в таком случае лучше начать с сайта поменьше."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт ювелирному магазину?",
-       "a": "Цена зависит от числа страниц, функции «каталог и индивидуальный заказ» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Покупают ли золотые украшения онлайн?",
+       "a": "Недорогие изделия — серебро, лёгкие серьги, кулон в подарок — покупают онлайн. Дорогое украшение покупатель обычно смотрит в магазине, но выбирает его на сайте и приходит по брони. Поэтому на ювелирном сайте нужны и корзина, и кнопка «Забронировать для примерки»."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «ювелирный Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит интернет-магазин для ювелирного магазина?",
+       "a": "В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели. Если нужны автоматический расчёт по цене грамма, синхронизация с 1С и несколько филиалов, расширенный вариант стоит от 30 млн сум. Сайт-каталог без онлайн-продаж стоит от 8 млн сум."
       },
       {
-       "q": "Будет ли на сайте «каталог и индивидуальный заказ»?",
-       "a": "Да, мы подключим «каталог и индивидуальный заказ» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Цена меняется каждый день. Как обновлять сайт?",
+       "a": "Менять цену каждого изделия вручную не обязательно. Сайт можно настроить так, что вы вводите в админ-панели цену грамма по каждой пробе, а система сама рассчитывает цену изделия по его весу. Для изделий с камнями или сложной работы ставится отдельная цена."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "В Instagram продажи идут хорошо. Что добавит сайт?",
+       "a": "Instagram показывает изделие, но в нём нет фильтра по пробе и весу, корзины и онлайн-оплаты, а старые публикации трудно найти. Сайт хранит весь ассортимент в порядке и виден покупателю, который приходит из поиска."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Что ещё посмотреть",
+     "items": [
+      {
+       "label": "Разработка интернет-магазина",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт ювелирному магазину",
-    "создание сайта ювелирному магазину",
-    "Ювелирный магазин сайт",
-    "ювелирный Ташкент",
-    "SEO ювелирному магазину"
+    "сайт для ювелирного магазина",
+    "интернет-магазин ювелирных изделий",
+    "золотые украшения онлайн",
+    "обручальные кольца Ташкент",
+    "интернет-магазин цена"
    ]
   },
   "en": {
-   "title": "Why does a jewelry store need a website?",
-   "excerpt": "Why does a jewelry store need a website? Customer trust, catalog and custom orders, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a jewelry store need a website?",
-   "metaDescription": "Why does a jewelry store need a website? Customer trust, catalog and custom orders, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a jewellery shop need a website?",
+   "excerpt": "A jewellery shop website shows each piece with its fineness, weight and price and takes online orders and reservations for trying on in the shop. Pages and cost.",
+   "metaTitle": "Why a jewellery shop needs a website: pages, price",
+   "metaDescription": "What a jewellery shop website must contain: a filtered catalogue, fineness and weight, payment, reservations. An online store from 15 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a jewelry store need a website?",
-   "lead": "Owners of a jewelry store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"jewelry Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a jewelry store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a jewellery shop need a website",
+   "lead": "A person planning to buy gold jewellery looks at photos on Instagram before going to the shop and asks in direct messages: how many grams, what fineness, what price? The sales assistant answers these questions dozens of times a day while the customer at the counter waits. If the answer is slow, the person moves on to another shop's page. On a website this information sits next to every piece, and the customer arrives knowing what they want to see.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A jewellery shop needs a website to show its goods with full details and to take orders round the clock: every piece carries its fineness, weight, size and price, and the customer either buys it online or reserves it to try on in the shop. This takes [an online store for jewellery](/en/services/e-commerce): a catalogue with filters, a product page, a cart, payment through Payme, Click or Uzum, and delivery terms. At Innosoft Systems an online store starts from 15 million UZS and is ready in 3–4 weeks; the extended version starts from 30 million UZS. Customers usually still look at an expensive piece in the shop, so the site's second job is to bring the person to the shop prepared. Below we go through what each page of such a site should contain."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "Catalogue: filters by fineness, weight and size"
+    },
+    {
+     "k": "p",
+     "text": "A jewellery shop has hundreds and sometimes thousands of pieces, and scrolling through them in one feed is impossible. The catalogue is first divided by type: rings, earrings, chains, bracelets, sets. Inside a section the customer narrows the choice with filters: metal and its colour, fineness, weight range, type of stone, ring size, price range. Someone looking for earrings under five grams or a size seventeen ring finds a match without viewing a hundred irrelevant photos."
+    },
+    {
+     "k": "h2",
+     "text": "The product page: what the customer must learn without holding the piece"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Fineness and metal",
+       "d": "Yellow, white or red gold, or silver; the fineness mark stated exactly."
       },
       {
-       "t": "Catalog and custom orders — convenience for the client"
+       "t": "Weight in grams",
+       "d": "If the weight with and without the stone differs, both are given."
       },
       {
-       "t": "Being found on Google for \"jewelry Tashkent\""
+       "t": "Size",
+       "d": "Ring size, chain and bracelet length; the list of sizes in stock."
       },
       {
-       "t": "Process automation"
+       "t": "Details of the stone",
+       "d": "Which stone, how many, natural or synthetic: the customer must know this exactly."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "A photo on the hand and a close-up",
+       "d": "A shot of the piece on a hand or an ear shows its real size."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Information about the hallmark and the certificate must be worded in line with current requirements; check the text yourself before publishing."
+    },
+    {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The price follows the price of gold: how to manage it on the site"
     },
     {
      "k": "p",
-     "text": "Before choosing a jewelry store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "The price of a gold piece is most often calculated per gram and changes with the price of gold. That is why many shops avoid stating prices on the site and write 'ask for the price'. The customer does not ask and moves on to a shop that shows it. There is a solution: the price per gram for each fineness is entered in the admin panel, and the site is set up to calculate the price of each piece from its weight. When the gold price changes, you update one figure and the whole catalogue is recalculated."
+    },
+    {
+     "k": "h2",
+     "text": "A separate page for wedding rings and bridal sets"
+    },
+    {
+     "k": "p",
+     "text": "Wedding preparations are one of the main reasons for a purchase in a jewellery shop: wedding rings, a set for the bride, gifts. Such a customer needs a ready selection rather than the general catalogue: pairs of wedding rings and sets of earrings, a ring and a chain, grouped by price range. The same page explains how to measure a ring size at home, whether you do engraving and how many days an order takes. A person who typed 'nikoh uzuklari Toshkent' (wedding rings in Tashkent) into a search engine should land exactly here."
+    },
+    {
+     "k": "h2",
+     "text": "Cart, payment and a 'Reserve to try on' button"
+    },
+    {
+     "k": "p",
+     "text": "Customers are ready to buy inexpensive pieces online: silver, light earrings, a pendant as a gift. For these, a cart and payment through Payme, Click or Uzum work. For expensive pieces a second button is added to the product page: 'Reserve to try on'. The customer chooses a branch and a day, and the sales assistant sets the piece aside. A message about an order or a reservation can reach the sales staff at once through [a Telegram bot for orders](/en/services/telegram-bots); the bot is priced individually. If you sell in instalments, explain the terms here as well."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Important",
+     "text": "A piece of jewellery often exists as a single item. If a ring sold in the shop stays on the site, you will have to refuse the customer who paid for it online. Plan in advance either stock synchronisation with 1C or your warehouse records, or a routine in which a sold piece is removed from the site the same day."
     },
     {
      "k": "h2",
-     "text": "Catalog and custom orders — convenience for the client"
+     "text": "Pages for trading in old gold, custom orders and repairs"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog and custom orders\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Many jewellery shops do more than sell finished pieces: they exchange old gold for new, make jewellery from a sketch, resize rings and repair chains. These services are not visible on Instagram, yet people look for them. Give each one a short page: how the gold is valued in an exchange, how many days an order takes, what is accepted for repair. Put a request form at the bottom so that a person can send a photo of the piece and get a preliminary consultation."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"jewelry Tashkent\""
+     "text": "Where customers look for a jewellery shop"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"jewelry Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Jewellery is chosen with the eyes first, so Instagram and a Telegram channel remain the main shop window in this trade. But a person looking for a specific item types it into Google or Yandex: 'tilla uzuk narxi' (gold ring price), 'obruchalnye koltsa Tashkent' (wedding rings in Tashkent), 'zolotaya tsepochka 585 proba' (a 585 gold chain). A filtered catalogue and product pages with prices answer such queries. Someone planning a visit checks the address and opening hours on Google Maps, Yandex Maps and 2GIS, so let the link in the listing lead to the site. You can sell on marketplaces too, but there you stand alongside other sellers, while on your own site the customer sees only your pieces."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "What an online jewellery store costs and when it will be ready"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog and custom orders, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "An online store with a catalogue, a cart and online payment starts from 15 million UZS and is ready in 3–4 weeks. Automatic pricing by the gram, stock synchronisation with 1C, several branches and three languages call for the extended version: from 30 million UZS. A shop with a small range can start without online sales, with a corporate website that has a catalogue and a reservation form: from 8 million UZS, 2–3 weeks. Compare the options on the page with [prices for online stores and websites](/en/pricing). The timeline also depends on photos: shooting every piece on the same background and in close-up takes time. At the free consultation we clarify the size of the range and how you keep stock records, and Innosoft Systems then sends a proposal within one day."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a jewelry store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog and custom orders, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes on jewellery websites and what a site cannot replace"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "'Send us a DM' instead of a price",
+       "d": "If the Instagram habit is carried over to the site, the site loses its point: the customer came to see the price."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Sold pieces stay in the catalogue",
+       "d": "On learning that the chosen ring is gone, the customer stops trusting the other prices too."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "A photo that does not look like the real piece",
+       "d": "Heavy retouching or a computer render leads to disappointment when the piece is seen in the shop."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, catalog and custom orders or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add catalog and custom orders on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Who can help with this?"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "A site does not replace trying a piece on: people usually buy an expensive ring after putting it on a finger and feeling its weight. So do not expect most sales to move online; the site's main job is to bring the customer to the shop prepared. If the range changes every day and nobody is there to maintain the catalogue, an online store quickly goes out of date: in that case it is better to start with a smaller site."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a jewelry store cost?",
-       "a": "The price depends on the number of pages, the \"catalog and custom orders\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Do people buy gold jewellery online?",
+       "a": "Inexpensive pieces such as silver, light earrings or a pendant as a gift are bought online. An expensive piece is usually viewed in the shop, but the customer chooses it on the site and comes with a reservation. That is why a jewellery site needs both a cart and a 'Reserve to try on' button."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"jewelry Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "How much does an online store for a jewellery shop cost?",
+       "a": "At Innosoft Systems an online store starts from 15 million UZS and is ready in 3–4 weeks. With automatic pricing by the gram, synchronisation with 1C and several branches, the extended version starts from 30 million UZS. A catalogue site without online sales starts from 8 million UZS."
       },
       {
-       "q": "Will the site have catalog and custom orders?",
-       "a": "Yes, we add catalog and custom orders on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "The price changes every day. How do I keep the site up to date?",
+       "a": "You do not have to change the price of each piece by hand. The site can be set up so that you enter the price per gram for each fineness in the admin panel and the system calculates the price of a piece from its weight. Pieces with stones or complex workmanship get a separate price."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Sales on Instagram are going well. What will a site add?",
+       "a": "Instagram shows a piece, but it has no filter by fineness and weight, no cart and no online payment, and old posts are hard to find. A site keeps the whole range in order and is visible to customers who come from search."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "See also",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a jewelry store",
-    "jewelry store website",
-    "jewelry Tashkent",
-    "jewelry store SEO",
-    "jewelry store online"
+    "jewellery shop website",
+    "online jewellery store Uzbekistan",
+    "gold jewellery online Tashkent",
+    "wedding rings Tashkent",
+    "online store price"
    ]
   }
  }

@@ -6,803 +6,563 @@
   "en": "why-farm-needs-a-website"
  },
  "date": "2026-05-08",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "korporativ-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Fermer xo'jaligi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Fermer xo'jaligi uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va ulgurji so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Fermer xo'jaligi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Fermer xo'jaligi uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va ulgurji so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Fermer xo'jaligiga nega sayt kerak?",
+   "excerpt": "Fermer hosilni Telegram guruhlari, OLX va bozor orqali sotadi. O'z sayti ulgurji xaridor va eksportyor bilan ishlashda nimani o'zgartirishini, tuzilmasi va narxini ko'rib chiqamiz.",
+   "metaTitle": "Fermer xo'jaligiga nega sayt kerak: kanallar va narx",
+   "metaDescription": "Telegram, OLX va o'z sayti fermer xo'jaligiga nima beradi: mahsulot sahifalari, hosil taqvimi, hajm va qadoq, so'rov formasi. Korporativ sayt 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Fermer xo'jaligi biznesiga nega veb-sayt kerak?",
-   "lead": "Fermer xo'jaligi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"fermer mahsulotlari\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Fermer xo'jaligi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Fermer xo'jaligiga nega sayt kerak",
+   "lead": "Gilos pishdi, sovutkichda joy kam, xaridorni esa bir necha kun ichida topish kerak. Fermer Telegram guruhlariga e'lon joylaydi, tanish dallolga qo'ng'iroq qiladi va u aytgan narxga rozi bo'ladi. Shu paytda boshqa shahardagi supermarket ta'minotchisi yoki xorijlik importyor aynan shu navni qidiryapti, lekin xo'jaligingiz haqida hech qayerda yozilmagan. Sayt ana shu bo'shliqni to'ldiradi.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Fermer xo'jaligiga sayt ulgurji xaridor, qayta ishlovchi korxona va eksportyor uni qidiruvdan topishi hamda mahsulot, hajm va hujjatlarni qo'ng'iroq qilishdan oldin tekshirib olishi uchun kerak. Telegram va OLX bugungi hosilni sotadi, sayt esa xo'jalikning doimiy «pasporti» bo'lib qoladi: nima yetishtirasiz, qaysi oylarda, qancha hajmda va qanday qadoqda. Bu vazifaga [fermer xo'jaligi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; mavjud hajm va narxlarni o'zingiz yangilab boradigan boshqaruv panelli versiya 18 mln so'mdan boshlanadi. Bitta mahsulot yetishtiradigan kichik xo'jalikka 4 mln so'mdan boshlanadigan vizitka sayt yetadi. Asal, quritilgan meva yoki ko'chatni chakana, yetkazib berish bilan sotmoqchi bo'lsangiz, 15 mln so'mdan boshlanadigan internet-do'kon kerak bo'ladi. Butun hosil oldindan shartnoma asosida sotilgan bo'lsa, sayt bilan shoshilmasa ham bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Fermer mahsulotini kim va qayerdan qidiradi?"
     },
     {
      "k": "p",
-     "text": "Fermer xo'jaligi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Xaridorlar har xil va har biri o'z joyidan izlaydi. Bozordagi ulgurji savdogar Telegram guruhlarini kuzatadi va tanishlari orqali ishlaydi. Supermarket yoki restoran ta'minotchisi Google va Yandex'da yozadi: «ulgurji pomidor issiqxonadan», «olma ko'chati sotib olish», «gilos optom Farg'ona». Xorijlik importyor ingliz yoki rus tilida qidiradi: «dried fruits supplier Uzbekistan», «suxofrukti optom Uzbekistan». Chakana xaridor — asal, ko'chat yoki tabiiy mahsulot izlayotgan odam — Instagram va OLXga qaraydi. Har bir kanal o'z xaridorini olib keladi, shuning uchun ularni bir-biriga qarshi qo'yish emas, vazifalarini ajratish kerak."
     },
     {
      "k": "h2",
-     "text": "Mahsulot katalogi va ulgurji so'rov — mijoz uchun qulaylik"
+     "text": "Telegram guruhlari va Instagram: tez sotadi, lekin iz qoldirmaydi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi mahsulot katalogi va ulgurji so'rov imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Telegramdagi qishloq xo'jaligi guruhlari va kanallari hosil pishgan paytda qulay: e'lon bir daqiqada chiqadi, xaridor o'sha kuniyoq qo'ng'iroq qiladi. Instagram bog' va issiqxonani ko'rsatishga, chakana mijoz bilan muloqot qilishga yaraydi. Kamchiligi shundaki, e'lon tez orada yangi xabarlar ostida qolib ketadi va keyinroq uni topish qiyin. Yangi xaridor sizni tanimaydi: xo'jalik rostdan ham bormi, hajm yetadimi, hujjat beriladimi — guruhdagi uch qatorli xabardan buni bilib bo'lmaydi. Natijada suhbat narx atrofida aylanadi, chunki boshqalardan nima bilan farq qilishingiz ko'rinmaydi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"fermer mahsulotlari\" bo'yicha topilish"
+     "text": "OLX va e'lon maydonchalari: xaridor ko'p, taqqoslash narx bo'yicha"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"fermer mahsulotlari\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "OLX kabi e'lon maydonchalarida xaridorlar oqimi tayyor; ko'chat, yem, chorva mollari va texnika uchun bu qulay. Lekin u yerda e'loningiz o'nlab o'xshash e'lonlar orasida turadi va odam odatda birinchi navbatda narxga qaraydi. E'lon formatida nav, kalibr, saqlash sharoiti yoki sertifikatlar haqida batafsil yozish noqulay, katta hajmdagi shartnoma esa baribir alohida muzokarani talab qiladi. Dallol orqali sotish ham shunga o'xshaydi: tez, lekin xaridor bilan aloqa sizda qolmaydi va keyingi mavsumda hammasi boshidan boshlanadi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "O'z sayti: ulgurji xaridor va eksportyor uchun xo'jalik «pasporti»"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Mahsulot katalogi va ulgurji so'rov, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Sayt bugungi yashikni sotmaydi — u jiddiy xaridorning tekshiruvidan o'tishga yordam beradi. Supermarket ta'minotchisi yoki importyor shartnomadan oldin siz haqingizda ma'lumot qidiradi va quyidagilarni ko'rmoqchi bo'ladi: xo'jalik qayerda joylashgan, maydoni qancha, qaysi navlar ekilgan, hosil qaysi oylarda yig'iladi, mahsulot qanday saralanadi va qadoqlanadi, sovutkich yoki ombor bormi. Bularning hammasi suratlar bilan bir joyda jamlangan bo'lsa, birinchi qo'ng'iroq «sizlar kimsizlar» degan savoldan emas, hajm va narxdan boshlanadi. Shu sahifa havolasini Telegramdagi e'longa ham qo'shasiz."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Fermer xo'jaligi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, mahsulot katalogi va ulgurji so'rov, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Fermer xo'jaligi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Fermer xo'jaligi saytida qaysi sahifalar bo'lishi kerak?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Mahsulotlar",
+       "d": "Har bir ekin yoki mahsulot uchun alohida sahifa: navlar, kalibr, suratlar."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Hosil taqvimi",
+       "d": "Qaysi mahsulot qaysi oylarda mavjudligi ko'rinadigan jadval."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Hajm va qadoq",
+       "d": "Bir mavsumda qancha yetkazib bera olishingiz, qadoq turi va minimal partiya."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Xo'jalik haqida",
+       "d": "Joylashuv, maydon, issiqxona, sovutkich va saralash liniyasining suratlari."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, mahsulot katalogi va ulgurji so'rov yoki avtomatlashtirish"
+       "t": "Hujjatlar",
+       "d": "Mavjud sertifikat va xulosalar; ulardan qaysilari kerakligini xaridordan va amaldagi talablardan aniqlashtiring."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga mahsulot katalogi va ulgurji so'rov imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "So'rov formasi",
+       "d": "Mahsulot, hajm, yetkazib berish joyi va muddati so'raladigan ariza."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Telegram, OLX va sayt birga qanday ishlaydi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Uchala kanalni bitta zanjirga ulang. Telegram guruhi va OLXdagi e'lon yangilikni yetkazadi: «gilos tayyor, falon nav, falon hajm». E'londa sayt havolasi turadi va qiziqqan xaridor u yerda xo'jalikni, qadoqni va hujjatlarni ko'radi. Sayt esa qidiruvdan sizni hali tanimaydigan xaridorlarni olib keladi va ularga Telegram kanalingizga obuna bo'lishni taklif qiladi. Shunda keyingi mavsumda e'lon begona guruhda emas, o'z obunachilaringiz uchun chiqadi. Instagram bu zanjirda vitrina vazifasini bajaradi: bog' qanday parvarish qilinishini ko'rsatadi."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "So'rov formasi, Telegram va uch til: fermer saytiga nimani ulash kerak"
+    },
+    {
+     "k": "p",
+     "text": "Asosiy ulanish — so'rov formasidan kelgan arizaning telefoningizdagi Telegramga darhol tushishi: dalada bo'lsangiz ham uni ko'rasiz. Eksport haqida o'ylayotgan bo'lsangiz, rus va ingliz tillaridagi versiyalar kerak; Innosoft Systems saytlarni uch tilda tayyorlaydi. Xaritadagi nuqta va messenjer tugmalari ham o'rinli. Ulgurji savdoda savat va onlayn to'lov kerak emas: narx partiya va mavsumga qarab kelishiladi, to'lov esa shartnoma bo'yicha amalga oshiriladi. Chakana savdo — boshqa gap: asal yoki quritilgan mevani uyga yetkazib bersangiz, [Payme va Click to'lovli internet-do'kon](/uz/xizmatlar/internet-dukonlar) o'zini oqlaydi. CRM va 1C bilan bog'lanish yirik agrofirmalarga kerak, oddiy xo'jalikka ular ortiqcha."
+    },
+    {
+     "k": "h2",
+     "text": "Fermer saytida ulgurji xaridorni to'xtatib qo'yadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+       "t": "Internetdan olingan suratlar",
+       "d": "Xaridor aynan sizning dalangiz, issiqxonangiz va omboringizni ko'rmoqchi."
       },
       {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+       "t": "Hosil taqvimi yo'q",
+       "d": "So'rovlar mavsum tugagandan keyin keladi, kerakli paytda esa siz haqingizda hech kim bilmaydi."
       },
       {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+       "t": "Hajm ko'rsatilmagan",
+       "d": "Yirik xaridor partiya yetarli bo'lish-bo'lmasligini bilmasa, so'rov yuborishga shoshilmaydi."
       },
       {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+       "t": "Sayt faqat o'zbek tilida",
+       "d": "Rus yoki ingliz tilida qidirayotgan xaridor sahifani topa olmaydi yoki tushunmaydi."
       },
       {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+       "t": "Eskirgan narxlar",
+       "d": "Aniq narxni har hafta yangilay olmasangiz, «narx so'rov bo'yicha» deb yozing."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Fermer xo'jaligi sayti qancha turadi va qachon kutib tursa bo'ladi?"
+    },
+    {
+     "k": "p",
+     "text": "Ulgurji va eksport xaridorlari bilan ishlaydigan xo'jalik uchun asosiy variant — 8 mln so'mdan boshlanadigan korporativ sayt, muddati 2–3 hafta. Mavjud hajm va hosil taqvimini o'zingiz yangilab bormoqchi bo'lsangiz, 18 mln so'mdan boshlanadigan boshqaruv panelli versiyani tanlang. Barcha variantlar [narxlar jadvalida](/uz/narxlar) bor. Sayt hamma narsani hal qilmaydi: jiddiy xaridor baribir namuna so'raydi va xo'jalikni kelib ko'radi. Agar butun hosilingiz bitta korxona yoki klasterga oldindan shartnoma asosida sotilgan bo'lsa, yangi xaridorga taklif qiladigan mahsulotingiz yo'q — bunday holda saytni yangi yo'nalish paydo bo'lguncha keyinga qoldirish mumkin."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Fermer xo'jaligi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, mahsulot katalogi va ulgurji so'rov va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Fermer xo'jaligi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; boshqaruv panelli versiya 18 mln so'mdan boshlanadi. Bitta mahsulotli kichik xo'jalikka 4 mln so'mdan boshlanadigan vizitka sayt yetadi. Mahsulotni chakana, onlayn to'lov bilan sotish uchun internet-do'kon 15 mln so'mdan boshlanadi. Yakuniy narx sahifalar soni va tillarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"fermer mahsulotlari\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Mahsulotimni Telegramda sotyapman, sayt nima uchun kerak?",
+       "a": "Telegram sizni guruhda allaqachon bor xaridorlarga ko'rsatadi. Sayt esa sizni qidiruv tizimidan izlayotgan supermarket ta'minotchisi, qayta ishlovchi korxona yoki importyorga ko'rsatadi va ularga xo'jalik haqida to'liq ma'lumot beradi. Telegramdan voz kechish kerak emas: e'lonlarga sayt havolasini qo'shing, saytga esa kanalingizga obuna bo'lish tugmasini joylang."
       },
       {
-       "q": "Saytda mahsulot katalogi va ulgurji so'rov imkoniyati bo'ladimi?",
-       "a": "Ha, mahsulot katalogi va ulgurji so'rov imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda narxlarni yozish kerakmi?",
+       "a": "Qishloq xo'jaligi mahsulotlarining narxi mavsum davomida tez o'zgaradi, shuning uchun ulgurji narxni saytda dolzarb holda saqlash qiyin. Uni muntazam yangilay olmasangiz, narxni so'rov bo'yicha bering, lekin minimal partiya, qadoq va yetkazib berish shartlarini aniq yozing. Chakana mahsulotlarda — asal, quritilgan meva, ko'chat — narx ko'rsatilishi kerak."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Eksport xaridorlari uchun saytda nimalar bo'lishi kerak?",
+       "a": "Ingliz va rus tillaridagi versiya, navlar va kalibr, hosil taqvimi, mavsumiy hajm, qadoq turi, saqlash sharoiti va xo'jalikning o'z suratlari. Mavjud sertifikatlaringizni ham joylang. Qaysi hujjatlar talab qilinishi mamlakat va mahsulotga bog'liq; buni xaridordan va amaldagi talablardan o'zingiz aniqlashtiring — sayt faqat bor narsani ko'rsatadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Xo'jalik sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Saytlar narxi",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Fermer xo'jaligi uchun sayt",
-    "Fermer xo'jaligi sayt yasash",
-    "Fermer xo'jaligi veb-sayt",
-    "fermer mahsulotlari",
-    "Fermer xo'jaligi SEO"
+    "fermer xo'jaligi uchun sayt",
+    "fermer xo'jaligi sayti yaratish",
+    "qishloq xo'jaligi mahsulotlarini onlayn sotish",
+    "ulgurji meva sotish sayti",
+    "agrofirma sayti"
    ]
   },
   "ru": {
-   "title": "Зачем сайт фермерскому хозяйству? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт фермерскому хозяйству? Доверие клиентов, каталог и оптовая заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт фермерскому хозяйству? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт фермерскому хозяйству? Доверие клиентов, каталог и оптовая заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем фермерскому хозяйству свой сайт?",
+   "excerpt": "Фермер продаёт урожай через Telegram-группы, OLX и базар. Разбираем, что меняет собственный сайт в работе с оптовиками и экспортёрами, каким он должен быть и сколько стоит.",
+   "metaTitle": "Зачем сайт фермерскому хозяйству: каналы и цена",
+   "metaDescription": "Что дают фермерскому хозяйству Telegram, OLX и свой сайт: страницы продукции, календарь урожая, объёмы и упаковка, форма запроса. Сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт фермерскому хозяйству? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Фермерское хозяйство» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «фермерские продукты» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт фермерскому хозяйству и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем фермерскому хозяйству свой сайт",
+   "lead": "Черешня созрела, места в холодильнике мало, а покупателя нужно найти за несколько дней. Фермер размещает объявление в Telegram-группах, звонит знакомому посреднику и соглашается на его цену. В это же время закупщик супермаркета из другого города или зарубежный импортёр ищет именно этот сорт, но о вашем хозяйстве нигде ничего не написано. Этот пробел и закрывает сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен фермерскому хозяйству, чтобы оптовый покупатель, переработчик и экспортёр находили его в поиске и могли проверить продукцию, объёмы и документы ещё до звонка. Telegram и OLX продают сегодняшний урожай, а сайт остаётся постоянным «паспортом» хозяйства: что вы выращиваете, в какие месяцы, в каком объёме и в какой упаковке. Для этой задачи подходит [корпоративный сайт фермерского хозяйства](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели; версия с админ-панелью, где вы сами обновляете доступные объёмы и цены, — от 18 млн сум. Небольшому хозяйству с одним продуктом хватит сайта-визитки от 4 млн сум. Если вы хотите продавать мёд, сухофрукты или саженцы в розницу с доставкой, понадобится интернет-магазин от 15 млн сум. Если весь урожай заранее продан по договору, с сайтом можно не спешить."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Кто и где ищет продукцию фермера?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Фермерское хозяйство» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Покупатели разные, и каждый ищет в своём месте. Оптовик с базара следит за Telegram-группами и работает через знакомых. Закупщик супермаркета или ресторана пишет в Google и Яндексе: «помидоры оптом из теплицы», «купить саженцы яблони», «черешня оптом от производителя». Зарубежный импортёр ищет на английском или русском: «dried fruits supplier Uzbekistan», «сухофрукты оптом Узбекистан». Розничный покупатель — тот, кому нужен мёд, саженцы или натуральные продукты, — смотрит Instagram и OLX. Каждый канал приводит своего покупателя, поэтому их нужно не противопоставлять, а разделить по задачам."
     },
     {
      "k": "h2",
-     "text": "Каталог и оптовая заявка — удобство для клиента"
+     "text": "Telegram-группы и Instagram: продают быстро, но следа не оставляют"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог и оптовая заявка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Агрогруппы и каналы в Telegram удобны, когда урожай созрел: объявление выходит за минуту, покупатель звонит в тот же день. Instagram годится, чтобы показать сад и теплицу и общаться с розничным клиентом. Недостаток в том, что объявление быстро уходит вниз под новые сообщения и позже его трудно найти. Новый покупатель вас не знает: существует ли хозяйство на самом деле, хватит ли объёма, дадут ли документы — из трёх строк в группе этого не понять. В итоге разговор крутится вокруг цены, потому что не видно, чем вы отличаетесь от остальных."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «фермерские продукты»"
+     "text": "OLX и доски объявлений: покупателей много, сравнивают по цене"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «фермерские продукты» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "На досках объявлений вроде OLX поток покупателей уже есть, и для саженцев, кормов, скота и техники это удобно. Но там ваше объявление стоит среди десятков похожих, и человек обычно смотрит прежде всего на цену. В формате объявления трудно подробно рассказать о сорте, калибре, условиях хранения или сертификатах, а договор на большой объём всё равно требует отдельных переговоров. То же с продажей через посредника: быстро, но связи с покупателем у вас не остаётся, и в следующем сезоне всё начинается заново."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Свой сайт: «паспорт» хозяйства для оптовика и экспортёра"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог и оптовая заявка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Сайт не продаёт сегодняшний ящик — он помогает пройти проверку серьёзного покупателя. Закупщик супермаркета или импортёр перед договором ищет информацию о вас и хочет увидеть: где находится хозяйство, какова его площадь, какие сорта посажены, в какие месяцы идёт сбор, как продукцию сортируют и упаковывают, есть ли холодильник или склад. Когда всё это собрано в одном месте вместе с фотографиями, первый звонок начинается не с вопроса «кто вы такие», а с объёма и цены. Ссылку на эту же страницу вы добавляете и в объявление в Telegram."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Фермерское хозяйство», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог и оптовая заявка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Какие страницы нужны сайту фермерского хозяйства?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Продукция",
+       "d": "Отдельная страница для каждой культуры или продукта: сорта, калибр, фотографии."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Календарь урожая",
+       "d": "Таблица, в которой видно, какая продукция доступна в какие месяцы."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Объёмы и упаковка",
+       "d": "Объём, который вы можете поставить за сезон, вид упаковки и минимальная партия."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "О хозяйстве",
+       "d": "Расположение, площадь, фотографии теплиц, холодильника и сортировочной линии."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог и оптовая заявка или автоматизация"
+       "t": "Документы",
+       "d": "Имеющиеся сертификаты и заключения; какие из них нужны, уточните у покупателя и проверьте по действующим требованиям."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог и оптовая заявка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Форма запроса",
+       "d": "Заявка, в которой указываются продукт, объём, место и срок поставки."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Как Telegram, OLX и сайт работают вместе?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Свяжите три канала в одну цепочку. Telegram-группа и объявление на OLX сообщают новость: «черешня готова, такой-то сорт, такой-то объём». В объявлении стоит ссылка на сайт, и заинтересованный покупатель видит там хозяйство, упаковку и документы. Сайт, в свою очередь, приводит из поиска покупателей, которые вас ещё не знают, и предлагает им подписаться на ваш Telegram-канал. Тогда в следующем сезоне объявление выходит не в чужой группе, а для собственных подписчиков. Instagram в этой цепочке служит витриной: показывает, как ухаживают за садом."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Форма запроса, Telegram и три языка: что подключать к сайту фермера"
+    },
+    {
+     "k": "p",
+     "text": "Главное подключение — чтобы заявка из формы запроса сразу приходила в Telegram на вашем телефоне: вы увидите её, даже если находитесь в поле. Если думаете об экспорте, нужны версии на русском и английском; Innosoft Systems делает сайты на трёх языках. Уместны также точка на карте и кнопки мессенджеров. В оптовой торговле корзина и онлайн-оплата не нужны: цену согласовывают в зависимости от партии и сезона, а оплата идёт по договору. Розница — другое дело: если вы доставляете мёд или сухофрукты на дом, оправдан [интернет-магазин с оплатой через Payme и Click](/ru/uslugi/internet-magazini). CRM и связь с 1С нужны крупным агрофирмам, а обычному хозяйству они ни к чему."
+    },
+    {
+     "k": "h2",
+     "text": "Что на сайте хозяйства останавливает оптового покупателя"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+       "t": "Фотографии из интернета",
+       "d": "Покупатель хочет увидеть именно ваше поле, вашу теплицу и ваш склад."
       },
       {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+       "t": "Нет календаря урожая",
+       "d": "Запросы приходят, когда сезон уже закончился, а в нужный момент о вас никто не знает."
       },
       {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+       "t": "Не указаны объёмы",
+       "d": "Крупный покупатель не спешит отправлять запрос, если не понимает, хватит ли партии."
       },
       {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+       "t": "Сайт только на узбекском",
+       "d": "Покупатель, который ищет на русском или английском, не найдёт страницу или не поймёт её."
       },
       {
-       "t": "Техническое обслуживание и развитие после запуска"
+       "t": "Устаревшие цены",
+       "d": "Если не можете обновлять точную цену каждую неделю, напишите «цена по запросу»."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Сколько стоит сайт фермерского хозяйства и когда с ним можно подождать?"
+    },
+    {
+     "k": "p",
+     "text": "Основной вариант для хозяйства, которое работает с оптовыми и экспортными покупателями, — корпоративный сайт от 8 млн сум, срок 2–3 недели. Если хотите сами обновлять доступные объёмы и календарь урожая, выбирайте версию с админ-панелью от 18 млн сум. Все варианты есть [в таблице цен](/ru/tseny). Всего сайт не решит: серьёзный покупатель всё равно попросит образцы и приедет посмотреть хозяйство. Если весь ваш урожай заранее продан по договору одному предприятию или кластеру, предложить новому покупателю вам нечего — в этом случае сайт можно отложить до появления нового направления."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт фермерскому хозяйству?",
-       "a": "Цена зависит от числа страниц, функции «каталог и оптовая заявка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для фермерского хозяйства?",
+       "a": "В Innosoft Systems корпоративный сайт стоит от 8 млн сум и готов за 2–3 недели; версия с админ-панелью — от 18 млн сум. Небольшому хозяйству с одним продуктом хватит сайта-визитки от 4 млн сум. Интернет-магазин для розничной продажи с онлайн-оплатой стоит от 15 млн сум. Итоговая цена зависит от числа страниц и языков."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «фермерские продукты» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Я продаю продукцию в Telegram, зачем мне сайт?",
+       "a": "Telegram показывает вас покупателям, которые уже состоят в группе. Сайт показывает вас закупщику супермаркета, переработчику или импортёру, который ищет через поисковик, и даёт им полную информацию о хозяйстве. Отказываться от Telegram не нужно: добавьте в объявления ссылку на сайт, а на сайте разместите кнопку подписки на ваш канал."
       },
       {
-       "q": "Будет ли на сайте «каталог и оптовая заявка»?",
-       "a": "Да, мы подключим «каталог и оптовая заявка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли указывать на сайте цены?",
+       "a": "Цены на сельхозпродукцию быстро меняются в течение сезона, поэтому держать на сайте актуальную оптовую цену трудно. Если не можете регулярно её обновлять, давайте цену по запросу, но точно укажите минимальную партию, упаковку и условия поставки. Для розничных товаров — мёда, сухофруктов, саженцев — цена должна быть указана."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Что должно быть на сайте для экспортных покупателей?",
+       "a": "Версии на английском и русском, сорта и калибр, календарь урожая, сезонный объём, вид упаковки, условия хранения и собственные фотографии хозяйства. Разместите и имеющиеся сертификаты. Какие документы потребуются, зависит от страны и продукта; уточните это у покупателя и проверьте по действующим требованиям — сайт показывает только то, что у вас есть."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта хозяйства",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены на сайты",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт фермерскому хозяйству",
-    "создание сайта фермерскому хозяйству",
-    "Фермерское хозяйство сайт",
-    "фермерские продукты",
-    "SEO фермерскому хозяйству"
+    "сайт для фермерского хозяйства",
+    "создание сайта фермерского хозяйства",
+    "сайт для продажи сельхозпродукции",
+    "сайт для экспорта фруктов",
+    "сайт агрофирмы"
    ]
   },
   "en": {
    "title": "Why does a farm need a website?",
-   "excerpt": "Why does a farm need a website? Customer trust, catalog and wholesale request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a farm need a website?",
-   "metaDescription": "Why does a farm need a website? Customer trust, catalog and wholesale request, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A farmer sells the harvest through Telegram groups, OLX and the bazaar. We look at what a dedicated website changes with wholesalers and exporters, and what it costs.",
+   "metaTitle": "Why a farm needs a website: channels compared and cost",
+   "metaDescription": "What Telegram, OLX and its own website do for a farm: product pages, harvest calendar, volumes and packaging, enquiry form. Corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a farm need a website?",
-   "lead": "Owners of a farm often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"farm products Uzbekistan\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a farm and why it is essential today.",
+   "coverAlt": "Article cover: Why does a farm need a website",
+   "lead": "The cherries are ripe, cold-storage space is short and a buyer has to be found within days. The farmer posts in Telegram groups, calls a middleman he knows and accepts his price. Meanwhile a supermarket buyer in another city or a foreign importer is looking for exactly this variety, but nothing is written about your farm anywhere. A website closes that gap.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A farm needs a website so that wholesale buyers, processors and exporters can find it in search and check its produce, volumes and documents before they call. Telegram and OLX sell today's harvest, while a site remains the farm's permanent 'passport': what you grow, in which months, in what volume and in what packaging. [A corporate website for a farm](/en/services/corporate-websites) suits this task. At Innosoft Systems it starts at 8 million UZS and is ready in 2–3 weeks; a version with an admin panel, where you update available volumes and prices yourself, starts at 18 million UZS. A small farm with one product can manage with a business-card site from 4 million UZS. If you want to sell honey, dried fruit or saplings to retail customers with delivery, you will need an online store from 15 million UZS. If the whole harvest is sold in advance under a contract, the site can wait."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Who looks for a farm's produce, and where?"
     },
     {
      "k": "p",
-     "text": "Before choosing a farm, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Buyers differ, and each looks in a different place. A bazaar wholesaler follows Telegram groups and works through acquaintances. A buyer for a supermarket or restaurant types into Google and Yandex: 'ulgurji pomidor issiqxonadan' (wholesale greenhouse tomatoes), 'kupit sazhentsy yabloni' (buy apple saplings), 'chereshnya optom ot proizvoditelya' (wholesale cherries from the grower). A foreign importer searches in English or Russian: 'dried fruits supplier Uzbekistan'. A retail customer who wants honey, saplings or natural products checks Instagram and OLX. Each channel brings its own buyer, so the point is not to set them against each other but to divide the tasks between them."
     },
     {
      "k": "h2",
-     "text": "Catalog and wholesale request — convenience for the client"
+     "text": "Telegram groups and Instagram: quick sales that leave no trace"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog and wholesale request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Agricultural groups and channels on Telegram are handy when the harvest is ripe: a post goes out in a minute and a buyer calls the same day. Instagram is good for showing the orchard and the greenhouse and for talking to retail customers. The drawback is that a post quickly sinks under new messages and is hard to find later. A new buyer does not know you: whether the farm really exists, whether the volume is sufficient, whether documents will be provided — none of this can be read from three lines in a group. As a result the conversation revolves around price, because nothing shows how you differ from the rest."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"farm products Uzbekistan\""
+     "text": "OLX and classifieds sites: many buyers, compared by price"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"farm products Uzbekistan\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Classifieds sites such as OLX already have a flow of buyers, which is convenient for saplings, feed, livestock and machinery. But there your listing sits among dozens of similar ones, and people usually look at the price first. The listing format makes it hard to describe the variety, grading, storage conditions or certificates in detail, and a contract for a large volume still requires separate negotiations. Selling through a middleman is similar: it is fast, but the contact with the buyer does not stay with you, and next season everything starts again."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Your own site: the farm's 'passport' for wholesalers and exporters"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog and wholesale request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "A site does not sell today's crate; it helps you pass a serious buyer's check. Before signing, a supermarket buyer or an importer looks you up and wants to see where the farm is, how large it is, which varieties are planted, in which months the crop is picked, how the produce is sorted and packed, and whether there is cold storage or a warehouse. When all this is gathered in one place with photos, the first call starts not with 'who are you' but with volume and price. You add a link to the same page to your Telegram posts as well."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a farm that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog and wholesale request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Which pages does a farm website need?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Produce",
+       "d": "A separate page for each crop or product: varieties, grading and photos."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Harvest calendar",
+       "d": "A table showing which produce is available in which months."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Volumes and packaging",
+       "d": "How much you can supply per season, the type of packaging and the minimum lot."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "About the farm",
+       "d": "The location, the area, and photos of the greenhouses, cold storage and sorting line."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, catalog and wholesale request or automation"
+       "t": "Documents",
+       "d": "The certificates and reports you hold; check with the buyer and against current requirements which of them are needed."
       },
       {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add catalog and wholesale request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Enquiry form",
+       "d": "A form that asks for the product, the volume, and the place and date of delivery."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "How do Telegram, OLX and the site work together?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "Link the three channels into one chain. A Telegram group and an OLX listing announce the news: 'cherries ready, this variety, this volume'. The post carries a link to the site, where an interested buyer sees the farm, the packaging and the documents. The site in turn brings buyers from search who do not know you yet and invites them to subscribe to your Telegram channel. Then next season the announcement goes out not in someone else's group but to your own subscribers. Instagram acts as the shop window in this chain: it shows how the orchard is tended."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "Enquiry form, Telegram and three languages: what to add to a farm site"
+    },
+    {
+     "k": "p",
+     "text": "The main thing is for a request from the enquiry form to arrive at once on Telegram on your phone: you will see it even out in the field. If you are thinking about export, you need Russian and English versions; Innosoft Systems builds sites in three languages. A map pin and messenger buttons are also appropriate. In wholesale trade a cart and online payment are unnecessary: the price is agreed according to the lot and the season, and payment is made under a contract. Retail is another matter: if you deliver honey or dried fruit to homes, [an online store with Payme and Click payment](/en/services/e-commerce) is justified. A CRM and a link to 1C are for large agricultural companies; an ordinary farm has no use for them."
+    },
+    {
+     "k": "h2",
+     "text": "What on a farm site puts a wholesale buyer off"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A clear specification tailored to your business"
+       "t": "Photos from the internet",
+       "d": "A buyer wants to see your own field, your greenhouse and your warehouse."
       },
       {
-       "t": "A fast, secure and mobile-friendly solution"
+       "t": "No harvest calendar",
+       "d": "Requests come after the season has ended, and at the right moment nobody knows about you."
       },
       {
-       "t": "An SEO-optimized structure for high Google rankings"
+       "t": "No volumes stated",
+       "d": "A large buyer is in no hurry to send a request without knowing whether the lot will be big enough."
       },
       {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+       "t": "The site is in Uzbek only",
+       "d": "A buyer searching in Russian or English will not find the page or will not understand it."
       },
       {
-       "t": "Maintenance and growth after launch"
+       "t": "Out-of-date prices",
+       "d": "If you cannot update the exact price every week, write 'price on request'."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "How much does a farm website cost, and when can it wait?"
+    },
+    {
+     "k": "p",
+     "text": "The main option for a farm that works with wholesale and export buyers is a corporate website from 8 million UZS, ready in 2–3 weeks. If you want to update the available volumes and the harvest calendar yourself, choose the version with an admin panel from 18 million UZS. All the options are in [the price table](/en/pricing). A site does not settle everything: a serious buyer will still ask for samples and come to see the farm. If your whole harvest is sold in advance under a contract to one company or cluster, you have nothing to offer a new buyer — in that case the site can be postponed until a new line of business appears."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a farm cost?",
-       "a": "The price depends on the number of pages, the \"catalog and wholesale request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website starts at 8 million UZS and is ready in 2–3 weeks; the version with an admin panel starts at 18 million UZS. A small farm with one product can manage with a business-card site from 4 million UZS. An online store for retail sales with online payment starts at 15 million UZS. The final price depends on the number of pages and languages."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"farm products Uzbekistan\" and isn't yours. A website gives full control and trust."
+       "q": "I sell my produce on Telegram. Why do I need a site?",
+       "a": "Telegram shows you to buyers who are already in the group. A site shows you to a supermarket buyer, a processor or an importer who uses a search engine, and gives them full information about the farm. There is no need to give up Telegram: add a link to the site to your posts, and put a button for subscribing to your channel on the site."
       },
       {
-       "q": "Will the site have catalog and wholesale request?",
-       "a": "Yes, we add catalog and wholesale request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should prices be published on the site?",
+       "a": "Prices for agricultural produce change quickly during the season, so keeping an up-to-date wholesale price on the site is difficult. If you cannot update it regularly, give the price on request, but state the minimum lot, the packaging and the delivery terms precisely. For retail goods such as honey, dried fruit and saplings, the price should be shown."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "What should the site contain for export buyers?",
+       "a": "English and Russian versions, varieties and grading, the harvest calendar, seasonal volume, type of packaging, storage conditions and the farm's own photos. Publish the certificates you hold as well. Which documents are required depends on the country and the product; check this with the buyer and against current requirements — the site only shows what you have."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a farm website",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Website prices",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a farm",
-    "farm website",
-    "farm products Uzbekistan",
-    "farm SEO",
-    "farm online"
+    "farm website Uzbekistan",
+    "website for selling farm produce",
+    "fruit exporter website",
+    "agricultural company website"
    ]
   }
  }

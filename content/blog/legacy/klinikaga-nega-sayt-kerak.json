@@ -6,7 +6,8 @@
   "en": "why-clinic-needs-a-website"
  },
  "date": "2026-01-01",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,874 +17,492 @@
  ],
  "content": {
   "uz": {
-   "title": "Klinika biznesiga nega veb-sayt kerak?",
-   "excerpt": "Klinika uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Klinika biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Klinika uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Klinikaga nega sayt kerak? Bemor izlaydigan sahifalar",
+   "excerpt": "Bemor shifokorni, qabul narxini va bo'sh vaqtni qidiradi. Klinika saytida nimalar bo'lishi kerakligini sahifama-sahifa ko'rib chiqamiz: yo'nalishlar, shifokorlar, narxlar, qabulga yozilish.",
+   "metaTitle": "Klinikaga nega sayt kerak: sahifalar, qabul, narx",
+   "metaDescription": "Klinika saytida nima bo'lishi kerak: yo'nalishlar, shifokorlar sahifalari, narxlar va onlayn yozilish. Kerakli integratsiyalar, tipik xatolar, narx va muddat.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Klinika biznesiga nega veb-sayt kerak?",
-   "lead": "Klinika egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"Toshkentda klinika\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Klinika biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Klinikaga nega sayt kerak? Bemor izlaydigan sahifalar",
+   "lead": "Klinika registraturasi kun bo'yi bir xil qo'ng'iroqlarga javob beradi: falon shifokor qabul qiladimi, qabul qancha turadi, tahlil soat nechagacha olinadi, qanday borish mumkin. Qo'ng'irog'i javobsiz qolgan bemor keyingi klinikaning saytini ochadi. Quyida klinika saytida nimalar bo'lishi kerakligi sahifama-sahifa ko'rib chiqilgan — bemor javobni o'zi topib, qabulga yozila olishi uchun.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Klinikaga sayt bemor qo'ng'iroq qilishdan oldin beradigan savollarga javob berish uchun kerak: sizda kerakli mutaxassis bormi, u qaysi kunlari qabul qiladi, qabul va tekshiruv qancha turadi, klinika qayerda joylashgan va qanday yozilish mumkin. Bu ma'lumot bitta sahifaga sig'maydi: yo'nalishlar, shifokorlar, narxlar va filiallar alohida sahifalarni talab qiladi. Shuning uchun bunday holda [klinika uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; shifokorlar jadvali va narxlarni xodimlaringiz o'zi yangilaydigan boshqaruv panelli varianti 18 mln so'mdan boshlanadi. Sayt registratura yukini yengillashtiradi va qidiruvdan kelgan bemorni klinika bilan tanishtiradi, lekin shifokor obro'yining ham, qo'ng'iroqqa javob beradigan xodimning ham o'rnini bosmaydi. Tibbiy faoliyat haqidagi ma'lumot va reklama amaldagi talablarga mos bo'lishi kerak — matnlarni e'lon qilishdan oldin buni tekshirib oling."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn navbatga yozilish — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"Toshkentda klinika\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Bemor klinikani qanday qidiradi va nimaga qarab tanlaydi"
     },
     {
      "k": "p",
-     "text": "Klinika xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Bemor odatda klinikani emas, o'z muammosining yechimini qidiradi: «LOR shifokor Toshkent», «UZI narxi», «bolalar nevropatologi qabuli», «ginekolog qabuliga yozilish». Ya'ni so'rovda mutaxassislik yoki tekshiruv nomi turadi, klinika nomi esa kamdan-kam uchraydi. Shuning uchun qidiruvda bosh sahifa emas, aniq yo'nalish yoki shifokor sahifasi chiqishi kerak. Ikkinchi kanal — Google Maps, Yandex Maps va 2GIS: bemor yaqin atrofdagi klinikalarni solishtiradi va sharhlarni o'qiydi. Instagram va Telegram kanali shifokorlarni tanishtirish uchun qulay, lekin narx va jadvalni u yerdan topish qiyin. Qaror odatda to'rt narsaga tayanadi: shifokor kim, qabul qancha turadi, qachon bo'sh vaqt bor va borish qulaymi."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbatga yozilish — mijoz uchun qulaylik"
+     "text": "Bosh sahifa va yo'nalishlar: bemor o'z muammosini qayerdan topadi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbatga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Bosh sahifaning vazifasi — bemorni kerakli joyga yo'naltirish. Birinchi ekranda yo'nalishlar ro'yxati, «Qabulga yozilish» tugmasi, telefon, manzil va ish vaqti turadi. Laboratoriya shanba kuni ishlaydimi, tahlil soat nechagacha qabul qilinadi — bular ham shu yerda ko'rinishi kerak. Filiallar bir nechta bo'lsa, har birining manzili, xaritasi va telefoni alohida beriladi."
+    },
+    {
+     "k": "p",
+     "text": "Har bir yo'nalish — kardiologiya, ginekologiya, pediatriya, UZI, laboratoriya — o'z sahifasiga ega bo'ladi. Unda bo'lim nima bilan shug'ullanishi, qaysi shifokorlar qabul qilishi, qanday tekshiruvlar o'tkazilishi va ularning narxi yoziladi. Aynan shu sahifalar «mutaxassislik + shahar» ko'rinishidagi so'rovlarga javob beradi. Matnlarni klinika shifokorlari ko'rib chiqishi kerak: sayt tashxis qo'ymaydi va davolash usulini tavsiya qilmaydi, u bemorga kimga murojaat qilish kerakligini ko'rsatadi. Tibbiyot muassasalari uchun nimalar qilishimiz [klinikalar uchun yechimlar](/uz/sohalar/klinikalar) sahifasida jamlangan."
     },
     {
      "k": "h2",
-     "text": "Google'da \"Toshkentda klinika\" bo'yicha topilish"
+     "text": "Shifokorlar sahifalari: bemor avval shifokorni tanlaydi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"Toshkentda klinika\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Bemor ko'pincha klinikani emas, aniq shifokorni tanlaydi, shuning uchun har bir shifokorning o'z sahifasi bo'lishi kerak. Unda haqiqiy surat, mutaxassislik, ma'lumoti va ish staji, qanday muammolar bilan murojaat qilish mumkinligi, qabul kunlari va narxi turadi. Bu ma'lumotni klinikaning o'zi beradi va u aniq bo'lishi shart: toifa yoki unvon oshirib yozilmaydi. Sahifada shu shifokorga yozilish tugmasi bo'lsa, bemorga shifokor qachon qabul qilishini so'rab registraturaga qo'ng'iroq qilishga hojat qolmaydi. Shifokor klinikadan ketganda sahifani o'sha kuniyoq olib tashlash kerak — buning uchun boshqaruv paneli zarur."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Narxlar sahifasi: qabul, tahlil va diagnostika"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbatga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Klinika uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbatga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Klinika biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Narx — bemor registraturaga qo'ng'iroq qilib so'raydigan savollardan biri va uni saytda ochiq ko'rsatish mumkin. Narxlar sahifasi bo'limlarga ajratiladi: shifokor qabuli (birlamchi va takroriy), laboratoriya tahlillari, UZI va boshqa diagnostika, muolajalar. Tahlillar ro'yxati uzun bo'lsa, nom bo'yicha qidiruv qo'shiladi. Narx o'zgarganda sahifa o'sha kuniyoq yangilanishi kerak, aks holda bemor kassada boshqa summani ko'radi. Tahlilga tayyorgarlik qoidalari bo'lsa, ularni klinika shifokorlari qanday yozgan bo'lsa, shunday joylang."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "«Narxni telefon orqali bilib oling» degan yozuv bemorni to'xtatadi: u narxi ko'rsatilgan boshqa klinikaga o'tib ketishi mumkin. Aniq summani aytib bo'lmaydigan xizmatlar uchun boshlang'ich narxni va u nimaga bog'liqligini yozing."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Qabulga onlayn yozilish: ariza registraturaga qanday yetib boradi"
+    },
+    {
+     "k": "p",
+     "text": "Eng oddiy variant — qisqa shakl: ism, telefon, yo'nalish yoki shifokor, qulay vaqt. Ariza registraturaga Telegram bot orqali kelishi mumkin, administrator qo'ng'iroq qilib vaqtni tasdiqlaydi; bot narxi kelishuv asosida belgilanadi. Keyingi qadam — bo'sh vaqtlar ko'rinadigan taqvim: uni klinika jadval yuritadigan dastur bilan bog'lash mumkin, bu alohida ish. Qabul oldidan eslatma yuborishni ham botga topshirsa bo'ladi. Onlayn to'lov (Payme, Click, Uzum) qabul uchun oldindan to'lov olsangizgina kerak bo'ladi, aks holda bemor kassada to'laydi. Savat klinikaga kerak emas. Tahlil natijalarini onlayn berish — bemor kabinetiga ega alohida veb-ilova, uning narxi kelishuv asosida belgilanadi; bemor ma'lumotlari bilan ishlash amaldagi talablarga mos bo'lishi kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Klinika saytlarida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbatga yozilish yoki avtomatlashtirish"
+       "t": "Fotobankdan olingan shifokor suratlari",
+       "d": "Bemor qabulda boshqa odamni ko'radi; o'z shifokorlaringizni o'z kabinetlarida suratga oling."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Shifokorlar ro'yxati eskirgan",
+       "d": "Mutaxassis ishdan ketgan, lekin saytda turibdi va bemor unga yozilmoqchi bo'ladi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn navbatga yozilish imkoniyatini ulang"
+       "t": "Narxlar yo'q yoki bir yil oldingi",
+       "d": "Bemor baribir qo'ng'iroq qiladi yoki kassada norozi bo'ladi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Ariza hech kim kuzatmaydigan pochtaga ketadi",
+       "d": "Bemor javob kutadi, registratura esa ariza haqida bilmaydi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Davolash natijasini va'da qiladigan matnlar",
+       "d": "Bunday va'dalar bemorni chalg'itadi va tibbiy reklama talablariga zid bo'lishi mumkin."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Klinika uchun korporativ sayt qancha turadi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Yo'nalishlar, shifokorlar, narxlar va aloqa sahifalariga ega korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Klinikada narx va jadval tez-tez o'zgaradi, shuning uchun boshqaruv panelli variantni ko'rib chiqish o'rinli: u 18 mln so'mdan boshlanadi. Bitta shifokor qabul qiladigan xususiy kabinetga 4 mln so'mdan boshlanadigan vizitka sayt yetarli. Bir nechta filialning arizalarini bitta joyda kuzatish kerak bo'lsa, CRM tizimi haqida o'ylash mumkin: u 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Barcha variantlar [sayt ishlab chiqish narxlari](/uz/narxlar) sahifasida keltirilgan. Maslahat bepul, undan keyin Innosoft Systems bir kun ichida klinikangiz uchun aniq taklif tayyorlaydi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Sayt klinika uchun nimani hal qilmaydi"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
+     "k": "p",
+     "text": "Bemor shifokorga ishongani uchun keladi, bu ishonch esa qabul xonasida va boshqa bemorlarning sharhlarida shakllanadi — sayt uni faqat ko'rsata oladi. Xaritalardagi yomon sharhlarni sayt o'chirmaydi, ularga javob yozish kerak. Registratura telefonni ko'tarmasa yoki arizaga ikki kundan keyin javob bersa, eng yaxshi sayt ham yordam bermaydi: avval shu jarayonni tartibga keltiring. Sayt o'z-o'zidan bemor ham olib kelmaydi — buning uchun qidiruvda ilgari surish yoki reklama kerak, bu esa alohida va uzoq davom etadigan ish."
     },
     {
      "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Klinika rahbarlari beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Klinika biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbatga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Klinika sayti qancha turadi?",
+       "a": "Korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narx va shifokorlar jadvalini o'zingiz yangilaydigan boshqaruv panelli varianti 18 mln so'mdan boshlanadi. Bitta shifokorli kabinetga 4 mln so'mdan boshlanadigan vizitka sayt yetarli. Aniq narx maslahatdan keyin aytiladi: u yo'nalishlar va sahifalar soniga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"Toshkentda klinika\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Narxlarni saytda ochiq yozish shartmi?",
+       "a": "Majburiy emas, lekin foydali: narx bemorning asosiy savollaridan biri, uni topa olmagan odam qo'ng'iroq qiladi yoki boshqa klinikani ko'radi. Hech bo'lmaganda shifokorlar qabuli va sizdan ko'proq so'raladigan tekshiruvlar narxini yozing, qolganlari uchun boshlang'ich narxni ko'rsating va sahifani yangilab turing."
       },
       {
-       "q": "Saytda onlayn navbatga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbatga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Onlayn yozilish registraturaning o'rnini bosadimi?",
+       "a": "Yo'q, u registratura yukini yengillashtiradi. Bemor kechqurun yoki dam olish kuni ariza qoldiradi, ertalab administrator qo'ng'iroq qilib vaqtni tasdiqlaydi. Bo'sh vaqtlar ko'rinadigan taqvim ulansa, tasdiqlash ham tezlashadi. Lekin telefon orqali yozilishni afzal ko'radigan bemorlar baribir qoladi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Tahlil natijalarini sayt orqali bersa bo'ladimi?",
+       "a": "Bo'ladi, lekin bu endi oddiy sayt emas, bemor kabinetiga ega alohida veb-ilova; uning narxi kelishuv asosida belgilanadi. Natijalar shaxsiy ma'lumot bo'lgani uchun kirish himoyalangan bo'lishi, ma'lumotlar bilan ishlash esa amaldagi talablarga mos kelishi kerak. Bu talablarni loyiha boshlanishidan oldin aniqlab oling."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Klinika sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ sayt yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Klinika uchun sayt",
-    "Klinika sayt yasash",
-    "Klinika veb-sayt",
-    "Toshkentda klinika",
-    "Klinika SEO"
+    "klinikaga sayt kerakmi",
+    "klinika uchun sayt",
+    "tibbiyot markazi sayti",
+    "klinika sayti narxi",
+    "shifokor qabuliga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт клинике? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт клинике? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт клинике? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт клинике? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем клинике сайт? Какие страницы ищет пациент",
+   "excerpt": "Пациент ищет врача, цену приёма и свободное время. Разбираем по страницам, что должно быть на сайте клиники: направления, врачи, цены, онлайн-запись.",
+   "metaTitle": "Зачем клинике сайт: страницы, запись и цены",
+   "metaDescription": "Что должно быть на сайте клиники: направления, страницы врачей, цены и онлайн-запись. Какие интеграции нужны, типичные ошибки, стоимость и сроки.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт клинике? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Клиника» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «клиника в Ташкенте» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт клинике и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем клинике сайт? Какие страницы ищет пациент",
+   "lead": "Регистратура клиники весь день отвечает на одни и те же звонки: принимает ли такой-то врач, сколько стоит приём, до которого часа сдают анализы, как проехать. Пациент, который не дозвонился, открывает сайт следующей клиники. Ниже — разбор по страницам: что должно быть на сайте клиники, чтобы пациент сам нашёл ответ и записался на приём.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен клинике, чтобы отвечать на вопросы, которые пациент задаёт до звонка: есть ли у вас нужный специалист, в какие дни он принимает, сколько стоят приём и обследование, где находится клиника и как записаться. На одной странице это не помещается: направлениям, врачам, ценам и филиалам нужны отдельные страницы. Поэтому клинике подходит [корпоративный сайт для клиники](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и делается за 2–3 недели; вариант с панелью управления, в которой ваши сотрудники сами обновляют расписание врачей и цены, — от 18 млн сум. Сайт разгружает регистратуру и знакомит с клиникой пациента из поиска, но не заменяет ни репутацию врача, ни сотрудника, который отвечает на звонки. Информация о медицинской деятельности и реклама должны соответствовать действующим требованиям — проверьте это до публикации текстов."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-запись — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «клиника в Ташкенте»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как пациент ищет клинику и по чему выбирает"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Клиника» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Обычно пациент ищет не клинику, а решение своей проблемы: «гинеколог Ташкент запись», «УЗИ цена», «детский невролог приём», «ЛОР врач рядом». То есть в запросе стоит специальность или название обследования, а название клиники — редко. Поэтому в поиске должна показываться не главная страница, а страница конкретного направления или врача. Второй канал — Google Maps, Яндекс Карты и 2GIS: пациент сравнивает ближайшие клиники и читает отзывы. Instagram и Telegram-канал удобны, чтобы знакомить с врачами, но найти там цены и расписание трудно. Решение обычно опирается на четыре вещи: кто врач, сколько стоит приём, когда есть свободное время и удобно ли добираться."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись — удобство для клиента"
+     "text": "Главная страница и направления: где пациент находит свою проблему"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Задача главной страницы — направить пациента в нужное место. На первом экране стоят список направлений, кнопка «Записаться на приём», телефон, адрес и часы работы. Работает ли лаборатория в субботу, до которого часа принимают анализы — это тоже должно быть видно здесь. Если филиалов несколько, у каждого указаны свои адрес, карта и телефон."
+    },
+    {
+     "k": "p",
+     "text": "У каждого направления — кардиологии, гинекологии, педиатрии, УЗИ, лаборатории — своя страница. На ней написано, чем занимается отделение, какие врачи ведут приём, какие обследования проводятся и сколько они стоят. Именно эти страницы отвечают на запросы вида «специальность + город». Тексты должны проверить врачи клиники: сайт не ставит диагноз и не советует лечение, он показывает пациенту, к кому обратиться. То, что мы делаем для медицинских учреждений, собрано на странице [с решениями для клиник](/ru/otrasli/kliniki)."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «клиника в Ташкенте»"
+     "text": "Страницы врачей: пациент сначала выбирает врача"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «клиника в Ташкенте» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Пациент часто выбирает не клинику, а конкретного врача, поэтому у каждого врача должна быть своя страница. На ней — настоящая фотография, специальность, образование и стаж, проблемы, с которыми к нему обращаются, дни приёма и цена. Эти сведения даёт сама клиника, и они должны быть точными: категорию или звание не завышают. Если на странице есть кнопка записи к этому врачу, пациенту не нужно звонить в регистратуру с вопросом, когда он принимает. Когда врач уходит из клиники, страницу нужно убрать в тот же день — для этого нужна панель управления."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Страница цен: приём, анализы и диагностика"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Клиника», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Цена — один из вопросов, с которыми пациент звонит в регистратуру, и её можно открыто показать на сайте. Страница цен делится на разделы: приём врача (первичный и повторный), лабораторные анализы, УЗИ и другая диагностика, процедуры. Если список анализов длинный, добавляют поиск по названию. При изменении цены страницу нужно обновить в тот же день, иначе на кассе пациент увидит другую сумму. Если есть правила подготовки к анализам, разместите их в том виде, в каком их написали врачи клиники."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Надпись «цену уточняйте по телефону» останавливает пациента: он может уйти в клинику, где цена указана. Для услуг, где точную сумму назвать нельзя, напишите начальную цену и то, от чего она зависит."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Онлайн-запись: как заявка попадает в регистратуру"
+    },
+    {
+     "k": "p",
+     "text": "Самый простой вариант — короткая форма: имя, телефон, направление или врач, удобное время. Заявка может приходить в регистратуру через Telegram-бота, а администратор перезванивает и подтверждает время; стоимость бота определяется по договорённости. Следующий шаг — календарь со свободным временем: его можно связать с программой, в которой клиника ведёт расписание, но это отдельная работа. Напоминание перед приёмом тоже можно поручить боту. Онлайн-оплата (Payme, Click, Uzum) нужна, если вы берёте предоплату за приём, иначе пациент платит на кассе. Корзина клинике не нужна. Выдача результатов анализов онлайн — это отдельное веб-приложение с кабинетом пациента, его стоимость определяется по договорённости; работа с данными пациентов должна соответствовать действующим требованиям."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки сайтов клиник"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись или автоматизация"
+       "t": "Фото врачей из фотобанка",
+       "d": "На приёме пациент видит другого человека; снимите своих врачей в их кабинетах."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Устаревший список врачей",
+       "d": "Специалист уволился, а на сайте остался, и пациент пытается к нему записаться."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись»"
+       "t": "Цен нет или они годичной давности",
+       "d": "Пациент всё равно звонит или остаётся недоволен на кассе."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Заявка уходит на почту, за которой никто не следит",
+       "d": "Пациент ждёт ответа, а регистратура о заявке не знает."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Тексты, обещающие результат лечения",
+       "d": "Такие обещания вводят пациента в заблуждение и могут противоречить требованиям к медицинской рекламе."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сколько стоит корпоративный сайт для клиники"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Корпоративный сайт со страницами направлений, врачей, цен и контактов стоит от 8 млн сум и делается за 2–3 недели. В клинике цены и расписание меняются часто, поэтому стоит рассмотреть вариант с панелью управления: от 18 млн сум. Частному кабинету с одним врачом достаточно сайта-визитки от 4 млн сум. Если нужно в одном месте отслеживать заявки нескольких филиалов, можно подумать о CRM-системе: она стоит от 25 млн сум и делается за 1,5–3 месяца. Все варианты приведены на странице [с ценами на разработку сайтов](/ru/tseny). Консультация бесплатная, а в течение дня после неё Innosoft Systems готовит конкретное предложение для вашей клиники."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Чего сайт клиники не решит"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
+     "k": "p",
+     "text": "Пациент приходит, потому что доверяет врачу, а это доверие складывается в кабинете и в отзывах других пациентов — сайт может его только показать. Плохие отзывы на картах сайт не уберёт — на них нужно отвечать. Если регистратура не берёт трубку или отвечает на заявку через два дня, не поможет и самый лучший сайт: сначала наведите порядок в этом процессе. Сам по себе сайт пациентов тоже не приводит — для этого нужны поисковое продвижение или реклама, а это отдельная и долгая работа."
     },
     {
      "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Вопросы руководителей клиник"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт клинике?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт клиники?",
+       "a": "Корпоративный сайт стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете цены и расписание врачей, — от 18 млн сум. Кабинету с одним врачом хватит сайта-визитки от 4 млн сум. Точную цену называют после консультации: она зависит от числа направлений и страниц."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «клиника в Ташкенте» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Обязательно ли открыто писать цены на сайте?",
+       "a": "Не обязательно, но полезно: цена — один из главных вопросов пациента, и тот, кто её не нашёл, звонит или смотрит другую клинику. Укажите хотя бы стоимость приёма врачей и обследований, о которых вас спрашивают чаще, а для остального дайте начальную цену и обновляйте страницу."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись»?",
-       "a": "Да, мы подключим «онлайн-запись» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Заменит ли онлайн-запись регистратуру?",
+       "a": "Нет, она её разгружает. Пациент оставляет заявку вечером или в выходной, а утром администратор перезванивает и подтверждает время. Если подключить календарь со свободным временем, подтверждение тоже ускорится. Но пациенты, которым удобнее записываться по телефону, всё равно останутся."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Можно ли выдавать результаты анализов через сайт?",
+       "a": "Можно, но это уже не обычный сайт, а отдельное веб-приложение с кабинетом пациента; его стоимость определяется по договорённости. Результаты — персональные данные, поэтому доступ должен быть защищён, а работа с данными должна соответствовать действующим требованиям. Уточните их до начала проекта."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта клиники",
+     "items": [
+      {
+       "label": "Разработка корпоративного сайта",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт клинике",
-    "создание сайта клинике",
-    "Клиника сайт",
-    "клиника в Ташкенте",
-    "SEO клинике"
+    "зачем клинике сайт",
+    "сайт для клиники",
+    "сайт медицинского центра",
+    "сколько стоит сайт клиники",
+    "онлайн-запись к врачу на сайте"
    ]
   },
   "en": {
-   "title": "Why does a clinic need a website?",
-   "excerpt": "Why does a clinic need a website? Customer trust, online appointment booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a clinic need a website?",
-   "metaDescription": "Why does a clinic need a website? Customer trust, online appointment booking, customers from Google and process automation — what a website gives your business.",
+   "title": "Why does a clinic need a website? The pages a patient looks for",
+   "excerpt": "A patient looks for a doctor, the price of an appointment and a free slot. We go page by page through what a clinic website needs: departments, doctors, prices and online booking.",
+   "metaTitle": "Why a clinic needs a website: pages, booking and prices",
+   "metaDescription": "What a clinic website must contain: department pages, doctor profiles, prices and online booking. Useful integrations, typical mistakes, cost and timeline.",
    "category": "Business & digital",
-   "coverAlt": "Why does a clinic need a website?",
-   "lead": "Owners of a clinic often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"clinic in Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a clinic and why it is essential today.",
+   "coverAlt": "Article cover: Why does a clinic need a website? The pages a patient looks for",
+   "lead": "A clinic's reception desk answers the same calls all day: is a particular doctor seeing patients, how much is an appointment, until what time are samples taken, how do I get there. A patient who cannot get through opens the next clinic's website. Below is a page-by-page breakdown of what a clinic website needs so that a patient finds the answer and books an appointment without calling.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A clinic needs a website to answer the questions a patient has before calling: whether you have the right specialist, on which days they see patients, what an appointment and an examination cost, where the clinic is and how to book. This does not fit on one page: departments, doctors, prices and branches need pages of their own. That is why [a corporate website for a clinic](/en/services/corporate-websites) is the right format. At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where your staff update doctors' schedules and prices themselves, starts from 18 million UZS. A website takes the pressure off the reception desk and introduces the clinic to a patient who comes from search, but it replaces neither a doctor's reputation nor the person who answers the phone. Information about medical services and advertising must comply with the current requirements, so check this before the content is published."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online appointment booking — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"clinic in Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How a patient looks for a clinic and how they choose"
     },
     {
      "k": "p",
-     "text": "Before choosing a clinic, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "A patient usually searches not for a clinic but for a solution to their problem: \"LOR shifokor Toshkent\" (\"ENT doctor Tashkent\"), \"UZI tsena\" (\"ultrasound price\"), or a query for a paediatric neurologist or a gynaecologist's appointment. The query names a specialty or an examination, and rarely the clinic. So what should appear in search is not the home page but the page of a specific department or doctor. The second channel is Google Maps, Yandex Maps and 2GIS: the patient compares nearby clinics and reads reviews. Instagram and a Telegram channel are good for introducing doctors, but prices and schedules are hard to find there. The decision usually rests on four things: who the doctor is, what the appointment costs, when a slot is free and how easy it is to get there."
     },
     {
      "k": "h2",
-     "text": "Online appointment booking — convenience for the client"
+     "text": "Home page and departments: where a patient finds their problem"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online appointment booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The job of the home page is to send the patient to the right place. The first screen shows the list of departments, a \"Book an appointment\" button, the phone number, the address and opening hours. Whether the laboratory is open on Saturdays and until what time samples are accepted should be visible here too. If there are several branches, each has its own address, map and phone number."
+    },
+    {
+     "k": "p",
+     "text": "Each department (cardiology, gynaecology, paediatrics, ultrasound, the laboratory) has its own page. It says what the department deals with, which doctors see patients, which examinations are carried out and what they cost. These are the pages that answer \"specialty + city\" queries. The text should be checked by the clinic's doctors: the site does not diagnose or recommend treatment, it shows the patient whom to see. What we build for medical institutions is set out on the page about [solutions for clinics](/en/industries/clinics)."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"clinic in Tashkent\""
+     "text": "Doctor pages: the patient chooses the doctor first"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"clinic in Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "A patient often chooses a specific doctor rather than a clinic, so each doctor needs a page of their own. It shows a real photograph, the specialty, education and years in practice, the problems they deal with, consulting days and the price. The clinic itself supplies this information and it must be accurate: a category or title must never be overstated. With a booking button for that doctor on the page, the patient does not have to call reception to ask when the doctor is in. When a doctor leaves the clinic, the page has to be removed the same day, and that requires an admin panel."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Price page: appointments, tests and diagnostics"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online appointment booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a clinic that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online appointment booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "Price is one of the questions patients call reception with, and it can be shown openly on the site. The price page is divided into sections: doctors' appointments (first and follow-up), laboratory tests, ultrasound and other diagnostics, and procedures. If the list of tests is long, a search by name is added. When a price changes, the page has to be updated the same day, otherwise the patient sees a different amount at the cash desk. If there are rules for preparing for tests, publish them exactly as the clinic's doctors wrote them."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "A \"call us for the price\" note puts a patient off: they may go to a clinic where the price is shown. For services where an exact amount cannot be given, state the starting price and what it depends on."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Online booking: how a request reaches the reception desk"
+    },
+    {
+     "k": "p",
+     "text": "The simplest option is a short form: name, phone number, department or doctor, preferred time. The request can reach reception through a Telegram bot, and a receptionist calls back to confirm the time; the bot is priced individually. The next step is a calendar with free slots: it can be linked to the software in which the clinic keeps its schedule, which is separate work. Reminders before an appointment can also be handed to the bot. Online payment (Payme, Click, Uzum) is needed if you take a prepayment for appointments; otherwise the patient pays at the cash desk. A clinic does not need a cart. Giving out test results online is a separate web application with a patient account, priced individually; the handling of patient data must comply with the current requirements."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on clinic websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online appointment booking or automation"
+       "t": "Stock photos instead of your doctors",
+       "d": "At the appointment the patient sees a different person; photograph your own doctors in their consulting rooms."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "An outdated list of doctors",
+       "d": "A specialist has left but is still on the site, and a patient tries to book with them."
       },
       {
-       "t": "Add online appointment booking on the website or in a Telegram bot"
+       "t": "No prices, or prices a year old",
+       "d": "The patient calls anyway or is unhappy at the cash desk."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Requests go to an inbox nobody watches",
+       "d": "The patient waits for a reply while reception knows nothing about the request."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Text that promises a treatment result",
+       "d": "Such promises mislead patients and may conflict with the requirements for medical advertising."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "How much a corporate website for a clinic costs"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "A corporate website with pages for departments, doctors, prices and contact details starts from 8 million UZS and takes 2–3 weeks. Prices and schedules change often in a clinic, so the version with an admin panel is worth considering: from 18 million UZS. For a private practice with one doctor, a business-card website from 4 million UZS is enough. If requests from several branches have to be tracked in one place, you can think about a CRM system: it starts from 25 million UZS and takes 1.5–3 months. All the options are listed on the page with [website development prices](/en/pricing). The consultation is free, and within one day of it Innosoft Systems prepares a proposal for your clinic."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "What a clinic website will not solve"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
+     "k": "p",
+     "text": "A patient comes because they trust the doctor, and that trust is formed in the consulting room and in other patients' reviews; a website can only show it. The site will not remove poor reviews on map services; they have to be answered. If reception does not pick up the phone or replies to a request two days later, even the best site will not help: put that process in order first. Nor does a website bring patients by itself. That takes search engine optimisation or advertising, which is separate, long-term work."
     },
     {
      "k": "h2",
-     "text": "Common questions"
+     "text": "Questions clinic managers ask"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a clinic cost?",
-       "a": "The price depends on the number of pages, the \"online appointment booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a clinic website cost?",
+       "a": "A corporate website starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update prices and doctors' schedules yourself, starts from 18 million UZS. A practice with one doctor can manage with a business-card website from 4 million UZS. The exact price is given after the consultation and depends on the number of departments and pages."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"clinic in Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Do prices have to be shown openly on the site?",
+       "a": "It is not compulsory, but it is useful: price is one of a patient's main questions, and someone who cannot find it calls or looks at another clinic. Show at least the cost of doctors' appointments and of the examinations you are asked about most often, give a starting price for the rest and keep the page updated."
       },
       {
-       "q": "Will the site have online appointment booking?",
-       "a": "Yes, we add online appointment booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Will online booking replace the reception desk?",
+       "a": "No, it eases the load on it. A patient sends a request in the evening or at the weekend, and in the morning a receptionist calls back to confirm the time. With a calendar of free slots connected, confirmation gets faster too. But patients who prefer to book by phone will remain."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Can test results be given out through the website?",
+       "a": "Yes, but that is no longer an ordinary site: it is a separate web application with a patient account, priced individually. Results are personal data, so access must be protected and data handling must comply with the current requirements. Check them before the project starts."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a clinic website",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a clinic",
+    "why does a clinic need a website",
     "clinic website",
-    "clinic in Tashkent",
-    "clinic SEO",
-    "clinic online"
+    "medical centre website",
+    "clinic website cost in Uzbekistan",
+    "online doctor appointment booking"
    ]
   }
  }

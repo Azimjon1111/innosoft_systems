@@ -6,884 +6,566 @@
   "en": "why-art-school-needs-a-website"
  },
  "date": "2026-04-16",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Rasm chizish maktabi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Rasm chizish maktabi uchun veb-sayt nega zarur? Mijoz ishonchi, mashg'ulotlarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Rasm chizish maktabi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Rasm chizish maktabi uchun veb-sayt nega zarur? Mijoz ishonchi, mashg'ulotlarga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Rasm maktabiga nega veb-sayt kerak?",
+   "excerpt": "Rasm maktabi uchun landingni ikki haftada ishga tushirish rejasi: nimani tayyorlash kerak, sahifada nima bo'ladi, sinov darsiga yozilish qanday ishlaydi va narxi qancha.",
+   "metaTitle": "Rasm maktabiga nega sayt kerak: ishga tushirish rejasi",
+   "metaDescription": "Rasm maktabi uchun landing: guruhlar jadvali, o'quvchilar ishlari, sinov darsiga yozilish. 4 mln so'mdan, 1–2 haftada tayyor bo'ladi. Bosqichma-bosqich reja.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Rasm chizish maktabi biznesiga nega veb-sayt kerak?",
-   "lead": "Rasm chizish maktabi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"rasm chizish kurslari\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Rasm chizish maktabi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Rasm maktabiga nega veb-sayt kerak",
+   "lead": "Ota-onalar rasm maktabini uyga yaqinligi, dars jadvali va bolalarning ishlariga qarab tanlaydi. Bu ma'lumotlar odatda Instagram lentasi, Telegram kanal va administratorning telefoniga sochilib ketgan bo'ladi. Ota-ona javobni uch joydan izlagandan ko'ra, hammasi bir sahifada turgan studiyaga yozilishni afzal ko'radi. Quyida qarordan birinchi arizalargacha bo'lgan yo'lni haftama-hafta ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Rasm maktabiga sayt bitta vazifa uchun kerak: qiziqqan ota-ona yoki kechki guruhga qatnamoqchi bo'lgan katta yoshli odam sinov darsiga yozilsin. Buning uchun u bir sahifada yosh bo'yicha guruhlarni, jadvalni, oylik to'lovni, ustozlarni va o'quvchilarning ishlarini ko'rishi kerak. Bitta studiyasi bor maktabga eng mos tur — [sinov darsiga yozilish shakli bor landing](/uz/xizmatlar/lending-saytlar): u Instagram, xarita va reklamadan kelgan odamni bitta harakatga olib boradi. Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Jadval va master-klass e'lonlarini o'zingiz yangilamoqchi bo'lsangiz, boshqaruv panelli va animatsiyali variant 12 mln so'mdan boshlanadi. Sayt guruhlarni o'zi to'ldirib bermaydi: unga odam olib keladigan manba kerak. Lekin kelgan odam javobni yozishmasiz topadi va shu yerning o'zida ariza qoldirishi mumkin."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Ota-onalar rasm maktabini qanday qidiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bolasini to'garakka bermoqchi bo'lgan ota-ona avval tanishlaridan va ota-onalar chatidan so'raydi, keyin qidiruvga yozadi: «bolalar uchun rasm to'garagi», «rasm chizish kurslari Toshkent», «akademik rasm tayyorlov kursi». Kattalar ko'proq kechki guruh yoki bir martalik master-klass izlaydi. Uyga yaqin studiya Google Maps, Yandex Maps va 2GISda qidiriladi, ishlarning ko'rinishi esa Instagramda baholanadi. Bu kanallarning har biri bitta savolga javob beradi, lekin jadval, narx va bo'sh joylarni to'liq ko'rsatmaydi. Landing ularning barchasi olib boradigan yagona manzilga aylanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Tayyorgarlik: landingning yagona maqsadi — sinov darsi"
+    },
+    {
+     "k": "p",
+     "text": "Ishni boshlashdan oldin bitta qaror qabul qiling: sahifa odamni qaysi harakatga olib boradi. Rasm maktabi uchun bu odatda sinov darsi bo'ladi: ota-ona bolasi ustoz va muhitga qanday ko'nikishini ko'rmasdan oylik to'lovni to'lamaydi. Sinov darsi pullimi yoki bepulmi, qaysi kunlari o'tadi, bola o'zi bilan nima olib keladi — shularni oldindan belgilang. Ikkinchi qaror — asosiy yo'nalish. Bolalar guruhlari, kattalar uchun kurslar va oliygohning ijodiy imtihoniga tayyorlov — uch xil auditoriya; landing birinchi ekranda ulardan bittasiga murojaat qilsa, yaxshiroq ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "1-hafta: jadval, narxlar va o'quvchilar ishlari yig'iladi"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi haftada dizayn bilan birga mazmun tayyorlanadi va bu qism sizning zimmangizda. Quyidagilar tayyor bo'lmasa, sayt muddatida chiqmaydi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Guruhlar jadvali",
+       "d": "Yosh, daraja, hafta kunlari va soatlar; rasm ko'rinishida emas, matn ko'rinishida."
       },
       {
-       "t": "Mashg'ulotlarga yozilish — mijoz uchun qulaylik"
+       "t": "Narxlar ro'yxati",
+       "d": "Oylik abonement, bir martalik dars va master-klass narxi, materiallar narxga kirish-kirmasligi."
       },
       {
-       "t": "Google'da \"rasm chizish kurslari\" bo'yicha topilish"
+       "t": "O'quvchilar ishlari",
+       "d": "O'n besh-yigirmata ish, har birida muallifning yoshi va qancha vaqtdan beri shug'ullanayotgani."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Ustozlar haqida ma'lumot",
+       "d": "Ma'lumoti, tajribasi va, albatta, o'z ishlari: ota-ona ustozning o'zi qanday chizishini ko'rmoqchi bo'ladi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
-     "k": "p",
-     "text": "Rasm chizish maktabi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
-    },
-    {
-     "k": "h2",
-     "text": "Mashg'ulotlarga yozilish — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi mashg'ulotlarga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"rasm chizish kurslari\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"rasm chizish kurslari\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Mashg'ulotlarga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Rasm chizish maktabi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, mashg'ulotlarga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Rasm chizish maktabi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Studiya suratlari",
+       "d": "Haqiqiy xona, molbertlar va dars jarayoni; fotobankdan olingan tayyor rasmlar emas."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Bolalarning suratlari va ishlarini e'lon qilishdan oldin ota-onalardan rozilik oling. Ishlarni kunduzgi yorug'likda, tekis qo'yib va yaltiratmasdan suratga oling: qalam chizig'i telefon ekranida ham ko'rinib turishi kerak."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Landing bloklarida nima bo'ladi: guruhlardan ustozlargacha"
+    },
+    {
+     "k": "p",
+     "text": "Sahifa ota-ona savol beradigan tartibda quriladi. Birinchi ekranda maktab kimlar uchunligi, qayerda joylashgani va sinov darsiga yozilish tugmasi turadi. Keyin yosh bo'yicha guruhlar va har birida nima o'rgatilishi keladi: besh-yetti yoshli bolalarga rang va shakl, o'smirlarga qalamtasvir va rangtasvir asoslari, abituriyentlarga akademik rasm. Undan so'ng jadval va narxlar, o'quvchilar ishlari galereyasi, ustozlar, xaritali studiya manzili va savol-javoblar joylashadi. Ariza shaklida bolaning yoshi va qulay vaqt so'raladi: administrator qo'ng'iroq qilayotganda qaysi guruhni taklif qilishni oldindan biladi."
+    },
+    {
+     "k": "h2",
+     "text": "2-hafta: ariza shakli, Telegram va xarita ulanadi"
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi haftada sahifa yig'iladi va integratsiyalar ulanadi. Rasm maktabiga ularning ozgina qismi kerak. Arizalar administratorning Telegramiga kelib tushadigan qilib sozlanadi, shunda ular dars paytida ham e'tibordan chetda qolmaydi. Xarita vidjeti studiyaga qanday kelishni ko'rsatadi. Joylar soni cheklangan master-klasslar o'tkazsangiz, Payme, Click yoki Uzum orqali onlayn to'lov qo'shish o'rinli: joy to'lovdan keyin band qilinadi. Oylik abonement uchun onlayn to'lov shart emas, uni studiyaning o'zida to'lash ham mumkin. Savat, 1C va alohida CRM bitta studiyali maktabga ortiqcha; CRM bir nechta filial va yuzlab o'quvchi paydo bo'lganda kerak bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Rasm maktabi uchun landing qancha turadi?"
+    },
+    {
+     "k": "p",
+     "text": "Oddiy landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; jadvali kam o'zgaradigan studiyaga shuning o'zi yetadi. Boshqaruv panelli va animatsiyali variant 12 mln so'mdan boshlanadi. Uni jadvali har oy yangilanadigan va master-klass e'lonlari tez-tez chiqadigan maktablar tanlaydi, chunki o'zgarishlarni administratorning o'zi kiritadi. Bir nechta filial, har bir kurs uchun alohida sahifa va blog kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ saytga o'tgan ma'qul, u 2–3 haftada tayyor bo'ladi. Barcha variantlar [narxlar jadvalida](/uz/narxlar) keltirilgan. Maslahat bepul, aniq taklif undan keyin bir kun ichida beriladi."
+    },
+    {
+     "k": "h2",
+     "text": "Ishga tushgandan keyingi birinchi oy: arizadan abonementgacha"
+    },
+    {
+     "k": "p",
+     "text": "Sayt ishga tushgan kuni havolani Instagram profiliga, Telegram kanalga va xaritalardagi kartochkalarga qo'ying. Qidiruvdan odamlar tezroq kelishi uchun [Google'da kontekst reklama](/uz/xizmatlar/kontekst-reklama) yoqish mumkin: e'lon aynan «rasm kurslari» deb yozgan odamga ko'rsatiladi. Arizalarga kim va qancha vaqt ichida javob berishini kelishib oling, chunki ota-ona odatda bir vaqtda bir nechta to'garakka yozadi. Birinchi oyda uchta sonni yozib boring: nechta ariza keldi, ulardan nechtasi sinov darsiga keldi va nechtasi abonement oldi. Odamlar qaysi bosqichda ko'proq yo'qolayotgani shundan ko'rinadi. Ariza kam bo'lsa, gap trafikda; sinov darsiga kelishmasa, gap qo'ng'iroq va eslatmada."
+    },
+    {
+     "k": "h2",
+     "text": "Rasm maktablari saytidagi tipik xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, mashg'ulotlarga yozilish yoki avtomatlashtirish"
+       "t": "Yosh va o'qish muddati ko'rsatilmagan galereya",
+       "d": "Chiroyli ish kimniki ekani noma'lum bo'lsa, ota-ona o'z bolasi uchun natijani tasavvur qila olmaydi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Rasm ko'rinishidagi jadval",
+       "d": "Telefonda o'qib bo'lmaydi, yangi mavsum boshlanganda esa eskirib qoladi."
       },
       {
-       "t": "Saytga yoki Telegram botga mashg'ulotlarga yozilish imkoniyatini ulang"
+       "t": "Materiallar haqida hech narsa yozilmagan",
+       "d": "Bo'yoq va qog'oz narxga kiradimi — ota-onalar yozilishdan oldin beradigan savollardan biri."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ustoz bor, ishlari yo'q",
+       "d": "Rasm o'rgatadigan odamning o'zi qanday chizishi ko'rinmasa, tavsifning o'zi ishontirmaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Sayt rasm maktabi uchun nimani hal qilmaydi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Landing darsning sifatini ko'rsatib bera olmaydi: ota-ona yakuniy qarorni sinov darsidan keyin, bolasining kayfiyatiga qarab qabul qiladi. Sayt o'z-o'zidan odam ham olib kelmaydi, unga xaritalar, Instagram yoki reklama orqali trafik kerak. Guruhlaringiz to'la bo'lib, kutish ro'yxati yuritilayotgan bo'lsa, saytga shoshilmasangiz ham bo'ladi: yangi filial yoki yangi yo'nalish ochayotganingizda u ko'proq foyda beradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Rasm chizish maktabi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, mashg'ulotlarga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Rasm maktabi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Boshqaruv panelli va animatsiyali variant 12 mln so'mdan boshlanadi. Bir nechta filiali va ko'p kursi bor maktabga 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Yakuniy narx ish hajmiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"rasm chizish kurslari\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Ishlarimiz Instagramda bor. Landing nima qo'shadi?",
+       "a": "Instagram ishlarni ko'rsatadi, lekin jadval, narx va bo'sh joylar lentada yo'qolib ketadi, ariza esa Directdagi yozishmaga aylanadi. Landingda bu ma'lumotlar doim bir joyda turadi, ota-ona bolaning yoshi va qulay vaqtni ko'rsatib, sinov darsiga yoziladi. Instagram profilidagi havola aynan shu sahifaga olib boradi."
       },
       {
-       "q": "Saytda mashg'ulotlarga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, mashg'ulotlarga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Jadval har mavsumda o'zgaradi. Uni o'zimiz yangilay olamizmi?",
+       "a": "Ha, buning uchun boshqaruv panelli variant tanlanadi. Administrator guruh vaqtini, narxni va master-klass e'lonini dasturchisiz o'zgartiradi. Jadval yiliga bir-ikki marta o'zgarsa, oddiy landing ham yetadi: bunday tuzatishlarni ishlab chiquvchidan so'rash mumkin."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Master-klassga joyni onlayn sotish mumkinmi?",
+       "a": "Mumkin. Landingga Payme, Click yoki Uzum orqali to'lov ulanadi, joylar soniga chegara qo'yiladi va to'lov tushgach, joy band qilinadi. Bu qo'shimcha funksiya bo'lib, narxga ta'sir qiladi, shuning uchun uni loyiha boshida aytish kerak. Oylik abonementni esa studiyada to'lash ham qulay."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Landing sahifa yaratish",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Ta'lim sohasi uchun yechimlar",
+       "href": "/uz/sohalar/talim"
+      },
+      {
+       "label": "Kontekst reklama",
+       "href": "/uz/xizmatlar/kontekst-reklama"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Rasm chizish maktabi uchun sayt",
-    "Rasm chizish maktabi sayt yasash",
-    "Rasm chizish maktabi veb-sayt",
-    "rasm chizish kurslari",
-    "Rasm chizish maktabi SEO"
+    "rasm maktabi uchun sayt",
+    "rasm to'garagi sayti",
+    "rasm kurslari uchun landing",
+    "san'at studiyasi sayti",
+    "sinov darsiga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт школе рисования? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт школе рисования? Доверие клиентов, запись на занятия, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт школе рисования? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт школе рисования? Доверие клиентов, запись на занятия, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем школе рисования сайт?",
+   "excerpt": "План запуска лендинга для школы рисования за две недели: что подготовить, что должно быть на странице, как работает запись на пробный урок и сколько это стоит.",
+   "metaTitle": "Зачем школе рисования сайт: план запуска",
+   "metaDescription": "Лендинг для школы рисования: расписание групп, работы учеников, запись на пробный урок. От 4 млн сум, готов за 1–2 недели. Пошаговый план.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт школе рисования? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Школа рисования» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «школа рисования» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт школе рисования и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем школе рисования сайт",
+   "lead": "Школу рисования родители выбирают по близости к дому, расписанию и работам детей. Обычно эти сведения разбросаны между лентой Instagram, Telegram-каналом и телефоном администратора. Родителю проще записаться в студию, где всё собрано на одной странице, чем искать ответы в трёх местах. Ниже — путь от решения до первых заявок, неделя за неделей.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен школе рисования для одной задачи: чтобы заинтересованный родитель или взрослый, который хочет ходить в вечернюю группу, записался на пробный урок. Для этого он должен на одной странице увидеть группы по возрастам, расписание, стоимость абонемента, преподавателей и работы учеников. Школе с одной студией больше всего подходит [лендинг с записью на пробный урок](/ru/uslugi/lending-sayty): он ведёт человека из Instagram, с карты и из рекламы к одному действию. В Innosoft Systems лендинг стоит от 4 млн сум и готов через 1–2 недели. Если вы хотите сами обновлять расписание и анонсы мастер-классов, вариант с панелью управления и анимациями стоит от 12 млн сум. Сам по себе сайт группы не наполнит: ему нужен источник посетителей. Но тот, кто пришёл, находит ответ без переписки и может сразу оставить заявку."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как родители ищут школу рисования?"
+    },
+    {
+     "k": "p",
+     "text": "Родитель, который хочет отдать ребёнка в кружок, сначала спрашивает у знакомых и в родительском чате, а потом набирает в поиске: «школа рисования для детей Ташкент», «курсы рисования для взрослых», «подготовка по академическому рисунку». Взрослые чаще ищут вечернюю группу или разовый мастер-класс. Студию рядом с домом ищут в Google Maps, Яндекс Картах и 2GIS, а то, как выглядят работы, оценивают в Instagram. Каждый из этих каналов отвечает на один вопрос, но расписание, цены и свободные места полностью не показывает. Лендинг становится единой страницей, на которую ведут все они."
+    },
+    {
+     "k": "h2",
+     "text": "Подготовка: единственная цель лендинга — пробный урок"
+    },
+    {
+     "k": "p",
+     "text": "До начала работы примите одно решение: к какому действию ведёт страница. Для школы рисования это обычно пробный урок: родитель не оплатит месяц, пока не увидит, как ребёнок привыкает к преподавателю и обстановке. Заранее определите, платный он или бесплатный, по каким дням проходит и что ребёнку взять с собой. Второе решение — главное направление. Детские группы, курсы для взрослых и подготовка к творческому экзамену в вуз — три разные аудитории; лендинг работает лучше, когда первый экран обращается к одной из них."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 1: собираем расписание, цены и работы учеников"
+    },
+    {
+     "k": "p",
+     "text": "В первую неделю вместе с дизайном готовится содержание, и эта часть лежит на вас. Если перечисленного ниже нет, сайт не выйдет в срок."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Расписание групп",
+       "d": "Возраст, уровень, дни недели и часы; текстом, а не картинкой."
       },
       {
-       "t": "Запись на занятия — удобство для клиента"
+       "t": "Прайс-лист",
+       "d": "Абонемент на месяц, разовое занятие и мастер-класс, а также указание, входят ли в цену материалы."
       },
       {
-       "t": "Поиск в Google по запросу «школа рисования»"
+       "t": "Работы учеников",
+       "d": "Пятнадцать-двадцать работ, у каждой указан возраст автора и то, сколько времени он занимается."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Сведения о преподавателях",
+       "d": "Образование, опыт и обязательно собственные работы: родитель хочет видеть, как рисует сам педагог."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
-     "k": "p",
-     "text": "Перед выбором услуги в сфере «Школа рисования» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
-    },
-    {
-     "k": "h2",
-     "text": "Запись на занятия — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись на занятия» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «школа рисования»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «школа рисования» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись на занятия», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Школа рисования», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись на занятия, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Фотографии студии",
+       "d": "Настоящий зал, мольберты и занятие, а не готовые снимки из фотобанка."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Прежде чем публиковать фотографии детей и их работы, получите согласие родителей. Работы снимайте при дневном свете, ровно и без бликов: карандашная линия должна быть видна и на экране телефона."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Что будет в блоках лендинга: от групп до преподавателей"
+    },
+    {
+     "k": "p",
+     "text": "Страница строится в том порядке, в котором родитель задаёт вопросы. На первом экране сказано, для кого школа и где она находится, и стоит кнопка записи на пробный урок. Дальше идут группы по возрастам и то, чему учат в каждой: детей пяти-семи лет — цвету и форме, подростков — основам рисунка и живописи, абитуриентов — академическому рисунку. Затем размещаются расписание и цены, галерея работ учеников, преподаватели, адрес студии с картой и ответы на вопросы. В форме заявки спрашивают возраст ребёнка и удобное время: когда администратор перезванивает, он уже знает, какую группу предложить."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 2: подключаем форму заявки, Telegram и карту"
+    },
+    {
+     "k": "p",
+     "text": "На второй неделе страницу собирают и подключают интеграции. Школе рисования нужна лишь небольшая их часть. Заявки настраиваются так, чтобы они приходили администратору в Telegram, — тогда их не пропустят даже во время занятия. Виджет карты показывает, как добраться до студии. Если вы продаёте мастер-классы с ограниченным числом мест, уместна онлайн-оплата через Payme, Click или Uzum: место бронируется после оплаты. Для месячного абонемента онлайн-оплата не обязательна: его можно оплатить и в самой студии. Корзина, 1С и отдельная CRM школе с одной студией не нужны; CRM понадобится, когда появятся несколько филиалов и сотни учеников."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит лендинг для школы рисования?"
+    },
+    {
+     "k": "p",
+     "text": "Простой лендинг стоит от 4 млн сум и готов через 1–2 недели; студии, где расписание меняется редко, этого достаточно. Вариант с панелью управления и анимациями стоит от 12 млн сум. Его выбирают школы, где расписание обновляется каждый месяц и часто появляются анонсы мастер-классов, потому что изменения вносит сам администратор. Если нужны несколько филиалов, отдельная страница для каждого курса и блог, лучше перейти на корпоративный сайт от 8 млн сум; он готов через 2–3 недели. Все варианты приведены [в таблице цен](/ru/tseny). Консультация бесплатная, конкретное предложение вы получаете в течение дня после неё."
+    },
+    {
+     "k": "h2",
+     "text": "Первый месяц после запуска: от заявки до абонемента"
+    },
+    {
+     "k": "p",
+     "text": "В день запуска поставьте ссылку в профиль Instagram, в Telegram-канал и в карточки на картах. Чтобы люди из поиска пришли быстрее, можно включить [контекстную рекламу в Google](/ru/uslugi/kontekstnaya-reklama): объявление увидит тот, кто набрал именно «курсы рисования». Договоритесь, кто и за какое время отвечает на заявки: родитель обычно пишет сразу в несколько кружков. В первый месяц записывайте три числа: сколько пришло заявок, сколько человек дошли до пробного урока и сколько купили абонемент. Так видно, на каком шаге теряется больше всего людей. Если заявок мало, дело в трафике; если на пробный урок не приходят, дело в звонке и напоминании."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах школ рисования"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись на занятия или автоматизация"
+       "t": "Галерея без возраста и срока обучения",
+       "d": "Если неизвестно, чья это красивая работа, родитель не может представить результат для своего ребёнка."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Расписание в виде картинки",
+       "d": "На телефоне его не прочитать, а с началом нового сезона оно устаревает."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «запись на занятия»"
+       "t": "Ничего не сказано о материалах",
+       "d": "Входят ли в цену краски и бумага — один из вопросов, которые родители задают до записи."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Преподаватель есть, а его работ нет",
+       "d": "Когда не видно, как рисует тот, кто учит рисовать, одно описание не убеждает."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Чего сайт не решит для школы рисования?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Лендинг не может показать качество урока: окончательное решение родитель принимает после пробного занятия, глядя на настроение ребёнка. Сам по себе сайт людей тоже не приводит: ему нужен трафик с карт, из Instagram или из рекламы. Если группы заполнены и вы ведёте лист ожидания, с сайтом можно не спешить: больше пользы он принесёт, когда вы будете открывать новый филиал или новое направление."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт школе рисования?",
-       "a": "Цена зависит от числа страниц, функции «запись на занятия» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для школы рисования?",
+       "a": "В Innosoft Systems лендинг стоит от 4 млн сум и готов через 1–2 недели. Вариант с панелью управления и анимациями стоит от 12 млн сум. Школе с несколькими филиалами и большим числом курсов подойдёт корпоративный сайт от 8 млн сум. Итоговая цена зависит от объёма работ."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «школа рисования» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Наши работы есть в Instagram. Что добавит лендинг?",
+       "a": "Instagram показывает работы, но расписание, цены и свободные места теряются в ленте, а заявка превращается в переписку в Direct. На лендинге эти сведения всегда находятся в одном месте, и родитель записывается на пробный урок, указав возраст ребёнка и удобное время. Ссылка в профиле Instagram ведёт именно на эту страницу."
       },
       {
-       "q": "Будет ли на сайте «запись на занятия»?",
-       "a": "Да, мы подключим «запись на занятия» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Расписание меняется каждый сезон. Сможем ли мы обновлять его сами?",
+       "a": "Да, для этого выбирают вариант с панелью управления. Администратор меняет время группы, цену и анонс мастер-класса без программиста. Если расписание меняется один-два раза в год, хватит и простого лендинга: о таких правках можно попросить разработчика."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Можно ли продавать места на мастер-класс онлайн?",
+       "a": "Можно. К лендингу подключается оплата через Payme, Click или Uzum, на число мест ставится лимит, и место бронируется после поступления оплаты. Это дополнительная функция, она влияет на цену, поэтому сказать о ней нужно в начале проекта. А месячный абонемент удобно оплачивать и в студии."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Материалы по теме",
+     "items": [
+      {
+       "label": "Разработка лендингов",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Решения для образования",
+       "href": "/ru/otrasli/obrazovanie"
+      },
+      {
+       "label": "Контекстная реклама",
+       "href": "/ru/uslugi/kontekstnaya-reklama"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт школе рисования",
-    "создание сайта школе рисования",
-    "Школа рисования сайт",
-    "школа рисования",
-    "SEO школе рисования"
+    "сайт для школы рисования",
+    "лендинг для художественной студии",
+    "сайт для курсов рисования",
+    "запись на пробный урок онлайн",
+    "зачем школе рисования сайт"
    ]
   },
   "en": {
    "title": "Why does an art school need a website?",
-   "excerpt": "Why does an art school need a website? Customer trust, class enrollment, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an art school need a website?",
-   "metaDescription": "Why does an art school need a website? Customer trust, class enrollment, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "A two-week launch plan for an art school landing page: what to prepare, what the page must contain, how trial lesson sign-ups work and what it costs.",
+   "metaTitle": "Why an art school needs a website: a launch plan",
+   "metaDescription": "A landing page for an art school: group timetable, student work, trial lesson sign-up. From 4 million UZS, ready in 1–2 weeks. A step-by-step plan.",
    "category": "Business & digital",
-   "coverAlt": "Why does an art school need a website?",
-   "lead": "Owners of an art school often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"art classes Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an art school and why it is essential today.",
+   "coverAlt": "Article cover: Why does an art school need a website",
+   "lead": "Parents choose an art school by how close it is to home, by the timetable and by the children's work. These details are usually scattered between an Instagram feed, a Telegram channel and the administrator's phone. Below is the path from the decision to the first enquiries, week by week.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "An art school needs a website for one task: to get an interested parent, or an adult who wants to join an evening group, to sign up for a trial lesson. For that, they must see the age groups, the timetable, the monthly fee, the teachers and the students' work on one page. For a school with one studio, the best fit is [a landing page with trial lesson sign-up](/en/services/landing-websites): it leads a visitor from Instagram, a map or an advert to a single action. At Innosoft Systems a landing page starts from 4 million UZS and is ready in 1–2 weeks. If you want to update the timetable and workshop announcements yourself, the version with an admin panel and animations starts from 12 million UZS. A site will not fill the groups on its own: it needs a source of visitors. But those who arrive find the answer without a chat and can send an enquiry straight away."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How do parents look for an art school?"
+    },
+    {
+     "k": "p",
+     "text": "A parent who wants to enrol a child in a club first asks friends and the parents' chat, then types into search: \"shkola risovaniya dlya detey Tashkent\" (art school for children in Tashkent), \"rasm chizish kurslari\" (drawing courses), \"academic drawing preparation\". Adults more often look for an evening group or a one-off workshop. People search for a studio close to home on Google Maps, Yandex Maps and 2GIS, and judge the look of the work on Instagram. Each of these channels answers one question, but none shows the timetable, prices and free places in full. The landing page becomes the single link that all of them lead to."
+    },
+    {
+     "k": "h2",
+     "text": "Preparation: the only goal of the landing page is a trial lesson"
+    },
+    {
+     "k": "p",
+     "text": "Before work starts, make one decision: which action the page leads to. For an art school this is usually a trial lesson: a parent will not pay for a month before seeing how the child takes to the teacher and the setting. Decide in advance whether it is paid or free, on which days it takes place and what the child should bring. The second decision is the main focus. Children's groups, courses for adults and preparation for a creative entrance exam are three different audiences; a landing page works better when its first screen speaks to one of them."
+    },
+    {
+     "k": "h2",
+     "text": "Week 1: collecting the timetable, prices and student work"
+    },
+    {
+     "k": "p",
+     "text": "In the first week the content is prepared alongside the design, and this part is yours. Without the items below, the site will not launch on time."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "The group timetable",
+       "d": "Age, level, days of the week and hours, as text and not as an image."
       },
       {
-       "t": "Class enrollment — convenience for the client"
+       "t": "The price list",
+       "d": "The monthly fee, a single lesson and a workshop, and whether materials are included in the price."
       },
       {
-       "t": "Being found on Google for \"art classes Tashkent\""
+       "t": "Student work",
+       "d": "Fifteen to twenty pieces, each with the student's age and how long they have been studying."
       },
       {
-       "t": "Process automation"
+       "t": "Teacher profiles",
+       "d": "Education, experience and, without fail, their own work: a parent wants to see how the teacher draws."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
-     "k": "p",
-     "text": "Before choosing an art school, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
-    },
-    {
-     "k": "h2",
-     "text": "Class enrollment — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"class enrollment\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"art classes Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"art classes Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Class enrollment, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an art school that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, class enrollment, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Photos of the studio",
+       "d": "The real room, the easels and a lesson in progress, not stock images."
       }
      ]
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Ask parents for consent before publishing photos of children and their work. Photograph the work in daylight, laid flat and without glare: a pencil line must be visible on a phone screen too."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "What goes into the landing page blocks: from groups to teachers"
+    },
+    {
+     "k": "p",
+     "text": "The page is built in the order in which a parent asks questions. The first screen says who the school is for and where it is, and has a button to sign up for a trial lesson. Next come the age groups and what each one learns: colour and shape for five- to seven-year-olds, the basics of drawing and painting for teenagers, academic drawing for university applicants. Then come the timetable and prices, a gallery of student work, the teachers, the studio address with a map, and answers to common questions. The enquiry form asks for the child's age and a convenient time, so the administrator already knows which group to offer when calling back."
+    },
+    {
+     "k": "h2",
+     "text": "Week 2: connecting the enquiry form, Telegram and a map"
+    },
+    {
+     "k": "p",
+     "text": "In the second week the page is assembled and the integrations are connected. An art school needs only a few of them. Enquiries are set up to arrive in the administrator's Telegram, so they are not missed even during a lesson. A map widget shows how to get to the studio. If you sell workshops with a limited number of places, online payment through Payme, Click or Uzum makes sense: a place is reserved after payment. For the monthly fee online payment is optional, as it can also be paid at the studio. A cart, 1C and a separate CRM are unnecessary for a school with one studio; a CRM is needed once there are several branches and hundreds of students."
+    },
+    {
+     "k": "h2",
+     "text": "How much does a landing page for an art school cost?"
+    },
+    {
+     "k": "p",
+     "text": "A simple landing page starts from 4 million UZS and is ready in 1–2 weeks; for a studio whose timetable rarely changes, that is enough. The version with an admin panel and animations starts from 12 million UZS. It is chosen by schools where the timetable is updated every month and workshop announcements appear often, because the administrator makes the changes. If you need several branches, a separate page for each course and a blog, it is better to move up to a corporate website from 8 million UZS, which is ready in 2–3 weeks. All the options are listed in [the price table](/en/pricing). The consultation is free, and a proposal follows within one day."
+    },
+    {
+     "k": "h2",
+     "text": "The first month after launch: from enquiry to enrolment"
+    },
+    {
+     "k": "p",
+     "text": "On launch day, put the link in your Instagram profile, your Telegram channel and your map listings. To bring people from search sooner, you can run [search advertising on Google](/en/services/google-ads): the advert is shown to someone who has typed exactly \"drawing courses\". Agree who answers enquiries and how quickly, because a parent usually messages several clubs at once. In the first month, record three numbers: how many enquiries came in, how many people attended a trial lesson and how many enrolled for a month. This shows at which step most people drop out. If there are few enquiries, the issue is traffic; if people do not turn up for the trial lesson, the issue is the call and the reminder."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on art school websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, class enrollment or automation"
+       "t": "A gallery with no age or length of study",
+       "d": "If it is unclear whose fine piece this is, a parent cannot picture the result for their own child."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "A timetable posted as an image",
+       "d": "It cannot be read on a phone, and it goes out of date when a new season starts."
       },
       {
-       "t": "Add class enrollment on the website or in a Telegram bot"
+       "t": "Nothing about materials",
+       "d": "Whether paints and paper are included in the price is one of the questions parents ask before signing up."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "A teacher but none of their work",
+       "d": "When you cannot see how the person who teaches drawing actually draws, a description alone does not convince."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "What will a website not solve for an art school?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A landing page cannot show the quality of a lesson: a parent makes the final decision after the trial session, judging by the child's mood. Nor does a site bring people by itself; it needs traffic from maps, Instagram or advertising. If your groups are full and you keep a waiting list, there is no need to hurry with a site: it will be more useful when you open a new branch or a new course."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an art school cost?",
-       "a": "The price depends on the number of pages, the \"class enrollment\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a landing page starts from 4 million UZS and is ready in 1–2 weeks. The version with an admin panel and animations starts from 12 million UZS. A school with several branches and many courses is better served by a corporate website from 8 million UZS. The final price depends on the scope of work."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"art classes Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Our work is already on Instagram. What does a landing page add?",
+       "a": "Instagram shows the work, but the timetable, prices and free places get lost in the feed, and an enquiry turns into a chat in Direct. On a landing page these details always stay in one place, and a parent signs up for a trial lesson by giving the child's age and a convenient time. The link in your Instagram profile leads to exactly this page."
       },
       {
-       "q": "Will the site have class enrollment?",
-       "a": "Yes, we add class enrollment on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "The timetable changes every season. Can we update it ourselves?",
+       "a": "Yes, that is what the version with an admin panel is for. The administrator changes a group's time, a price or a workshop announcement without a developer. If the timetable changes once or twice a year, a simple landing page is enough: you can ask the developer to make such edits."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Can places at a workshop be sold online?",
+       "a": "Yes. Payment through Payme, Click or Uzum is connected to the landing page, a limit is set on the number of places, and a place is reserved once the payment arrives. This is an additional function that affects the price, so mention it at the start of the project. The monthly fee can just as conveniently be paid at the studio."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Landing page development",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Solutions for education",
+       "href": "/en/industries/education"
+      },
+      {
+       "label": "Google Ads",
+       "href": "/en/services/google-ads"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an art school",
     "art school website",
-    "art classes Tashkent",
-    "art school SEO",
-    "art school online"
+    "landing page for an art studio",
+    "drawing classes website Tashkent",
+    "trial lesson online sign-up",
+    "website for art courses"
    ]
   }
  }

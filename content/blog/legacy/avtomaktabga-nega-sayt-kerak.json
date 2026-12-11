@@ -6,7 +6,8 @@
   "en": "why-driving-school-needs-a-website"
  },
  "date": "2026-06-18",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,866 +17,543 @@
  ],
  "content": {
   "uz": {
-   "title": "Avtomaktab biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avtomaktab uchun veb-sayt nega zarur? Mijoz ishonchi, guruhga yozilish va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avtomaktab biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avtomaktab uchun veb-sayt nega zarur? Mijoz ishonchi, guruhga yozilish va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Avtomaktabga nega veb-sayt kerak?",
+   "excerpt": "Avtomaktab saytida qaysi sahifalar bo'lishi kerak: toifalar va narxlar, guruhlar jadvali, instruktorlar, onlayn ariza. Sayt narxi va tayyor bo'lish muddati.",
+   "metaTitle": "Avtomaktabga nega sayt kerak: sahifalar va narx",
+   "metaDescription": "Avtomaktab sayti sahifama-sahifa: toifalar narxi, guruhlar jadvali, instruktorlar, onlayn ariza. Korporativ sayt 8 mln so'mdan, 2–3 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avtomaktab biznesiga nega veb-sayt kerak?",
-   "lead": "Avtomaktab egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avtomaktab Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avtomaktab biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avtomaktabga nega veb-sayt kerak",
+   "lead": "Bo'lajak o'quvchi avtomaktab tanlashdan oldin uchta narsani bilmoqchi bo'ladi: o'qish qancha turadi, keyingi guruh qachon boshlanadi va mashg'ulotlarga borish uzoqmi. Ko'p avtomaktablarda bu savollarga faqat telefon orqali javob beriladi, kechki soat sakkizda esa go'shakni hech kim ko'tarmaydi. Quyida avtomaktab saytini sahifama-sahifa ko'rib chiqamiz: har birida nima bo'lishi kerak va u o'quvchiga nega kerak.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Avtomaktabga sayt bo'lajak o'quvchi narxni, guruh boshlanadigan sanani va manzilni qo'ng'iroq qilmasdan bilishi hamda shu yerning o'zida o'qishga yozilishi uchun kerak. Bunga [avtomaktab uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir toifa uchun narxi ko'rsatilgan alohida sahifa, guruhlar jadvali, instruktorlar va o'quv avtomobillari, filiallar xaritasi hamda onlayn ariza. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Avtomaktabda jadval va narxlar tez-tez o'zgaradi, shuning uchun boshqaruv panelli variant qulayroq: u 18 mln so'mdan turadi, guruhlar va narxlarni esa o'zingiz yangilaysiz. Bitta sinfxonasi va bitta toifasi bor kichik avtomaktab vizitka saytdan (4 mln so'mdan, 1–2 hafta) boshlashi mumkin. Sayt arizalar olib keladi, lekin o'qitish sifatini o'zgartirmaydi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Bo'lajak o'quvchi avtomaktabni qanday qidiradi va solishtiradi"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv odatda joy va narxdan boshlanadi: «avtomaktab Yunusobod», «B toifa o'qish narxi», «avtomaktab avtomat korobka». Mashg'ulotga haftada bir necha marta qatnash kerak, shuning uchun odam uyi, o'qish joyi yoki ishxonasiga yaqin maktabni izlaydi va Google Maps, Yandex Maps yoki 2GIS ilovasidagi kartochkalarni ochadi. Keyin ikki-uchta maktabni solishtiradi: narx, mashg'ulot vaqti, instruktorlar. Instagram va Telegram kanal mashg'ulotlardan olingan videolar va yangi guruh e'lonlari uchun yaxshi, lekin narx va jadvalni u yerdan topish qiyin. Sayt aynan shu solishtirish paytida kerak bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Bosh sahifa: eng yaqin guruh sanasi, narx va yozilish tugmasi"
+    },
+    {
+     "k": "p",
+     "text": "Bosh sahifaning birinchi ekranida uchta javob bo'lsin: qaysi toifalar o'qitiladi, eng yaqin guruh qachon boshlanadi va o'qish qancha turadi. Yonida — «guruhga yozilish» tugmasi va telefon. «Biz haqimizda» matni, hujjatlar va maktab tarixi pastroqda tursa ham bo'ladi: o'quvchi avval o'z savoliga javob izlaydi. Telefon raqami bosilganda qo'ng'iroq boshlanadigan bo'lsin: saytni telefonda ochgan odam raqamni ko'chirib o'tirmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Toifalar va narxlar sahifasi: to'lovga nima kiradi"
+    },
+    {
+     "k": "p",
+     "text": "Har bir toifa (A, B, C va boshqalar) uchun alohida sahifa oching: o'qish muddati, nazariya va haydash mashg'ulotlari tartibi, narx. Faqat «narxi falon so'm» deb yozish yetarli emas — o'quvchi bu summaga nima kirishini bilmoqchi bo'ladi:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Haydash mashg'ulotlari",
+       "d": "Narxga nechta mashg'ulot kiradi va qo'shimcha mashg'ulot qancha turadi."
       },
       {
-       "t": "Guruhga yozilish va narxlar — mijoz uchun qulaylik"
+       "t": "Yoqilg'i va avtomobil",
+       "d": "Yoqilg'i narxga kiradimi, haydash mexanik yoki avtomat uzatmalar qutili mashinada o'tadimi."
       },
       {
-       "t": "Google'da \"avtomaktab Toshkent\" bo'yicha topilish"
+       "t": "To'lov tartibi",
+       "d": "Bo'lib to'lash mumkinmi va birinchi to'lov qancha."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Imtihonga tayyorgarlik",
+       "d": "Ichki sinov va imtihon oldi mashg'ulotlari narxga kiradimi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Guruhlar jadvali va onlayn ariza sahifasi"
     },
     {
      "k": "p",
-     "text": "Avtomaktab xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Jadval sahifasida har bir guruh uchun boshlanish sanasi, kunlari va vaqti (ertalabki, kechki, dam olish kunlari), o'qitish tili va bo'sh joylar ko'rsatiladi. Ariza shakli qisqa bo'lsin: ism, telefon, toifa va tanlangan guruh. Ariza administratorga darhol yetib borishi kerak — buning uchun [arizalarni Telegramga yuboradigan bot](/uz/xizmatlar/telegram-botlar) sozlash mumkin. O'qishga qabul qilish uchun kerakli hujjatlar ro'yxatini ham shu yerga joylang; uni amaldagi tartibga qarab o'zingiz tuzasiz va tartib o'zgarganda yangilaysiz."
+    },
+    {
+     "k": "h2",
+     "text": "Instruktorlar, o'quv avtomobillari va avtodrom sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "Haydashni o'rganayotgan odam ko'p vaqtini instruktor bilan mashinada o'tkazadi va uni oldindan ko'rishni xohlaydi. Har bir instruktorning haqiqiy suratini qo'ying, qaysi toifa bo'yicha, qaysi mashinada va qaysi tilda o'rgatishini yozing; ayol instruktor bo'lsa, buni alohida belgilang — ayrim o'quvchilar uchun bu muhim. O'quv avtomobillari va avtodromning haqiqiy suratlarini joylang, avtodrom manzilini esa xaritada alohida ko'rsating: u sinfxonadan boshqa joyda bo'lishi mumkin."
+    },
+    {
+     "k": "h2",
+     "text": "YHQ testlari bo'limi va boshqa qo'shimchalar: nima kerak, nima ortiqcha"
+    },
+    {
+     "k": "p",
+     "text": "Yo'l harakati qoidalari bo'yicha onlayn testlar bo'limi o'quvchiga nazariyani mashq qilish imkonini beradi, lekin bu alohida ish: u veb-ilova sifatida kelishuv asosida narxlanadi va saytni usiz ham ishga tushirsa bo'ladi. Payme, Click yoki Uzum orqali onlayn to'lov birinchi to'lovni masofadan qabul qilmoqchi bo'lsangiz foydali. Savat, tovarlar katalogi va mobil ilova avtomaktabga kerak emas. Bitta-ikkita filial uchun alohida CRM tizimi ham ortiqcha: arizalarni boshqaruv paneli va Telegram orqali yuritish qulay."
+    },
+    {
+     "k": "h2",
+     "text": "Avtomaktab saytlarida uchraydigan xatolar"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Narx o'rniga «qo'ng'iroq qiling»",
+       "d": "O'quvchi narxi yozilgan boshqa maktabning saytiga o'tib ketadi."
+      },
+      {
+       "t": "O'tib ketgan guruh sanalari",
+       "d": "Jadvalda o'tgan oyning sanasi tursa, sayt tashlab qo'yilgandek ko'rinadi."
+      },
+      {
+       "t": "Barcha toifalar bitta sahifada",
+       "d": "C yoki D toifasini izlagan odam o'ziga tegishli shart va narxni topa olmaydi."
+      },
+      {
+       "t": "Internetdan olingan suratlar",
+       "d": "Begona mashinalar tasvirlangan rasmlar o'rniga o'z avtomobillaringiz va instruktorlaringizni ko'rsating."
+      },
+      {
+       "t": "Noaniq manzil",
+       "d": "Sinfxona va avtodrom qayerdaligi, birinchi mashg'ulotga qayerga kelish kerakligi yozilmagan."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Avtomaktab sayti qancha turadi va qancha vaqtda tayyor bo'ladi"
+    },
+    {
+     "k": "p",
+     "text": "Toifalar, jadval, instruktorlar va ariza shakliga ega korporativ sayt 8 mln so'mdan boshlanadi, muddati — 2–3 hafta. Boshqaruv panelli variant 18 mln so'mdan: guruh sanalari va narxlarni ishlab chiquvchiga murojaat qilmasdan o'zingiz o'zgartirasiz. Individual dizayn — kelishuv asosida. Barcha boshlang'ich narxlar [narxlar sahifasida](/uz/narxlar) berilgan. Ish tezroq borishi uchun narxnoma, guruhlar jadvali, instruktorlar va mashinalarning suratlarini oldindan tayyorlang. Innosoft Systems bepul konsultatsiyadan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Ochiq gap",
+     "text": "Sayt arizalar sonini oshirishi mumkin, lekin instruktorning sabr-toqatini va o'quvchilarning imtihondagi natijasini o'zgartirmaydi. Guruhlaringiz tavsiyalar orqali shusiz ham to'lib turgan bo'lsa, vizitka sayt va xaritalardagi kartochkadan boshlasangiz ham bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Guruhga yozilish va narxlar — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi guruhga yozilish va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avtomaktab Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avtomaktab Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Guruhga yozilish va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avtomaktab uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, guruhga yozilish va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avtomaktab biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, guruhga yozilish va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga guruhga yozilish va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Avtomaktab rahbarlari beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avtomaktab biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, guruhga yozilish va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Avtomaktab uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da avtomaktab uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Jadval va narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan turadi. Bitta toifali kichik maktabga 4 mln so'mdan boshlanadigan vizitka sayt ham yetishi mumkin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avtomaktab Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Guruhlar jadvalini saytda kim yangilaydi?",
+       "a": "Boshqaruv panelli saytda buni administratoringiz o'zi qiladi: yangi guruh qo'shadi, sanani o'zgartiradi, to'lgan guruhga qabulni yopadi. Panelsiz variantda har bir o'zgarishni ishlab chiquvchi kiritadi, shuning uchun har oy yangi guruh ochadigan maktabga panel qulayroq."
       },
       {
-       "q": "Saytda guruhga yozilish va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, guruhga yozilish va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytga YHQ testlarini qo'shsa bo'ladimi?",
+       "a": "Ha, lekin bu alohida veb-ilova: savollar bazasi, natijani hisoblash va zarur bo'lsa o'quvchi kabineti. Uning narxi kelishuv asosida belgilanadi. Saytni testlarsiz ishga tushirib, bu bo'limni keyinroq qo'shish mumkin; savollar bazasining amaldagi qoidalarga mosligini o'zingiz tekshirasiz."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Instagram sahifamiz bor. Sayt yana nima beradi?",
+       "a": "Instagram mashg'ulotlardan olingan videolarni ko'rsatishga qulay. Lekin maktab Google va Yandex qidiruvida «avtomaktab» so'zi va tuman nomi yozilgan so'rov bo'yicha topilishi uchun narx va jadval yozilgan sahifa kerak. Sayt shunday sahifalarni beradi va arizalarni bir joyga to'playdi, Instagram esa unga havola beradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Yana nimalarni ko'rish mumkin",
+     "items": [
+      {
+       "label": "Korporativ sayt yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Ta'lim sohasi uchun yechimlar",
+       "href": "/uz/sohalar/talim"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avtomaktab uchun sayt",
-    "Avtomaktab sayt yasash",
-    "Avtomaktab veb-sayt",
-    "avtomaktab Toshkent",
-    "Avtomaktab SEO"
+    "avtomaktab uchun sayt",
+    "avtomaktab sayti yaratish",
+    "avtomaktabga onlayn yozilish",
+    "avtomaktab guruhlar jadvali",
+    "haydovchilik kursi sayti"
    ]
   },
   "ru": {
-   "title": "Зачем сайт автошколе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт автошколе? Доверие клиентов, запись в группу и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт автошколе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт автошколе? Доверие клиентов, запись в группу и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем автошколе сайт?",
+   "excerpt": "Какие страницы нужны сайту автошколы: категории и цены, расписание групп, инструкторы, онлайн-заявка. Сколько стоит такой сайт и за какой срок он делается.",
+   "metaTitle": "Зачем автошколе сайт: страницы, функции и цена",
+   "metaDescription": "Сайт автошколы по страницам: цены по категориям, расписание групп, инструкторы, онлайн-заявка. Корпоративный сайт — от 8 млн сум, срок 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт автошколе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Автошкола» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «автошкола Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт автошколе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем автошколе сайт",
+   "lead": "Будущий ученик перед выбором автошколы хочет знать три вещи: сколько стоит обучение, когда стартует ближайшая группа и далеко ли ездить на занятия. Во многих автошколах на эти вопросы отвечают только по телефону, а в восемь вечера трубку уже никто не берёт. Ниже разбираем сайт автошколы страница за страницей: что должно быть на каждой и зачем это ученику.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен автошколе, чтобы будущий ученик без звонка узнал цену, дату старта группы и адрес и тут же записался на обучение. Для этого подходит [корпоративный сайт для автошколы](/ru/uslugi/korporativnye-sayty): отдельная страница с ценой для каждой категории, расписание групп, инструкторы и учебные автомобили, карта филиалов и онлайн-заявка. В Innosoft Systems такой сайт стоит от 8 млн сум и делается за 2–3 недели. Расписание и цены в автошколе меняются часто, поэтому удобнее вариант с панелью управления — от 18 млн сум: группы и цены вы обновляете сами. Небольшая автошкола с одним классом и одной категорией может начать с сайта-визитки — от 4 млн сум, 1–2 недели. Сайт приносит заявки, но качество обучения он не меняет."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Как будущий ученик ищет и сравнивает автошколы"
+    },
+    {
+     "k": "p",
+     "text": "Поиск обычно начинается с места и цены: «автошкола Юнусабад», «автошкола категория B цена», «автошкола на автомате». На занятия нужно ездить несколько раз в неделю, поэтому школу ищут рядом с домом, учёбой или работой и открывают карточки в Google Maps, Яндекс Картах или 2GIS. Затем сравнивают две-три школы: цену, время занятий, инструкторов. Instagram и Telegram-канал хороши для видео с занятий и объявлений о наборе, но цену и расписание там найти трудно. Сайт нужен именно в момент сравнения."
+    },
+    {
+     "k": "h2",
+     "text": "Главная страница: дата ближайшей группы, цена и кнопка записи"
+    },
+    {
+     "k": "p",
+     "text": "На первом экране главной страницы должны быть три ответа: на какие категории вы обучаете, когда стартует ближайшая группа и сколько стоит обучение. Рядом — кнопка «записаться в группу» и телефон. Текст «о нас», документы и история школы могут стоять ниже: сначала ученик ищет ответ на свой вопрос. Номер телефона сделайте кликабельным: человек, открывший сайт на телефоне, не станет переписывать цифры."
+    },
+    {
+     "k": "h2",
+     "text": "Страница категорий и цен: что входит в оплату"
+    },
+    {
+     "k": "p",
+     "text": "Для каждой категории (A, B, C и других) заведите отдельную страницу: срок обучения, порядок теоретических занятий и вождения, цена. Написать только «стоимость такая-то» мало — ученик хочет знать, что входит в эту сумму:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Занятия по вождению",
+       "d": "Сколько занятий входит в цену и сколько стоит дополнительное."
       },
       {
-       "t": "Запись в группу и цены — удобство для клиента"
+       "t": "Топливо и автомобиль",
+       "d": "Входит ли топливо в цену, на механике или на автомате проходит вождение."
       },
       {
-       "t": "Поиск в Google по запросу «автошкола Ташкент»"
+       "t": "Порядок оплаты",
+       "d": "Можно ли платить частями и каков первый взнос."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Подготовка к экзамену",
+       "d": "Входят ли в цену внутренний экзамен и занятия перед экзаменом."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Расписание групп и страница онлайн-заявки"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Автошкола» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "На странице расписания для каждой группы указаны дата старта, дни и время занятий (утро, вечер, выходные), язык обучения и свободные места. Форма заявки короткая: имя, телефон, категория и выбранная группа. Заявка должна сразу попадать к администратору — для этого можно настроить [бота, который присылает заявки в Telegram](/ru/uslugi/telegram-boty). Здесь же разместите список документов для зачисления; вы составляете его по действующим правилам и обновляете, когда они меняются."
+    },
+    {
+     "k": "h2",
+     "text": "Страница инструкторов, учебных автомобилей и автодрома"
+    },
+    {
+     "k": "p",
+     "text": "Тот, кто учится водить, проводит много времени в машине с инструктором и хочет увидеть его заранее. Для каждого инструктора разместите настоящее фото и укажите категорию, автомобиль и язык, на котором он ведёт занятия; если есть инструктор-женщина, отметьте это отдельно — для части учеников это важно. Добавьте собственные фотографии учебных машин и автодрома, а адрес автодрома покажите на карте отдельно: он может находиться не там, где учебный класс."
+    },
+    {
+     "k": "h2",
+     "text": "Раздел с тестами по ПДД и другие дополнения: что нужно, а что лишнее"
+    },
+    {
+     "k": "p",
+     "text": "Раздел с онлайн-тестами по правилам дорожного движения позволяет ученику отрабатывать теорию, но это отдельная работа: она оценивается как веб-приложение, по договорённости, и сайт можно запустить без неё. Онлайн-оплата через Payme, Click или Uzum полезна, если вы хотите принимать первый взнос дистанционно. Корзина, каталог товаров и мобильное приложение автошколе не нужны. Отдельная CRM-система для одного-двух филиалов тоже лишняя: заявки удобно вести через панель управления и Telegram."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки, которые встречаются на сайтах автошкол"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "«Звоните» вместо цены",
+       "d": "Ученик уходит на сайт той школы, где цена написана."
+      },
+      {
+       "t": "Прошедшие даты групп",
+       "d": "Если в расписании стоит дата прошлого месяца, сайт выглядит заброшенным."
+      },
+      {
+       "t": "Все категории на одной странице",
+       "d": "Тот, кто ищет категорию C или D, не находит своих условий и цены."
+      },
+      {
+       "t": "Фотографии из интернета",
+       "d": "Вместо картинок с чужими машинами покажите свои автомобили и своих инструкторов."
+      },
+      {
+       "t": "Неточный адрес",
+       "d": "Не написано, где находятся класс и автодром и куда приходить на первое занятие."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт автошколы и за какой срок он делается"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт с категориями, расписанием, инструкторами и формой заявки стоит от 8 млн сум, срок — 2–3 недели. Вариант с панелью управления — от 18 млн сум: даты групп и цены вы меняете сами, не обращаясь к разработчику. Индивидуальный дизайн — по договорённости. Все стартовые цены приведены на [странице с ценами](/ru/tseny). Чтобы работа шла быстрее, заранее подготовьте прайс, расписание групп, фотографии инструкторов и машин. Innosoft Systems после бесплатной консультации в течение дня даёт конкретное предложение."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Честно",
+     "text": "Сайт может увеличить число заявок, но не прибавит инструктору терпения и не улучшит результаты учеников на экзамене. Если группы и так заполняются по рекомендациям, можно начать с сайта-визитки и карточки на картах."
     },
     {
      "k": "h2",
-     "text": "Запись в группу и цены — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись в группу и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «автошкола Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «автошкола Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись в группу и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Автошкола», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись в группу и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись в группу и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «запись в группу и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Кто поможет в этом деле?"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Вопросы, которые задают руководители автошкол"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт автошколе?",
-       "a": "Цена зависит от числа страниц, функции «запись в группу и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для автошколы?",
+       "a": "В Innosoft Systems корпоративный сайт для автошколы стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете расписание и цены, — от 18 млн сум. Небольшой школе с одной категорией может хватить сайта-визитки от 4 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «автошкола Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Кто обновляет расписание групп на сайте?",
+       "a": "На сайте с панелью управления это делает ваш администратор: добавляет новую группу, меняет дату, закрывает набор в заполненную группу. В варианте без панели каждое изменение вносит разработчик, поэтому школе, которая открывает новую группу каждый месяц, удобнее панель."
       },
       {
-       "q": "Будет ли на сайте «запись в группу и цены»?",
-       "a": "Да, мы подключим «запись в группу и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли добавить на сайт тесты по ПДД?",
+       "a": "Да, но это отдельное веб-приложение: база вопросов, подсчёт результата и при необходимости кабинет ученика. Его стоимость определяется по договорённости. Сайт можно запустить без тестов и добавить раздел позже; соответствие базы вопросов действующим правилам проверяете вы сами."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "У нас есть страница в Instagram. Что добавит сайт?",
+       "a": "Instagram удобен, чтобы показывать видео с занятий. Но чтобы школу находили в Google и Яндексе по запросу со словом «автошкола» и названием района, нужна страница с ценой и расписанием. Сайт даёт такие страницы и собирает заявки в одном месте, а Instagram на него ссылается."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Что ещё посмотреть",
+     "items": [
+      {
+       "label": "Разработка корпоративного сайта",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Решения для образования",
+       "href": "/ru/otrasli/obrazovanie"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт автошколе",
-    "создание сайта автошколе",
-    "Автошкола сайт",
-    "автошкола Ташкент",
-    "SEO автошколе"
+    "сайт для автошколы",
+    "создание сайта автошколы",
+    "онлайн-запись в автошколу",
+    "расписание групп автошколы на сайте",
+    "разработка сайта автошколы Ташкент"
    ]
   },
   "en": {
    "title": "Why does a driving school need a website?",
-   "excerpt": "Why does a driving school need a website? Customer trust, enrollment and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a driving school need a website?",
-   "metaDescription": "Why does a driving school need a website? Customer trust, enrollment and prices, customers from Google and process automation — what a website gives your…",
+   "excerpt": "Which pages a driving school website needs: licence categories and prices, group timetable, instructors and an online application form, plus cost and timeline.",
+   "metaTitle": "Why a driving school needs a website: pages and cost",
+   "metaDescription": "A driving school website page by page: prices by category, group timetable, instructors, online application. A corporate site starts from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a driving school need a website?",
-   "lead": "Owners of a driving school often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"driving school Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a driving school and why it is essential today.",
+   "coverAlt": "Article cover: Why does a driving school need a website",
+   "lead": "Before choosing a driving school, a future learner wants to know three things: how much the course costs, when the next group starts and how far away the lessons are. Many schools answer these questions only by phone, and at eight in the evening nobody picks up. Below we go through a driving school website page by page: what each page should contain and why the learner needs it.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A driving school needs a website so that a future learner can find out the price, the start date of the next group and the address without calling, and enrol straight away. The right fit is [a corporate website for a driving school](/en/services/corporate-websites): a separate page with a price for each licence category, a group timetable, instructors and training cars, a map of branches and an online application form. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks. Timetables and prices at a driving school change often, so the version with an admin panel, from 18 million UZS, is more convenient: you update groups and prices yourself. A small school with one classroom and one category can start with a business-card site, from 4 million UZS in 1–2 weeks. The site brings in applications, but it does not change the quality of teaching."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "How a future learner searches for and compares driving schools"
+    },
+    {
+     "k": "p",
+     "text": "The search usually starts with place and price: \"avtomaktab Yunusobod\" (driving school in Yunusabad), \"avtoshkola kategoriya B tsena\" (category B course price), \"avtoshkola na avtomate\" (driving school with automatic cars). Lessons take place several times a week, so people look for a school near their home, university or work and open the listings on Google Maps, Yandex Maps or 2GIS. Then they compare two or three schools: price, lesson times, instructors. Instagram and a Telegram channel are good for lesson videos and new group announcements, but prices and timetables are hard to find there. The website is needed at exactly this moment of comparison."
+    },
+    {
+     "k": "h2",
+     "text": "Home page: the next group date, the price and the enrol button"
+    },
+    {
+     "k": "p",
+     "text": "The first screen of the home page should give three answers: which categories you teach, when the next group starts and how much the course costs. Next to them are an \"enrol in a group\" button and the phone number. The \"about us\" text, documents and the school's history can sit lower down: the learner looks for an answer to their own question first. Make the phone number clickable: a person who has opened the site on a phone will not copy the digits by hand."
+    },
+    {
+     "k": "h2",
+     "text": "Categories and prices page: what the fee includes"
+    },
+    {
+     "k": "p",
+     "text": "Create a separate page for each category (A, B, C and others): course length, the order of theory and driving lessons, and the price. Stating only \"the fee is such-and-such\" is not enough, because the learner wants to know what that sum covers:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Driving lessons",
+       "d": "How many lessons the price includes and what an extra lesson costs."
       },
       {
-       "t": "Enrollment and prices — convenience for the client"
+       "t": "Fuel and the car",
+       "d": "Whether fuel is included, and whether lessons are in a manual or an automatic car."
       },
       {
-       "t": "Being found on Google for \"driving school Tashkent\""
+       "t": "Payment terms",
+       "d": "Whether the fee can be paid in instalments and how large the first payment is."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Exam preparation",
+       "d": "Whether the internal test and pre-exam lessons are included in the price."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Group timetable and the online application page"
     },
     {
      "k": "p",
-     "text": "Before choosing a driving school, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "For each group, the timetable page shows the start date, the days and times of lessons (morning, evening, weekend), the language of instruction and the number of places left. The application form is short: name, phone number, category and chosen group. An application must reach the administrator immediately, and for this [a bot that sends applications to Telegram](/en/services/telegram-bots) can be set up. Put the list of documents needed for enrolment on the same page; you draw it up according to the current procedure and update it when the procedure changes."
+    },
+    {
+     "k": "h2",
+     "text": "Instructors, training cars and the practice ground page"
+    },
+    {
+     "k": "p",
+     "text": "A person learning to drive spends a lot of time in a car with an instructor and wants to see them in advance. For each instructor, post a real photo and state the category, the car and the language they teach in; if you have a female instructor, say so explicitly, because it matters to some learners. Add your own photos of the training cars and the practice ground, and show the address of the practice ground separately on the map: it may not be in the same place as the classroom."
+    },
+    {
+     "k": "h2",
+     "text": "Traffic rules tests and other extras: what is needed and what is not"
+    },
+    {
+     "k": "p",
+     "text": "A section with online tests on the traffic rules lets learners practise theory, but it is a separate piece of work: it is priced individually as a web application, and the site can be launched without it. Online payment through Payme, Click or Uzum is useful if you want to accept the first payment remotely. A driving school does not need a cart, a product catalogue or a mobile app. A separate CRM system is also unnecessary for one or two branches: applications are easy to handle through the admin panel and Telegram."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes found on driving school websites"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "\"Call us\" instead of a price",
+       "d": "The learner moves on to the site of a school that states its price."
+      },
+      {
+       "t": "Group dates that have passed",
+       "d": "If the timetable shows last month's date, the site looks abandoned."
+      },
+      {
+       "t": "All categories on one page",
+       "d": "Someone looking for category C or D cannot find their own terms and price."
+      },
+      {
+       "t": "Photos taken from the internet",
+       "d": "Show your own cars and your own instructors instead of pictures of someone else's vehicles."
+      },
+      {
+       "t": "An imprecise address",
+       "d": "The site does not say where the classroom and the practice ground are, or where to come for the first lesson."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "How much a driving school website costs and how long it takes"
+    },
+    {
+     "k": "p",
+     "text": "A corporate site with categories, a timetable, instructors and an application form starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel starts from 18 million UZS: you change group dates and prices yourself, without contacting a developer. A custom design is priced by agreement. All starting prices are listed on [the pricing page](/en/pricing). To speed up the work, prepare your price list, group timetable and photos of the instructors and cars in advance. After a free consultation, Innosoft Systems sends a proposal within one day."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "To be honest",
+     "text": "A website can increase the number of applications, but it will not change an instructor's patience or your learners' exam results. If your groups already fill up through recommendations, you can start with a business-card site and a map listing."
     },
     {
      "k": "h2",
-     "text": "Enrollment and prices — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"enrollment and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"driving school Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"driving school Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Enrollment and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a driving school that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, enrollment and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, enrollment and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add enrollment and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Who can help with this?"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "Questions driving school managers ask"
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a driving school cost?",
-       "a": "The price depends on the number of pages, the \"enrollment and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website for a driving school starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you update the timetable and prices yourself, starts from 18 million UZS. A small school with one category may manage with a business-card site from 4 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"driving school Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Who updates the group timetable on the site?",
+       "a": "On a site with an admin panel your administrator does it: they add a new group, change a date or close enrolment for a full group. In the version without a panel, every change is made by a developer, so a panel is more convenient for a school that opens a new group every month."
       },
       {
-       "q": "Will the site have enrollment and prices?",
-       "a": "Yes, we add enrollment and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can traffic rules tests be added to the site?",
+       "a": "Yes, but this is a separate web application: a question bank, scoring and, if needed, a learner account. It is priced individually. The site can be launched without tests and the section added later; it is up to you to check that the question bank matches the current rules."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "We have an Instagram page. What does a website add?",
+       "a": "Instagram is convenient for showing lesson videos. But for the school to be found on Google and Yandex for a query with the words \"driving school\" and the name of a district, you need a page with a price and a timetable. A website provides such pages and gathers applications in one place, while Instagram links to it."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "What else to look at",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Solutions for education",
+       "href": "/en/industries/education"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a driving school",
     "driving school website",
-    "driving school Tashkent",
-    "driving school SEO",
-    "driving school online"
+    "website for a driving school in Tashkent",
+    "driving school online enrolment",
+    "driving school website development",
+    "driving course timetable online"
    ]
   }
  }

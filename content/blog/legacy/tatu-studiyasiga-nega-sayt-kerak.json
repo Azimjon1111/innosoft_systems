@@ -6,872 +6,491 @@
   "en": "why-tattoo-studio-needs-a-website"
  },
  "date": "2026-03-15",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Tatu studiyasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Tatu studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, eskiz va seansga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Tatu studiyasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Tatu studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, eskiz va seansga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Tatu studiyasiga nega veb-sayt kerak?",
+   "excerpt": "Tatu studiyasi pulni qayerda yo'qotadi: Directdagi narx so'rovlari, kelmay qolgan mijozlar, aralash portfolio. Vizitka sayt har bir holatda nimani o'zgartirishi haqida.",
+   "metaTitle": "Tatu studiyasiga nega sayt kerak: pul qayerda yo'qoladi",
+   "metaDescription": "Tatu studiyasi sayti: eskiz so'rovi formasi, uslub va usta bo'yicha portfolio, oldindan to'lov qoidalari, parvarish sahifasi. Vizitka sayt 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Tatu studiyasi biznesiga nega veb-sayt kerak?",
-   "lead": "Tatu studiyasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"tatu studiya Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Tatu studiyasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Tatu studiyasiga nega veb-sayt kerak",
+   "lead": "Tatu studiyasining daromadi ustaning band soatlaridan iborat. Usta kuniga bir necha soatini Directda «narxi qancha?» degan savollarga sarflasa yoki yozilgan mijoz kelmay qolsa, bu soatlar uchun hech kim to'lamaydi. Instagram ishlarni ko'rsatadi, lekin bu ikki muammoni hal qilmaydi. Quyida studiya pulni qayerda yo'qotishi va sayt har bir nuqtada nimani o'zgartirishi ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Tatu studiyasiga sayt uch joyda pul yo'qotmaslik uchun kerak: narx haqidagi yozishmalarga ketadigan vaqt, kelmay qolgan mijozlar va qidiruvda studiya izlab, sizni topa olmagan odamlar. Sayt eskiz so'rovi formasi orqali o'lcham, joy va uslubni oldindan so'raydi, yozilish va oldindan to'lov qoidalarini bir marta tushuntiradi, portfolioni uslub va usta bo'yicha tartibga soladi. Bitta manzilda ishlaydigan studiyaga [tatu studiyasi uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi: portfolio, ustalar, narx qanday hisoblanishi, parvarish yo'riqnomasi va so'rov formasi. Innosoft Systems jamoasida vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filiali yoki ko'p ustasi bor studiyaga 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Sayt Instagram o'rnini bosmaydi, uning yonida ishlaydi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Eskiz va seansga yozilish — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"tatu studiya Toshkent\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Tatu studiyasining puli qayerda: ustaning band va bo'sh soatlari"
     },
     {
      "k": "p",
-     "text": "Tatu studiyasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Studiya tovar emas, ustaning vaqtini sotadi, shuning uchun yo'qotish ham soat bilan o'lchanadi. Uchta raqamni yozib oling: bir oyda nechta seans mijoz kelmagani uchun bo'sh qoldi, usta yoki administrator kuniga necha soatni yozishmaga sarflaydi va o'rtacha seans qancha turadi. Bo'sh qolgan seanslar sonini o'rtacha seans narxiga ko'paytirsangiz, kelmaganlar tufayli bir oyda yo'qotilgan summa chiqadi. Yozishmaga ketgan soatlarni ustaning bir soatlik ishi narxiga ko'paytirsangiz, ikkinchi summa chiqadi. Sayt shu ikki raqamni kamaytirishi kerak; ishga tushirgandan keyin o'sha hisobni qayta qilib, tekshirib ko'rasiz."
+    },
+    {
+     "k": "h2",
+     "text": "«Narxi qancha?» degan yozishmalar: eskiz so'rovi formasi"
+    },
+    {
+     "k": "p",
+     "text": "Tatu narxini bir og'iz so'z bilan aytib bo'lmaydi: u o'lchamga, tananing qaysi joyiga qilinishiga, uslubga, rangli yoki qora bo'lishiga bog'liq. Directda bu ma'lumotni olish uchun besh-olti xabar almashiladi va suhbatlarning bir qismi javobsiz tugaydi. Saytdagi forma hammasini birdaniga so'raydi: santimetrdagi o'lcham, joy, uslub, namuna surati, qulay kunlar va telefon. Usta to'liq so'rovni ko'rib, bitta xabar bilan narx oralig'ini va seans qancha davom etishini aytadi. Forma yoniga narx qanday hisoblanishini yozing: minimal narx qancha ekanini va katta ishlar seans yoki soat bo'yicha baholanishini."
+    },
+    {
+     "k": "h2",
+     "text": "Kelmay qolgan mijoz: seans band, kreslo bo'sh"
+    },
+    {
+     "k": "p",
+     "text": "Katta ish uchun usta butun kunni ajratadi. Mijoz kelmasa, bu kunni boshqa odam bilan to'ldirib bo'lmaydi. Ko'p studiyalar shu sababli oldindan to'lov oladi, lekin qoidani har safar yozishmada tushuntirish noqulay. Saytda «Yozilish qoidalari» bo'limi bo'lsin: oldindan to'lov miqdori, seansni qancha vaqt oldin ko'chirish mumkinligi, kech qolganda nima bo'lishi, studiyaning mijozlar yoshi bo'yicha qoidasi. Mijoz formani yuborishdan oldin shu qoidalar bilan tanishadi. Oldindan to'lovni Payme yoki Click orqali qabul qilishni saytga ulash mumkin; bu qo'shimcha funksiya va u narxga ta'sir qiladi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Hisob",
+     "text": "O'tgan oyda kelmay qolgan mijozlar sonini o'rtacha seans narxiga ko'paytiring. Chiqqan summa yozilish qoidalarini saytning ko'rinadigan joyiga qo'yish qanchalik muhimligini ko'rsatadi."
     },
     {
      "k": "h2",
-     "text": "Eskiz va seansga yozilish — mijoz uchun qulaylik"
+     "text": "Instagramdagi aralash portfolio: uslub va usta bo'yicha galereya"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi eskiz va seansga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Mijoz ustani ishlariga qarab tanlaydi. Instagramda ishlar joylangan sanasi bo'yicha turadi: realizm, yozuvlar, minimalizm va eski tatuni yopish aralashib ketgan, ikki oy oldingi kuchli ish esa pastda qolib ketgan. Saytda portfolioni uslublar va ustalar bo'yicha ajrating. Har bir ustaning o'z bloki bo'lsin: qaysi uslubda ishlashi va ishlari. Imkon bo'lsa, yangi qilingan tatu yonida uning bitgandan keyingi suratini ham ko'rsating. Tayyor eskizlaringiz bo'lsa, ularni narxi bilan alohida galereyaga qo'ying; buning uchun savatcha kerak emas, «shu eskizni xohlayman» tugmasi yetadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"tatu studiya Toshkent\" bo'yicha topilish"
+     "text": "Qidiruvdan keladigan qimmat ishlar: eski tatuni yopish va tuzatish"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"tatu studiya Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Instagramda sizni obunachilaringiz ko'radi. Qidiruvga esa hali hech qaysi ustani tanimaydigan odam yozadi: «tatu salon Toshkent», «tatuirovka narxi», «eski tatuni yopish»; rus tilida «skolko stoit tatu», «perekritie tatu». Bular orasida yopish va tuzatish ishlari alohida turadi: ular murakkab, odatda qimmatroq va mijoz bunday ish uchun ustani sinchiklab tanlaydi. Bunday xizmatlarga saytda alohida blok ajratilsa, [studiya saytini qidiruv tizimlariga moslash](/uz/xizmatlar/seo-xizmatlar) osonlashadi. Google Maps, Yandex Maps va 2GISdagi kartochkani ham to'ldiring: yaqin atrofdan studiya izlagan odam odatda xaritadan boshlaydi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Birinchi tatu oldidagi qo'rquv: sterillik va parvarish sahifasi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Eskiz va seansga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Birinchi marta tatu qildirmoqchi bo'lgan odamni narx bilan birga xavfsizlik ham tashvishga soladi, lekin u buni so'rashga ko'pincha tortinadi. Saytda oldindan javob bering: bir martalik ignalar va qo'lqoplar, asboblarni sterillash tartibi, ish joyining suratlari. «Parvarish» bo'limiga studiyangiz mijozlarga beradigan yo'riqnomani joylang: seansdan keyin mijoz uni qidirib yurmaydi, usta esa bir xil gapni takrorlab o'tirmaydi. Yo'riqnoma shifokor maslahatining o'rnini bosmasligini ham yozib qo'ying."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "Tatu studiyasi sayti qancha turadi va vizitka yetadimi"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Tatu studiyasi uchun muhim."
+     "text": "Bitta manzili va ikki-uch ustasi bor studiyaga vizitka sayt yetadi: 4 mln so'mdan, 1–2 haftada. Unga portfolio, ustalar, narx qanday hisoblanishi, yozilish qoidalari, parvarish va so'rov formasi sig'adi. Bir nechta filial, ko'p usta yoki pirsing kabi alohida yo'nalishlar bo'lsa, har biriga o'z sahifasi kerak bo'ladi va 8 mln so'mdan boshlanadigan korporativ sayt o'zini oqlaydi. Onlayn oldindan to'lov va Telegram bot alohida baholanadi. Barcha variantlarni [narxlar jadvalida](/uz/narxlar) solishtirish mumkin. Bu xarajatni yuqoridagi hisob bilan taqqoslang: kelmay qolgan seanslar tufayli bir oyda qancha yo'qotayotganingizni bilsangiz, sayt o'zini qancha vaqtda oqlashini o'zingiz chamalay olasiz. Innosoft Systems'da konsultatsiya bepul."
     },
     {
      "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, eskiz va seansga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Tatu studiyasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Tatu studiyasi saytidagi xatolar va ortiqcha funksiyalar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Internetdan olingan ishlar",
+       "d": "Portfolioga begona ustaning surati qo'yilsa, mijoz farqni birinchi seansdayoq ko'radi. Faqat o'z ishlaringizni joylang."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Og'ir galereya",
+       "d": "Siqilmagan yuzlab suratlar telefonda sekin ochiladi. Tatu studiyasi sayti deyarli butunlay suratlardan iborat, shuning uchun ularni optimallashtirish shart."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Ismi yozilmagan ustalar",
+       "d": "Mijoz studiyani emas, muayyan ustani tanlaydi; ustaning ismi va uslubi ko'rinib turishi kerak."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Keraksiz murakkablik",
+       "d": "Mobil ilova, mijoz kabineti yoki CRM bitta studiyaga kerak emas. Forma va Telegramga keladigan xabarnoma yetarli."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, eskiz va seansga yozilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga eskiz va seansga yozilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Sayt tatu studiyasiga nimani bermaydi"
     },
     {
      "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt Instagram o'rnini bosmaydi: yangi ishlar va jonli jarayon baribir o'sha yerda tomosha qilinadi, sayt esa so'rovlarni tartibga soladi va qidiruvdan kelganlarni qabul qiladi. U ustaning mahoratini ham oshirib bermaydi: portfolio kuchsiz bo'lsa, sayt buni faqat aniqroq ko'rsatadi. Yolg'iz ishlaydigan va jadvali bir-ikki oyga to'la bo'lgan usta esa sayt qilishga shoshilmasa ham bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Tatu studiyasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, eskiz va seansga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Tatu studiyasi uchun sayt qancha turadi?",
+       "a": "Bitta manzilda ishlaydigan studiya uchun vizitka sayt Innosoft Systems'da 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial yoki alohida yo'nalishlar bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Onlayn oldindan to'lov va Telegram bot kelishuv asosida, alohida baholanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"tatu studiya Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Instagramda obunachilar ko'p bo'lsa, sayt kerakmi?",
+       "a": "Obunachilar sizni allaqachon taniydi. Sayt boshqa ishni bajaradi: eskiz so'rovini bitta formaga jamlaydi, yozilish qoidalarini tushuntiradi va Google yoki Yandex'da «tatu salon» deb qidirgan, sizni hali tanimaydigan odamlarga ko'rinadi. Instagram profilingizga sayt havolasini qo'ysangiz, ikkala kanal birga ishlaydi."
       },
       {
-       "q": "Saytda eskiz va seansga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, eskiz va seansga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda tatu narxini qanday ko'rsatish kerak?",
+       "a": "Aniq narxni eskizsiz aytib bo'lmaydi, shuning uchun u qanday hisoblanishini yozing: minimal narx, kichik ishlar uchun narx oralig'i, katta ishlarning seans yoki soat bo'yicha baholanishi. Tayyor eskizlarga qat'iy narx qo'yish mumkin. Qolgan hollarda mijoz formani to'ldiradi, usta esa narx oralig'ini aytadi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Oldindan to'lovni sayt orqali qabul qilsa bo'ladimi?",
+       "a": "Bo'ladi: Payme yoki Click orqali to'lovni saytga ulash mumkin, bu qo'shimcha funksiya sifatida baholanadi. Soddaroq yo'l ham bor: qoida saytda yozib qo'yiladi, usta esa so'rovni tasdiqlagach, to'lov uchun rekvizitlarni yuboradi. Qaysi yo'lni tanlasangiz ham, mijoz qoidani yozilishdan oldin ko'rishi muhim."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Keyingi qadam uchun",
+     "items": [
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Tatu studiyasi uchun sayt",
-    "Tatu studiyasi sayt yasash",
-    "Tatu studiyasi veb-sayt",
-    "tatu studiya Toshkent",
-    "Tatu studiyasi SEO"
+    "tatu studiyasi uchun sayt",
+    "tatu salon sayti",
+    "tatu studiyasiga sayt yaratish",
+    "tatu studiyasi sayti narxi",
+    "tatu ustasi uchun vizitka sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт тату-студии? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт тату-студии? Доверие клиентов, эскизы и запись на сеанс, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт тату-студии? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт тату-студии? Доверие клиентов, эскизы и запись на сеанс, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем тату-студии сайт?",
+   "excerpt": "Где тату-студия теряет деньги: вопросы о цене в Direct, клиенты, которые не пришли, портфолио вперемешку. И что в каждом случае меняет сайт-визитка.",
+   "metaTitle": "Зачем тату-студии сайт: где студия теряет деньги",
+   "metaDescription": "Сайт тату-студии: форма запроса эскиза, портфолио по стилям и мастерам, правила предоплаты, страница ухода. Сайт-визитка — от 4 млн сум, 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт тату-студии? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Тату-студия» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «тату Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт тату-студии и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем тату-студии сайт",
+   "lead": "Доход тату-студии складывается из занятых часов мастера. Если мастер по несколько часов в день отвечает в Direct на вопрос «сколько стоит?» или записанный клиент не приходит, за эти часы никто не платит. Instagram показывает работы, но эти две проблемы не решает. Ниже разобрано, где студия теряет деньги и что в каждой точке меняет сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен тату-студии, чтобы не терять деньги в трёх местах: на переписке о цене, на клиентах, которые не пришли, и на людях, которые искали студию в поиске и не нашли вас. Через форму запроса эскиза сайт заранее спрашивает размер, место и стиль, один раз объясняет правила записи и предоплаты, раскладывает портфолио по стилям и мастерам. Студии с одним адресом хватит [сайта-визитки для тату-студии](/ru/uslugi/sayt-vizitka): портфолио, мастера, принцип расчёта цены, памятка по уходу и форма запроса. В Innosoft Systems сайт-визитка стоит от 4 млн сум и делается за 1–2 недели. Студии с несколькими филиалами или большим числом мастеров подойдёт корпоративный сайт от 8 млн сум. Сайт не заменяет Instagram, а работает рядом с ним."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Эскизы и запись на сеанс — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «тату Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Где деньги тату-студии: занятые и пустые часы мастера"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Тату-студия» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Студия продаёт не товар, а время мастера, поэтому и потери измеряются в часах. Запишите три цифры: сколько сеансов за месяц пропало из-за того, что клиент не пришёл, сколько часов в день мастер или администратор тратит на переписку и сколько стоит средний сеанс. Умножьте число пропавших сеансов на цену среднего сеанса — получите сумму, потерянную за месяц на неявках. Умножьте часы переписки на стоимость часа работы мастера — получите вторую сумму. Сайт должен уменьшать эти две суммы; после запуска вы повторите расчёт и проверите, так ли это."
+    },
+    {
+     "k": "h2",
+     "text": "Переписка «сколько стоит?»: форма запроса эскиза"
+    },
+    {
+     "k": "p",
+     "text": "Цену татуировки одним словом не назовёшь: она зависит от размера, места на теле, стиля, от того, цветная работа или чёрная. В Direct на выяснение этого уходит пять-шесть сообщений, и часть диалогов обрывается без ответа. Форма на сайте спрашивает всё сразу: размер в сантиметрах, место, стиль, фото-референс, удобные дни и телефон. Мастер видит полный запрос и одним сообщением называет диапазон цен и длительность сеанса. Рядом с формой напишите, как считается цена: какова минимальная стоимость и что крупные работы оцениваются по сеансам или по часам."
+    },
+    {
+     "k": "h2",
+     "text": "Клиент не пришёл: сеанс занят, кресло пустует"
+    },
+    {
+     "k": "p",
+     "text": "Под большую работу мастер отводит целый день. Если клиент не пришёл, занять этот день другим клиентом уже не получится. Многие студии по этой причине берут предоплату, но объяснять правило каждый раз в переписке неудобно. Сделайте на сайте раздел «Правила записи»: какова предоплата, за какое время можно перенести сеанс, что будет при опоздании и каково правило студии о возрасте клиентов. Клиент знакомится с ними до отправки формы. Приём предоплаты через Payme или Click можно подключить к сайту; это дополнительная функция, и она влияет на цену."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Расчёт",
+     "text": "Умножьте число клиентов, не пришедших в прошлом месяце, на цену среднего сеанса. Полученная сумма покажет, насколько важно поставить правила записи на видное место сайта."
     },
     {
      "k": "h2",
-     "text": "Эскизы и запись на сеанс — удобство для клиента"
+     "text": "Портфолио в Instagram вперемешку: галерея по стилям и мастерам"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «эскизы и запись на сеанс» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Клиент выбирает мастера по его работам. В Instagram работы стоят по дате публикации: реализм, надписи, минимализм и перекрытие старых татуировок идут вперемешку, а сильная работа двухмесячной давности осталась далеко внизу. На сайте разделите портфолио по стилям и мастерам. У каждого мастера должен быть свой блок: стиль, в котором он работает, и его работы. По возможности показывайте рядом со свежей татуировкой фото после заживления. Если у вас есть готовые эскизы, вынесите их с ценами в отдельную галерею; корзина для этого не нужна — хватит кнопки «хочу этот эскиз»."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «тату Ташкент»"
+     "text": "Дорогие работы из поиска: перекрытие и исправление старых татуировок"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «тату Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "В Instagram вас видят подписчики. В поиске же запрос набирает человек, который ещё не знает ни одного мастера: «тату салон Ташкент», «сколько стоит тату», «перекрытие тату»; на узбекском — «tatu salon Toshkent», «tatuirovka narxi». Среди этих запросов особняком стоят перекрытие и исправление: это сложные, обычно более дорогие работы, и мастера для них выбирают придирчиво. Если таким услугам на сайте отведён отдельный блок, проще [настроить сайт студии под поисковые системы](/ru/uslugi/seo-uslugi). Заполните и карточку в Google Maps, Яндекс Картах и 2GIS: тот, кто ищет студию поблизости, обычно начинает с карты."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Страх перед первой татуировкой: стерильность и страница ухода"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Эскизы и запись на сеанс», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Человека, который идёт на первую татуировку, наряду с ценой волнует безопасность, но спросить об этом он часто стесняется. Ответьте на сайте заранее: одноразовые иглы и перчатки, порядок стерилизации инструментов, фотографии рабочего места. В раздел «Уход» поместите памятку, которую студия выдаёт клиентам: после сеанса клиенту не придётся её искать, а мастеру — повторять одно и то же. Напишите также, что памятка не заменяет консультацию врача."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Сколько стоит сайт тату-студии и хватит ли визитки"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Тату-студия», который хочет стать лидером в своём районе."
+     "text": "Студии с одним адресом и двумя-тремя мастерами хватит сайта-визитки: от 4 млн сум, 1–2 недели. В него помещаются портфолио, мастера, принцип расчёта цены, правила записи, уход и форма запроса. Если у вас несколько филиалов, много мастеров или отдельные направления вроде пирсинга, каждому понадобится своя страница, и тогда оправдан корпоративный сайт от 8 млн сум. Онлайн-предоплата и Telegram-бот оцениваются отдельно. Все варианты можно сравнить [в таблице цен](/ru/tseny). Сопоставьте этот расход с расчётом выше: зная, сколько вы теряете за месяц на неявках, вы сами прикинете, за какое время сайт себя оправдает. Консультация в Innosoft Systems бесплатная."
     },
     {
      "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, эскизы и запись на сеанс, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки и лишние функции на сайте тату-студии"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Работы из интернета",
+       "d": "Если в портфолио стоит фото чужой работы, клиент увидит разницу на первом же сеансе. Размещайте только свои работы."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Тяжёлая галерея",
+       "d": "Сотни несжатых фотографий медленно открываются на телефоне. Сайт тату-студии почти целиком состоит из снимков, поэтому их нужно оптимизировать."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Мастера без имён",
+       "d": "Клиент выбирает не студию, а конкретного мастера; его имя и стиль должны быть на виду."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Лишняя сложность",
+       "d": "Мобильное приложение, личный кабинет или CRM одной студии не нужны. Достаточно формы и уведомления в Telegram."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, эскизы и запись на сеанс или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «эскизы и запись на сеанс»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Чего сайт тату-студии не даст"
     },
     {
      "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не заменит Instagram: новые работы и живой процесс всё равно смотрят там, а сайт упорядочивает запросы и принимает тех, кто пришёл из поиска. Мастерства он тоже не прибавит: если портфолио слабое, сайт лишь покажет это отчётливее. А мастеру, который работает один и у которого запись заполнена на месяц-два вперёд, с сайтом можно не спешить."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт тату-студии?",
-       "a": "Цена зависит от числа страниц, функции «эскизы и запись на сеанс» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для тату-студии?",
+       "a": "Сайт-визитка для студии с одним адресом в Innosoft Systems стоит от 4 млн сум и делается за 1–2 недели. Если у вас несколько филиалов или отдельные направления, подойдёт корпоративный сайт от 8 млн сум. Онлайн-предоплата и Telegram-бот оцениваются отдельно, по договорённости."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «тату Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Нужен ли сайт, если в Instagram много подписчиков?",
+       "a": "Подписчики вас уже знают. Сайт делает другую работу: собирает запрос на эскиз в одной форме, объясняет правила записи и виден тем, кто ищет «тату салон» в Google или Яндексе и с вами ещё не знаком. Поставьте ссылку на сайт в профиле Instagram, и оба канала будут работать вместе."
       },
       {
-       "q": "Будет ли на сайте «эскизы и запись на сеанс»?",
-       "a": "Да, мы подключим «эскизы и запись на сеанс» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Как показывать на сайте цену татуировки?",
+       "a": "Точную цену без эскиза не назвать, поэтому опишите, как она считается: минимальная стоимость, диапазон для небольших работ, оценка крупных работ по сеансам или по часам. На готовые эскизы можно поставить фиксированную цену. В остальных случаях клиент заполняет форму, а мастер называет диапазон."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Можно ли принимать предоплату через сайт?",
+       "a": "Можно: оплату через Payme или Click подключают к сайту; это оценивается как дополнительная функция. Есть и более простой путь: правило записано на сайте, а мастер, подтвердив запрос, отправляет реквизиты для оплаты. Какой бы путь вы ни выбрали, важно, чтобы клиент видел правило до записи."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Для следующего шага",
+     "items": [
+      {
+       "label": "Сайты-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт тату-студии",
+    "сайт для тату-студии",
+    "сайт тату салона",
     "создание сайта тату-студии",
-    "Тату-студия сайт",
-    "тату Ташкент",
-    "SEO тату-студии"
+    "сайт тату-студии цена",
+    "сайт-визитка для тату-мастера"
    ]
   },
   "en": {
    "title": "Why does a tattoo studio need a website?",
-   "excerpt": "Why does a tattoo studio need a website? Customer trust, sketches and session booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a tattoo studio need a website?",
-   "metaDescription": "Why does a tattoo studio need a website? Customer trust, sketches and session booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "Where a tattoo studio loses money: price questions in direct messages, clients who do not turn up, a mixed-up portfolio. And what a business-card website changes in each case.",
+   "metaTitle": "Why a tattoo studio needs a website: where money leaks",
+   "metaDescription": "A tattoo studio website: a design request form, a portfolio by style and artist, deposit rules, an aftercare page. A business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a tattoo studio need a website?",
-   "lead": "Owners of a tattoo studio often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"tattoo studio Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a tattoo studio and why it is essential today.",
+   "coverAlt": "Article cover: Why does a tattoo studio need a website",
+   "lead": "A tattoo studio's income is made up of the artist's booked hours. If the artist spends hours a day in direct messages answering \"how much?\", or a booked client does not turn up, nobody pays for those hours. Instagram shows the work but solves neither problem. Below is where a studio loses money and what a website changes at each point.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "A tattoo studio needs a website to stop losing money in three places: on messages about the price, on clients who do not turn up, and on people who searched for a studio and did not find you. Through a design request form the site asks for the size, placement and style in advance, explains the booking and deposit rules once, and sorts the portfolio by style and artist. A studio at a single address is well served by [a business-card website for a tattoo studio](/en/services/business-card-websites): portfolio, artists, how the price is calculated, an aftercare guide and a request form. At Innosoft Systems a business-card site starts from 4 million UZS and takes 1–2 weeks. A studio with several branches or many artists is better off with a corporate site from 8 million UZS. The site does not replace Instagram; it works alongside it."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Sketches and session booking — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"tattoo studio Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Where a tattoo studio's money is: the artist's booked and empty hours"
     },
     {
      "k": "p",
-     "text": "Before choosing a tattoo studio, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "A studio sells the artist's time, not goods, so losses are measured in hours too. Write down three figures: how many sessions a month were lost because the client did not come, how many hours a day the artist or administrator spends on messages, and what an average session costs. Multiply the lost sessions by the price of an average session and you get the sum lost to no-shows in a month. Multiply the hours of messaging by the price of an hour of the artist's work and you get the second sum. The site should reduce both figures; after launch you repeat the calculation and check whether it does."
+    },
+    {
+     "k": "h2",
+     "text": "The \"how much?\" messages: a design request form"
+    },
+    {
+     "k": "p",
+     "text": "The price of a tattoo cannot be quoted in one word: it depends on the size, the placement, the style and whether the piece is in colour or black. On Instagram it takes five or six messages to find this out, and some conversations break off without an answer. A form on the site asks for everything at once: size in centimetres, placement, style, a reference photo, convenient days and a phone number. The artist sees the full request and gives a price range and the session length in one message. Next to the form, explain how the price is calculated: what the minimum charge is, and that large pieces are priced by session or by the hour."
+    },
+    {
+     "k": "h2",
+     "text": "The client did not come: the session is booked, the chair is empty"
+    },
+    {
+     "k": "p",
+     "text": "For a large piece the artist sets aside a whole day. If the client does not come, that day cannot be filled with someone else. Many studios take a deposit for this reason, but explaining the rule in every conversation is awkward. Add a \"Booking rules\" section to the site: the size of the deposit, how far ahead a session can be moved, what happens if the client is late, the studio's rule on clients' age. The client reads them before sending the form. Taking a deposit through Payme or Click can be added to the site; it is an extra feature and affects the price."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Calculation",
+     "text": "Multiply the number of clients who did not turn up last month by the price of an average session. The result shows how much it matters to put the booking rules in a visible place on the site."
     },
     {
      "k": "h2",
-     "text": "Sketches and session booking — convenience for the client"
+     "text": "A mixed-up portfolio on Instagram: a gallery by style and artist"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"sketches and session booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A client chooses a tattoo artist by their work. On Instagram the work is ordered by posting date: realism, lettering, minimalism and cover-ups are all mixed together, and a strong piece from two months ago has sunk far down. On the site, split the portfolio by style and by artist. Each artist should have their own block: the style they work in and their pieces. Where possible, show a photo of the healed tattoo next to the fresh one. If you have ready-made designs, put them with prices in a separate gallery; no cart is needed for that, an \"I want this design\" button is enough."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"tattoo studio Tashkent\""
+     "text": "Expensive work that comes from search: cover-ups and corrections"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"tattoo studio Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "On Instagram you are seen by your followers. Search is used by people who do not know any artist yet: \"tatu salon Tashkent\" (tattoo parlour in Tashkent), \"tatuirovka narxi\" (tattoo price), \"perekrytie tatu\" (tattoo cover-up). Among these, cover-ups and corrections stand apart: they are complex, usually more expensive, and clients choose the artist for them with great care. If such services have their own block on the site, it is easier to [optimise the studio's site for search engines](/en/services/seo-services). Fill in your listing on Google Maps, Yandex Maps and 2GIS as well: someone looking for a studio nearby usually starts with the map."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Fear before a first tattoo: sterility and an aftercare page"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Sketches and session booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "Someone coming for a first tattoo worries about safety as well as price, but is often too shy to ask. Answer on the site in advance: single-use needles and gloves, how instruments are sterilised, photos of the workplace. Put the guide your studio gives to clients in an \"Aftercare\" section: the client will not have to look for it after the session, and the artist will not have to repeat the same things. State as well that the guide does not replace a doctor's advice."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "How much a tattoo studio website costs, and whether a business-card site is enough"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a tattoo studio that wants to lead in its area."
+     "text": "A studio with one address and two or three artists can manage with a business-card site: from 4 million UZS, in 1–2 weeks. It holds the portfolio, the artists, how the price is calculated, the booking rules, aftercare and the request form. If you have several branches, many artists or separate services such as piercing, each needs its own page, and a corporate site from 8 million UZS makes sense. An online deposit and a Telegram bot are priced separately. All options can be compared in [the price table](/en/pricing). Set this expense against the calculation above: knowing how much you lose to no-shows in a month, you can estimate for yourself how long the site would take to pay for itself. The consultation at Innosoft Systems is free."
     },
     {
      "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, sketches and session booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes and unnecessary features on a tattoo studio's site"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Work taken from the internet",
+       "d": "If another artist's photo is in the portfolio, the client will see the difference at the very first session. Publish only your own work."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "A heavy gallery",
+       "d": "Hundreds of uncompressed photos open slowly on a phone. A tattoo studio's site consists almost entirely of pictures, so they must be optimised."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Artists without names",
+       "d": "A client chooses a particular artist, not a studio; the artist's name and style should be in plain view."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Needless complexity",
+       "d": "A single studio does not need a mobile app, a client account or a CRM. A form and a notification on Telegram are enough."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, sketches and session booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add sketches and session booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "What a website will not give a tattoo studio"
     },
     {
      "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site will not replace Instagram: new work and the live process are still watched there, while the site puts requests in order and receives people who come from search. Nor will it improve the artist's skill: if the portfolio is weak, the site only shows that more clearly. And an artist who works alone, with a diary full for a month or two ahead, need not hurry with a site."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a tattoo studio cost?",
-       "a": "The price depends on the number of pages, the \"sketches and session booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a business-card site for a studio at one address starts from 4 million UZS and takes 1–2 weeks. If you have several branches or separate services, a corporate site from 8 million UZS is the better fit. An online deposit and a Telegram bot are priced separately and individually."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"tattoo studio Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Do we need a site if we have many followers on Instagram?",
+       "a": "Followers already know you. A site does a different job: it gathers a design request in one form, explains the booking rules and is visible to people who search for a tattoo parlour on Google or Yandex and have not heard of you yet. Put the site link in your Instagram profile and the two channels work together."
       },
       {
-       "q": "Will the site have sketches and session booking?",
-       "a": "Yes, we add sketches and session booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "How should the price of a tattoo be shown on the site?",
+       "a": "An exact price cannot be quoted without the design, so describe how it is calculated: the minimum charge, a range for small pieces, and pricing of large pieces by session or by the hour. Ready-made designs can carry a fixed price. In other cases the client fills in the form and the artist gives a range."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Can a deposit be taken through the site?",
+       "a": "Yes: payment through Payme or Click can be added to the site, and it is priced as an extra feature. There is a simpler way too: the rule is written on the site, and the artist sends payment details after confirming the request. Whichever you choose, the client should see the rule before booking."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "For the next step",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a tattoo studio",
-    "tattoo studio website",
-    "tattoo studio Tashkent",
-    "tattoo studio SEO",
-    "tattoo studio online"
+    "tattoo studio website Uzbekistan",
+    "tattoo parlour website cost",
+    "tattoo artist portfolio website",
+    "why a tattoo studio needs a website"
    ]
   }
  }

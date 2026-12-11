@@ -6,7 +6,8 @@
   "en": "why-it-school-needs-a-website"
  },
  "date": "2026-03-06",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,793 +17,528 @@
  ],
  "content": {
   "uz": {
-   "title": "IT o'quv markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "IT o'quv markazi uchun veb-sayt nega zarur? Mijoz ishonchi, kurslarga yozilish va dastur, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "IT o'quv markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "IT o'quv markazi uchun veb-sayt nega zarur? Mijoz ishonchi, kurslarga yozilish va dastur, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "IT o'quv markaziga nega veb-sayt kerak?",
+   "excerpt": "IT o'quv markazi to'lmagan guruhlar va javobsiz arizalar tufayli pul yo'qotadi. Sayt qaysi nuqtalarga ta'sir qiladi, buni qanday hisoblash mumkin va narxi qancha.",
+   "metaTitle": "IT o'quv markaziga nega sayt kerak: guruh va arizalar",
+   "metaDescription": "IT o'quv markazi uchun hisob-kitob: bo'sh o'rin narxi, ariza narxi, kurs sahifasi tarkibi, ochiq dars eslatmalari, 8 mln so'mdan korporativ sayt.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "IT o'quv markazi biznesiga nega veb-sayt kerak?",
-   "lead": "IT o'quv markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"dasturlash kurslari\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan IT o'quv markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: IT o'quv markaziga nega veb-sayt kerak",
+   "lead": "Python kursining yangi guruhi dushanba kuni boshlanadi. O'n besh o'rindan to'qqiztasi band. Reklama odamlarni Instagram profiliga olib boradi, u yerda dastur, jadval va narx haqidagi savollarga administrator bittalab javob yozadi. So'raganlarning bir qismi javobni kutmaydi. Guruh to'lmasdan boshlanadi, mentorga esa to'liq haq to'lanadi. IT o'quv markazining puli asosan shu yerda — bo'sh o'rinlar va javobsiz qolgan savollarda yo'qoladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "IT o'quv markaziga sayt guruhlarni to'ldirish va har bir ariza narxini pasaytirish uchun kerak. Bo'lajak talaba yoki bolasini kursga bermoqchi bo'lgan ota-ona to'lashdan oldin dasturni, boshlanish sanasini, narxni va kim dars berishini bilishni istaydi. Har bir kursning alohida sahifasi bu savollarga administratorsiz javob beradi va ochiq darsga yozilish arizasini qabul qiladi. Bir nechta yo'nalishi bor markazga [o'quv markazi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) to'g'ri keladi: Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Guruh sanalari va narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan. Bitta kursli kichik maktabga avval landing yetadi: u 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "To'lmagan guruh: bitta bo'sh o'rin qancha turadi"
     },
     {
      "k": "p",
-     "text": "IT o'quv markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Guruh xarajati deyarli o'zgarmaydi: mentor haqi, xona va kompyuterlar o'n besh talaba uchun ham, to'qqiz talaba uchun ham bir xil. Shuning uchun har bir bo'sh o'rin — olinmagan daromad. Uni hisoblash oson: bo'sh o'rinlar sonini oylik to'lovga, so'ng kurs davom etadigan oylar soniga ko'paytiring. Natijani yil davomida ochiladigan guruhlar soniga ko'paytirsangiz, yillik yo'qotish chiqadi. Sayt bu raqamni nolga tushirmaydi. Uning vazifasi — guruh boshlanishidan oldingi haftalarda arizalarni ko'paytirish va ularning yo'lda yo'qolishini kamaytirish."
     },
     {
      "k": "h2",
-     "text": "Kurslarga yozilish va dastur — mijoz uchun qulaylik"
+     "text": "Reklama puli: bitta ariza va bitta talaba narxini hisoblang"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi kurslarga yozilish va dastur imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "O'quv markazlari reklamani ko'pincha Instagram profiliga yo'naltiradi. Odam profilga kiradi, kerakli kursni postlar orasidan qidiradi, direktga yozadi va javob kutadi. Har bir qadamda kimdir chiqib ketadi. Buni o'z raqamlaringiz bilan tekshiring: bir oylik reklama xarajatini shu oyda kelgan arizalar soniga bo'ling — bitta ariza narxi chiqadi. So'ng o'sha xarajatni to'lov qilgan talabalar soniga bo'ling — bitta talaba narxi chiqadi. Reklama aniq kurs sahifasiga olib borsa, odam dastur, sana va narxni darhol ko'radi va arizani shu yerning o'zida yuboradi. Ikki oydan keyin ikkala raqamni avvalgisi bilan solishtiring."
     },
     {
      "k": "h2",
-     "text": "Google'da \"dasturlash kurslari\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"dasturlash kurslari\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Kurslarga yozilish va dastur, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan IT o'quv markazi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, kurslarga yozilish va dastur, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, IT o'quv markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Kurs sahifasi: talaba va ota-ona to'lashdan oldin nimani ko'rishi kerak"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Modullarga bo'lingan dastur",
+       "d": "Har oyda nima o'tiladi va kurs oxirida talaba qanday loyiha qiladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Boshlanish sanasi va jadval",
+       "d": "Guruh qachon boshlanadi, haftada necha kun va qaysi soatlarda; ishlaydiganlar uchun kechki guruh bormi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Narx va to'lov tartibi",
+       "d": "Oylik to'lov, kursning to'liq narxi va bo'lib to'lash imkoniyati."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Mentor",
+       "d": "Kim dars beradi, qayerda ishlaydi va qaysi loyihalarda qatnashgan."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, kurslarga yozilish va dastur yoki avtomatlashtirish"
+       "t": "Kurs kimga mo'ljallangan",
+       "d": "Boshlang'ich bilim kerakmi, necha yoshdan qabul qilinadi, o'z noutbuki bo'lishi shartmi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga kurslarga yozilish va dastur imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ota-onalar uchun bo'lim",
+       "d": "Bolalar kurslarida — guruhda necha bola borligi va ota-ona natijani qanday kuzatib borishi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Ochiq darsga yozilganlar nega kelmaydi va bot nima qila oladi"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Bepul ochiq dars IT kurslarda keng qo'llanadi: odam mentorni ko'radi, formatni sinab ko'radi. Yo'qotish shu yerda ham bor: yozilganlarning bir qismi kelmaydi, chunki oradan bir necha kun o'tib, unutib qo'yadi. Uch raqamni yozib boring: ochiq darsga yozilganlar, kelganlar va to'lov qilganlar soni. Farq qayerda katta bo'lsa, o'sha joyni tuzatish kerak. Yozilish va kelish orasidagi farqni eslatmalar kamaytirishga yordam beradi: sayt orqali yozilgan odamga dars arafasida va dars kuni xabar yuboradigan botni sozlash mumkin. Bunday [eslatma yuboradigan Telegram bot](/uz/xizmatlar/telegram-botlar) kelishuv asosida ishlab chiqiladi."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Qidiruvdan keladigan arizalar: reklamasiz kanal"
+    },
+    {
+     "k": "p",
+     "text": "Kurs izlayotgan odam qidiruvga aniq yozadi: «python kursi Toshkent», «frontend kurslari narxi», «bolalar uchun dasturlash». Unga reklama ko'rsatish shart emas, u o'zi qidiryapti. Google va Yandex qidiruvida unga javob berish uchun har bir kursning matnli sahifasi kerak: profil va postlar bunday so'rovlarga deyarli mos kelmaydi. Ota-onalar xaritadan ham qidiradi, shuning uchun Google Maps, Yandex Maps va 2GIS kartochkasini to'ldiring. Qidiruvdan kelgan ariza uchun har safar alohida to'lamaysiz, shu sababli ular ko'paygan sari o'rtacha ariza narxi pasayadi. Bu haqda [ta'lim markazlari uchun yechimlar](/uz/sohalar/talim) sahifasida batafsilroq yozilgan."
+    },
+    {
+     "k": "h2",
+     "text": "Oylik to'lovlar: Payme, Click va qarzdorlik eslatmasi"
+    },
+    {
+     "k": "p",
+     "text": "IT kurslar odatda bir necha oy davom etadi va har oy to'lanadi. Oy boshida administrator kim to'lagan, kim to'lamaganini qo'lda tekshiradi va eslatma yozadi. Saytga yoki botga Payme, Click yoki Uzum orqali to'lovni ulash mumkin: talaba havolani bosib to'laydi va to'lov qayd etiladi. Bu qo'shimcha ish bo'lib, hajmiga qarab baholanadi. Shoshilmasa ham bo'ladigan narsalar bor: dars yozuvlari, uy vazifalari va baholar turadigan o'quv platformasi alohida veb-ilova hisoblanadi va kelishuv asosida ishlab chiqiladi. Ikki-uchta guruh bilan ishlayotgan markazda bu vazifani Telegram guruhi bajaradi. Mobil ilova ham boshida kerak emas."
+    },
+    {
+     "k": "h2",
+     "text": "IT o'quv markazlari saytidagi xatolar va ularning narxi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+       "t": "«Ishga joylashish kafolati» degan va'da",
+       "d": "Bajarib bo'lmaydigan va'da birinchi bitiruvdan keyin salbiy sharhlarga aylanadi; bitiruvchilarga amalda qanday yordam berishingizni yozing."
       },
       {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+       "t": "O'tib ketgan boshlanish sanasi",
+       "d": "Sahifada o'tgan oyning sanasi tursa, odam guruh allaqachon boshlangan deb o'ylaydi va ariza yubormaydi."
       },
       {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+       "t": "Hamma kurslar bitta uzun sahifada",
+       "d": "Python izlagan odam dizayn kursi tavsifini varaqlab o'tirmaydi; reklama uchun ham, qidiruv uchun ham har bir kursga alohida sahifa kerak."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Sayt xarajati va uni nechta talaba qoplashini hisoblash"
+    },
+    {
+     "k": "p",
+     "text": "Bir nechta kursi bor markaz uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. IT o'quv markazida guruh sanalari, narxlar va mentorlar tez-tez o'zgaradi, shuning uchun boshqaruv panelli variant o'rinli: 18 mln so'mdan. Qoplanishni shunday hisoblang: oylik to'lovni kurs oylari soniga ko'paytirib, bitta talabaning to'liq to'lovini toping. Sayt narxini shu summaga bo'ling. Chiqqan son — sayt o'z xarajatini qoplashi uchun qo'shimcha kelishi kerak bo'lgan talabalar soni. Yakuniy narx kurslar soni va ulanishlarga bog'liq; bepul konsultatsiyadan keyin bir kun ichida aniq taklif olasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Sayt IT o'quv markazi uchun nimani qilmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt dars bermaydi. Mentor kuchsiz bo'lsa yoki dastur va'da qilinganidan farq qilsa, talabalar birinchi oydan keyin ketadi va buni hech qanday sahifa to'xtata olmaydi. Sayt administrator o'rnini ham bosmaydi: ariza kelgach, odamga qo'ng'iroq qilish va savollariga javob berish baribir inson ishi. Markazingiz bitta mentor va bitta guruhdan iborat bo'lib, o'rinlar tanishlar tavsiyasi bilan to'layotgan bo'lsa, katta sayt uchun hali erta. Telegram kanali, xarita kartochkasi va oddiy landingdan boshlang. Ikkinchi yo'nalish ochilganda va reklamaga pul sarflay boshlaganingizda korporativ saytga o'ting."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "IT o'quv markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, kurslarga yozilish va dastur va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "IT o'quv markazi uchun sayt qancha turadi?",
+       "a": "Bir nechta kursi bor markaz uchun korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Guruh sanalari va narxlarni o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan. Bitta kursli maktab 4 mln so'mdan boshlanadigan landingdan boshlashi mumkin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"dasturlash kurslari\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Saytda kurs narxini ochiq yozish kerakmi?",
+       "a": "Ha. Kurs tanlayotgan odam bir nechta markazni solishtiradi va narxi yozilmagan sahifani ko'pincha shunchaki yopadi. Oylik to'lovni, kursning to'liq narxini va bo'lib to'lash shartlarini yozing. Chegirma faqat ma'lum sanagacha amal qilsa, o'sha sanani ko'rsating va muddat o'tgach, chegirmani olib tashlashni unutmang."
       },
       {
-       "q": "Saytda kurslarga yozilish va dastur imkoniyati bo'ladimi?",
-       "a": "Ha, kurslarga yozilish va dastur imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytdan kelgan arizalar qayerga tushadi?",
+       "a": "Eng sodda variantda ariza administratorning Telegramiga xabar bo'lib keladi: ism, telefon raqami va tanlangan kurs. Arizalar ko'payganda ularni CRM tizimida yuritish mumkin: unda kim ochiq darsga kelgani va kim to'lagani ko'rinadi. Individual CRM 25 mln so'mdan boshlanadi, shuning uchun u bir nechta filiali bor markazlarga mos."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Darslar o'tiladigan onlayn platforma ham kerakmi?",
+       "a": "Boshida shart emas. Dars yozuvlari, uy vazifalari va baholar turadigan platforma alohida veb-ilova bo'lib, kelishuv asosida ishlab chiqiladi. Guruhlar kam bo'lsa, bu vazifani Telegram guruhi va umumiy papka bajaradi. Platforma haqida onlayn talabalar ko'payganda yoki kurslarni yozib olingan holda sotmoqchi bo'lganingizda o'ylab ko'ring."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Tegishli sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Ta'lim sohasi uchun yechimlar",
+       "href": "/uz/sohalar/talim"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
     "IT o'quv markazi uchun sayt",
-    "IT o'quv markazi sayt yasash",
-    "IT o'quv markazi veb-sayt",
-    "dasturlash kurslari",
-    "IT o'quv markazi SEO"
+    "o'quv markazi sayti yaratish",
+    "IT kurslar sayti",
+    "dasturlash kurslari uchun sayt",
+    "korporativ sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт IT-школе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт IT-школе? Доверие клиентов, запись на курсы и программа, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт IT-школе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт IT-школе? Доверие клиентов, запись на курсы и программа, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем IT-школе сайт?",
+   "excerpt": "IT-школа теряет деньги на незаполненных группах и заявках без ответа. Показываем, на что влияет сайт, как посчитать это на своих цифрах и сколько он стоит.",
+   "metaTitle": "Зачем IT-школе сайт: группы, заявки и окупаемость",
+   "metaDescription": "Расчёт для IT-школы: цена пустого места в группе, стоимость заявки, состав страницы курса, напоминания об открытом уроке, сайт от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт IT-школе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «IT-школа» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «курсы программирования» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт IT-школе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем IT-школе сайт",
+   "lead": "Новая группа по Python стартует в понедельник. Из пятнадцати мест занято девять. Реклама ведёт людей в профиль Instagram, а там на вопросы о программе, расписании и цене администратор отвечает каждому по отдельности. Часть спросивших ответа не дожидается. Группа стартует неполной, а ментору платят полностью. Деньги IT-школы теряются в основном здесь — на пустых местах и вопросах, оставшихся без ответа.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен IT-школе, чтобы заполнять группы и снижать стоимость каждой заявки. Будущий студент или родитель, который выбирает курс для ребёнка, до оплаты хочет знать программу, дату старта, цену и то, кто преподаёт. Отдельная страница каждого курса отвечает на эти вопросы без администратора и принимает заявку на открытый урок. Школе с несколькими направлениями подходит [корпоративный сайт для учебного центра](/ru/uslugi/korporativnye-sayty): в Innosoft Systems он стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете даты групп и цены, — от 18 млн сум. Небольшой школе с одним курсом для начала хватит лендинга: от 4 млн сум, 1–2 недели."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Незаполненная группа: сколько стоит одно пустое место"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «IT-школа» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Расходы на группу почти не меняются: оплата ментора, аудитория и компьютеры стоят одинаково и для пятнадцати студентов, и для девяти. Поэтому каждое пустое место — это недополученный доход. Посчитать его легко: умножьте число пустых мест на ежемесячную оплату, а затем на число месяцев курса. Умножьте результат на количество групп, которые вы открываете за год, — получится годовая потеря. Сайт не сведёт эту цифру к нулю. Его задача — в недели перед стартом группы увеличить число заявок и уменьшить число тех, что теряются по дороге."
     },
     {
      "k": "h2",
-     "text": "Запись на курсы и программа — удобство для клиента"
+     "text": "Деньги на рекламу: посчитайте цену заявки и цену студента"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись на курсы и программа» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Учебные центры часто направляют рекламу на профиль в Instagram. Человек попадает в профиль, ищет нужный курс среди постов, пишет в директ и ждёт ответа. На каждом шаге кто-то уходит. Проверьте это на своих цифрах: разделите месячный расход на рекламу на число заявок за этот месяц — получится цена одной заявки. Затем разделите тот же расход на число оплативших студентов — получится цена одного студента. Если реклама ведёт на страницу конкретного курса, человек сразу видит программу, дату и цену и отправляет заявку там же. Через два месяца сравните обе цифры с прежними."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «курсы программирования»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «курсы программирования» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись на курсы и программа», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «IT-школа», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись на курсы и программа, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Страница курса: что студент и родитель должны увидеть до оплаты"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Программа по модулям",
+       "d": "Что проходят в каждом месяце и какой проект студент делает в конце курса."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Дата старта и расписание",
+       "d": "Когда стартует группа, сколько раз в неделю и в какие часы идут занятия; есть ли вечерняя группа для работающих."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Цена и порядок оплаты",
+       "d": "Ежемесячная оплата, полная стоимость курса и возможность рассрочки."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Ментор",
+       "d": "Кто преподаёт, где работает и в каких проектах участвовал."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись на курсы и программа или автоматизация"
+       "t": "Для кого курс",
+       "d": "Нужны ли начальные знания, с какого возраста принимают, обязателен ли свой ноутбук."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «запись на курсы и программа»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Раздел для родителей",
+       "d": "На детских курсах — сколько детей в группе и как родитель следит за результатом."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Почему записавшиеся на открытый урок не приходят и что может бот"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Бесплатный открытый урок широко используют на IT-курсах: человек видит ментора и пробует формат. Потери есть и здесь: часть записавшихся не приходит, потому что прошло несколько дней и они забыли. Записывайте три цифры: сколько человек записалось на открытый урок, сколько пришло и сколько оплатило. Исправлять нужно то место, где разрыв больше. Разрыв между записью и приходом помогают сократить напоминания: можно настроить бота, который накануне и в день урока пишет тем, кто записался через сайт. Такой [Telegram-бот с напоминаниями](/ru/uslugi/telegram-boty) разрабатывается по договорённости."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Заявки из поиска: канал без рекламы"
+    },
+    {
+     "k": "p",
+     "text": "Тот, кто ищет курс, пишет в поиске точно: «курсы Python Ташкент», «курсы frontend цена», «программирование для детей». Показывать ему рекламу необязательно — он ищет сам. Чтобы ответить ему в Google и Яндексе, нужна текстовая страница каждого курса: профиль и посты под такие запросы подходят плохо. Родители ищут и по карте, поэтому заполните карточку в Google Maps, Яндекс Картах и 2GIS. За заявки из поиска вы не платите каждый раз отдельно, поэтому чем их больше, тем ниже средняя цена заявки. Подробнее об этом — на странице [решений для учебных центров](/ru/otrasli/obrazovanie)."
+    },
+    {
+     "k": "h2",
+     "text": "Ежемесячные платежи: Payme, Click и напоминание о долге"
+    },
+    {
+     "k": "p",
+     "text": "IT-курсы обычно длятся несколько месяцев и оплачиваются помесячно. В начале месяца администратор вручную проверяет, кто заплатил, а кто нет, и пишет напоминания. К сайту или боту можно подключить оплату через Payme, Click или Uzum: студент переходит по ссылке, платит, и платёж фиксируется. Это дополнительная работа, она оценивается по объёму. Есть и то, с чем можно не спешить: учебная платформа с записями уроков, домашними заданиями и оценками — это отдельное веб-приложение, которое разрабатывается по договорённости. В школе с двумя-тремя группами эту задачу решает группа в Telegram. Мобильное приложение на старте тоже не нужно."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах IT-школ и их цена"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+       "t": "Обещание «гарантия трудоустройства»",
+       "d": "Невыполнимое обещание после первого выпуска превращается в отрицательные отзывы; напишите, чем вы на деле помогаете выпускникам."
       },
       {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+       "t": "Прошедшая дата старта",
+       "d": "Если на странице стоит дата прошлого месяца, человек решает, что группа уже идёт, и заявку не отправляет."
       },
       {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
+       "t": "Все курсы на одной длинной странице",
+       "d": "Тот, кто ищет Python, не станет листать описание курса по дизайну; отдельная страница каждого курса нужна и для рекламы, и для поиска."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Расходы на сайт и сколько студентов их окупят"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт для школы с несколькими курсами стоит от 8 млн сум и делается за 2–3 недели. В IT-школе даты групп, цены и менторы меняются часто, поэтому уместен вариант с панелью управления: от 18 млн сум. Окупаемость считайте так: умножьте ежемесячную оплату на число месяцев курса — это сумма, которую один студент платит за весь курс. Разделите цену сайта на эту сумму. Полученное число показывает, сколько дополнительных студентов должно прийти, чтобы сайт окупился. Итоговая стоимость зависит от числа курсов и интеграций; после бесплатной консультации вы получите конкретное предложение в течение одного дня."
+    },
+    {
+     "k": "h2",
+     "text": "Чего сайт для IT-школы не сделает"
+    },
+    {
+     "k": "p",
+     "text": "Сайт не преподаёт. Если ментор слабый или программа отличается от обещанной, студенты уйдут после первого месяца, и никакая страница этого не остановит. Не заменит сайт и администратора: когда заявка пришла, позвонить человеку и ответить на его вопросы всё равно должен человек. Если в школе один ментор и одна группа, а места заполняются по рекомендациям знакомых, для большого сайта ещё рано. Начните с Telegram-канала, карточки на карте и простого лендинга. К корпоративному сайту переходите, когда откроете второе направление и начнёте тратить деньги на рекламу."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт IT-школе?",
-       "a": "Цена зависит от числа страниц, функции «запись на курсы и программа» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для IT-школы?",
+       "a": "Корпоративный сайт для школы с несколькими курсами в Innosoft Systems стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете даты групп и цены, — от 18 млн сум. Школа с одним курсом может начать с лендинга от 4 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «курсы программирования» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Нужно ли открыто указывать цену курса на сайте?",
+       "a": "Да. Человек, который выбирает курс, сравнивает несколько школ и страницу без цены часто просто закрывает. Укажите ежемесячную оплату, полную стоимость курса и условия рассрочки. Если скидка действует только до определённой даты, напишите эту дату и не забудьте убрать скидку, когда срок пройдёт."
       },
       {
-       "q": "Будет ли на сайте «запись на курсы и программа»?",
-       "a": "Да, мы подключим «запись на курсы и программа» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Куда попадают заявки с сайта?",
+       "a": "В самом простом варианте заявка приходит администратору сообщением в Telegram: имя, телефон и выбранный курс. Когда заявок становится много, их можно вести в CRM-системе: там видно, кто пришёл на открытый урок и кто оплатил. Индивидуальная CRM стоит от 25 млн сум, поэтому она подходит школам с несколькими филиалами."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Нужна ли ещё и онлайн-платформа для занятий?",
+       "a": "На старте необязательно. Платформа с записями уроков, домашними заданиями и оценками — это отдельное веб-приложение, которое разрабатывается по договорённости. Пока групп немного, эту задачу решают группа в Telegram и общая папка. О платформе стоит подумать, когда вырастет число онлайн-студентов или вы захотите продавать курсы в записи."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для образования",
+       "href": "/ru/otrasli/obrazovanie"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт IT-школе",
-    "создание сайта IT-школе",
-    "IT-школа сайт",
-    "курсы программирования",
-    "SEO IT-школе"
+    "сайт для IT-школы",
+    "создание сайта учебного центра",
+    "сайт курсов программирования",
+    "сайт для IT-курсов",
+    "корпоративный сайт цена"
    ]
   },
   "en": {
    "title": "Why does an IT school need a website?",
-   "excerpt": "Why does an IT school need a website? Customer trust, enrollment and curriculum, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an IT school need a website?",
-   "metaDescription": "Why does an IT school need a website? Customer trust, enrollment and curriculum, customers from Google and process automation — what a website gives your…",
+   "excerpt": "An IT school loses money on unfilled groups and unanswered enquiries. Where a website changes that, how to work it out with your own numbers, and what it costs.",
+   "metaTitle": "Why an IT school needs a website: groups and enquiries",
+   "metaDescription": "The sums for an IT school: the cost of an empty seat, cost per enquiry, what a course page contains, lesson reminders, a site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an IT school need a website?",
-   "lead": "Owners of an IT school often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"coding courses Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an IT school and why it is essential today.",
+   "coverAlt": "Article cover: Why does an IT school need a website",
+   "lead": "A new Python group starts on Monday. Nine of the fifteen seats are taken. The advertising sends people to an Instagram profile, where the administrator answers questions about the syllabus, timetable and price one person at a time. Some of those who ask do not wait for a reply. The group starts unfilled, while the mentor is paid in full. This is mainly where an IT school's money goes: on empty seats and questions left unanswered.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "An IT school needs a website to fill its groups and bring down the cost of each enquiry. A prospective student, or a parent choosing a course for a child, wants to know the syllabus, the start date, the price and who teaches it before paying. A separate page for each course answers these questions without an administrator and takes sign-ups for an open lesson. For a school with several subject areas [a corporate website for a training centre](/en/services/corporate-websites) is the right fit: at Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks. A version with an admin panel, where you update group dates and prices yourself, starts from 18 million UZS. A small school with one course can begin with a landing page: from 4 million UZS, 1–2 weeks."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "An unfilled group: what one empty seat costs"
     },
     {
      "k": "p",
-     "text": "Before choosing an IT school, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "The cost of running a group hardly changes: the mentor's fee, the classroom and the computers cost the same for fifteen students as for nine. So every empty seat is lost income. It is easy to work out: multiply the number of empty seats by the monthly fee, then by the number of months the course lasts. Multiply the result by the number of groups you open in a year and you have the annual loss. A website will not bring that figure to zero. Its job is to increase enquiries in the weeks before a group starts and to reduce the number lost along the way."
     },
     {
      "k": "h2",
-     "text": "Enrollment and curriculum — convenience for the client"
+     "text": "Advertising spend: work out the cost per enquiry and per student"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"enrollment and curriculum\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Training centres often point their advertising at an Instagram profile. A person lands on the profile, hunts for the right course among the posts, sends a direct message and waits. At every step someone drops out. Check this with your own numbers: divide a month's advertising spend by the number of enquiries received that month to get the cost of one enquiry. Then divide the same spend by the number of students who paid to get the cost of one student. If the advertisement leads to the page of a specific course, the person sees the syllabus, date and price at once and sends an enquiry right there. After two months, compare both figures with the earlier ones."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"coding courses Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"coding courses Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Enrollment and curriculum, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an IT school that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, enrollment and curriculum, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "The course page: what a student and a parent must see before paying"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Syllabus by module",
+       "d": "What is covered each month and what project the student builds at the end of the course."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Start date and timetable",
+       "d": "When the group starts, on which days and at what hours, and whether there is an evening group for people who work."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Price and payment terms",
+       "d": "The monthly fee, the full price of the course and whether payment by instalments is possible."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "The mentor",
+       "d": "Who teaches, where they work and which projects they have taken part in."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, enrollment and curriculum or automation"
+       "t": "Who the course is for",
+       "d": "Whether prior knowledge is needed, the minimum age, and whether students must bring their own laptop."
       },
       {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add enrollment and curriculum on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "A section for parents",
+       "d": "For children's courses: how many children are in a group and how a parent follows their child's progress."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "Why people who sign up for an open lesson do not come, and what a bot can do"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "A free open lesson is widely used by IT courses: a person meets the mentor and tries the format. There are losses here too: some of those who signed up do not come, because several days have passed and they have forgotten. Track three numbers: how many signed up for the open lesson, how many came and how many paid. Fix the place where the gap is widest. Reminders help narrow the gap between signing up and attending: a bot can be set up to message everyone who signed up through the site the day before the lesson and on the day itself. Such [a Telegram bot for lesson reminders](/en/services/telegram-bots) is developed at an individually agreed price."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "Enquiries from search: a channel without advertising"
+    },
+    {
+     "k": "p",
+     "text": "Someone looking for a course types a precise query: \"python kursi Toshkent\" (Python course in Tashkent), \"kursy frontend tsena\" (front-end course price), \"bolalar uchun dasturlash\" (programming for children). There is no need to show them an advertisement; they are already searching. To answer them on Google and Yandex you need a page of text for each course: a profile and posts match such queries poorly. Parents also search on a map, so fill in your listing on Google Maps, Yandex Maps and 2GIS. You do not pay separately for each enquiry from search, so the more of them there are, the lower your average cost per enquiry. See also the page on [solutions for training centres](/en/industries/education)."
+    },
+    {
+     "k": "h2",
+     "text": "Monthly payments: Payme, Click and a reminder about arrears"
+    },
+    {
+     "k": "p",
+     "text": "IT courses usually last several months and are paid for monthly. At the start of each month the administrator checks by hand who has paid and who has not, and sends reminders. Payment through Payme, Click or Uzum can be connected to the site or to a bot: the student follows a link and pays, and the payment is recorded. This is additional work, priced according to its scope. Some things can wait: a learning platform with lesson recordings, homework and marks is a separate web application, developed at an individually agreed price. In a school with two or three groups a Telegram group does that job. A mobile app is not needed at the start either."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on IT school websites and what they cost"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A clear specification tailored to your business"
+       "t": "A \"guaranteed employment\" promise",
+       "d": "A promise you cannot keep turns into negative reviews after the first graduation; say how you actually help graduates."
       },
       {
-       "t": "A fast, secure and mobile-friendly solution"
+       "t": "A start date that has passed",
+       "d": "If the page shows last month's date, the visitor assumes the group is already running and does not send an enquiry."
       },
       {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
+       "t": "All courses on one long page",
+       "d": "Someone looking for Python will not scroll through the description of a design course; each course needs its own page for advertising and for search alike."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "The cost of the site and how many students pay it back"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website for a school with several courses starts from 8 million UZS and takes 2–3 weeks. In an IT school, group dates, prices and mentors change often, so the version with an admin panel makes sense: from 18 million UZS. Work out the payback like this: multiply the monthly fee by the number of months in the course to get one student's full payment. Divide the price of the site by that amount. The result is the number of additional students needed for the site to pay for itself. The final cost depends on the number of courses and integrations; after a free consultation you receive a proposal within one day."
+    },
+    {
+     "k": "h2",
+     "text": "What a website will not do for an IT school"
+    },
+    {
+     "k": "p",
+     "text": "A website does not teach. If the mentor is weak or the syllabus differs from what was promised, students leave after the first month and no page will stop that. Nor does a site replace the administrator: once an enquiry arrives, calling the person and answering their questions is still a human job. If your school is one mentor and one group and the seats fill by word of mouth, it is too early for a large site. Start with a Telegram channel, a map listing and a simple landing page. Move to a corporate website when you open a second subject area and begin spending money on advertising."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an IT school cost?",
-       "a": "The price depends on the number of pages, the \"enrollment and curriculum\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate website for a school with several courses from Innosoft Systems starts from 8 million UZS and takes 2–3 weeks. A version with an admin panel, where you update group dates and prices yourself, starts from 18 million UZS. A school with one course can begin with a landing page from 4 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"coding courses Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Should the course price be shown openly on the site?",
+       "a": "Yes. A person choosing a course compares several schools and often simply closes a page that has no price. State the monthly fee, the full price of the course and the instalment terms. If a discount is valid only until a certain date, show that date and remember to remove the discount once it has passed."
       },
       {
-       "q": "Will the site have enrollment and curriculum?",
-       "a": "Yes, we add enrollment and curriculum on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Where do enquiries from the site go?",
+       "a": "In the simplest setup an enquiry reaches the administrator as a Telegram message: the name, phone number and chosen course. When enquiries become numerous they can be managed in a CRM system, which shows who came to the open lesson and who paid. A custom CRM starts from 25 million UZS, so it suits schools with several branches."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Do we also need an online platform for the lessons?",
+       "a": "Not at the start. A platform with lesson recordings, homework and marks is a separate web application, developed at an individually agreed price. While there are few groups, a Telegram group and a shared folder do the job. Consider a platform when the number of online students grows or when you want to sell recorded courses."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for education",
+       "href": "/en/industries/education"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an IT school",
     "IT school website",
-    "coding courses Tashkent",
-    "IT school SEO",
-    "IT school online"
+    "website for a training centre",
+    "programming courses website",
+    "website for IT courses in Tashkent",
+    "corporate website cost"
    ]
   }
  }

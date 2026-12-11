@@ -6,7 +6,8 @@
   "en": "why-car-service-needs-a-website"
  },
  "date": "2026-06-03",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,862 +17,564 @@
  ],
  "content": {
   "uz": {
-   "title": "Avtoservis biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avtoservis uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avtoservis biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avtoservis uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Avtoservisga nega veb-sayt kerak?",
+   "excerpt": "Tavsiyalar, xaritalar, e'lonlar, Instagram va o'z sayti avtoservisga nima beradi. Sayt tarkibi: ish turlari sahifalari, narxnoma, yozilish. Narx va muddat.",
+   "metaTitle": "Avtoservisga nega sayt kerak: kanallar taqqosi",
+   "metaDescription": "Avtoservis uchun tavsiyalar, xaritalar, Instagram va sayt taqqosi. Har bir ish turiga alohida sahifali korporativ sayt 8 mln so'mdan, 2–3 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avtoservis biznesiga nega veb-sayt kerak?",
-   "lead": "Avtoservis egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avtoservis Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avtoservis biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avtoservisga nega veb-sayt kerak",
+   "lead": "Mashinasi buzilgan odamni ikki narsa xavotirga soladi: hisobga ortiqcha ish qo'shib yuborishmaydimi va ta'mir qachon tugaydi. Shuning uchun u avval tanishlaridan yaxshi usta so'raydi, keyin esa tavsiya qilingan servisni internetdan tekshiradi. Avtoservislar mijozni tanish-bilish, xaritalar, e'lonlar va Instagram orqali topadi. Quyida bu kanallarning har biri nimaga qodirligini va o'z sayti ularga nima qo'shishini solishtiramiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Avtoservisga sayt uch narsa uchun kerak: tavsiya bilan kelgan odam sizni tekshirganda ishonch hosil qilishi, «AKPP ta'mirlash» yoki «yurish qismi diagnostikasi» kabi aniq ish turini qidirgan odam sizni topa olishi hamda mijoz mashinasining markasi va muammosini ko'rsatib yozilishi uchun. Buning uchun bitta sahifa kamlik qiladi: har bir ish turiga alohida sahifa kerak, shu sababli [avtoservis uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; narxnomani o'zingiz yangilaydigan boshqaruv panelli variant 18 mln so'mdan turadi. Bitta ko'targichi bor kichik ustaxonaga vizitka sayt (4 mln so'mdan, 1–2 hafta) yetadi. Onlayn to'lov odatda kerak emas: yakuniy summa ta'mirdan keyingina ma'lum bo'ladi. Obro'ni sayt yaratmaydi — uni sifatli ta'mir yaratadi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Mashinasi buzilgan odam ustani qayerdan qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv ko'pincha muammoning o'zidan boshlanadi: «dvigatel chek yondi nima qilish kerak», «AKPP ta'mirlash Toshkent», «xodovoy diagnostika narxi», «avtoelektrik Chilonzor». Bunday so'rovlar Google va Yandex qidiruviga yoziladi. Mashina yo'lda to'xtab qolgan bo'lsa, odam xaritani ochib, eng yaqin servisni izlaydi. Moy almashtirish yoki kuzov ta'miri kabi rejali ishlarda esa shoshmaydi: tanishlaridan so'raydi, avtomobilchilar chatlarini o'qiydi va narxlarni solishtiradi. Har bir vaziyatda boshqa kanal ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Tavsiyalar va avtomobilchilar chatlari: kuchli, lekin boshqarib bo'lmaydigan kanal"
+    },
+    {
+     "k": "p",
+     "text": "Avtoservis uchun eng ishonchli kanal — tanishning tavsiyasi va muayyan model egalarining Telegram chatlari. U yerda sizni reklama emas, o'z mijozlaringiz maqtaydi. Biroq bu kanalni boshqarib bo'lmaydi: kim, qachon va nima yozishini siz hal qilmaysiz. Buning ustiga, tavsiya olgan odam odatda darhol kelmaydi — avval servis nomini qidiruvga yozib, manzil, ish vaqti va narxlarni tekshiradi. Shu paytda u hech narsa topmasa yoki faqat eski e'lonni ko'rsa, tavsiyaning kuchi kamayadi."
+    },
+    {
+     "k": "h2",
+     "text": "Xaritalar va e'lonlar saytlari: shoshilgan va narx izlagan mijoz uchun"
+    },
+    {
+     "k": "p",
+     "text": "Google Maps, Yandex Maps va 2GIS xaritalaridagi kartochkalar yo'lda qolgan yoki yaqin atrofdan servis izlayotgan haydovchini olib keladi; bu yerda sharhlar va aniq ish vaqti muhim. Lekin kartochka ixtisosligingizni — masalan, faqat ayrim markalar yoki avtomat uzatmalar qutilari bilan ishlashingizni — batafsil tushuntira olmaydi. OLX kabi e'lonlar saytlarida siz o'nlab o'xshash e'lonlar orasida turasiz va odam ko'pincha narxga qarab tanlaydi. Bu kanallar qo'ng'iroq olib keladi, ammo nega aynan sizga ishonish kerakligini ko'rsatmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram va video: ta'mir jarayonini ko'rsatadi, narxni tushuntirmaydi"
+    },
+    {
+     "k": "p",
+     "text": "«Mana bu detal yeyilgan, mana bunisi esa yangi» degan qisqa videolar ustaning malakasini matndan ko'ra yaxshiroq ko'rsatadi. Instagram shunisi bilan foydali. Ammo «konditsionerga gaz to'ldirish qancha turadi» degan savolga javob izlayotgan odam odatda u yerdan qidirmaydi, narxnoma va kafolat shartlari esa postlar orasida yo'qolib ketadi. Videolarni saytdagi tegishli ish turi sahifasiga ham joylang — shunda ular qidiruvdan kelgan odamga ham xizmat qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtoservisning o'z sayti: har bir ish turiga alohida sahifa"
+    },
+    {
+     "k": "p",
+     "text": "Sayt boshqa kanallar bera olmaydigan narsani beradi: har bir ish turi uchun o'z so'rovi bo'yicha topilishi mumkin bo'lgan sahifa. Bu sahifalar qidiruvda ko'rinishi uchun [avtoservis sayti uchun SEO](/uz/xizmatlar/seo-xizmatlar) kerak — bu alohida, har oy bajariladigan ish. Saytda quyidagilar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Ish turlari sahifalari",
+       "d": "Diagnostika, yurish qismi, dvigatel, uzatmalar qutisi, elektr jihozlari, kuzov va bo'yoq — har biri alohida, nima qilinishi va taxminiy muddati bilan."
       },
       {
-       "t": "Onlayn navbat va narxlar — mijoz uchun qulaylik"
+       "t": "Narxnoma",
+       "d": "Diagnostika narxi, bir ish soati narxi va tez-tez bajariladigan ishlar uchun boshlang'ich narxlar; yakuniy summa ko'rikdan keyin aytilishi yonida yoziladi."
       },
       {
-       "t": "Google'da \"avtoservis Toshkent\" bo'yicha topilish"
+       "t": "Qaysi markalar bilan ishlaysiz",
+       "d": "Ixtisoslashgan markalaringiz ro'yxati — mijoz unda o'z mashinasini topishi kerak."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Ish tartibi va kafolat",
+       "d": "Diagnostika, smetani kelishish, ta'mir, topshirish; ish va ehtiyot qismlarga kafolat shartlari."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Ustaxona suratlari",
+       "d": "Ko'targichlar, diagnostika uskunalari va ustalarning haqiqiy suratlari."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Yozilish shakli",
+       "d": "Marka, model, yil va muammo tavsifi — usta qo'ng'iroq qilishdan oldinoq gap nima haqidaligini biladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Yozilish, eslatma va avtomobil tarixi: qaysi integratsiya kerak"
     },
     {
      "k": "p",
-     "text": "Avtoservis xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "text": "Saytdagi yozilish arizasini ustaxona administratoriga Telegram orqali yuborish, mijozga esa «mashinangiz tayyor» degan xabarni jo'natish mumkin: buning uchun [avtoservis uchun Telegram bot](/uz/xizmatlar/telegram-botlar) ishlab chiqiladi, uning narxi kelishuv asosida belgilanadi. Postlar va ustalar ko'p bo'lsa, har bir avtomobil tarixini — bosib o'tgan masofa, bajarilgan ishlar, keyingi moy almashtirish muddati — yuritadigan CRM tizimi foydali; u 25 mln so'mdan boshlanadi. Savat va onlayn to'lov avtoservisga kerak emas. Ehtiyot qismlar ham sotsangiz, bu alohida loyiha — 15 mln so'mdan boshlanadigan internet-do'kon."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbat va narxlar — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbat va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avtoservis Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avtoservis Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbat va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avtoservis uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbat va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avtoservis biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Avtoservis saytlarida takrorlanadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "«Barcha turdagi ta'mirlash» degan bitta sahifa",
+       "d": "Aniq ish turini qidirgan odam o'z savoliga javob topa olmaydi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Narxlar umuman yozilmagan",
+       "d": "«Narxi kelishiladi» degan gap mijozning asosiy xavotirini — ortiqcha to'lab yuborish qo'rquvini — kuchaytiradi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Yozilish shaklida mashina haqida savol yo'q",
+       "d": "Ustaning marka va yilni bilish uchun baribir qo'ng'iroq qilishiga to'g'ri keladi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Kafolat haqida hech narsa yozilmagan",
+       "d": "Ta'mirdan keyin muammo takrorlansa nima bo'lishi noma'lum."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Begona ustaxona suratlari",
+       "d": "Mijoz kelib, saytdagidan butunlay boshqa joyni ko'radi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbat va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn navbat va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+     "text": "Avtoservis sayti narxi, muddati va qachon kutib tursa bo'ladi"
     },
     {
      "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+     "text": "Ish turlari sahifalari, narxnoma va yozilish shakliga ega korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Boshqaruv paneli qo'shilgan variant narxi — 18 mln so'mdan: narxlarni o'zgartirish va yangi ish turini qo'shishni o'zingiz bajarasiz. Sizdan ishlar ro'yxati, narxnoma, kafolat shartlari va ustaxona suratlari kerak bo'ladi. Boshlash uchun Innosoft Systems bilan bepul konsultatsiyaga yoziling: aniq taklif undan keyin bir kun ichida beriladi."
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
+     "text": "Qachon kutib tursa bo'ladi: ko'targichlaringiz doimiy mijozlar bilan kelgusi ikki haftaga band bo'lsa, sayt shoshilinch emas — vizitka sayt va to'ldirilgan xarita kartochkasi yetadi. Yomon ta'mirni sayt ham yashira olmaydi: norozi mijoz chatda yozgan xabarni hech bir sahifa bekor qila olmaydi."
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Avtoservis egalarini qiziqtiradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avtoservis biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbat va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Avtoservis uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da avtoservis uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxnoma va ish turlarini o'zingiz tahrirlaydigan boshqaruv panelli variant 18 mln so'mdan turadi. Bitta ko'targichli kichik ustaxonaga 4 mln so'mdan boshlanadigan vizitka sayt yetishi mumkin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avtoservis Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Ta'mir narxi mashinaga qarab o'zgaradi. Saytga nima yozamiz?",
+       "a": "Aniq raqam aytib bo'lmaydigan joyda ham uch narsani yozish mumkin: diagnostika narxi, bir ish soati narxi va tez-tez bajariladigan ishlar uchun boshlang'ich narxlar. Yoniga yakuniy summa ko'rikdan va smeta kelishilgandan keyin aytilishini qo'shing. Shunda mijoz taxminiy narxni biladi va sizdan nima kutishni tushunadi."
       },
       {
-       "q": "Saytda onlayn navbat va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbat va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Mijozlar tavsiya orqali keladi. Sayt baribir kerakmi?",
+       "a": "Tavsiya olgan odam ham ko'pincha servisni internetdan tekshiradi: manzil, ish vaqti, narxlar, ustaxona suratlari. Sayt shu tekshiruvdan o'tishga yordam beradi. Postlaringiz doimiy mijozlar bilan shusiz ham band bo'lsa, vizitka sayt bilan cheklansangiz yoki biroz kutsangiz ham bo'ladi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Mijozga keyingi moy almashtirishni eslatib tursa bo'ladimi?",
+       "a": "Ha, lekin buning uchun avtomobillar tarixini yuritish kerak: qachon kelgan, qancha masofa bosgan, nima qilingan. Bu vazifani CRM tizimi bajaradi, eslatmani esa Telegram bot yuborishi mumkin. CRM 25 mln so'mdan boshlanadi, botning narxi kelishuv asosida belgilanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Loyihani rejalashtirish uchun",
+     "items": [
+      {
+       "label": "Korporativ sayt yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avtoservis uchun sayt",
-    "Avtoservis sayt yasash",
-    "Avtoservis veb-sayt",
-    "avtoservis Toshkent",
-    "Avtoservis SEO"
+    "avtoservis uchun sayt",
+    "avtoservis sayti yaratish",
+    "avtoservisga onlayn yozilish",
+    "avtomobil ta'mirlash ustaxonasi sayti",
+    "STO uchun sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт автосервису? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт автосервису? Доверие клиентов, онлайн-запись и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт автосервису? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт автосервису? Доверие клиентов, онлайн-запись и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем автосервису сайт?",
+   "excerpt": "Что дают автосервису рекомендации, карты, объявления, Instagram и собственный сайт. Состав сайта: страницы видов работ, прайс, запись. Цена и сроки.",
+   "metaTitle": "Зачем автосервису сайт: сравнение каналов и цена",
+   "metaDescription": "Рекомендации, карты, Instagram и сайт для автосервиса: что даёт каждый канал. Корпоративный сайт со страницами работ — от 8 млн сум, 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт автосервису? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Автосервис» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «автосервис Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт автосервису и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем автосервису сайт",
+   "lead": "Человека, у которого сломалась машина, беспокоят две вещи: не припишут ли лишние работы и когда закончится ремонт. Поэтому сначала он спрашивает у знакомых, к кому обратиться, а потом проверяет рекомендованный сервис в интернете. Автосервисы находят клиентов через знакомых, карты, объявления и Instagram. Ниже сравниваем, на что способен каждый из этих каналов и что к ним добавляет собственный сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен автосервису для трёх вещей: чтобы человек, пришедший по рекомендации, при проверке убедился, что вам можно доверять; чтобы вас мог найти тот, кто ищет конкретный вид работ — «ремонт АКПП» или «диагностика ходовой»; чтобы клиент записался, сразу указав марку машины и проблему. Одной страницы для этого мало: каждому виду работ нужна своя, поэтому подходит [корпоративный сайт для автосервиса](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и делается за 2–3 недели; вариант с панелью управления, в которой вы сами обновляете прайс, — от 18 млн сум. Небольшой мастерской с одним подъёмником хватит сайта-визитки — от 4 млн сум, 1–2 недели. Онлайн-оплата обычно не нужна: итоговая сумма известна только после ремонта. Репутацию сайт не создаёт — её создаёт качественный ремонт."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Где человек со сломанной машиной ищет мастера"
+    },
+    {
+     "k": "p",
+     "text": "Поиск часто начинается с самой проблемы: «загорелся чек двигателя что делать», «ремонт АКПП Ташкент», «диагностика ходовой цена», «автоэлектрик Чиланзар». Такие запросы вводят в Google и Яндексе. Если машина встала на дороге, человек открывает карту и ищет ближайший сервис. А с плановыми работами — заменой масла, кузовным ремонтом — он не спешит: спрашивает знакомых, читает чаты автовладельцев и сравнивает цены. В каждой ситуации работает свой канал."
+    },
+    {
+     "k": "h2",
+     "text": "Рекомендации и чаты автовладельцев: сильный, но неуправляемый канал"
+    },
+    {
+     "k": "p",
+     "text": "Самый надёжный канал для автосервиса — совет знакомого и Telegram-чаты владельцев конкретной модели. Там вас хвалит не реклама, а ваши клиенты. Но управлять этим каналом нельзя: кто, когда и что напишет, решаете не вы. К тому же человек, получивший рекомендацию, обычно приезжает не сразу — сначала он вводит название сервиса в поиск и проверяет адрес, график и цены. Если в этот момент он ничего не находит или видит только старое объявление, рекомендация теряет часть силы."
+    },
+    {
+     "k": "h2",
+     "text": "Карты и сайты объявлений: для срочного клиента и для того, кто ищет цену"
+    },
+    {
+     "k": "p",
+     "text": "Карточки в Google Maps, Яндекс Картах и 2GIS приводят водителя, который застрял в дороге или ищет сервис поблизости; здесь важны отзывы и точный график. Но карточка не может подробно объяснить вашу специализацию — например, что вы работаете только с отдельными марками или с автоматическими коробками передач. На сайтах объявлений вроде OLX вы стоите среди десятков похожих объявлений, и человек чаще выбирает по цене. Эти каналы приносят звонки, но не показывают, почему доверять стоит именно вам."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram и видео: показывают ремонт, но не объясняют цену"
+    },
+    {
+     "k": "p",
+     "text": "Короткие видео «вот изношенная деталь, а вот новая» показывают квалификацию мастера лучше, чем текст. Этим Instagram и полезен. Но тот, кто хочет узнать, «сколько стоит заправка кондиционера», обычно ищет не там, а прайс и условия гарантии теряются среди постов. Размещайте видео и на странице соответствующего вида работ на сайте — тогда они пригодятся и тому, кто пришёл из поиска."
+    },
+    {
+     "k": "h2",
+     "text": "Собственный сайт автосервиса: отдельная страница для каждого вида работ"
+    },
+    {
+     "k": "p",
+     "text": "Сайт даёт то, чего не дают другие каналы: страницу для каждого вида работ, которую находят по своему запросу. Чтобы эти страницы были видны в поиске, нужно [SEO-продвижение сайта автосервиса](/ru/uslugi/seo-uslugi) — это отдельная ежемесячная работа. На сайте должны быть:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Страницы видов работ",
+       "d": "Диагностика, ходовая, двигатель, коробка передач, электрика, кузов и покраска — каждая отдельно, с описанием работ и примерным сроком."
       },
       {
-       "t": "Онлайн-запись и цены — удобство для клиента"
+       "t": "Прайс",
+       "d": "Цена диагностики, стоимость нормо-часа и цены «от» на частые работы; рядом указано, что итоговую сумму называют после осмотра."
       },
       {
-       "t": "Поиск в Google по запросу «автосервис Ташкент»"
+       "t": "Марки, с которыми вы работаете",
+       "d": "Список марок, на которых вы специализируетесь, — клиент должен найти в нём свою машину."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Порядок работы и гарантия",
+       "d": "Диагностика, согласование сметы, ремонт, выдача; условия гарантии на работы и запчасти."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Фотографии мастерской",
+       "d": "Настоящие снимки подъёмников, диагностического оборудования и мастеров."
       },
       {
-       "t": "С чего начать?"
+       "t": "Форма записи",
+       "d": "Марка, модель, год и описание проблемы — мастер ещё до звонка знает, чего ждать."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Запись, напоминания и история автомобиля: какие интеграции нужны"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Автосервис» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "text": "Заявку на запись с сайта можно отправлять администратору мастерской в Telegram, а клиенту — сообщение «ваша машина готова»: для этого разрабатывается [Telegram-бот для автосервиса](/ru/uslugi/telegram-boty); его стоимость определяется по договорённости. Если постов и мастеров много, полезна CRM-система, которая ведёт историю каждого автомобиля: пробег, выполненные работы, срок следующей замены масла; такая система стоит от 25 млн сум. Корзина и онлайн-оплата автосервису не нужны. Если вы ещё и продаёте запчасти, это отдельный проект — интернет-магазин от 15 млн сум."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись и цены — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «автосервис Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «автосервис Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Автосервис», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки, которые повторяются на сайтах автосервисов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Одна страница «все виды ремонта»",
+       "d": "Тот, кто ищет конкретный вид работ, не находит ответа на свой вопрос."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Полное отсутствие цен",
+       "d": "Фраза «цена договорная» усиливает главный страх клиента — переплатить."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Форма записи без вопросов о машине",
+       "d": "Мастеру всё равно приходится звонить, чтобы узнать марку и год."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Ни слова о гарантии",
+       "d": "Неясно, что будет, если после ремонта проблема повторится."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Фотографии чужой мастерской",
+       "d": "Клиент приезжает и видит совсем не то, что на сайте."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
+     "text": "Цена и срок разработки сайта автосервиса и случаи, когда можно подождать"
     },
     {
      "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
+     "text": "Корпоративный сайт со страницами видов работ, прайсом и формой записи стоит от 8 млн сум и делается за 2–3 недели. Если нужна панель управления, цена — от 18 млн сум: вы сами меняете цены и добавляете новые виды работ. От вас понадобятся список работ, прайс, условия гарантии и фотографии мастерской. Начать можно с бесплатной консультации в Innosoft Systems: конкретное предложение вы получите в течение дня после неё."
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
+     "text": "Когда можно подождать: если подъёмники расписаны на две недели вперёд за счёт постоянных клиентов, сайт не срочен — хватит сайта-визитки и заполненной карточки на картах. И плохой ремонт сайт не скроет: сообщение недовольного клиента в чате не отменит ни одна страница."
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза работы с нами"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Вопросы, которые волнуют владельцев автосервисов"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт автосервису?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для автосервиса?",
+       "a": "В Innosoft Systems корпоративный сайт для автосервиса стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами редактируете прайс и виды работ, — от 18 млн сум. Небольшой мастерской с одним подъёмником может хватить сайта-визитки от 4 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «автосервис Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Цена ремонта зависит от машины. Что писать на сайте?",
+       "a": "Даже там, где точную цифру назвать нельзя, можно указать три вещи: цену диагностики, стоимость нормо-часа и цены «от» на частые работы. Рядом добавьте, что итоговую сумму называют после осмотра и согласования сметы. Так клиент видит примерную цену и понимает, чего от вас ждать."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись и цены»?",
-       "a": "Да, мы подключим «онлайн-запись и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Клиенты приходят по рекомендациям. Сайт всё равно нужен?",
+       "a": "Человек, получивший рекомендацию, часто проверяет сервис в интернете: адрес, график, цены, фотографии мастерской. Сайт помогает пройти эту проверку. Если посты и без того заняты постоянными клиентами, можно ограничиться сайтом-визиткой или немного подождать."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Можно ли напоминать клиенту о следующей замене масла?",
+       "a": "Да, но для этого нужно вести историю автомобилей: когда машина приезжала, какой был пробег, что сделали. Эту задачу решает CRM-система, а напоминание может отправлять Telegram-бот. CRM стоит от 25 млн сум, а стоимость бота определяется по договорённости."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Для планирования проекта",
+     "items": [
+      {
+       "label": "Разработка корпоративного сайта",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт автосервису",
-    "создание сайта автосервису",
-    "Автосервис сайт",
-    "автосервис Ташкент",
-    "SEO автосервису"
+    "сайт для автосервиса",
+    "создание сайта автосервиса",
+    "сайт для СТО",
+    "онлайн-запись в автосервис",
+    "продвижение сайта автосервиса"
    ]
   },
   "en": {
-   "title": "Why does a car service need a website?",
-   "excerpt": "Why does a car service need a website? Customer trust, online booking and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a car service need a website?",
-   "metaDescription": "Why does a car service need a website? Customer trust, online booking and prices, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a car service centre need a website?",
+   "excerpt": "What recommendations, maps, classifieds, Instagram and your own website do for a car service centre, and what the site needs: pages per job type, prices, booking.",
+   "metaTitle": "Why a car service centre needs a website and its cost",
+   "metaDescription": "Recommendations, maps, Instagram and a website for a car service centre compared. A corporate site with a page per job type starts from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a car service need a website?",
-   "lead": "Owners of a car service often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"car service Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a car service and why it is essential today.",
+   "coverAlt": "Article cover: Why does a car service centre need a website",
+   "lead": "A person whose car has broken down worries about two things: whether unnecessary work will be added to the bill, and when the repair will be finished. So they first ask people they know for a mechanic and then check the recommended workshop online. Car service centres find customers through word of mouth, maps, classifieds and Instagram. Below we compare what each of these channels can do and what your own website adds to them.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "A car service centre needs a website for three things: so that a person who comes on a recommendation can look you up and see that you can be trusted; so that someone searching for a specific job, such as \"gearbox repair\" or \"suspension diagnostics\", can find you; and so that a customer can book in, stating the make of the car and the problem straight away. One page is not enough for this: every type of work needs its own page, which is why [a corporate website for a car service centre](/en/services/corporate-websites) fits. At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where you update the price list yourself, starts from 18 million UZS. A small workshop with one lift can manage with a business-card site, from 4 million UZS in 1–2 weeks. Online payment is not usually needed: the final amount is known only after the repair. A website does not create a reputation; good repairs do."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "Where a person with a broken-down car looks for a mechanic"
+    },
+    {
+     "k": "p",
+     "text": "The search often starts with the problem itself: \"dvigatel chek yondi nima qilish kerak\" (the check engine light is on, what to do), \"remont AKPP Tashkent\" (automatic gearbox repair in Tashkent), \"diagnostika xodovoy tsena\" (suspension diagnostics price), \"avtoelektrik Chilonzor\" (auto electrician in Chilanzar). These queries go into Google and Yandex. If the car has stopped on the road, the person opens a map and looks for the nearest workshop. With planned work, such as an oil change or body repair, there is no hurry: they ask people they know, read car owners' chats and compare prices. A different channel works in each situation."
+    },
+    {
+     "k": "h2",
+     "text": "Recommendations and car owners' chats: a strong channel you cannot control"
+    },
+    {
+     "k": "p",
+     "text": "The most trusted channel for a car service centre is a friend's advice and the Telegram chats of owners of a particular model. There you are praised by your customers, not by advertising. But you cannot manage this channel: who writes what, and when, is not up to you. Besides, a person who has received a recommendation does not usually come straight away; first they type the name of the workshop into search and check the address, opening hours and prices. If at that moment they find nothing, or only an old advert, the recommendation loses some of its force."
+    },
+    {
+     "k": "h2",
+     "text": "Maps and classifieds sites: for the urgent customer and the price hunter"
+    },
+    {
+     "k": "p",
+     "text": "Listings on Google Maps, Yandex Maps and 2GIS bring a driver who is stuck on the road or looking for a workshop nearby; reviews and accurate opening hours matter here. But a listing cannot explain your specialisation in detail, for example, that you work only with certain makes or with automatic gearboxes. On classifieds sites such as OLX you sit among dozens of similar adverts, and people more often choose by price. These channels bring in calls, but they do not show why you in particular should be trusted."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram and video: they show the repair but do not explain the price"
+    },
+    {
+     "k": "p",
+     "text": "Short videos along the lines of \"here is the worn part, and here is the new one\" show a mechanic's skill better than text does. That is where Instagram is useful. But someone who wants to know how much an air conditioning recharge costs does not usually search there, and the price list and warranty terms get lost among the posts. Put the videos on the page for the relevant job type on your site as well; then they also serve the person who arrived from search."
+    },
+    {
+     "k": "h2",
+     "text": "The service centre's own website: a separate page for each type of work"
+    },
+    {
+     "k": "p",
+     "text": "A website gives what the other channels do not: a page for each type of work that can be found for its own query. For these pages to be visible in search, you need [SEO for a car service website](/en/services/seo-services), which is a separate monthly service. The site should contain:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Pages for each type of work",
+       "d": "Diagnostics, suspension, engine, gearbox, electrics, bodywork and painting: each separately, with a description of the work and an approximate timeframe."
       },
       {
-       "t": "Online booking and prices — convenience for the client"
+       "t": "A price list",
+       "d": "The price of diagnostics, the hourly labour rate and \"from\" prices for common jobs, with a note that the final price is given after an inspection."
       },
       {
-       "t": "Being found on Google for \"car service Tashkent\""
+       "t": "The makes you work with",
+       "d": "A list of the makes you specialise in; the customer should find their car in it."
       },
       {
-       "t": "Process automation"
+       "t": "How you work and the warranty",
+       "d": "Diagnostics, agreeing the estimate, repair, handover; warranty terms for labour and parts."
       },
       {
-       "t": "An edge over competitors"
+       "t": "Photos of the workshop",
+       "d": "Real pictures of the lifts, the diagnostic equipment and the mechanics."
       },
       {
-       "t": "Where to start?"
+       "t": "A booking form",
+       "d": "Make, model, year and a description of the problem, so the mechanic knows what to expect before calling."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Booking, reminders and vehicle history: which integrations are needed"
     },
     {
      "k": "p",
-     "text": "Before choosing a car service, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "text": "A booking request from the site can be sent to the workshop administrator on Telegram, and the customer can receive a \"your car is ready\" message: for this, [a Telegram bot for a car service centre](/en/services/telegram-bots) is developed and priced individually. If you have many bays and mechanics, a CRM system that keeps the history of each car (mileage, work done, the date of the next oil change) is useful; it starts from 25 million UZS. A car service centre does not need a cart or online payment. If you also sell spare parts, that is a separate project: an online store from 15 million UZS."
     },
     {
      "k": "h2",
-     "text": "Online booking and prices — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online booking and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"car service Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"car service Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a car service that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes repeated on car service websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "A single \"all types of repair\" page",
+       "d": "Someone looking for a specific job finds no answer to their question."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "No prices at all",
+       "d": "The phrase \"price negotiable\" feeds the customer's main fear, which is overpaying."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No questions about the car in the booking form",
+       "d": "The mechanic still has to call to find out the make and year."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Nothing about the warranty",
+       "d": "It is unclear what happens if the problem returns after the repair."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Photos of someone else's workshop",
+       "d": "The customer arrives and sees something quite different from the site."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online booking and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online booking and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
+     "text": "Price and timeline of a car service website, and when you can wait"
     },
     {
      "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
+     "text": "A corporate site with pages for each type of work, a price list and a booking form starts from 8 million UZS and takes 2–3 weeks. If you need an admin panel, the price starts from 18 million UZS: you change prices and add new types of work yourself. We will need your list of jobs, the price list, the warranty terms and photos of the workshop. You can start with a free consultation at Innosoft Systems: you will receive a proposal within one day of it."
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
+     "text": "When you can wait: if your lifts are booked two weeks ahead by regular customers, a website is not urgent; a business-card site and a completed map listing are enough. Nor will a website hide a bad repair: no page can cancel out a message from an unhappy customer in a chat."
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The practical value of working with us"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "Questions car service owners ask"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a car service cost?",
-       "a": "The price depends on the number of pages, the \"online booking and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a car service centre cost?",
+       "a": "At Innosoft Systems a corporate website for a car service centre starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you edit the price list and types of work yourself, starts from 18 million UZS. A small workshop with one lift may manage with a business-card site from 4 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"car service Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "The repair price depends on the car. What do we put on the site?",
+       "a": "Even where an exact figure cannot be given, you can state three things: the price of diagnostics, the hourly labour rate and \"from\" prices for common jobs. Add that the final price is given after an inspection and an agreed estimate. That way the customer sees an approximate price and understands what to expect from you."
       },
       {
-       "q": "Will the site have online booking and prices?",
-       "a": "Yes, we add online booking and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Customers come through recommendations. Do we still need a website?",
+       "a": "A person who has received a recommendation often checks the workshop online: the address, opening hours, prices and photos of the workshop. A website helps you pass that check. If your bays are already full of regular customers, you can limit yourself to a business-card site or wait a little."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Can we remind a customer about the next oil change?",
+       "a": "Yes, but for that you need to keep a history of the cars: when the car came in, what the mileage was and what was done. A CRM system handles this task, and a Telegram bot can send the reminder. A CRM starts from 25 million UZS; the bot is priced individually."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "For planning the project",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a car service",
-    "car service website",
-    "car service Tashkent",
-    "car service SEO",
-    "car service online"
+    "car service centre website",
+    "website for a car repair shop in Tashkent",
+    "car workshop website development",
+    "online booking for a car service",
+    "SEO for a car service website"
    ]
   }
  }

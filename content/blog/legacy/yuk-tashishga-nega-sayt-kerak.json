@@ -6,799 +6,527 @@
   "en": "why-moving-company-needs-a-website"
  },
  "date": "2026-06-12",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Yuk tashish va ko'chirish xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Yuk tashish va ko'chirish xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn so'rov va hisob-kitob, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Yuk tashish xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Yuk tashish va ko'chirish xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn so'rov va hisob-kitob, Google'dan mijozlar va jarayonlarni…",
+   "title": "Yuk tashish va ko'chirish xizmatiga nega veb-sayt kerak?",
+   "excerpt": "Ko'chirish xizmati buyurtmani javobsiz qo'ng'iroqda, noto'g'ri tanlangan mashinada va narx tortishuvida yo'qotadi. Landing bu yo'qotishlarni qanday kamaytirishi haqida.",
+   "metaTitle": "Yuk tashish xizmatiga nega sayt kerak: hisob-kitob",
+   "metaDescription": "Yuk tashish va ko'chirish xizmati pulni qayerda yo'qotadi va landing nimani o'zgartiradi: so'rov shakli, tariflar, reklama. Landing 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Yuk tashish va ko'chirish xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Yuk tashish va ko'chirish xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"yuk tashish Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Yuk tashish va ko'chirish xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Yuk tashish va ko'chirish xizmatiga nega veb-sayt kerak",
+   "lead": "Ko'chayotgan odam mashinani ko'pincha u bugun yoki ertaga kerak bo'lganda qidiradi. E'lonlardan ikki-uchta raqam topadi, birinchisiga qo'ng'iroq qiladi, javob bo'lmasa, keyingisiga o'tadi. Siz esa shu payt ruldasiz yoki uchinchi qavatga shkaf ko'taryapsiz. Buyurtma narxni birinchi bo'lib aytgan odamga ketadi. Sayt shu daqiqada sizning o'rningizga javob beradi: tarifni ko'rsatadi, yuk haqida so'raydi va so'rovni telefoningizga yuboradi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Sayt yuk tashish va ko'chirish xizmatiga to'rtta joyda pul tejaydi yoki pul keltiradi: javobsiz qolgan qo'ng'iroqlar so'rovga aylanadi, mijoz yukni oldindan tasvirlab bergani uchun mashina to'g'ri tanlanadi, tarif yozib qo'yilgani uchun manzilda narx ustida tortishuv kamayadi, reklama esa ish kunlariga ham buyurtma topishga yordam beradi. Buning uchun ko'p sahifali sayt shart emas: [yuk tashish xizmati uchun landing](/uz/xizmatlar/lending-saytlar) yetarli — mashinalar, yukchilar, tariflar, xizmat hududi va so'rov shakli bitta sahifada turadi. Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; tariflarni o'zingiz o'zgartiradigan, boshqaruv panelli va animatsiyali varianti 12 mln so'mdan. Quyida har bir yo'qotishni alohida ko'rib chiqamiz va uni o'z raqamlaringiz bilan qanday hisoblashni ko'rsatamiz."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Javobsiz qo'ng'iroq — boshqa mashinaga ketgan buyurtma"
     },
     {
      "k": "p",
-     "text": "Yuk tashish va ko'chirish xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "text": "Kichik ko'chirish xizmatida dispetcher yo'q: telefonga haydovchining o'zi javob beradi. U rulda bo'lsa yoki mebel ortayotgan bo'lsa, qo'ng'iroq javobsiz qoladi. Shoshayotgan mijoz qayta qo'ng'iroq qilmaydi, ro'yxatdagi keyingi raqamni teradi. Saytdagi so'rov shakli bu vaziyatni o'zgartiradi: mijoz qayerdan qayerga, qachon va nima tashilishini yozadi, so'rov esa darhol Telegramingizga keladi. Bo'shaganingizda hamma ma'lumot ko'z oldingizda turgan holda qayta qo'ng'iroq qilasiz."
     },
     {
      "k": "h2",
-     "text": "Onlayn so'rov va hisob-kitob — mijoz uchun qulaylik"
+     "text": "«Narsa kam» deyilgan ko'chish: noto'g'ri mashina va ikkinchi reys"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn so'rov va hisob-kitob imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"yuk tashish Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"yuk tashish Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn so'rov va hisob-kitob, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Yuk tashish va ko'chirish xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn so'rov va hisob-kitob, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Yuk tashish va ko'chirish xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Telefonda mijoz narsa kamligini, bitta Labo yetishini aytadi. Borsangiz — uch xonali kvartira, muzlatkich, kir yuvish mashinasi va qismlarga ajratilmagan shkaf. Oqibatda ikkinchi reys, yo'qotilgan vaqt va norozi mijoz, chunki u bitta reys narxiga kelishgan edi. So'rov shakli yuk hajmini oldindan aniqlashtiradi. Unda quyidagi savollar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Qayerdan va qayerga",
+       "d": "Tuman yoki manzil: masofa va yo'lga ketadigan vaqtni oldindan bilasiz."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Qavat va lift",
+       "d": "Liftsiz beshinchi qavat yukchilar sonini ham, ish vaqtini ham o'zgartiradi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Yirik buyumlar ro'yxati",
+       "d": "Muzlatkich, divan, shkaf, pianino — kuzov hajmi shularga qarab tanlanadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Yukchi kerakmi va nechta",
+       "d": "Mijoz yukni o'zi ortadimi yoki brigada bilan borasizmi, oldindan bilasiz."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Narx ustidagi tortishuv: tarif jadvali nimani hal qiladi"
+    },
+    {
+     "k": "p",
+     "text": "Bu ishda narx odatda bir necha qismdan yig'iladi: mashina turi, eng kam buyurtma vaqti, har bir keyingi soat, yukchilar, shahar tashqarisidagi kilometrlar, liftsiz qavat uchun qo'shimcha haq. Telefonda bularning hammasini aytib ulgurmaysiz, mijoz esa faqat birinchi raqamni eslab qoladi. Ish tugagach, «siz boshqa narx aytgan edingiz» degan tortishuv boshlanadi. Saytdagi tarif jadvali buning oldini olishga yordam beradi: shartlar yozib qo'yilgan va mijoz ularni buyurtmadan oldin o'qigan. Landingga oddiy kalkulyator ham qo'shish mumkin: mijoz mashinani, soatlar va yukchilar sonini tanlab, taxminiy summani ko'radi."
+    },
+    {
+     "k": "h2",
+     "text": "Labo va Gazel bo'sh turganda: ish kunlariga buyurtma qayerdan keladi"
+    },
+    {
+     "k": "p",
+     "text": "Ko'chishlar dam olish kunlari va oy oxirida ko'payadi, hafta o'rtasida esa mashina bo'sh turib qolishi mumkin. Google va Yandex'da bu xizmatni shunday qidirishadi: «yuk tashish xizmati Toshkent», «Labo xizmati», «Gazel yukchilar bilan», «kvartira ko'chirish narxi». E'lonlar saytlari va Telegram guruhlari ham foyda beradi, lekin u yerda e'lon tez pastga tushib, o'nlab o'xshash e'lonlar orasida yo'qolib ketadi. Landing bilan birga [Google'da kontekst reklama](/uz/xizmatlar/kontekst-reklama) ishga tushirilsa, e'lonni aynan shunday so'rov yozgan odam ko'radi va tariflaringiz turgan sahifaga o'tadi. Reklamani bo'sh kunlarda yoqib, band kunlarda o'chirib qo'yish mumkin."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi manba — doimiy buyurtmachilar: mebel do'konlari, maishiy texnika sotuvchilari, ofisini ko'chirayotgan firmalar. Ular shartnoma asosida ishlaydigan va to'lovni pul o'tkazish yo'li bilan qabul qiladigan ijrochini qidiradi va avval saytga qaraydi: rekvizitlar, mashinalar ro'yxati va mas'ul shaxs ko'rsatilganmi. Landingdagi «Tashkilotlar uchun» degan alohida blok shu savollarga javob beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Yo'qotishni o'z raqamlaringiz bilan hisoblang"
+    },
+    {
+     "k": "p",
+     "text": "Bir hafta davomida javobsiz qolgan qo'ng'iroqlarni sanang — ularni telefondagi o'tkazib yuborilgan chaqiruvlar ro'yxati ko'rsatadi. Shulardan nechtasi buyurtmaga aylanishi mumkin edi, chamalab ko'ring. Bu sonni bitta buyurtmaning o'rtacha summasiga ko'paytiring va to'rt haftaga hisoblang: bir oyda shuncha tushum qo'ldan ketyapti. Unga ikkinchi reyslarni va tortishuv tufayli berilgan chegirmalarni qo'shing. Natijani landing narxi — 4 mln so'm bilan solishtiring. Oylik yo'qotish bundan ancha kichik bo'lsa, sayt hozircha shart emas; shu summaga yaqin yoki undan katta bo'lsa, yo'qotishning bir qismini qaytarishning o'zi ham xarajatni oqlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Yuk tashish xizmatiga qaysi sayt kerak va u qancha turadi"
+    },
+    {
+     "k": "p",
+     "text": "Bittadan uchtagacha mashinasi bor xizmatga landing yetarli: 4 mln so'mdan, 1–2 hafta. Tariflar tez-tez o'zgarsa yoki mashinalar qo'shilib tursa, boshqaruv panelli va animatsiyali variant qulayroq — 12 mln so'mdan. Mashinalar parki katta bo'lib, shaharlararo tashish, ofis ko'chirish va tashkilotlar bilan ishlash uchun alohida sahifalar kerak bo'lsa, korporativ sayt mos keladi: 8 mln so'mdan, 2–3 hafta. Variantlarni [sayt narxlari jadvalida](/uz/narxlar) solishtirish mumkin. Bepul maslahatda mashinalar soni va tariflaringizni aytsangiz, Innosoft Systems bir kun ichida aniq taklif tayyorlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Landingga nimani ulash kerak, nimasi ortiqcha"
+    },
+    {
+     "k": "p",
+     "text": "So'rovlarni telefoningizga yetkazadigan Telegram bot va bir bosishda qo'ng'iroq qilish tugmasi albatta kerak bo'ladi: shoshib turgan odam raqamni ko'chirib yozib o'tirmaydi. Xizmat hududini xaritada yoki tumanlar ro'yxati bilan ko'rsating: shahar tashqarisiga chiqasizmi, viloyatlarga borasizmi. Onlayn to'lov bu yerda deyarli kerak emas: mijoz odatda ish tugagach, joyida to'laydi. CRM ham bir-ikki mashinaga ortiqcha; dispetcher buyurtmalarni bir necha ekipajga taqsimlay boshlaganda u haqida o'ylasa bo'ladi — bunday tizim 25 mln so'mdan boshlanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Yuk tashish saytlaridagi xatolar va sayt qila olmaydigan ish"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn so'rov va hisob-kitob yoki avtomatlashtirish"
+       "t": "Begona mashina surati",
+       "d": "Internetdan olingan chet el yuk mashinasi o'rniga o'z Labo yoki Gazelingizni kuzov o'lchamlari bilan ko'rsating."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Faqat «narxi kelishiladi» degan yozuv",
+       "d": "Hech bo'lmasa eng kam buyurtma va soatlik tarifni yozing; narxsiz sahifadan mijoz keyingi e'longa o'tib ketadi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn so'rov va hisob-kitob imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Yukchilar haqida hech narsa yo'q",
+       "d": "Necha kishi keladi, mebelni qismlarga ajratishadimi, o'rash materiallari bormi — sahifada bular yozilmagan."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt sizning o'rningizga telefonni ko'tarmaydi va mashinani vaqtida yetkazib bormaydi: so'rovga bir soatdan keyin javob bersangiz, mijoz baribir ketib bo'lgan bo'ladi. Bitta mashinada o'zingiz ishlasangiz va kuningizni doimiy mijozlar bilan tavsiyalar to'ldirib tursa, sayt bilan shoshilmang. U ikkinchi mashinani olganingizda, yukchilar brigadasi bo'sh qola boshlaganda yoki tashkilotlar bilan ishlamoqchi bo'lganingizda kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Yuk tashish va ko'chirish xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn so'rov va hisob-kitob va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "E'lonlar saytida e'lonim bor. Yana sayt nimaga kerak?",
+       "a": "E'lon sizni topishga yordam beradi, lekin unda tarif jadvali, kuzov o'lchamlari va yuk haqidagi savollari bor so'rov shakli yo'q. Landing shu ma'lumotni bir joyda saqlaydi va reklamadan kelgan odam tushadigan sahifa vazifasini bajaradi. E'longa sayt havolasini qo'shsangiz, ikkalasi birga ishlaydi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"yuk tashish Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Yuk tashish xizmati uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi, boshqaruv panelli va animatsiyali varianti — 12 mln so'mdan. Mashinalar parki katta bo'lib, bir necha yo'nalishga alohida sahifalar kerak bo'lsa, korporativ sayt 8 mln so'mdan boshlanadi. Reklama xarajatlari bunga kirmaydi."
       },
       {
-       "q": "Saytda onlayn so'rov va hisob-kitob imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn so'rov va hisob-kitob imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytga narx yozsam, unga bog'lanib qolmaymanmi?",
+       "a": "Saytga aniq summa emas, tarif yoziladi: eng kam buyurtma, har bir keyingi soat, yukchi, shahar tashqarisidagi kilometr. Yoniga yakuniy narx yuk hajmi va qavatga bog'liqligini qo'shing. Tariflar o'zgarganda ular saytda yangilanadi; boshqaruv panelli variantda buni o'zingiz qilasiz."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt ishga tushishi bilan buyurtmalar o'zi kela boshlaydimi?",
+       "a": "Yo'q. Yangi sayt odatda qidiruvda darhol ko'rinmaydi, shuning uchun dastlabki so'rovlar ko'proq reklamadan, e'londagi havoladan va xaritadagi kartochkadan keladi. Qidiruvdan bepul tashriflar olish uchun vaqt va SEO ishlari kerak. Shu sababli landingni reklama bilan birga rejalashtirgan ma'qul."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Xizmatlar va narxlar",
+     "items": [
+      {
+       "label": "Landing sahifa yaratish",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Kontekst reklama",
+       "href": "/uz/xizmatlar/kontekst-reklama"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar jadvali",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Yuk tashish va ko'chirish xizmati uchun sayt",
-    "Yuk tashish va ko'chirish xizmati sayt yasash",
-    "Yuk tashish va ko'chirish xizmati veb-sayt",
-    "yuk tashish Toshkent",
-    "Yuk tashish va ko'chirish xizmati SEO"
+    "yuk tashish xizmati uchun sayt",
+    "ko'chirish xizmati sayti",
+    "yuk tashish xizmati Toshkent",
+    "Labo xizmati",
+    "landing sahifa narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт компании грузоперевозок? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт компании грузоперевозок? Доверие клиентов, онлайн-заявка и расчёт, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт компании грузоперевозок? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт компании грузоперевозок? Доверие клиентов, онлайн-заявка и расчёт, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем сайт службе грузоперевозок и переездов?",
+   "excerpt": "Служба переездов теряет заказы на пропущенных звонках, неверно подобранной машине и спорах о цене. Как лендинг сокращает эти потери и сколько он стоит.",
+   "metaTitle": "Зачем сайт грузоперевозкам и переездам: расчёт",
+   "metaDescription": "Где служба грузоперевозок и переездов теряет деньги и что меняет лендинг: форма заявки, тарифы, реклама. Лендинг — от 4 млн сум, срок 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт компании грузоперевозок? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Грузоперевозки» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «грузоперевозки Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт компании грузоперевозок и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем сайт службе грузоперевозок и переездов",
+   "lead": "Тот, кто переезжает, чаще всего ищет машину, когда она нужна сегодня или завтра. Он находит в объявлениях два-три номера и звонит по первому, а если там не ответили — по следующему. Вы в это время за рулём или поднимаете шкаф на третий этаж. Заказ достаётся тому, кто первым назвал цену. Сайт в эту минуту отвечает за вас: показывает тариф, спрашивает про груз и отправляет заявку вам на телефон.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт экономит или приносит службе грузоперевозок и переездов деньги в четырёх местах: пропущенные звонки превращаются в заявки, машина подбирается правильно, потому что клиент заранее описал груз, споров о цене на адресе становится меньше, потому что тариф записан, а реклама помогает находить заказы и на будни. Многостраничный сайт для этого не нужен: с задачей справится [лендинг для службы грузоперевозок](/ru/uslugi/lending-sayty) — машины, грузчики, тарифы, зона работы и форма заявки на одной странице. В Innosoft Systems лендинг стоит от 4 млн сум и готов за 1–2 недели; вариант с админ-панелью и анимацией, в котором вы сами меняете тарифы, — от 12 млн сум. Ниже разберём каждую потерю отдельно и покажем, как посчитать её на своих цифрах."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Пропущенный звонок — заказ, который уехал на другой машине"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Грузоперевозки» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "text": "В небольшой службе переездов диспетчера нет: на звонки отвечает сам водитель. Если он за рулём или грузит мебель, звонок остаётся без ответа. Клиент, который торопится, не перезванивает — он набирает следующий номер из списка. Форма заявки на сайте меняет эту ситуацию: клиент пишет, откуда, куда, когда и что нужно перевезти, а заявка сразу приходит вам в Telegram. Освободившись, вы перезваниваете, уже имея все сведения перед глазами."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заявка и расчёт — удобство для клиента"
+     "text": "Переезд, где «вещей немного»: не та машина и второй рейс"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заявка и расчёт» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «грузоперевозки Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «грузоперевозки Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заявка и расчёт», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Грузоперевозки», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заявка и расчёт, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "По телефону клиент говорит, что вещей мало и хватит одной «Лабо». Приезжаете — трёхкомнатная квартира, холодильник, стиральная машина и неразобранный шкаф. В итоге второй рейс, потерянное время и недовольный клиент, ведь он договаривался о цене одного рейса. Форма заявки выясняет объём груза заранее. В ней должны быть такие вопросы:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Откуда и куда",
+       "d": "Район или адрес: вы заранее знаете расстояние и время в пути."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Этаж и лифт",
+       "d": "Пятый этаж без лифта меняет и число грузчиков, и время работы."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Список крупных вещей",
+       "d": "Холодильник, диван, шкаф, пианино — по ним подбирается объём кузова."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Нужны ли грузчики и сколько",
+       "d": "Вы заранее знаете, грузит клиент сам или вы приезжаете с бригадой."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Спор о цене: что решает таблица тарифов"
+    },
+    {
+     "k": "p",
+     "text": "Цена в этой работе обычно складывается из нескольких частей: тип машины, минимальное время заказа, каждый следующий час, грузчики, километры за городом, доплата за этаж без лифта. По телефону вы не успеваете всё это проговорить, а клиент запоминает только первую цифру. После работы начинается спор: «Вы называли другую цену». Таблица тарифов на сайте помогает его избежать: условия записаны, и клиент прочитал их до заказа. На лендинг можно добавить и простой калькулятор: клиент выбирает машину, число часов и грузчиков и видит ориентировочную сумму."
+    },
+    {
+     "k": "h2",
+     "text": "Когда «Лабо» и «Газель» простаивают: откуда берутся заказы на будни"
+    },
+    {
+     "k": "p",
+     "text": "Переездов больше в выходные и в конце месяца, а в середине недели машина может стоять без дела. В Google и Яндексе эту услугу ищут так: «грузоперевозки Ташкент», «газель с грузчиками», «лабо услуги», «переезд квартиры цена». Сайты объявлений и Telegram-группы тоже работают, но там объявление быстро уходит вниз и теряется среди десятков похожих. Если вместе с лендингом запустить [контекстную рекламу в Google](/ru/uslugi/kontekstnaya-reklama), объявление увидит именно тот, кто набрал такой запрос, и перейдёт на страницу с вашими тарифами. Рекламу можно включать на свободные дни и выключать на занятые."
+    },
+    {
+     "k": "p",
+     "text": "Второй источник — постоянные заказчики: мебельные магазины, продавцы бытовой техники, фирмы, которые перевозят офис. Они ищут исполнителя, который работает по договору и принимает оплату перечислением, и сначала смотрят сайт: указаны ли реквизиты, список машин и контактное лицо. Отдельный блок «Для организаций» на лендинге отвечает на эти вопросы."
+    },
+    {
+     "k": "h2",
+     "text": "Посчитайте потери на своих цифрах"
+    },
+    {
+     "k": "p",
+     "text": "В течение недели считайте звонки, оставшиеся без ответа, — их показывает список пропущенных вызовов в телефоне. Прикиньте, сколько из них могли стать заказами. Умножьте это число на среднюю сумму одного заказа и пересчитайте на четыре недели: столько выручки уходит за месяц. Прибавьте вторые рейсы и скидки, которые пришлось дать из-за споров. Сравните результат с ценой лендинга — от 4 млн сум. Если месячные потери намного меньше, сайт пока не обязателен; если они близки к этой сумме или больше неё, расходы оправдает возврат даже части потерь."
+    },
+    {
+     "k": "h2",
+     "text": "Какой сайт нужен службе грузоперевозок и сколько он стоит"
+    },
+    {
+     "k": "p",
+     "text": "Службе с одной-тремя машинами хватит лендинга: от 4 млн сум, 1–2 недели. Если тарифы часто меняются или добавляются машины, удобнее вариант с админ-панелью и анимацией — от 12 млн сум. Когда парк большой и нужны отдельные страницы для междугородних перевозок, офисных переездов и работы с организациями, подойдёт корпоративный сайт: от 8 млн сум, 2–3 недели. Сравнить варианты можно [в таблице цен на сайты](/ru/tseny). Расскажите на бесплатной консультации, сколько у вас машин и какие тарифы, и Innosoft Systems в течение одного дня подготовит конкретное предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Что подключать к лендингу, а что лишнее"
+    },
+    {
+     "k": "p",
+     "text": "Обязательно понадобятся Telegram-бот, который доставляет заявки вам на телефон, и кнопка звонка в одно нажатие: человек в спешке не станет переписывать номер. Зону работы покажите на карте или списком районов: выезжаете ли вы за город, ездите ли в области. Онлайн-оплата здесь почти не нужна: клиент обычно платит на месте, когда работа закончена. CRM для одной-двух машин тоже лишняя; о ней стоит подумать, когда диспетчер начнёт распределять заказы между несколькими экипажами, — такая система стоит от 25 млн сум."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки сайтов грузоперевозок и то, чего сайт не сделает"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заявка и расчёт или автоматизация"
+       "t": "Фото чужой машины",
+       "d": "Вместо иностранного грузовика из интернета покажите свои «Лабо» или «Газель» с размерами кузова."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Только надпись «цена договорная»",
+       "d": "Напишите хотя бы минимальный заказ и почасовой тариф; со страницы без цены клиент уходит к следующему объявлению."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заявка и расчёт»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Ничего не сказано о грузчиках",
+       "d": "Сколько человек приедет, разбирают ли они мебель, есть ли упаковочные материалы — этого на странице нет."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт не возьмёт за вас трубку и не подаст машину вовремя: если ответить на заявку через час, клиент всё равно уйдёт. Если вы работаете сами на одной машине и весь день занят заказами постоянных клиентов и заказами по рекомендациям, с сайтом не спешите. Он понадобится, когда вы купите вторую машину, когда бригада грузчиков начнёт простаивать или когда вы захотите работать с организациями."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт компании грузоперевозок?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заявка и расчёт» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "У меня есть объявление на сайте объявлений. Зачем ещё и сайт?",
+       "a": "Объявление помогает вас найти, но в нём нет таблицы тарифов, размеров кузова и формы заявки с вопросами о грузе. Лендинг хранит эти сведения в одном месте и служит страницей, на которую ведёт реклама. Если указать ссылку на сайт в объявлении, они будут работать вместе."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «грузоперевозки Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для службы грузоперевозок?",
+       "a": "В Innosoft Systems лендинг стоит от 4 млн сум и готов за 1–2 недели; вариант с админ-панелью и анимацией — от 12 млн сум. Если парк большой и нужны отдельные страницы для нескольких направлений, корпоративный сайт стоит от 8 млн сум. Расходы на рекламу сюда не входят."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заявка и расчёт»?",
-       "a": "Да, мы подключим «онлайн-заявка и расчёт» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Если написать на сайте цены, не окажусь ли я к ним привязан?",
+       "a": "На сайте указывают не точную сумму, а тариф: минимальный заказ, каждый следующий час, грузчик, километр за городом. Рядом добавьте, что итоговая цена зависит от объёма груза и этажа. Когда тарифы меняются, их обновляют на сайте; в варианте с админ-панелью вы делаете это сами."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Заказы пойдут сами, как только сайт заработает?",
+       "a": "Нет. Новый сайт обычно не сразу появляется в поиске, поэтому первые заявки чаще приходят из рекламы, по ссылке из объявления и из карточки на картах. Чтобы получать бесплатные переходы из поиска, нужны время и работа по SEO. Поэтому лендинг правильнее планировать вместе с рекламой."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "Услуги и цены",
+     "items": [
+      {
+       "label": "Разработка лендинга",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Контекстная реклама",
+       "href": "/ru/uslugi/kontekstnaya-reklama"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Таблица цен",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт компании грузоперевозок",
-    "создание сайта компании грузоперевозок",
-    "Грузоперевозки сайт",
+    "сайт для грузоперевозок",
+    "сайт для службы переездов",
     "грузоперевозки Ташкент",
-    "SEO компании грузоперевозок"
+    "газель с грузчиками",
+    "лендинг цена"
    ]
   },
   "en": {
    "title": "Why does a moving company need a website?",
-   "excerpt": "Why does a moving company need a website? Customer trust, online request and quote, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a moving company need a website?",
-   "metaDescription": "Why does a moving company need a website? Customer trust, online request and quote, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A moving service loses orders to missed calls, the wrong vehicle and disputes over the price. How a landing page reduces these losses and what it costs.",
+   "metaTitle": "Why a moving company needs a website: the numbers",
+   "metaDescription": "Where a moving and cargo service loses money and what a landing page changes: a request form, tariffs, advertising. From 4 million UZS, ready in 1–2 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a moving company need a website?",
-   "lead": "Owners of a moving company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"movers Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a moving company and why it is essential today.",
+   "coverAlt": "Article cover: Why does a moving company need a website",
+   "lead": "People who are moving usually look for a truck when they need it today or tomorrow. They find two or three numbers in the classified ads and call the first; if nobody answers, they call the next. At that moment you are driving or carrying a wardrobe to the third floor. The order goes to whoever names a price first. A website answers for you: it shows the tariff, asks about the load and sends the request to your phone.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A website saves or earns money for a moving and cargo service in four places: missed calls turn into requests, the right vehicle is chosen because the customer describes the load in advance, a written tariff means fewer price disputes on arrival, and advertising brings orders for weekdays too. This does not take a multi-page site: [a landing page for a moving service](/en/services/landing-websites) is enough, with the vehicles, loaders, tariffs, service area and request form on one page. At Innosoft Systems a landing page starts from 4 million UZS and is ready in 1–2 weeks; the version with an admin panel and animations, where you change the tariffs yourself, starts from 12 million UZS. Below we take each loss in turn and show how to estimate it with your own numbers."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "A missed call is an order that left in someone else's truck"
     },
     {
      "k": "p",
-     "text": "Before choosing a moving company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "text": "A small moving service has no dispatcher: the driver answers the phone. If the driver is at the wheel or loading furniture, the call goes unanswered. A customer in a hurry does not call back but dials the next number on the list. A request form on the site changes this: the customer writes where from, where to, when and what has to be moved, and the request reaches you on Telegram at once. When you are free, you call back with all the details in front of you."
     },
     {
      "k": "h2",
-     "text": "Online request and quote — convenience for the client"
+     "text": "The move with 'just a few things': the wrong vehicle and a second trip"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online request and quote\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"movers Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"movers Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online request and quote, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a moving company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online request and quote, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "On the phone the customer says there are only a few things and one Labo will do. You arrive and find a three-room flat, a fridge, a washing machine and a wardrobe still in one piece. The result is a second trip, lost time and an unhappy customer who had agreed on the price of one trip. A request form clarifies the volume in advance. It should ask about:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Where from and where to",
+       "d": "A district or an address: you know the distance and the travel time beforehand."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Floor and lift",
+       "d": "A fifth floor without a lift changes both the number of loaders and the working time."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "A list of large items",
+       "d": "A fridge, a sofa, a wardrobe, a piano: these determine the size of the vehicle."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Whether loaders are needed, and how many",
+       "d": "You know in advance whether the customer loads the truck or you come with a crew."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Disputes over the price: what a tariff table settles"
+    },
+    {
+     "k": "p",
+     "text": "In this trade the price is usually made up of several parts: the type of vehicle, the minimum order time, each additional hour, loaders, kilometres outside the city, a surcharge for a floor without a lift. You cannot explain all of that over the phone, and the customer remembers only the first figure. After the job the argument starts: 'you quoted a different price'. A tariff table on the site helps to prevent it: the terms are written down and the customer has read them before ordering. A simple calculator can also be added to the landing page: the customer picks the vehicle, the hours and the number of loaders and sees an approximate total."
+    },
+    {
+     "k": "h2",
+     "text": "When the Labo and the Gazelle stand idle: where weekday orders come from"
+    },
+    {
+     "k": "p",
+     "text": "Moves cluster at weekends and at the end of the month, while in the middle of the week a truck may stand idle. On Google and Yandex people search for 'yuk tashish xizmati Toshkent' (cargo transport service in Tashkent), 'gazel s gruzchikami' (a Gazelle van with loaders) or 'pereezd kvartiry tsena' (flat move price). Classified sites and Telegram groups work too, but there an ad quickly sinks and gets lost among dozens of similar ones. If you run [search advertising on Google](/en/services/google-ads) together with the landing page, the ad is shown to the person who typed such a query and brings them to the page with your tariffs. Advertising can be switched on for free days and off for busy ones."
+    },
+    {
+     "k": "p",
+     "text": "The second source is regular customers: furniture shops, sellers of household appliances, firms moving an office. They look for a contractor who works under a contract and accepts payment by bank transfer, and they check the site first: does it show company details, a list of vehicles and a contact person? A separate 'For organisations' block on the landing page answers these questions."
+    },
+    {
+     "k": "h2",
+     "text": "Estimate the losses with your own numbers"
+    },
+    {
+     "k": "p",
+     "text": "For one week, count the unanswered calls; the missed-calls list on your phone shows them. Estimate how many could have become orders. Multiply that number by the average value of one order and scale it to four weeks: that is the revenue leaving each month. Add the second trips and the discounts given because of disputes. Compare the result with the price of a landing page, 4 million UZS. If the monthly loss is much smaller, a site is not yet necessary; if it is close to that sum or larger, recovering even part of it justifies the expense."
+    },
+    {
+     "k": "h2",
+     "text": "Which site a moving service needs and what it costs"
+    },
+    {
+     "k": "p",
+     "text": "For a service with one to three vehicles a landing page is enough: from 4 million UZS, 1–2 weeks. If tariffs change often or vehicles are added, the version with an admin panel and animations is more convenient: from 12 million UZS. A large fleet with separate pages for intercity transport, office moves and work with organisations calls for a corporate website: from 8 million UZS, 2–3 weeks. You can compare the options in [the website price table](/en/pricing). Tell us at the free consultation how many vehicles you have and what your tariffs are, and Innosoft Systems will prepare a proposal within one day."
+    },
+    {
+     "k": "h2",
+     "text": "What to add to the landing page and what is unnecessary"
+    },
+    {
+     "k": "p",
+     "text": "You will certainly need a Telegram bot that delivers requests to your phone and a one-tap call button: a person in a hurry will not copy the number out. Show the service area on a map or as a list of districts: whether you go outside the city and to other regions. Online payment is hardly needed here: the customer usually pays on the spot when the job is done. A CRM is also unnecessary for one or two vehicles; it is worth considering when a dispatcher starts distributing orders among several crews, and such a system starts from 25 million UZS."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on moving company websites and what a site cannot do"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online request and quote or automation"
+       "t": "A photo of someone else's truck",
+       "d": "Instead of a foreign lorry from the internet, show your own Labo or Gazelle with the dimensions of the cargo area."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Only the words 'price negotiable'",
+       "d": "State at least the minimum order and the hourly tariff; from a page without prices the customer moves on to the next ad."
       },
       {
-       "t": "Add online request and quote on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Nothing about the loaders",
+       "d": "How many people will come, whether they dismantle furniture, whether packing materials are available: none of it is on the page."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A site will not pick up the phone for you or deliver the truck on time: if you answer a request an hour later, the customer will have gone anyway. If you work alone with one vehicle, and regular customers and recommendations fill your day, do not hurry with a site. It becomes useful when you buy a second vehicle, when the crew of loaders starts to stand idle or when you want to work with organisations."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a moving company cost?",
-       "a": "The price depends on the number of pages, the \"online request and quote\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "I already have an ad on a classified site. Why do I need a website as well?",
+       "a": "An ad helps people find you, but it has no tariff table, no vehicle dimensions and no request form with questions about the load. A landing page keeps all this in one place and is the page that advertising leads to. Put the site link in the ad and the two work together."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"movers Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a website for a moving service cost?",
+       "a": "At Innosoft Systems a landing page starts from 4 million UZS and is ready in 1–2 weeks; the version with an admin panel and animations starts from 12 million UZS. A large fleet with separate pages for several services needs a corporate website from 8 million UZS. Advertising costs are not included."
       },
       {
-       "q": "Will the site have online request and quote?",
-       "a": "Yes, we add online request and quote on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "If I publish prices on the site, will I be tied to them?",
+       "a": "The site states a tariff, not an exact sum: the minimum order, each additional hour, a loader, a kilometre outside the city. Add that the final price depends on the volume of the load and the floor. When tariffs change, the site is updated; with the admin panel version you do this yourself."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Will orders come by themselves once the site is live?",
+       "a": "No. A new site usually does not appear in search straight away, so the first requests tend to come from advertising, the link in your ad and the map listing. Free visits from search take time and SEO work, so it is better to plan the landing page together with advertising."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Services and prices",
+     "items": [
+      {
+       "label": "Landing page development",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Google Ads",
+       "href": "/en/services/google-ads"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Price table",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a moving company",
     "moving company website",
-    "movers Tashkent",
-    "moving company SEO",
-    "moving company online"
+    "website for a cargo transport service",
+    "movers in Tashkent",
+    "truck with loaders Tashkent",
+    "landing page price Uzbekistan"
    ]
   }
  }

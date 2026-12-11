@@ -6,884 +6,527 @@
   "en": "why-psychology-center-needs-a-website"
  },
  "date": "2026-02-11",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Psixologiya markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Psixologiya markazi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn maslahatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Psixologiya markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Psixologiya markazi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn maslahatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Psixologiya markaziga nega sayt kerak?",
+   "excerpt": "Psixologiya markazlari saytidagi tipik xatolar va to'g'ri tuzilma: mutaxassislar bloki, maxfiylik, qo'ng'iroqsiz yozilish, narx. Vizitka sayt 4 mln so'mdan.",
+   "metaTitle": "Psixologiya markaziga nega sayt kerak: xatolar va yechim",
+   "metaDescription": "Psixologiya markazi sayti: mutaxassislar, seans narxi, maxfiylik va qo'ng'iroqsiz yozilish. Tipik xatolar, kerakli sahifalar, 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Psixologiya markazi biznesiga nega veb-sayt kerak?",
-   "lead": "Psixologiya markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"psixolog Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Psixologiya markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Psixologiya markaziga nega sayt kerak",
+   "lead": "Psixologga murojaat qilmoqchi bo'lgan odam buni ko'pincha hech kimga aytmaydi. U kechqurun, yolg'iz qolganda qidiradi, bir nechta markazning sahifasini ochadi va har birida bir xil narsani izlaydi: bu yerda kim ishlaydi, seans qancha turadi, suhbat sir saqlanadimi. Javob topmasa, sahifani yopadi — qo'ng'iroq qilib so'rab o'tirmaydi. Psixologiya markaziga sayt aynan shu sokin tanlov uchun kerak.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Psixologiya markaziga sayt odamga qo'ng'iroq qilishidan oldinroq uch narsani ko'rsatish uchun kerak: bu yerda kim ishlaydi va kimlar bilan ishlaydi, seans qancha davom etadi va qancha turadi, yozilish qanday kechadi va maxfiylik saqlanadimi. Javob topgan odam forma yoki Telegram orqali, telefonda hech kim bilan gaplashmasdan qabulga yoziladi. Bir necha mutaxassisi bor markazga [psixologiya markazi uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli: Innosoft Systems'da u 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bu sohadagi saytlar ko'pincha bir xil xatolarni takrorlaydi va bu xatolar oddiy do'kon saytidagidan qimmatroqqa tushadi, chunki mijoz bu yerda avvalo ishonch izlaydi. Shuning uchun avval xatolarni, keyin to'g'ri tuzilmani ko'rib chiqamiz."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn maslahatga yozilish — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"psixolog Toshkent\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi xato: mutaxassis kimligi ko'rinmaydigan sayt"
     },
     {
      "k": "p",
-     "text": "Psixologiya markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Ko'plab markazlarning saytida «tajribali psixologlar jamoasi» degan jumla va internetdan olingan, boshini changallab o'tirgan odam surati turadi. Mijoz esa markazni emas, aniq bir insonni tanlaydi — u bilan eng shaxsiy narsalari haqida gaplashadi. Har bir mutaxassisga alohida blok kerak: haqiqiy surati, ma'lumoti va qo'shimcha o'qishlari, qaysi yondashuvda ishlashi, kimlar bilan ishlashi — kattalar, bolalar, o'smirlar yoki juftliklar — hamda qaysi tillarda qabul qilishi. O'z so'zlari bilan yozilgan ikki-uch jumlali tanishtiruv unvonlar ro'yxatidan ko'ra ko'proq ma'lumot beradi."
     },
     {
      "k": "h2",
-     "text": "Onlayn maslahatga yozilish — mijoz uchun qulaylik"
+     "text": "Ikkinchi xato: natija va'dasi va «tashxis qo'yadigan» testlar"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn maslahatga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "«Besh seansda xavotirdan xalos bo'lasiz» kabi va'dalar e'tiborni tortadi, lekin ishonchga putur yetkazadi: natijani oldindan kafolatlash qiyin bo'lgan sohada bunday va'da shubha uyg'otadi. Saytda natijani emas, jarayonni tasvirlang: birinchi uchrashuv qanday o'tadi, seans necha daqiqa davom etadi, uchrashuvlar qanchalik tez-tez bo'ladi. Onlayn so'rovnomalarda ham ehtiyot bo'ling: natija sahifasida bu tashxis emasligi va mutaxassis bilan suhbatning o'rnini bosmasligi aniq yozilsin. Markazda tibbiy xizmat ham ko'rsatilsa, masalan, shifokor qabul qilsa, sayt shu faoliyatga oid amaldagi talablarga mos bo'lishi kerak; ularni o'zingiz aniqlab oling."
     },
     {
      "k": "h2",
-     "text": "Google'da \"psixolog Toshkent\" bo'yicha topilish"
+     "text": "Uchinchi xato: mijozning ismi va hikoyasi yozilgan sharhlar"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"psixolog Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn maslahatga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Psixologiya markazi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn maslahatga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Psixologiya markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Boshqa sohalarda sharh — eng kuchli dalil. Psixologiya markazida esa ism, surat va muammo tasviri bor sharh bo'lajak mijozni cho'chitadi: «demak, men haqimda ham yozishadi». Bu yerda maxfiylik — xizmatning bir qismi, shuning uchun saytda u alohida va sodda tilda tushuntirilishi kerak: murojaat haqida kim biladi, yozuvlar qayerda saqlanadi, onlayn seans qaysi dastur orqali o'tadi. Sharh e'lon qilmoqchi bo'lsangiz, buni faqat mijozning roziligi bilan, ismsiz va uni tanib olishga imkon beradigan tafsilotlarsiz qiling."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Yozilish formasida «muammongizni batafsil yozing» degan majburiy maydon bo'lmasin. Ism, aloqa usuli, qulay vaqt va format — onlayn yoki markazda — yetarli. Qolganini odam mutaxassisning o'ziga aytadi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "To'rtinchi xato: faqat telefon orqali yozilish"
+    },
+    {
+     "k": "p",
+     "text": "Saytda faqat telefon raqami tursa, mijozdan birinchi bo'lib eng qiyin qadam talab qilinadi: notanish administratorga ovoz chiqarib «menga psixolog kerak» deyish. Bunday paytda yozish ko'pincha osonroq. Shuning uchun saytda kamida ikkita sokin yo'l bo'lsin: qisqa forma va «Telegram orqali yozish» tugmasi. Formani yuborgach, odam keyin nima bo'lishini ko'rishi kerak: administrator qachon va qanday yo'l bilan bog'lanadi. Tunda yuborilgan ariza ertalab javobsiz qolmasligi uchun esa barcha arizalar bitta joyga tushishi lozim."
+    },
+    {
+     "k": "h2",
+     "text": "To'g'ri tuzilgan psixologiya markazi sayti qaysi sahifalardan iborat"
+    },
+    {
+     "k": "p",
+     "text": "Xatolar ma'lum bo'lgach, to'g'ri tuzilma o'z-o'zidan ko'rinadi. Vizitka sayt bitta uzun sahifadan yoki bir nechta qisqa sahifadan iborat bo'lishi mumkin, lekin unda quyidagi bloklar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn maslahatga yozilish yoki avtomatlashtirish"
+       "t": "Mutaxassislar",
+       "d": "Har birining surati, ma'lumoti, yondashuvi va kimlar bilan ishlashi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Yo'nalishlar",
+       "d": "Yakka maslahat, oilaviy seanslar va juftliklar bilan ishlash, bolalar va o'smirlar bilan ishlash, guruh mashg'ulotlari."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn maslahatga yozilish imkoniyatini ulang"
+       "t": "Format va narx",
+       "d": "Seans davomiyligi, markazda va onlayn qabul narxi, bekor qilish va boshqa vaqtga ko'chirish qoidalari."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Birinchi uchrashuv",
+       "d": "Qisqa tushuntirish: qanday tayyorlanish kerak, nimalar so'raladi va uchrashuv qancha davom etadi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
+       "t": "Maxfiylik",
+       "d": "Ma'lumotlar qanday saqlanishi va ularni kimlar ko'ra olishi sodda tilda yozilgan."
       },
       {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Yozilish va manzil",
+       "d": "Forma, Telegram tugmasi, xarita va binoga kirish yo'li; markaz shoshilinch yordam xizmati emasligi haqida eslatma."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Odamlar psixologni qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Bu mavzuda tanishlardan so'rash har doim ham qulay emas, shuning uchun qidiruvning o'rni katta. Odamlar «psixolog Toshkent», «bolalar psixologi qabuli», «oilaviy psixolog narxi», ruschada esa «detskiy psiholog Tashkent» deb yozadi. So'rovlar Google va Yandex qidiruvida teriladi, markazning manzili va baholari esa Google Maps, Yandex Maps va 2GIS xaritalaridan ko'riladi. Instagram va Telegram kanalning vazifasi boshqa: mutaxassisning matn va videolari orqali odam u bilan oldindan tanishadi. Lekin narx, jadval va yozilish u yerda tarqoq holda turadi, shuning uchun profildagi havola saytga olib borishi kerak. Saytni o'zbek va rus tillarida qilgan ma'qul: so'rovlar ikkala tilda ham yoziladi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Onlayn yozilish, eslatma va to'lov: markazga qaysi integratsiya kerak"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
+     "k": "p",
+     "text": "Boshida eng foydalisi — arizalarning administratorga Telegram orqali darhol yetib borishi. Buni [yozilish arizalarini qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar) bajaradi; uni seansdan bir kun oldin eslatma yuboradigan qilib sozlash ham mumkin, narxi kelishuv asosida belgilanadi. Bo'sh vaqtlar ko'rinib turadigan onlayn kalendar mutaxassislar bir nechta bo'lganda foydali; bir-ikki mutaxassis uchun forma va administratorning tasdig'i yetarli. Onlayn seanslar yoki oldindan to'lov bo'lsa, Payme, Click va Uzum orqali to'lovni ulash o'rinli. Savat va murakkab CRM esa psixologiya markaziga kerak emas."
     },
     {
      "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt narxi: vizitka qachon yetadi, qachon yetmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Mutaxassislar, narxlar, yozilish formasi va manzil joylashgan vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Kichik markaz uchun shu yetarli. Mutaxassislar ko'p bo'lib, har biriga alohida sahifa, yo'nalishlar bo'yicha bo'limlar va maqolalar ruknini rejalashtirayotgan bo'lsangiz, [bir nechta bo'limli korporativ sayt](/uz/xizmatlar/korporativ-saytlar) kerak bo'ladi: u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Mutaxassis va maqolalarni o'zingiz qo'shadigan boshqaruv panelli variant 18 mln so'mdan boshlanadi. Qaysi variant sizga mos kelishini bepul maslahatda aniqlash mumkin; undan keyin Innosoft Systems bir kun ichida aniq taklif beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Ishonch saytda emas, birinchi seansda paydo bo'ladi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt odamni faqat eshikkacha olib keladi. Mutaxassis bilan til topisha oladimi-yo'qmi — buni mijoz birinchi uchrashuvda hal qiladi va hech qanday dizayn buni o'zgartirmaydi. Sayt tavsiyalarning o'rnini ham bosmaydi: tanishlarning tavsiyasi bu sohada ham ishlashda davom etadi. Agar yakka amaliyot yuritsangiz va jadvalingiz tavsiyalar hisobiga to'lib turgan bo'lsa, saytga shoshilmasangiz ham bo'ladi — xaritadagi kartochka va Telegram kanal yetarli. Sayt sizga yangi mutaxassislar qo'shilganda yoki yangi yo'nalish ochilganda kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Psixologiya markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn maslahatga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Psixologiya markazi uchun sayt qancha turadi?",
+       "a": "Mutaxassislar, narxlar va yozilish formasi bor vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Mutaxassislar ko'p bo'lib, alohida sahifalar va maqolalar rukni kerak bo'lsa, korporativ sayt 8 mln so'mdan, uning boshqaruv panelli varianti esa 18 mln so'mdan boshlanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"psixolog Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Mijozlarning sharhlarini saytga qo'ysa bo'ladimi?",
+       "a": "Faqat mijozning roziligi bilan, ismsiz va uni tanib olishga imkon beradigan tafsilotlarsiz. Bu sohada maxfiylik sharhdan muhimroq. Sharhlar o'rniga mutaxassisning ma'lumoti, yondashuvi va birinchi uchrashuv qanday o'tishi haqidagi aniq tavsif ham ishonch uyg'otadi."
       },
       {
-       "q": "Saytda onlayn maslahatga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn maslahatga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Seans narxini saytda ko'rsatish kerakmi?",
+       "a": "Ha. Narx va seans davomiyligi ko'rsatilmasa, odam faqat shuni so'rash uchun qo'ng'iroq qilishga majbur bo'ladi, bunga esa hamma ham botina olmaydi. Narx mutaxassisga qarab farq qilsa, uni har bir mutaxassis blokida ko'rsating. Bekor qilish va ko'chirish qoidalarini ham shu yerda yozing."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Onlayn kalendar orqali yozilish shartmi?",
+       "a": "Shart emas. Bir-ikki mutaxassis ishlaydigan markazda qisqa forma va administratorning tasdig'i yetarli. Bo'sh vaqtlar ko'rinadigan kalendar mutaxassislar ko'payganda foydali bo'ladi va uni keyinroq qo'shish mumkin. Bunday funksiyaning hajmi va narxi loyiha boshida kelishib olinadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Tegishli sahifalar",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Psixologiya markazi uchun sayt",
-    "Psixologiya markazi sayt yasash",
-    "Psixologiya markazi veb-sayt",
-    "psixolog Toshkent",
-    "Psixologiya markazi SEO"
+    "psixologiya markazi uchun sayt",
+    "psixolog uchun sayt yaratish",
+    "psixolog qabuliga onlayn yozilish",
+    "psixologiya markazi vizitka sayti",
+    "vizitka sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт психологическому центру? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт психологическому центру? Доверие клиентов, запись на онлайн-консультацию, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт психологическому центру? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт психологическому центру? Доверие клиентов, запись на онлайн-консультацию, клиенты из Google и автоматизация процессов — что сайт даёт вашему…",
+   "title": "Зачем психологическому центру нужен сайт?",
+   "excerpt": "Типичные ошибки сайтов психологических центров и правильная структура: блоки специалистов, конфиденциальность, запись без звонка, цены. От 4 млн сум.",
+   "metaTitle": "Зачем психологическому центру сайт: ошибки и решение",
+   "metaDescription": "Сайт психологического центра: специалисты, стоимость сессии, конфиденциальность и запись без звонка. Типичные ошибки, нужные страницы, от 4 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт психологическому центру? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Психологический центр» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «психолог Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт психологическому центру и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем психологическому центру нужен сайт",
+   "lead": "Человек, который решил обратиться к психологу, чаще всего никому об этом не говорит. Он ищет вечером, когда остаётся один, открывает страницы нескольких центров и на каждой ищет одно и то же: кто здесь работает, сколько стоит сессия, останется ли разговор между нами. Не найдя ответов, он закрывает страницу — звонить и спрашивать он не станет. Сайт нужен психологическому центру именно для этого тихого выбора.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен психологическому центру, чтобы ещё до звонка показать человеку три вещи: кто здесь работает и с кем, сколько длится и сколько стоит сессия, как проходит запись и сохраняется ли конфиденциальность. Найдя ответы, человек записывается через форму или Telegram — без разговора по телефону. Центру с несколькими специалистами достаточно [сайта-визитки для психологического центра](/ru/uslugi/sayt-vizitka): в Innosoft Systems он стоит от 4 млн сум и делается за 1–2 недели. Сайты в этой сфере часто повторяют одни и те же ошибки, и обходятся эти ошибки дороже, чем на сайте обычного магазина, потому что клиент здесь прежде всего ищет доверие. Поэтому сначала разберём ошибки, а потом правильную структуру."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Запись на онлайн-консультацию — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «психолог Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Первая ошибка: сайт, на котором не видно специалиста"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Психологический центр» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "На сайтах многих центров стоят фраза «команда опытных психологов» и взятая из интернета фотография человека, обхватившего голову руками. А клиент выбирает не центр, а конкретного человека — с ним он будет говорить о самом личном. Каждому специалисту нужен отдельный блок: настоящая фотография, образование и дополнительное обучение, подход, в котором он работает, а также указание, с кем он работает — со взрослыми, детьми, подростками или парами — и на каких языках ведёт приём. Короткое представление в два-три предложения, написанное своими словами, говорит больше, чем перечень регалий."
     },
     {
      "k": "h2",
-     "text": "Запись на онлайн-консультацию — удобство для клиента"
+     "text": "Вторая ошибка: обещание результата и тесты, которые «ставят диагноз»"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись на онлайн-консультацию» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Обещания вроде «избавим от тревоги за пять сессий» привлекают внимание, но подрывают доверие: в сфере, где результат трудно гарантировать заранее, такое обещание вызывает сомнение. Описывайте на сайте не результат, а процесс: как проходит первая встреча, сколько минут длится сессия, как часто проходят встречи. Осторожнее и с онлайн-опросниками: на странице результата должно быть прямо сказано, что это не диагноз и что тест не заменяет беседу со специалистом. Если в центре оказывают и медицинские услуги, например ведёт приём врач, сайт должен соответствовать действующим требованиям к такой деятельности; уточните их самостоятельно."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «психолог Ташкент»"
+     "text": "Третья ошибка: отзывы с именем и историей клиента"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «психолог Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись на онлайн-консультацию», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Психологический центр», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись на онлайн-консультацию, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "В других сферах отзыв — самый сильный довод. В психологическом центре отзыв с именем, фотографией и описанием проблемы пугает будущего клиента: «Значит, и обо мне напишут». Конфиденциальность здесь — часть услуги, поэтому на сайте её нужно объяснить отдельно и простым языком: кто знает об обращении, где хранятся записи, через какую программу проходит онлайн-сессия. Если вы всё же хотите публиковать отзывы, делайте это только с согласия клиента, без имени и без деталей, по которым его можно узнать."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "В форме записи не должно быть обязательного поля «Опишите вашу проблему подробно». Достаточно имени, способа связи, удобного времени и формата — онлайн или в центре. Остальное человек расскажет самому специалисту."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Четвёртая ошибка: запись только по телефону"
+    },
+    {
+     "k": "p",
+     "text": "Если на сайте есть только номер телефона, от клиента первым делом требуют самого трудного шага: вслух сказать незнакомому администратору «мне нужен психолог». В такой момент написать часто проще. Поэтому на сайте должно быть минимум два тихих пути: короткая форма и кнопка «написать в Telegram». После отправки формы человек должен видеть, что будет дальше: когда и каким способом с ним свяжется администратор. А чтобы заявка, отправленная ночью, не осталась утром без ответа, все заявки должны попадать в одно место."
+    },
+    {
+     "k": "h2",
+     "text": "Из каких страниц состоит правильный сайт психологического центра"
+    },
+    {
+     "k": "p",
+     "text": "Когда ошибки известны, правильная структура складывается сама собой. Сайт-визитка может быть одной длинной страницей или несколькими короткими, но в нём должны быть такие блоки:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись на онлайн-консультацию или автоматизация"
+       "t": "Специалисты",
+       "d": "Фото, образование, подход и то, с кем работает каждый из них."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Направления",
+       "d": "Индивидуальные консультации, семейные сессии и работа с парами, работа с детьми и подростками, групповые занятия."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «запись на онлайн-консультацию»"
+       "t": "Формат и цена",
+       "d": "Длительность сессии, стоимость приёма в центре и онлайн, правила отмены и переноса."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Первая встреча",
+       "d": "Короткое объяснение: как подготовиться, о чём спросят и сколько длится встреча."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
+       "t": "Конфиденциальность",
+       "d": "Простым языком о том, как хранятся данные и кто имеет к ним доступ."
       },
       {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Запись и адрес",
+       "d": "Форма, кнопка Telegram, карта и описание входа в здание; пометка о том, что центр не является службой экстренной помощи."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Где люди ищут психолога"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Спрашивать о таком у знакомых удобно не всегда, поэтому роль поиска здесь велика. Люди пишут «психолог Ташкент», «детский психолог Ташкент цена», «семейный психолог онлайн», на узбекском — «bolalar psixologi». Запросы вводят в Google и Яндексе, а адрес и оценки центра смотрят в Google Maps, Яндекс Картах и 2GIS. У Instagram и Telegram-канала другая задача: по текстам и видео специалиста человек заранее с ним знакомится. Но цены, расписание и запись там разбросаны, поэтому ссылка в профиле должна вести на сайт. Сайт лучше делать на узбекском и русском: запросы вводят на обоих языках."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Онлайн-запись, напоминания и оплата: какие интеграции нужны центру"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
+     "k": "p",
+     "text": "На старте полезнее всего, чтобы заявки сразу доходили до администратора в Telegram. Это делает [Telegram-бот для приёма заявок на запись](/ru/uslugi/telegram-boty); его можно настроить и на отправку напоминания за день до сессии. Стоимость бота определяется по договорённости. Онлайн-календарь со свободным временем полезен, когда специалистов несколько; при одном-двух хватает формы и подтверждения администратора. Если есть онлайн-сессии или предоплата, уместно подключить оплату через Payme, Click и Uzum. А корзина и сложная CRM психологическому центру не нужны."
     },
     {
      "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Цена сайта: когда хватит визитки, а когда нет"
+    },
+    {
+     "k": "p",
+     "text": "Сайт-визитка со специалистами, ценами, формой записи и адресом стоит от 4 млн сум и делается за 1–2 недели. Небольшому центру этого достаточно. Если специалистов много и вы планируете отдельную страницу для каждого, разделы по направлениям и рубрику статей, понадобится [корпоративный сайт с несколькими разделами](/ru/uslugi/korporativnye-sayty): он стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами добавляете специалистов и статьи, стоит от 18 млн сум. Какой вариант подходит вам, можно выяснить на бесплатной консультации; после неё Innosoft Systems в течение дня даёт конкретное предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Доверие возникает не на сайте, а на первой сессии"
+    },
+    {
+     "k": "p",
+     "text": "Сайт только подводит человека к двери. Найдёт ли человек общий язык со специалистом, решается на первой встрече, и никакой дизайн этого не изменит. Рекомендации сайт тоже не заменит: советы знакомых продолжают работать и в этой сфере. Если вы ведёте частную практику и расписание заполнено за счёт рекомендаций, с сайтом можно не спешить — хватит карточки на картах и Telegram-канала. Сайт понадобится, когда к вам присоединятся новые специалисты или откроется новое направление."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт психологическому центру?",
-       "a": "Цена зависит от числа страниц, функции «запись на онлайн-консультацию» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для психологического центра?",
+       "a": "Сайт-визитка со специалистами, ценами и формой записи стоит от 4 млн сум и делается за 1–2 недели. Если специалистов много и нужны отдельные страницы и рубрика статей, корпоративный сайт стоит от 8 млн сум, а его вариант с панелью управления — от 18 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «психолог Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Можно ли публиковать на сайте отзывы клиентов?",
+       "a": "Только с согласия клиента, без имени и без деталей, по которым его можно узнать. В этой сфере конфиденциальность важнее отзыва. Вместо отзывов доверие вызывает точное описание образования специалиста, его подхода и того, как проходит первая встреча."
       },
       {
-       "q": "Будет ли на сайте «запись на онлайн-консультацию»?",
-       "a": "Да, мы подключим «запись на онлайн-консультацию» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли указывать на сайте стоимость сессии?",
+       "a": "Да. Если цена и длительность сессии не указаны, человеку придётся звонить только ради этого вопроса, а решится на это не каждый. Если цена зависит от специалиста, укажите её в блоке каждого из них. Здесь же укажите правила отмены и переноса."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Обязательна ли запись через онлайн-календарь?",
+       "a": "Нет. В центре, где работают один-два специалиста, хватает короткой формы и подтверждения администратора. Календарь со свободным временем становится полезен, когда специалистов больше, и его можно добавить позже. Объём и стоимость такой функции согласовываются в начале проекта."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Связанные страницы",
+     "items": [
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт психологическому центру",
-    "создание сайта психологическому центру",
-    "Психологический центр сайт",
-    "психолог Ташкент",
-    "SEO психологическому центру"
+    "сайт для психологического центра",
+    "сайт психолога создать",
+    "онлайн-запись к психологу на сайте",
+    "сайт-визитка психологического центра",
+    "сайт-визитка цена"
    ]
   },
   "en": {
-   "title": "Why does a psychology center need a website?",
-   "excerpt": "Why does a psychology center need a website? Customer trust, online consultation booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a psychology center need a website?",
-   "metaDescription": "Why does a psychology center need a website? Customer trust, online consultation booking, customers from Google and process automation — what a website gives…",
+   "title": "Why does a psychology centre need a website?",
+   "excerpt": "Typical mistakes on psychology centres' websites and the right structure: specialist profiles, confidentiality, booking without a phone call, prices. From 4 million UZS.",
+   "metaTitle": "Why does a psychology centre need a website?",
+   "metaDescription": "A psychology centre website: specialists, session price, confidentiality and booking without a call. Typical mistakes, the pages you need, from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a psychology center need a website?",
-   "lead": "Owners of a psychology center often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"psychologist Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a psychology center and why it is essential today.",
+   "coverAlt": "Article cover: Why does a psychology centre need a website",
+   "lead": "A person who has decided to see a psychologist usually tells no one. They search in the evening, alone, open the pages of several centres and look for the same things on each: who works here, how much a session costs, whether the conversation stays private. If the answers are not there, they close the page; they will not call to ask. A psychology centre needs a website for exactly this quiet choice.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A psychology centre needs a website to show a person three things before they ever call: who works here and whom they work with, how long a session lasts and what it costs, and how booking works and whether confidentiality is kept. Having found the answers, the person books through a form or Telegram, without a phone conversation. For a centre with a few specialists, [a business-card website for a psychology centre](/en/services/business-card-websites) is enough: at Innosoft Systems it starts from 4 million UZS and takes 1–2 weeks. Sites in this field often repeat the same mistakes, and those mistakes cost more here than on an ordinary shop's site, because the client is looking for trust above all. So we start with the mistakes and then turn to the right structure."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online consultation booking — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"psychologist Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Mistake one: a site where the specialist is invisible"
     },
     {
      "k": "p",
-     "text": "Before choosing a psychology center, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "Many centres' sites carry the phrase \"a team of experienced psychologists\" and a stock photo of a person clutching their head. But the client chooses a particular person, not a centre: someone they will talk to about the most personal things. Each specialist needs a separate block: a real photo, education and further training, the approach they use, whom they work with (adults, children, teenagers or couples) and the languages they see clients in. A short introduction of two or three sentences in their own words says more than a list of titles."
     },
     {
      "k": "h2",
-     "text": "Online consultation booking — convenience for the client"
+     "text": "Mistake two: promised results and tests that \"give a diagnosis\""
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online consultation booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Promises such as \"free of anxiety in five sessions\" attract attention but undermine trust: in a field where a result is hard to guarantee in advance, such a promise raises doubt. Describe the process on the site, not the result: how the first meeting goes, how many minutes a session lasts, how often meetings take place. Be careful with online questionnaires too: the results page should state plainly that it is not a diagnosis and does not replace a conversation with a specialist. If the centre also provides medical services, for example appointments with a doctor, the site must follow the current requirements for that activity; check them yourself."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"psychologist Tashkent\""
+     "text": "Mistake three: reviews with the client's name and story"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"psychologist Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online consultation booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a psychology center that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online consultation booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "In other fields a review is the strongest argument. In a psychology centre a review with a name, a photo and a description of the problem frightens a future client: \"so they will write about me too\". Confidentiality is part of the service here, so the site should explain it separately and in plain language: who knows about the visit, where notes are kept, which software online sessions run on. If you still want to publish reviews, do so only with the client's consent, without a name and without details that could identify them."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "The booking form should not have a compulsory field saying \"describe your problem in detail\". A name, a way to get in touch, a convenient time and the format, online or at the centre, are enough. The person will tell the specialist the rest."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Mistake four: booking by phone only"
+    },
+    {
+     "k": "p",
+     "text": "If the site has only a phone number, the client is asked to take the hardest step first: to say \"I need a psychologist\" out loud to an administrator they do not know. At such a moment writing is often easier. So the site should offer at least two quiet routes: a short form and a \"message us on Telegram\" button. After sending the form, the person should see what happens next: when and how the administrator will get in touch. And so that a request sent at night is not left unanswered in the morning, all requests should arrive in one place."
+    },
+    {
+     "k": "h2",
+     "text": "Which pages a well-built psychology centre site consists of"
+    },
+    {
+     "k": "p",
+     "text": "Once the mistakes are known, the right structure is plain to see. A business-card site can be one long page or several short ones, but it should have these blocks:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online consultation booking or automation"
+       "t": "Specialists",
+       "d": "A photo, education, approach and whom each of them works with."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Areas of work",
+       "d": "Individual consultations, family sessions and work with couples, work with children and teenagers, group sessions."
       },
       {
-       "t": "Add online consultation booking on the website or in a Telegram bot"
+       "t": "Format and price",
+       "d": "Session length, the price of a visit at the centre and online, the rules for cancelling and rescheduling."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "First meeting",
+       "d": "A short explanation: how to prepare, what will be asked and how long the meeting lasts."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
+       "t": "Confidentiality",
+       "d": "In plain language, how data is stored and who has access to it."
       },
       {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Booking and address",
+       "d": "A form, a Telegram button, a map and directions to the entrance; a note that the centre is not an emergency service."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Where people look for a psychologist"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "Asking acquaintances about this is not always comfortable, so search plays a large part. People type \"psixolog Toshkent\" (psychologist in Tashkent), \"bolalar psixologi\" (child psychologist), \"semeyniy psiholog onlayn\" (family psychologist online). They search on Google and Yandex and check the centre's address and ratings on Google Maps, Yandex Maps and 2GIS. Instagram and a Telegram channel have a different job: through a specialist's posts and videos, a person gets to know them in advance. But prices, the timetable and booking are scattered there, so the link in the profile should lead to the site. The site is best made in Uzbek and Russian: people search in both languages."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "Online booking, reminders and payment: which integrations a centre needs"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
+     "k": "p",
+     "text": "At the start the most useful thing is for requests to reach the administrator on Telegram at once. [A Telegram bot for booking requests](/en/services/telegram-bots) does this; it can also be set up to send a reminder the day before a session, and it is priced individually. An online calendar showing free slots is useful when there are several specialists; with one or two, a form and the administrator's confirmation are enough. If you hold online sessions or take prepayment, it makes sense to connect payment through Payme, Click and Uzum. A psychology centre does not need a basket or a complex CRM."
     },
     {
      "k": "h2",
-     "text": "Common questions"
+     "text": "Website cost: when a business-card site is enough and when it is not"
+    },
+    {
+     "k": "p",
+     "text": "A business-card site with specialists, prices, a booking form and the address starts from 4 million UZS and takes 1–2 weeks. For a small centre that is enough. If you have many specialists and plan a separate page for each, sections by area of work and an articles section, you will need [a corporate website with several sections](/en/services/corporate-websites): it starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel, where you add specialists and articles yourself, starts from 18 million UZS. Which option suits you can be settled at a free consultation; after it, Innosoft Systems sends a quote within one day."
+    },
+    {
+     "k": "h2",
+     "text": "Trust is built at the first session, not on the site"
+    },
+    {
+     "k": "p",
+     "text": "A site only brings a person to the door. Whether they get on with the specialist is something the client decides at the first meeting, and no design will change that. Nor will a site replace recommendations: word of mouth keeps working in this field too. If you are in private practice and your diary is full thanks to recommendations, there is no rush: a map listing and a Telegram channel are enough. A site becomes necessary when new specialists join you or a new area of work opens."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a psychology center cost?",
-       "a": "The price depends on the number of pages, the \"online consultation booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a psychology centre cost?",
+       "a": "A business-card site with specialists, prices and a booking form starts from 4 million UZS and takes 1–2 weeks. If there are many specialists and you need separate pages and an articles section, a corporate site starts from 8 million UZS, and the version with an admin panel from 18 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"psychologist Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Can we publish client reviews on the site?",
+       "a": "Only with the client's consent, without a name and without details that could identify them. In this field confidentiality matters more than a review. Instead of reviews, trust is built by an accurate description of each specialist's education and approach and of how the first meeting goes."
       },
       {
-       "q": "Will the site have online consultation booking?",
-       "a": "Yes, we add online consultation booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should the session price be shown on the site?",
+       "a": "Yes. If the price and session length are missing, a person has to call just to ask, and not everyone will bring themselves to do that. If the price depends on the specialist, show it in each specialist's block. Put the rules for cancelling and rescheduling here too."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Is booking through an online calendar essential?",
+       "a": "No. In a centre with one or two specialists, a short form and the administrator's confirmation are enough. A calendar with free slots becomes useful when there are more specialists, and it can be added later. The scope and price of such a function are agreed at the start of the project."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Pages to read next",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a psychology center",
-    "psychology center website",
-    "psychologist Tashkent",
-    "psychology center SEO",
-    "psychology center online"
+    "website for a psychology centre",
+    "psychologist website in Tashkent",
+    "online booking for a psychologist",
+    "business-card website for a psychology centre",
+    "business-card website cost"
    ]
   }
  }

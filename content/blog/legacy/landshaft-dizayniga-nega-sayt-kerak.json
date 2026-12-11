@@ -6,7 +6,8 @@
   "en": "why-landscape-design-studio-needs-a-website"
  },
  "date": "2026-04-04",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,866 +17,543 @@
  ],
  "content": {
   "uz": {
-   "title": "Landshaft dizayni xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Landshaft dizayni xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, portfolio va so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Landshaft dizayni xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Landshaft dizayni xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, portfolio va so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Landshaft dizayni studiyasiga nega veb-sayt kerak?",
+   "excerpt": "Hovli egasi landshaft studiyasini qanday tanlaydi va sayt har bir qadamda nima qiladi: obyektlar, narx tarkibi, uchastka bo'yicha ariza. Korporativ sayt 8 mln so'mdan.",
+   "metaTitle": "Landshaft dizayni studiyasiga nega sayt kerak?",
+   "metaDescription": "Landshaft dizayni studiyasi saytida nima bo'lishi kerak: obyektlar portfoliosi, narx tarkibi, uchastka bo'yicha ariza shakli. Korporativ sayt 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Landshaft dizayni xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Landshaft dizayni xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"landshaft dizayni\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Landshaft dizayni xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Landshaft dizayni studiyasiga nega veb-sayt kerak",
+   "lead": "Uy qurilishi tugadi, darvoza ortida esa qurilishdan qolgan shag'al va yalang tuproq yotibdi. Uy egasi telefonni olib, hovlisini ishonib topshirsa bo'ladigan pudratchini qidira boshlaydi. U sizning ishlaringizni Instagramda ko'rgan bo'lishi mumkin, lekin loyiha nimalardan iborat ekanini, ish necha oy davom etishini va narx nimaga bog'liqligini u yerdan bilib ololmaydi. Quyida shu mijozning birinchi qidiruvdan shartnomagacha bo'lgan yo'lini qadam-baqadam ko'rib chiqamiz va har bir qadamda sayt nima qilishini ko'rsatamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Landshaft dizayni studiyasiga sayt uzoq o'ylab qaror qiladigan mijozga ishni oldindan ko'rsatish va uni uchastka haqidagi aniq ma'lumot bilan arizaga olib kelish uchun kerak. Hovlini obodonlashtirish — katta xarajat, shuning uchun odam bir necha studiyani solishtiradi: bajarilgan obyektlarni, loyiha tarkibini, ish bosqichlarini va narx nimalardan tashkil topishini ko'rmoqchi bo'ladi. Bunday studiyaga [landshaft studiyasi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: unda har bir obyekt va har bir xizmat — loyihalash, ko'kalamzorlashtirish, gazon, avtomatik sug'orish, parvarish — alohida sahifada turadi. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; obyektlarni o'zingiz qo'shib boradigan boshqaruv panelli variant 18 mln so'mdan. Sayt uchastkaga chiqib o'lchash va mijoz bilan suhbat o'rnini bosmaydi, lekin o'sha uchrashuvga tayyor, nima xohlashini biladigan odam keladi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Portfolio va so'rov — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"landshaft dizayni\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Uy bitdi, hovli yalang: mijoz landshaft studiyasini qanday qidiradi?"
     },
     {
      "k": "p",
-     "text": "Landshaft dizayni xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Qidiruv odatda ikki joydan boshlanadi. Birinchisi — Instagram: odam chiroyli hovlilar suratini saqlab yuradi va o'ziga yoqqan uslubni tanlaydi. Ikkinchisi — Google va Yandex qidiruvi: u yerga «landshaft dizayn Toshkent», «hovlini ko'kalamzorlashtirish narxi», «avtomatik sug'orish tizimi o'rnatish» deb yozishadi. Ayrim buyurtmachilar pudratchini OLX e'lonlaridan yoki qurilish haqidagi Telegram guruhlaridan ham qidiradi. Xaritalar bu sohada odatda ikkinchi darajali, chunki mijoz ofisingizga kelmaydi — siz uning uchastkasiga borasiz. Instagram uslubni ko'rsatadi, qidiruvdan kelgan odamga esa aniq xizmat sahifasi kerak: «avtomatik sug'orish» deb yozgan kishi aynan shu xizmat tavsifini kutadi."
+    },
+    {
+     "k": "h2",
+     "text": "Obyekt sahifasi: mijoz portfoliodan nimani bilmoqchi?"
+    },
+    {
+     "k": "p",
+     "text": "Chiroyli suratlar galereyasining o'zi yetarli emas — mijoz o'z hovlisiga o'xshash obyektni qidiradi. Shuning uchun har bir ish alohida sahifa bo'lsin: uchastka maydoni necha sotix, qayerda joylashgan, ish boshlanishidan oldin qanday edi, nima qilindi va bunga qancha vaqt ketdi. Eng ishonchli surat obyekt topshirilgan kuni emas, bir mavsumdan keyin olinadi: gazon tutib ketgan, ko'chatlar o'sgan, sug'orish ishlayapti. O'zbekistonda yoz issiq va quruq keladi, shu bois jaziramadan omon chiqqan bog' surati mijoz uchun jiddiy dalil."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Har bir obyektni ish boshlanishidan oldin suratga oling: yalang uchastka surati bo'lmasa, «oldin va keyin» taqqosini keyin tiklab bo'lmaydi. Bir yildan so'ng xuddi shu nuqtadan yana suratga oling."
     },
     {
      "k": "h2",
-     "text": "Portfolio va so'rov — mijoz uchun qulaylik"
+     "text": "«Bir sotixi qancha?» — narx haqidagi savolga sayt qanday javob beradi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi portfolio va so'rov imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Bu savolga bitta raqam bilan javob berib bo'lmaydi, lekin «narx kelishiladi» degan yozuv ham mijozni qoniqtirmaydi. Saytda narx nimalardan tashkil topishini tushuntiring: loyiha, yer ishlari, sug'orish tizimi, gazon turi, ko'chatlarning yoshi va o'lchami, yo'laklar va yoritish. Loyihalash narxini sotix yoki kvadrat metr hisobida «...dan boshlab» shaklida ayta olsangiz, yozing. Loyiha tarkibini ham sanab o'ting: bosh reja, ko'chat ekish rejasi, sug'orish va yoritish sxemalari, smeta. Shunda mijoz nima uchun pul to'layotganini ko'radi, sizga esa summani eshitib g'oyib bo'ladigan emas, ish tartibini tushungan odam yozadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"landshaft dizayni\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"landshaft dizayni\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Portfolio va so'rov, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Landshaft dizayni xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, portfolio va so'rov, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Landshaft dizayni xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Ariza shakli: uchastka haqida nimani so'rash kerak?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Maydon va manzil",
+       "d": "Necha sotix va qaysi tuman yoki viloyatda — o'lchovchi yo'lni va ish hajmini oldindan chamalaydi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Uchastkaning hozirgi holati",
+       "d": "Uy bitganmi, saqlab qolinadigan daraxtlar bormi, yer tekislanganmi?"
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Suv manbai",
+       "d": "Markaziy suv quvuri, quduq yoki ariq — sug'orish tizimi shunga qarab loyihalanadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Kerakli ishlar",
+       "d": "Faqat loyiha, to'liq obodonlashtirish yoki alohida xizmat: gazon, sug'orish, yoritish."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Suratlar",
+       "d": "Uchastkaning bir necha surati va, bor bo'lsa, uy rejasi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Uchastkaga chiqishdan shartnomagacha: Telegram bot va CRM qachon kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Ariza kelgan zahoti menejerga yetib borishi kerak, aks holda mijoz boshqa studiyaga yozadi. Buning eng sodda yo'li — [arizalarni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar): shakl to'ldirilishi bilan u ma'lumot va suratlarni ish guruhingizga yuboradi. Mavsumda arizalar ko'payib, o'nlab uchastka bir vaqtda turli bosqichda bo'lsa — biri o'lchovni kutyapti, boshqasiga eskiz tayyorlanmoqda, uchinchisida ko'chat ekilyapti — CRM tizimi haqida o'ylash mumkin. Kichik jamoaga u shart emas. Onlayn to'lov va savat ham landshaft studiyasiga kerak emas: to'lov shartnoma bo'yicha bosqichma-bosqich amalga oshiriladi."
+    },
+    {
+     "k": "h2",
+     "text": "Bog' topshirildi: parvarish xizmati mijozni qanday qaytaradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bog' topshirilgan kuni ish tugamaydi: gazonni o'rish, butalarni kesish, o'simliklarni o'g'itlash, sug'orish tizimini qishga tayyorlash va bahorda qayta ishga tushirish kerak. Parvarish xizmatini ko'rsatsangiz, unga alohida sahifa ajrating va xizmatga nimalar kirishini, brigada qanchalik tez-tez kelishini, ishlar mavsumga qarab qanday o'zgarishini yozing. Bu sahifani faqat o'z mijozlaringiz emas, bog'ini boshqa pudratchi qilgan odamlar ham topadi. Ko'chatlarga kafolat bersangiz, shartlarini ochiq yozing: qaysi holatda o'simlik almashtiriladi va uy egasidan qanday parvarish talab qilinadi."
+    },
+    {
+     "k": "h2",
+     "text": "Landshaft studiyasi sayti qancha turadi va uni qachon tayyorlash kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Bir necha xizmati va o'nga yaqin obyekti bor studiyaga korporativ sayt to'g'ri keladi: 8 mln so'mdan, 2–3 hafta. Yangi obyektlarni dasturchisiz, o'zingiz qo'shmoqchi bo'lsangiz, boshqaruv panelli variant kerak — 18 mln so'mdan. Faqat bitta yo'nalish bilan, masalan, rulonli gazon yoki avtomatik sug'orish bilan shug'ullansangiz, 4 mln so'mdan boshlanadigan landingdan boshlash mumkin. Barcha variantlarni [narxlar sahifasida](/uz/narxlar) solishtirish mumkin. Muddat haqida bitta amaliy gap: buyurtmalar odatda bahorda ko'payadi, saytning qidiruvda ko'rinishi uchun esa vaqt kerak. Shuning uchun uni qishda, obyektlarda ish kamaygan paytda tayyorlagan ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Landshaft studiyalari saytlarida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, portfolio va so'rov yoki avtomatlashtirish"
+       "t": "Izohsiz galereya",
+       "d": "Maydoni, joyi va bajarilgan ishlari yozilmagan suratlarga qarab mijoz natijani o'z hovlisida tasavvur qila olmaydi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Vizualizatsiya va haqiqiy suratlar aralash",
+       "d": "3D tasvirni tayyor bog' deb o'ylagan mijoz keyin o'zini aldangandek his qiladi; har bir tasvirga izoh yozing."
       },
       {
-       "t": "Saytga yoki Telegram botga portfolio va so'rov imkoniyatini ulang"
+       "t": "Xizmat ko'rsatish hududi yozilmagan",
+       "d": "Viloyatdagi mijoz o'z uchastkasiga borish-bormasligingizni bilmaydi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "O'simliklar faqat lotincha nomda",
+       "d": "Mijozga nom emas, daraxt yozda soya beradimi, qishda yashil turadimi — shu muhim."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Sayt landshaft studiyasi uchun nimani hal qilmaydi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt uchastkani ko'rmaydi: tuproq, nishablik, suv bosimi va soya tushadigan joylarni faqat joyida baholash mumkin. U mijozni shu uchrashuvgacha olib keladi, xolos. Ikki-uch kishilik jamoa bo'lsangiz va tanishlar tavsiyasi bilan mavsum oxirigacha band bo'lsangiz, sayt bilan shoshilmasangiz ham bo'ladi: avval har bir obyektni tartib bilan suratga olib boring. Sayt jamoani kengaytirmoqchi yoki yirikroq obyektlarga — kottej shaharchalari, restoran va mehmonxona hududlariga — chiqmoqchi bo'lganingizda kerak bo'ladi: bunday buyurtmachi shartnoma tuzishdan oldin pudratchini tekshiradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Landshaft dizayni xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, portfolio va so'rov va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Landshaft dizayni studiyasiga Instagram yetarli emasmi?",
+       "a": "Instagram uslubingizni ko'rsatish uchun yaxshi, lekin suratlar lentada pastga tushib ketadi va xizmatni nomi bilan qidirgan odam ularni ko'rmasligi mumkin. Sayt har bir obyektni maydoni, bajarilgan ishlari va muddati bilan saqlaydi, «avtomatik sug'orish» yoki «rulonli gazon» deb qidirgan odamga esa aynan shu xizmat sahifasini ochadi. Ikkala kanal birga ishlaydi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"landshaft dizayni\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Landshaft studiyasi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; boshqaruv panelli variant 18 mln so'mdan. Yakuniy narx sahifalar soni va funksiyalarga bog'liq; maslahat bepul, aniq taklifni bir kun ichida olasiz."
       },
       {
-       "q": "Saytda portfolio va so'rov imkoniyati bo'ladimi?",
-       "a": "Ha, portfolio va so'rov imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Har bir uchastka har xil bo'lsa, saytga narx yozish kerakmi?",
+       "a": "Aniq smetani faqat o'lchovdan keyin berish mumkin, buni saytda ochiq ayting. Lekin narx nimalardan tashkil topishini va loyihalash qaysi summadan boshlanishini yozsangiz, mijoz taxminiy xarajatni chamalaydi. Narx haqida bir og'iz so'z bo'lmagan saytda odam savol berishga ham ikkilanishi mumkin."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Portfolio uchun nechta obyekt kerak?",
+       "a": "Soni emas, tavsifi muhim. Maydoni, bajarilgan ishlari va «oldin va keyin» suratlari bilan to'liq yozilgan besh-olti obyekt izohsiz ellikta suratdan foydaliroq. Har xil turdagi ishlarni tanlang: kichik hovli, katta uchastka, tijorat obyekti."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Landshaft dizayni xizmati uchun sayt",
-    "Landshaft dizayni xizmati sayt yasash",
-    "Landshaft dizayni xizmati veb-sayt",
-    "landshaft dizayni",
-    "Landshaft dizayni xizmati SEO"
+    "landshaft dizayni uchun sayt",
+    "landshaft studiyasiga sayt",
+    "landshaft dizayn Toshkent",
+    "ko'kalamzorlashtirish xizmati sayti",
+    "korporativ sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт студии ландшафтного дизайна? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт студии ландшафтного дизайна? Доверие клиентов, портфолио и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт студии ландшафтного дизайна? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт студии ландшафтного дизайна? Доверие клиентов, портфолио и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем студии ландшафтного дизайна сайт?",
+   "excerpt": "Как владелец участка выбирает ландшафтную студию и что сайт делает на каждом шаге: объекты, логика цены, заявка по участку. Корпоративный сайт — от 8 млн сум.",
+   "metaTitle": "Зачем сайт студии ландшафтного дизайна",
+   "metaDescription": "Что должно быть на сайте студии ландшафтного дизайна: портфолио объектов, логика цены, форма заявки по участку. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт студии ландшафтного дизайна? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Ландшафтный дизайн» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «ландшафтный дизайн» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт студии ландшафтного дизайна и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем студии ландшафтного дизайна сайт",
+   "lead": "Дом достроен, а за воротами — щебень и голая земля после стройки. Хозяин берёт телефон и начинает искать, кому доверить двор. Возможно, он уже видел ваши работы в Instagram, но там не узнать, из чего состоит проект, сколько месяцев идут работы и от чего зависит цена. Ниже шаг за шагом пройдём путь такого клиента от первого поиска до договора и покажем, что на каждом шаге делает сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен студии ландшафтного дизайна, чтобы заранее показать работу клиенту, который принимает решение долго, и привести его к заявке с конкретными данными об участке. Благоустройство двора — крупная трата, поэтому человек сравнивает несколько студий: смотрит выполненные объекты, состав проекта, этапы работ и то, из чего складывается цена. Такой студии подходит [корпоративный сайт для ландшафтной студии](/ru/uslugi/korporativnye-sayty): каждый объект и каждая услуга — проектирование, озеленение, газон, автополив, уход — получают отдельную страницу. В Innosoft Systems такой сайт стоит от 8 млн сум и готов за 2–3 недели; вариант с панелью управления, где вы сами добавляете объекты, — от 18 млн сум. Выезд на участок, замеры и разговор с клиентом сайт не заменит, но на эту встречу приходит подготовленный человек, который понимает, чего хочет."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Портфолио и заявка — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «ландшафтный дизайн»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Дом готов, двор пустой: как клиент ищет ландшафтную студию?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Ландшафтный дизайн» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Поиск обычно начинается в двух местах. Первое — Instagram: человек сохраняет снимки красивых дворов и выбирает стиль, который ему близок. Второе — Google и Яндекс: там пишут «ландшафтный дизайн Ташкент», «озеленение двора под ключ цена», «автополив участка». Часть заказчиков ищет подрядчика в объявлениях на OLX или в строительных Telegram-группах. Карты в этой нише обычно на втором плане: клиент не приезжает к вам в офис — вы едете к нему на участок. Instagram показывает стиль, а тому, кто пришёл из поиска, нужна страница конкретной услуги: человек, набравший «автополив», ждёт описания именно этой услуги."
+    },
+    {
+     "k": "h2",
+     "text": "Страница объекта: что клиент хочет узнать из портфолио?"
+    },
+    {
+     "k": "p",
+     "text": "Одной галереи красивых снимков мало — клиент ищет объект, похожий на его двор. Поэтому каждая работа — отдельная страница: какова площадь участка в сотках, где он находится, каким был до начала работ, что сделано и сколько времени это заняло. Самый убедительный снимок сделан не в день сдачи, а через сезон: газон прижился, саженцы подросли, полив работает. Лето в Узбекистане жаркое и сухое, поэтому фотография сада, пережившего жару, — серьёзный довод для клиента."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Снимайте каждый объект до начала работ: без фотографии голого участка сравнение «до и после» потом не восстановить. Через год сделайте ещё один кадр с той же точки."
     },
     {
      "k": "h2",
-     "text": "Портфолио и заявка — удобство для клиента"
+     "text": "«Сколько стоит сотка?» — как сайт отвечает на вопрос о цене"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «портфолио и заявка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Одной цифрой на этот вопрос не ответить, но и надпись «цена договорная» клиента не устраивает. Объясните на сайте, из чего складывается стоимость: проект, земляные работы, система полива, тип газона, возраст и размер саженцев, дорожки и освещение. Если можете назвать цену проектирования за сотку или квадратный метр в формате «от…», напишите её. Перечислите и состав проекта: генплан, план посадок, схемы полива и освещения, смета. Клиент увидит, за что платит, а вам напишет не тот, кто исчезает, услышав сумму, а человек, который понял порядок работы."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «ландшафтный дизайн»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «ландшафтный дизайн» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Портфолио и заявка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Ландшафтный дизайн», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, портфолио и заявка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Форма заявки: что спросить об участке?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Площадь и адрес",
+       "d": "Сколько соток и в каком районе или области — замерщик заранее оценит дорогу и объём работ."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Состояние участка",
+       "d": "Достроен ли дом, есть ли деревья, которые нужно сохранить, выровнена ли земля."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Источник воды",
+       "d": "Водопровод, скважина или арык — от этого зависит проект системы полива."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Нужные работы",
+       "d": "Только проект, благоустройство под ключ или отдельная услуга: газон, полив, освещение."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Фотографии",
+       "d": "Несколько снимков участка и план дома, если он есть."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "От выезда на участок до договора: когда нужны Telegram-бот и CRM?"
+    },
+    {
+     "k": "p",
+     "text": "Заявка должна сразу попадать к менеджеру, иначе клиент напишет в другую студию. Самый простой способ — [Telegram-бот для приёма заявок](/ru/uslugi/telegram-boty): как только форма заполнена, он отправляет данные и фотографии в вашу рабочую группу. Если в сезон заявок становится много и десятки участков одновременно находятся на разных этапах — один ждёт замера, для другого готовят эскиз, на третьем идут посадки, — можно подумать о CRM-системе. Небольшой команде она не обязательна. Онлайн-оплата и корзина ландшафтной студии тоже не нужны: работы оплачиваются по договору поэтапно."
+    },
+    {
+     "k": "h2",
+     "text": "Сад сдан: как услуга по уходу возвращает клиента?"
+    },
+    {
+     "k": "p",
+     "text": "В день сдачи работа не заканчивается: газон нужно стричь, кустарники — обрезать, растения — подкармливать, систему полива — консервировать на зиму и запускать весной. Если вы оказываете услугу по уходу за садом, отведите ей отдельную страницу и напишите, что в неё входит, как часто приезжает бригада и как меняются работы по сезонам. Эту страницу находят не только ваши клиенты, но и те, чей сад делал другой подрядчик. Если даёте гарантию на саженцы, открыто опишите условия: в каком случае растение заменят и какой уход требуется от хозяина."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт ландшафтной студии и когда его готовить?"
+    },
+    {
+     "k": "p",
+     "text": "Студии с несколькими услугами и десятком объектов подходит корпоративный сайт: от 8 млн сум, 2–3 недели. Если хотите добавлять новые объекты сами, без программиста, нужен вариант с панелью управления — от 18 млн сум. Если вы занимаетесь одним направлением, например рулонным газоном или автополивом, можно начать с лендинга от 4 млн сум. Все варианты можно сравнить [на странице с ценами](/ru/tseny). О сроках — одно практическое замечание: заказов обычно больше весной, а сайту нужно время, чтобы появиться в поиске. Поэтому готовить его лучше зимой, когда на объектах меньше работы."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах ландшафтных студий"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, портфолио и заявка или автоматизация"
+       "t": "Галерея без подписей",
+       "d": "По снимкам без площади, места и перечня работ клиент не может представить результат в своём дворе."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Визуализации вперемешку с фотографиями",
+       "d": "Клиент принимает 3D-картинку за готовый сад и потом чувствует себя обманутым; подписывайте каждое изображение."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «портфолио и заявка»"
+       "t": "Не указана территория работы",
+       "d": "Клиент из области не понимает, выезжаете ли вы к нему."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Растения только под латинскими названиями",
+       "d": "Клиенту важно не название, а то, даст ли дерево тень летом и останется ли зелёным зимой."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Чего сайт не сделает для ландшафтной студии?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт не видит участок: почву, уклон, напор воды и затенённые места можно оценить только на месте. Он лишь доводит клиента до этой встречи. Если у вас команда из двух-трёх человек и по рекомендациям знакомых вы заняты до конца сезона, с сайтом можно не спешить: для начала аккуратно снимайте каждый объект. Сайт понадобится, когда вы решите расширять команду или выходить на более крупные объекты — коттеджные посёлки, территории ресторанов и гостиниц: такой заказчик проверяет подрядчика до подписания договора."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт студии ландшафтного дизайна?",
-       "a": "Цена зависит от числа страниц, функции «портфолио и заявка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Разве студии ландшафтного дизайна не хватит Instagram?",
+       "a": "Instagram хорошо показывает ваш стиль, но снимки там уходят вниз по ленте, и человек, который ищет услугу по названию, может их не увидеть. Сайт хранит каждый объект с площадью, перечнем работ и сроками, а тому, кто ищет «автополив» или «рулонный газон», открывает страницу именно этой услуги. Оба канала работают вместе."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «ландшафтный дизайн» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для ландшафтной студии?",
+       "a": "В Innosoft Systems корпоративный сайт стоит от 8 млн сум и готов за 2–3 недели; вариант с панелью управления — от 18 млн сум. Итоговая цена зависит от числа страниц и функций; консультация бесплатная, конкретное предложение вы получите в течение дня."
       },
       {
-       "q": "Будет ли на сайте «портфолио и заявка»?",
-       "a": "Да, мы подключим «портфолио и заявка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли писать цены на сайте, если все участки разные?",
+       "a": "Точную смету можно дать только после замера — так и скажите на сайте. Но если вы напишете, из чего складывается стоимость и от какой суммы начинается проектирование, клиент прикинет примерные расходы. На сайте, где о цене нет ни слова, человек может не решиться даже задать вопрос."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Сколько объектов нужно для портфолио?",
+       "a": "Важно не количество, а описание. Пять-шесть объектов с площадью, перечнем работ и фотографиями «до и после» полезнее пятидесяти снимков без подписей. Подберите разные типы работ: небольшой двор, большой участок, коммерческий объект."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт студии ландшафтного дизайна",
-    "создание сайта студии ландшафтного дизайна",
-    "Ландшафтный дизайн сайт",
-    "ландшафтный дизайн",
-    "SEO студии ландшафтного дизайна"
+    "сайт для ландшафтной студии",
+    "зачем сайт ландшафтному дизайнеру",
+    "ландшафтный дизайн Ташкент",
+    "сайт для озеленения и автополива",
+    "корпоративный сайт цена"
    ]
   },
   "en": {
    "title": "Why does a landscape design studio need a website?",
-   "excerpt": "Why does a landscape design studio need a website? Customer trust, portfolio and request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a landscape design studio need a website?",
-   "metaDescription": "Why does a landscape design studio need a website? Customer trust, portfolio and request, customers from Google and process automation — what a website gives…",
+   "excerpt": "How a homeowner chooses a landscape studio and what the website does at each step: projects, pricing logic, a plot enquiry form. A corporate site starts from 8 million UZS.",
+   "metaTitle": "Why a landscape design studio needs a website",
+   "metaDescription": "What a landscape design studio's website needs: a portfolio of finished gardens, pricing logic and a plot enquiry form. Corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a landscape design studio need a website?",
-   "lead": "Owners of a landscape design studio often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"landscape design Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a landscape design studio and why it is essential today.",
+   "coverAlt": "Article cover: Why does a landscape design studio need a website",
+   "lead": "The house is finished, but behind the gate there is only gravel and bare soil. The owner starts looking for someone to trust with the yard. They may have seen your work on Instagram, but it does not tell them what a design project includes, how long the work takes or what the price depends on. Below we follow this client from the first search to the contract and show what the website does at each step.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A landscape design studio needs a website to show its work in advance to a client who takes a long time to decide, and to bring that client to an enquiry with real details about the plot. Landscaping a yard is a large expense, so people compare several studios: finished gardens, what a design project includes, the stages of work and what the price is made up of. The right fit is [a corporate website for a landscape studio](/en/services/corporate-websites), where every project and every service (design, planting, lawns, automatic irrigation, garden care) has its own page. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; a version with an admin panel, where you add projects yourself, starts from 18 million UZS. A website does not replace the site visit and the measurements, but the client comes to that meeting prepared."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Portfolio and request — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"landscape design Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The house is built, the yard is bare: how does a client look for a landscape studio?"
     },
     {
      "k": "p",
-     "text": "Before choosing a landscape design studio, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "The search usually starts in two places. The first is Instagram: people save photos of gardens they like and settle on a style. The second is Google and Yandex, where they type 'landshaft dizayn Toshkent' (landscape design Tashkent), 'ozelenenie dvora pod klyuch tsena' (turnkey yard planting, price) or 'avtopoliv uchastka' (automatic irrigation for a plot). Some clients also look for a contractor in OLX listings or in Telegram groups about construction. Maps usually matter less in this niche: the client does not come to your office, you go to their plot. Instagram shows style, while a visitor from search needs a page for a specific service: someone who typed 'automatic irrigation' expects a description of exactly that."
+    },
+    {
+     "k": "h2",
+     "text": "The project page: what does a client want to learn from your portfolio?"
+    },
+    {
+     "k": "p",
+     "text": "A gallery of attractive photos is not enough, because the client is looking for a project that resembles their own yard. So give each job its own page: the size of the plot in sotka (100 square metres each), where it is, what it looked like before work began, what was done and how long it took. The most convincing photo is taken not on handover day but a season later: the lawn has taken root, the young trees have grown, the irrigation works. Summers in Uzbekistan are hot and dry, so a garden that has come through the heat is a strong argument."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Photograph every plot before work begins: without a picture of the bare ground you cannot make a before-and-after comparison later. A year on, take another photo from the same spot."
     },
     {
      "k": "h2",
-     "text": "Portfolio and request — convenience for the client"
+     "text": "'How much per sotka?': how the website answers the price question"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"portfolio and request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "This question cannot be answered with a single figure, but 'price on request' does not satisfy a client either. Explain what the cost is made up of: the design project, earthworks, the irrigation system, the type of lawn, the age and size of the plants, paths and lighting. If you can give a starting price for design per sotka or per square metre, state it. List what the project includes too: the master plan, the planting plan, irrigation and lighting layouts, the estimate. The client sees what they are paying for, and the people who write to you already understand how the work is structured."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"landscape design Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"landscape design Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Portfolio and request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a landscape design studio that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, portfolio and request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "The enquiry form: what should you ask about the plot?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Area and address",
+       "d": "How many sotka and in which district or region, so that the surveyor can judge the journey and the scale of the job in advance."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Current state of the plot",
+       "d": "Whether the house is finished, whether there are trees to keep and whether the ground has been levelled."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Water source",
+       "d": "Mains water, a borehole or an irrigation channel; the irrigation system is designed around it."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Work required",
+       "d": "Design only, full landscaping, or a single service such as a lawn, irrigation or lighting."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Photos",
+       "d": "A few pictures of the plot and the house plan, if there is one."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "From the site visit to the contract: when do you need a Telegram bot and a CRM?"
+    },
+    {
+     "k": "p",
+     "text": "An enquiry has to reach a manager straight away, otherwise the client writes to another studio. The simplest way is [a Telegram bot that receives enquiries](/en/services/telegram-bots): as soon as the form is filled in, it sends the details and photos to your work group. If enquiries multiply in high season and dozens of plots are at different stages at once (one awaits measurements, a sketch is being drawn for another, planting is under way on a third), it is worth considering a CRM system. A small team can do without one. A landscape studio does not need online payment or a shopping cart either: the work is paid for in stages under a contract."
+    },
+    {
+     "k": "h2",
+     "text": "The garden is handed over: how does a care service bring the client back?"
+    },
+    {
+     "k": "p",
+     "text": "The work does not end on handover day: the lawn has to be mown, shrubs pruned, plants fed, and the irrigation system shut down for winter and restarted in spring. If you offer garden care, give it a separate page and say what it includes, how often the team comes and how the tasks change with the seasons. This page is found not only by your own clients but also by people whose garden was built by another contractor. If you give a guarantee on plants, set out the terms openly: when a plant is replaced and what care is expected from the owner."
+    },
+    {
+     "k": "h2",
+     "text": "How much does a landscape studio website cost, and when should you prepare it?"
+    },
+    {
+     "k": "p",
+     "text": "A studio with several services and a dozen or so projects needs a corporate website: from 8 million UZS, 2–3 weeks. If you want to add new projects yourself, without a developer, choose the version with an admin panel, from 18 million UZS. If you offer a single service, such as roll-out turf or automatic irrigation, you can start with a landing page from 4 million UZS. All the options can be compared in [the price list for websites](/en/pricing). On timing: orders usually peak in spring, and a website needs time to appear in search results, so it is best prepared in winter, when there is less work on the plots."
+    },
+    {
+     "k": "h2",
+     "text": "Common mistakes on landscape studio websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, portfolio and request or automation"
+       "t": "A gallery without captions",
+       "d": "Photos with no area, location or list of work do not help a client picture the result in their own yard."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Visualisations mixed with real photos",
+       "d": "A client who takes a 3D image for a finished garden later feels misled; label every image."
       },
       {
-       "t": "Add portfolio and request on the website or in a Telegram bot"
+       "t": "No service area stated",
+       "d": "A client in the regions cannot tell whether you travel to them."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Plants listed only by Latin name",
+       "d": "What matters to the client is not the name but whether the tree gives shade in summer and stays green in winter."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "What will a website not do for a landscape studio?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A website cannot see the plot: soil, slope, water pressure and shaded areas can only be assessed on the spot. It simply brings the client as far as that meeting. If you are a team of two or three and recommendations keep you busy until the end of the season, there is no need to rush: start by photographing every project properly. A website becomes necessary when you decide to expand the team or move on to larger projects, such as cottage communities or the grounds of restaurants and hotels, because that kind of client checks a contractor before signing."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a landscape design studio cost?",
-       "a": "The price depends on the number of pages, the \"portfolio and request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Isn't Instagram enough for a landscape design studio?",
+       "a": "Instagram is good at showing your style, but photos slide down the feed, and someone searching for a service by name may never see them. A website keeps every project with its area, list of work and timing, and opens the right service page for a person searching for 'automatic irrigation' or 'roll-out turf'. The two channels work together."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"landscape design Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a website for a landscape studio cost?",
+       "a": "At Innosoft Systems a corporate website starts from 8 million UZS and takes 2–3 weeks; with an admin panel, from 18 million UZS. The final price depends on the number of pages and functions; the consultation is free and you receive a quote within a day."
       },
       {
-       "q": "Will the site have portfolio and request?",
-       "a": "Yes, we add portfolio and request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should prices be on the website if every plot is different?",
+       "a": "An exact estimate is only possible after the plot has been measured, and the website should say so. But if you explain what the cost is made up of and where design prices start, the client can work out a rough budget. On a site that says nothing about price, a visitor may hesitate even to ask."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "How many projects does the portfolio need?",
+       "a": "Description matters more than quantity. Five or six projects with the area, the list of work and before-and-after photos are more useful than fifty pictures without captions. Choose different kinds of work: a small yard, a large plot, a commercial site."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a landscape design studio",
     "landscape design studio website",
+    "website for a landscaping company in Uzbekistan",
     "landscape design Tashkent",
-    "landscape design studio SEO",
-    "landscape design studio online"
+    "landscape portfolio website",
+    "corporate website price Uzbekistan"
    ]
   }
  }

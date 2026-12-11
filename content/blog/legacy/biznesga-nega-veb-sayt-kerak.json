@@ -6,849 +6,661 @@
   "en": "why-your-business-needs-a-website"
  },
  "date": "2026-02-28",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "sayt-buyurtma",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Biznesga nega veb-sayt kerak: 2026 yilda raqamli ishtirok",
-   "excerpt": "Biznesga nega veb-sayt zarur? Mijoz ishonchi, yangi savdo kanali, avtomatlashtirish va raqobat ustunligi — sayt biznesingizga nima beradi.",
-   "metaTitle": "Biznesga nega veb-sayt kerak: 2026 yilda raqamli ishtirok",
-   "metaDescription": "Biznesga nega veb-sayt zarur? Mijoz ishonchi, yangi savdo kanali, avtomatlashtirish va raqobat ustunligi — sayt biznesingizga nima beradi.",
+   "title": "Biznesga nega veb-sayt kerak va qaysi turi sizga mos keladi?",
+   "excerpt": "Sayt hozir kerakmi yoki kutib tursa bo'ladimi — buni o'z biznesingiz haqidagi beshta savol hal qiladi. Vizitka, landing, korporativ sayt yoki internet-do'kon: qaysi biri kimga mos va narxi qancha.",
+   "metaTitle": "Biznesga nega veb-sayt kerak: qaror uchun yo'riqnoma",
+   "metaDescription": "Biznesingizga sayt kerakmi — beshta savol bilan tekshiring. Vizitka, landing, korporativ sayt yoki internet-do'kon: qaysi biri mos, narxi va muddati.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "biznesga sayt kerakmi — Biznesga nega veb-sayt kerak: 2026 yilda raqamli ishtirok",
-   "lead": "Ko'pchilik tadbirkor \"menga ijtimoiy tarmoq yetarli\" deb o'ylaydi. Lekin mijoz jiddiy xizmat yoki mahsulotni tanlashdan oldin kompaniyani Google'dan qidiradi — va sayti yo'q biznesga ishonmaydi. Ushbu maqolada veb-sayt biznesingizga aniq nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Biznesga nega veb-sayt kerak va qaysi turi sizga mos keladi",
+   "lead": "Sayt haqidagi savol odatda ikki vaziyatdan birida tug'iladi: mijoz «saytingiz bormi?» deb so'raydi yoki raqibingiz qidiruvda sizdan yuqorida chiqadi. Lekin sayt har bir biznesga ham hozirning o'zida kerak emas, kerak bo'lganda esa hammaga bir xil sayt to'g'ri kelmaydi. Quyida qarorni o'z ishingizga qarab qabul qilish tartibi berilgan: mijoz sizni qanday topadi, nimani solishtiradi, nimani so'raydi va siz qanday sotasiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Biznesga veb-sayt uch holatda kerak: mijozlar xizmatingizni Google, Yandex yoki xaritalardan qidirsa, murojaat qilishdan oldin sizni boshqalar bilan solishtirsa va xodimlaringiz har kuni bir xil savollarga — narx, manzil, ish vaqti haqida — javob yozsa. Shunda sayt bu savollarga sizning o'rningizga javob beradi va arizani qabul qiladi. Qaysi sayt kerakligi esa qanday sotishingizga bog'liq. Yozilish orqali ishlaydigan kichik mahalliy xizmatga vizitka sayt, bitta taklifga esa landing yetadi: ikkalasi ham 4 mln so'mdan, 1–2 hafta. Bir nechta xizmati bor va boshqa kompaniyalar bilan shartnoma asosida ishlaydigan firmaga korporativ sayt kerak: 8 mln so'mdan, 2–3 hafta. To'lov va yetkazib berish bilan sotiladigan katalogga internet-do'kon kerak: 15 mln so'mdan, 3–4 hafta. Innosoft Systems'da [sayt buyurtma qilish](/uz/xizmatlar/sayt-buyurtma) bepul maslahatdan boshlanadi, undan keyin bir kun ichida aniq taklif beriladi. Mijozlaringiz faqat tavsiya bilan kelsa va ish yetarli bo'lsa, sayt kutib turishi mumkin."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Sayt hozir kerakmi: o'z biznesingiz haqida beshta savol"
     },
     {
      "k": "p",
-     "text": "Professional sayt biznesingizning jiddiyligini ko'rsatadi. Mijoz xizmatlar, narxlar, portfel va kontaktlarni bir joyda ko'rganda, qaror qabul qilish osonlashadi. Sayti yo'q kompaniya esa ko'pchilik nazarida \"ishonchsiz\" yoki \"kichik\" ko'rinadi. Bugun sayt — bu vizitka emas, balki ishonchning raqamli isboti."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
-    },
-    {
-     "k": "h2",
-     "text": "24 soat ishlaydigan savdo kanali"
-    },
-    {
-     "k": "p",
-     "text": "Sayt dam olmaydi: u kechasi ham, dam olish kunlari ham mijoz qabul qiladi, ariza yig'adi va savol-javob qiladi. Mijoz sizga qulay vaqtda murojaat qiladi, siz esa hamma so'rovni bir tizimda ko'rasiz. Bu ayniqsa band tadbirkorlar uchun muhim — sayt sizning o'rningizga sotuvchilik qiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'dan bepul mijozlar oqimi"
-    },
-    {
-     "k": "p",
-     "text": "To'g'ri sozlangan sayt SEO orqali Google'dan bepul, doimiy mijozlar keltiradi. Odamlar \"yaqin atrofda restoran\", \"Toshkentda klinika\" deb qidiradi va sayti bor biznesni topadi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktivdir."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Google'dan bepul mijozlar oqimi — Biznesga nega veb-sayt kerak: 2026 yilda raqamli ishtirok"
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt faqat tanitish vositasi emas — u biznes jarayonlarini avtomatlashtiradi. Onlayn bron, buyurtma, to'lov, ariza va mijozlar bazasi qo'lda ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan birlashtirilgan sayt esa butun savdo va qo'llab-quvvatlash zanjirini bitta tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Bozorda raqobat raqamli kanallarga ko'chmoqda. Raqobatchingizning sayti bo'lib, sizniki bo'lmasa, mijoz unga ketadi. Aksincha, professional sayt va SEO bilan siz birinchi bo'lib ko'rinasiz va mijozni \"qo'lga olasiz\". Erta raqamlashgan biznes hududda yetakchi mavqega chiqadi."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval biznesingiz uchun eng zarur sahifalar bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, sizning biznesingizga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Javobni o'z ish kuningizdan qidiring: oxirgi o'n-o'n besh mijozingizni eslang va har bir savolga «ha» yoki «yo'q» deb javob bering. Ikki yoki undan ko'p «ha» — sayt hozir kerak, gap faqat uning turida. «Ha» bitta bo'lsa yoki umuman bo'lmasa, shoshilmang."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Odamlar sizning xizmatingizni qidiruvdan izlaydimi?",
+       "d": "Sohangizda «stomatologiya Chilonzor» yoki «konditsioner o'rnatish narxi» kabi so'rovlar yozilsa, Google va Yandex ko'rsata oladigan sahifa kerak."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Murojaat qilishdan oldin sizni boshqalar bilan solishtirishadimi?",
+       "d": "Mijoz yozishdan oldin uch-to'rtta kompaniyaning narxi va ishlarini ko'rib chiqsa, saytsiz bu solishtirishda sizning ma'lumotingiz bo'lmaydi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Bir xil savollarga har kuni qo'lda javob yozasizmi?",
+       "d": "Mijoz avvalo «narxi qancha?», «qayerdasiz?», «soat nechagacha ishlaysiz?» deb so'rasa, bu javoblar bitta sahifada turishi kerak."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Ish vaqtidan keyin yozgan mijoz javobsiz qoladimi?",
+       "d": "Ariza shakli yoki onlayn yozilish kechqurun yoki dam olish kuni kelgan murojaatni yo'qotmaslikka yordam beradi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Shartnomadan oldin kompaniyangizni tekshirishadimi?",
+       "d": "Korporativ mijozlar rekvizitlar, xizmatlar ro'yxati va bajarilgan ishlarni so'raydi; har safar fayl yuborgandan ko'ra bitta havola berish qulayroq."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Sayt qachon kutib tursa bo'ladi?"
+    },
+    {
+     "k": "p",
+     "text": "Uch holatda saytni keyinga qoldirish to'g'ri qaror. Birinchisi: mijozlar faqat tavsiya bilan keladi va ularning soni sizga yetarli — doimiy mijozlari bor usta yoki ikki-uchta yirik shartnoma bilan to'liq band bo'lgan sex shunday ishlaydi. Ikkinchisi: xizmatlaringiz va narxlaringiz hali har oy o'zgarib turibdi; avval taklifni Telegram yoki Instagramda sinab ko'ring. Uchinchisi: arizalarga javob beradigan odam yo'q, arizalariga ikki kundan keyin javob beriladigan sayt esa o'zini oqlamaydi. Bu orada Google Maps, Yandex Maps va 2GISdagi kartochkangizni to'ldiring: manzil, ish vaqti, telefon, suratlar."
+    },
+    {
+     "k": "h2",
+     "text": "Yozilish orqali ishlaydigan kichik xizmat: vizitka sayt"
+    },
+    {
+     "k": "p",
+     "text": "Belgisi: mijoz sizga kelishdan oldin uch narsani bilmoqchi bo'ladi — qayerdasiz, xizmat qancha turadi va qachon bo'sh vaqtingiz bor. Sartaroshxona, stomatologiya kabineti, avtoservis va repetitor shunday ishlaydi. Ularga vizitka sayt yetadi: xizmatlar va narxlar, bajarilgan ishlar suratlari, xarita, qo'ng'iroq va Telegram tugmalari, yozilish uchun ariza shakli. Narxi 4 mln so'mdan, muddati 1–2 hafta. Har bir xizmatga alohida sahifa kerak bo'lganda yoki filiallar ochilganda korporativ saytga o'tish o'zini oqlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Bitta taklif va reklama: landing qachon yetadi?"
+    },
+    {
+     "k": "p",
+     "text": "Belgisi: hozir bitta narsani sotyapsiz va unga reklama bermoqchisiz — bitta o'quv kursi, bitta turar joy majmuasi, mavsumiy xizmat yoki yangi mahsulot. Landing — bitta uzun sahifa: taklif, u kimga mo'ljallangani, narx, ko'p beriladigan savollar va ariza shakli; reklamadan kelgan odamni chalg'itadigan boshqa bo'limlar unda yo'q. Narxi 4 mln so'mdan, muddati 1–2 hafta; boshqaruv paneli va animatsiyalari bor varianti — 12 mln so'mdan."
+    },
+    {
+     "k": "h2",
+     "text": "Bir nechta xizmat va shartnoma bilan ishlash: korporativ sayt"
+    },
+    {
+     "k": "p",
+     "text": "Belgisi: mijozingiz — boshqa kompaniya, qarorni bir necha kishi qabul qiladi va shartnomadan oldin sizni tekshirishadi. Qurilish firmasi, logistika kompaniyasi, ishlab chiqaruvchi yoki buxgalteriya firmasi shunday sotadi. Bu holatda [bir nechta xizmatli kompaniya uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) kerak: har bir xizmatga alohida sahifa, bajarilgan loyihalar, kompaniya haqida ma'lumot va rekvizitlar, tijorat taklifini so'rash shakli. Narxi 8 mln so'mdan, muddati 2–3 hafta; loyiha va yangiliklarni o'zingiz qo'shib turishingiz uchun boshqaruv panelli varianti — 18 mln so'mdan."
+    },
+    {
+     "k": "h2",
+     "text": "To'lov va yetkazib berish bilan sotiladigan katalog: internet-do'kon"
+    },
+    {
+     "k": "p",
+     "text": "Belgisi: sizda o'nlab yoki yuzlab tovar bor, mijoz ularni o'zi tanlaydi va sotuvchi bilan gaplashmasdan to'lashga tayyor — kiyim, kosmetika, ehtiyot qismlar, maishiy texnika shunday sotiladi. Internet-do'konda katalog, savat, Payme, Click yoki Uzum orqali to'lov va yetkazib berish shartlari bo'ladi. Narxi 15 mln so'mdan, muddati 3–4 hafta; kengaytirilgan varianti — 30 mln so'mdan. Tovar buyurtma asosida tayyorlansa yoki narx har safar alohida hisoblansa — mebel, derazalar, ulgurji partiyalar — savat kerak emas: sizga katalogi va narx so'rash shakli bor korporativ sayt ko'proq mos keladi."
+    },
+    {
+     "k": "p",
+     "text": "To'rt turning barchasi bo'yicha boshlang'ich narxlar [narxlar sahifasida](/uz/narxlar) keltirilgan."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Ikki tur orasida ikkilansangiz, kichigidan boshlang: bo'limlarining yarmi bo'sh turgan katta saytdan ko'ra to'liq to'ldirilgan vizitka foydaliroq."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Telegram bot va CRM: qachon qo'shiladi, qachon hali erta?"
+    },
+    {
+     "k": "p",
+     "text": "Telegram bot mijoz bir xil amalni takrorlaganda kerak bo'ladi: qayta buyurtma beradi, bo'sh vaqtni so'raydi, buyurtmasi qayerdaligini bilmoqchi bo'ladi. Botlar kelishuv asosida narxlanadi. CRM esa arizalar bilan ikki yoki undan ortiq menejer ishlaganda kerak: kim qaysi mijozga javob bergani va qaysi ariza unutilgani ko'rinib turadi. Individual CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Barcha arizalarni bir kishi bitta jadvalda bemalol yuritayotgan bo'lsa, CRM uchun hali erta."
+    },
+    {
+     "k": "h2",
+     "text": "Buyurtmadan oldin nima tayyorlanadi: matn, surat, narxlar ro'yxati"
+    },
+    {
+     "k": "p",
+     "text": "Saytning tayyor bo'lish muddati ishlab chiquvchiga ham, sizning materiallaringizga ham bog'liq: matn va suratlar kechiksa, ish to'xtab turadi. Maslahatga quyidagilar bilan keling:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Tanitish, sotuv yoki avtomatlashtirish"
+       "t": "Xizmatlar yoki tovarlar",
+       "d": "Har biri haqida ikki-uch jumla: bu nima va kimga mo'ljallangan."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Narxlar",
+       "d": "Aniq narx yoki «…dan boshlab» shakli; narx har safar alohida hisoblansa, nimalarga bog'liqligini yozing."
       },
       {
-       "t": "Onlayn ariza, to'lov yoki bron tizimini ulang"
+       "t": "O'z suratlaringiz",
+       "d": "Ish joyi, jamoa, bajarilgan ishlar — internetdan olingan rasmlar emas."
       },
       {
-       "t": "SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Telegram bot/CRM bilan jarayonlarni avtomatlashtiring"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ko'p beriladigan savollar",
+       "d": "Mijozlar telefonda va Telegramda so'raydigan o'nta savol hamda ularning javoblari."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Sayt nimani qilmaydi va tanlashda qayerda xato qilinadi?"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "nega sayt kerak"
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt yomon xizmatni tuzatmaydi, javob bermaydigan menejerning o'rnini bosmaydi va ishga tushgan kuniyoq mijoz olib kelmaydi: unga odamlar qidiruv (SEO), reklama yoki ijtimoiy tarmoqlaringizdagi havolalar orqali keladi, qidiruvdagi natija esa bir kunda paydo bo'lmaydi. Tanlashdagi xatolar ham shundan kelib chiqadi. Birinchisi — hali sotuvi yo'q g'oya uchun katta internet-do'kon buyurtma qilish. Ikkinchisi — turli mijozlarga mo'ljallangan bir nechta xizmatni bitta landingga sig'dirish. Uchinchisi — narxni yashirish: avvalo narxni so'raydigan mijoz uni saytdan topolmasa, boshqalarga ketib qolishi mumkin. To'rtinchisi — saytni yangilamaslik: eskirgan narx va ishlamaydigan telefon raqami sayt yo'qligidan ham yomon."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u sizniki emas va Google'dan trafik bermaydi. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Instagram sahifam va Telegram kanalim bor. Sayt baribir kerakmi?",
+       "a": "Tavsiya va ijtimoiy tarmoqlar sizga yetarlicha mijoz keltirayotgan bo'lsa, shart emas. Sayt xizmatni Google yoki Yandex orqali qidirishganda, narx va shartlarni solishtirishganda kerak bo'ladi: unda ma'lumot tartib bilan turadi va lentada pastga tushib ketmaydi."
       },
       {
-       "q": "Kichik biznesga ham sayt kerakmi?",
-       "a": "Ha, ayniqsa kichik biznesga — professional sayt sizni katta raqobatchilar bilan teng ko'rsatadi."
+       "q": "Eng arzon sayt qancha turadi va qancha vaqtda tayyor bo'ladi?",
+       "a": "Innosoft Systems'da vizitka sayt va landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Korporativ sayt 8 mln so'mdan, internet-do'kon 15 mln so'mdan boshlanadi. Yakuniy summa ish hajmiga bog'liq; aniq taklifni bepul maslahatdan keyin bir kun ichida olasiz."
       },
       {
-       "q": "Saytdan qancha vaqtda foyda ko'raman?",
-       "a": "Ariza va qo'ng'iroqlar tez boshlanadi; SEO orqali barqaror oqim 2–6 oyda shakllanadi."
+       "q": "Vizitkadan boshlab, saytni keyin kengaytirsa bo'ladimi?",
+       "a": "Bo'ladi, lekin buni eng boshida aytish kerak: sayt tuzilmasi va boshqaruv paneli o'sishni hisobga olib tanlanadi. Aks holda saytni kengaytirish o'rniga qaytadan yig'ishga to'g'ri kelishi mumkin. Maslahatda bir-ikki yillik rejalaringizni ayting: filiallar, yangi xizmatlar, onlayn to'lov."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Saytni o'zim yangilab tura olamanmi?",
+       "a": "Boshqaruv paneli bo'lsa, matn, narx, surat va yangiliklarni dasturchisiz o'zgartirasiz. Boshqaruv panelli landing 12 mln so'mdan, boshqaruv panelli korporativ sayt 18 mln so'mdan boshlanadi. Narxlaringiz yilda bir-ikki marta o'zgarsa, panelsiz variant ham yetadi: o'zgartirishlar texnik qo'llab-quvvatlash doirasida kiritilishi mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
+     "k": "links",
+     "h": "Sayt turlari bo'yicha xizmatlar",
+     "items": [
+      {
+       "label": "Sayt buyurtma qilish",
+       "href": "/uz/xizmatlar/sayt-buyurtma"
+      },
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Landing sahifalar",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      }
+     ]
     },
     {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Sohalar bo'yicha yechimlar",
+     "items": [
+      {
+       "label": "Klinikalar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "Restoranlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Savdo",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Qurilish",
+       "href": "/uz/sohalar/qurilish"
+      }
+     ]
     }
    ],
    "keywords": [
     "biznesga sayt kerakmi",
-    "nega sayt kerak",
-    "biznes uchun sayt",
-    "raqamlashtirish",
-    "biznesni rivojlantirish"
+    "biznes uchun veb-sayt",
+    "sayt nima uchun kerak",
+    "qanday sayt tanlash kerak",
+    "sayt narxi Toshkent",
+    "sayt buyurtma qilish"
    ]
   },
   "ru": {
-   "title": "Зачем бизнесу сайт: цифровое присутствие в 2026 году",
-   "excerpt": "Зачем бизнесу нужен сайт? Доверие клиентов, новый канал продаж, автоматизация и конкурентное преимущество — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем бизнесу сайт: цифровое присутствие в 2026 году",
-   "metaDescription": "Зачем бизнесу нужен сайт? Доверие клиентов, новый канал продаж, автоматизация и конкурентное преимущество — что сайт даёт вашему бизнесу.",
+   "title": "Зачем бизнесу сайт и какой именно подойдёт вам?",
+   "excerpt": "Нужен ли сайт сейчас или можно подождать — это решают пять вопросов о вашем бизнесе. Визитка, лендинг, корпоративный сайт или интернет-магазин: кому что подходит и сколько стоит.",
+   "metaTitle": "Зачем бизнесу сайт: как понять, нужен ли он вам",
+   "metaDescription": "Нужен ли вашему бизнесу сайт — проверьте пятью вопросами. Визитка, лендинг, корпоративный сайт или интернет-магазин: кому что подходит, цены и сроки.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "зачем бизнесу сайт — Зачем бизнесу сайт: цифровое присутствие в 2026 году",
-   "lead": "Многие предприниматели думают «мне хватает соцсетей». Но клиент перед выбором серьёзной услуги или товара ищет компанию в Google — и не доверяет бизнесу без сайта. В этой статье мы разберём, что конкретно сайт даёт вашему бизнесу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем бизнесу сайт и какой именно подойдёт вам",
+   "lead": "Вопрос о сайте обычно возникает в одной из двух ситуаций: клиент спрашивает «а сайт у вас есть?» или конкурент оказывается в поиске выше вас. Но сайт нужен не каждому бизнесу прямо сейчас, а когда нужен — не всем один и тот же. Ниже — порядок, по которому решение принимается исходя из вашего дела: как клиент вас находит, что сравнивает, о чём спрашивает и как вы продаёте.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен бизнесу в трёх случаях: клиенты ищут вашу услугу в Google, Яндексе или на картах; перед обращением они сравнивают вас с другими; ваши сотрудники каждый день отвечают на одни и те же вопросы — о цене, адресе, графике. Тогда сайт отвечает на эти вопросы вместо вас и принимает заявку. Какой именно сайт нужен, зависит от того, как вы продаёте. Небольшому местному бизнесу, который работает по записи, хватит сайта-визитки, а одному предложению — лендинга: и тот и другой стоят от 4 млн сум и делаются за 1–2 недели. Фирме с несколькими услугами, которая работает с другими компаниями по договору, нужен корпоративный сайт: от 8 млн сум, 2–3 недели. Каталогу с оплатой и доставкой нужен интернет-магазин: от 15 млн сум, 3–4 недели. [Заказать сайт в Innosoft Systems](/ru/uslugi/zakazat-sayt) можно после бесплатной консультации: в течение дня после неё вы получаете конкретное предложение. Если же клиенты приходят только по рекомендациям и работы хватает, сайт может подождать."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Нужен ли сайт сейчас: пять вопросов о вашем бизнесе"
     },
     {
      "k": "p",
-     "text": "Профессиональный сайт показывает серьёзность вашего бизнеса. Когда клиент видит услуги, цены, портфолио и контакты в одном месте, ему легче принять решение. А компания без сайта в глазах многих выглядит «ненадёжной» или «маленькой». Сегодня сайт — это не визитка, а цифровое доказательство доверия."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
-    },
-    {
-     "k": "h2",
-     "text": "Канал продаж, работающий 24 часа"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не отдыхает: он принимает клиентов ночью и в выходные, собирает заявки и отвечает на вопросы. Клиент обращается к вам в удобное время, а вы видите все обращения в одной системе. Это особенно важно для занятых предпринимателей — сайт продаёт вместо вас."
-    },
-    {
-     "k": "h2",
-     "text": "Бесплатный поток клиентов из Google"
-    },
-    {
-     "k": "p",
-     "text": "Правильно настроенный сайт через SEO приносит бесплатный постоянный поток клиентов из Google. Люди ищут «ресторан рядом», «клиника в Ташкенте» и находят бизнес с сайтом. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Бесплатный поток клиентов из Google — Зачем бизнесу сайт: цифровое присутствие в 2026 году"
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт — не только инструмент презентации, он автоматизирует бизнес-процессы. Онлайн-бронирование, заказы, оплата, заявки и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает всю цепочку продаж и поддержки в единую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Конкуренция на рынке уходит в цифровые каналы. Если у конкурента есть сайт, а у вас нет, клиент уходит к нему. И наоборот, с профессиональным сайтом и SEO вы видны первыми и «перехватываете» клиента. Рано оцифровавшийся бизнес занимает лидирующие позиции в регионе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными для бизнеса страницами, а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ответ ищите в своём рабочем дне: вспомните десять-пятнадцать последних клиентов и на каждый вопрос ответьте «да» или «нет». Два «да» или больше — сайт нужен уже сейчас, вопрос только в его типе. Если «да» одно или ни одного, не торопитесь."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Ищут ли вашу услугу через поиск?",
+       "d": "Если в вашей сфере набирают запросы вроде «стоматология Чиланзар» или «установка кондиционера цена», нужна страница, которую смогут показать Google и Яндекс."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Сравнивают ли вас с другими до обращения?",
+       "d": "Если клиент, прежде чем написать, смотрит цены и работы трёх-четырёх компаний, без сайта ваших данных в этом сравнении нет."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Отвечаете ли вы каждый день вручную на одни и те же вопросы?",
+       "d": "Если клиент первым делом спрашивает «сколько стоит?», «где вы находитесь?» и «до которого часа работаете?», ответы на эти вопросы должны быть собраны на одной странице."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Остаётся ли без ответа тот, кто написал после закрытия?",
+       "d": "Форма заявки или онлайн-запись помогает не потерять обращение, которое пришло вечером или в выходной."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Проверяют ли вашу компанию перед договором?",
+       "d": "Корпоративные клиенты просят реквизиты, список услуг и выполненные работы; удобнее дать одну ссылку, чем каждый раз отправлять файлы."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Когда сайт может подождать?"
+    },
+    {
+     "k": "p",
+     "text": "Отложить сайт — верное решение в трёх случаях. Первый: клиенты приходят только по рекомендациям, и их вам хватает — так работает мастер с постоянными клиентами или цех, полностью загруженный двумя-тремя крупными договорами. Второй: услуги и цены у вас пока меняются каждый месяц; сначала проверьте предложение в Telegram или Instagram. Третий: на заявки некому отвечать, а сайт, на заявки с которого отвечают через два дня, себя не оправдает. А пока заполните карточку компании в Google Maps, Яндекс Картах и 2GIS: адрес, график, телефон, фотографии."
+    },
+    {
+     "k": "h2",
+     "text": "Небольшая услуга по записи: сайт-визитка"
+    },
+    {
+     "k": "p",
+     "text": "Признак: перед визитом клиент хочет знать три вещи — где вы находитесь, сколько стоит услуга и когда у вас есть свободное время. Так работают барбершоп, стоматологический кабинет, автосервис, репетитор. Им хватит сайта-визитки: услуги с ценами, фотографии работ, карта, кнопки звонка и Telegram, форма записи. Цена — от 4 млн сум, срок — 1–2 недели. Переход на корпоративный сайт оправдан, когда каждой услуге нужна отдельная страница или когда открываются филиалы."
+    },
+    {
+     "k": "h2",
+     "text": "Одно предложение и реклама: когда хватит лендинга?"
+    },
+    {
+     "k": "p",
+     "text": "Признак: сейчас вы продаёте что-то одно и собираетесь это рекламировать — один учебный курс, один жилой комплекс, сезонную услугу или новый продукт. Лендинг — одна длинная страница: предложение, для кого оно, цена, частые вопросы и форма заявки; других разделов, которые отвлекали бы человека, пришедшего по рекламе, на ней нет. Цена — от 4 млн сум, срок — 1–2 недели; вариант с админ-панелью и анимациями — от 12 млн сум."
+    },
+    {
+     "k": "h2",
+     "text": "Несколько услуг и работа по договору: корпоративный сайт"
+    },
+    {
+     "k": "p",
+     "text": "Признак: ваш клиент — другая компания, решение принимают несколько человек, и перед договором вас проверяют. Так продают строительная фирма, логистическая компания, производитель, бухгалтерская фирма. В этом случае нужен [корпоративный сайт для компании с несколькими услугами](/ru/uslugi/korporativnye-sayty): отдельная страница на каждую услугу, выполненные проекты, сведения о компании и реквизиты, форма запроса коммерческого предложения. Цена — от 8 млн сум, срок — 2–3 недели; вариант с админ-панелью, чтобы самим добавлять проекты и новости, — от 18 млн сум."
+    },
+    {
+     "k": "h2",
+     "text": "Каталог с оплатой и доставкой: интернет-магазин"
+    },
+    {
+     "k": "p",
+     "text": "Признак: у вас десятки или сотни товаров, клиент выбирает их сам и готов оплатить без разговора с продавцом — так продают одежду, косметику, запчасти, бытовую технику. В интернет-магазине есть каталог, корзина, оплата через Payme, Click или Uzum и условия доставки. Цена — от 15 млн сум, срок — 3–4 недели; расширенный вариант — от 30 млн сум. Если товар делают под заказ или цену каждый раз считают отдельно — мебель, окна, оптовые партии, — корзина не нужна: вам больше подойдёт корпоративный сайт с каталогом и формой запроса цены."
+    },
+    {
+     "k": "p",
+     "text": "Стартовые цены всех четырёх типов собраны [на странице цен](/ru/tseny)."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Если колеблетесь между двумя типами, начните с меньшего: полностью заполненная визитка полезнее большого сайта с наполовину пустыми разделами."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Telegram-бот и CRM: когда подключать, а когда ещё рано?"
+    },
+    {
+     "k": "p",
+     "text": "Telegram-бот нужен, когда клиент повторяет одно и то же действие: заказывает снова, спрашивает о свободном времени, хочет узнать, где его заказ. Стоимость ботов определяется по договорённости. CRM нужна, когда с заявками работают два менеджера или больше: в ней видно, кто какому клиенту ответил и какая заявка забыта. Индивидуальная CRM-система стоит от 25 млн сум и разрабатывается 1,5–3 месяца. Если все заявки спокойно ведёт один человек в одной таблице, внедрять CRM пока рано."
+    },
+    {
+     "k": "h2",
+     "text": "Что подготовить до заказа: тексты, фотографии, прайс-лист"
+    },
+    {
+     "k": "p",
+     "text": "Срок запуска зависит и от разработчика, и от ваших материалов: если тексты и фотографии задерживаются, работа стоит. На консультацию приходите с таким списком."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Презентация, продажи или автоматизация"
+       "t": "Услуги или товары",
+       "d": "По два-три предложения о каждой позиции: что это и для кого."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Цены",
+       "d": "Точная цена или формат «от …»; если цену каждый раз считают отдельно, напишите, от чего она зависит."
       },
       {
-       "t": "Подключите онлайн-заявки, оплату или бронирование"
+       "t": "Собственные фотографии",
+       "d": "Помещение, команда, выполненные работы — не картинки из интернета."
       },
       {
-       "t": "Настройте SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Автоматизируйте процессы с Telegram-ботом/CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Частые вопросы",
+       "d": "Десять вопросов, которые клиенты задают по телефону и в Telegram, и ответы на них."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Чего сайт не сделает и в чём ошибаются при выборе?"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "нужен ли сайт бизнесу"
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не исправит плохую услугу, не заменит менеджера, который не отвечает, и не приведёт клиентов в день запуска: на него приходят из поиска (SEO), по рекламе или по ссылкам из ваших соцсетей, а результат в поиске за один день не появляется. Отсюда и ошибки при выборе. Первая — заказать большой интернет-магазин под идею, у которой ещё нет продаж. Вторая — уместить в один лендинг несколько услуг для разных клиентов. Третья — спрятать цены: клиент, который первым делом спрашивает о цене и не находит её на сайте, может уйти к другим. Четвёртая — не обновлять сайт: устаревшие цены и неработающий номер телефона хуже, чем отсутствие сайта."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не ваши и не дают трафик из Google. Сайт даёт полный контроль и доверие."
+       "q": "У меня есть Instagram и Telegram-канал. Сайт всё равно нужен?",
+       "a": "Если рекомендации и соцсети приводят достаточно клиентов, не обязательно. Сайт нужен, когда услугу ищут в Google или Яндексе и сравнивают цены и условия: на нём информация расположена по порядку и не уходит вниз по ленте."
       },
       {
-       "q": "Нужен ли сайт малому бизнесу?",
-       "a": "Да, особенно малому — профессиональный сайт ставит вас наравне с крупными конкурентами."
+       "q": "Сколько стоит самый недорогой сайт и за какой срок его сделают?",
+       "a": "В Innosoft Systems сайт-визитка и лендинг стоят от 4 млн сум и делаются за 1–2 недели. Корпоративный сайт — от 8 млн сум, интернет-магазин — от 15 млн сум. Итоговая сумма зависит от объёма работ; конкретное предложение вы получаете в течение дня после бесплатной консультации."
       },
       {
-       "q": "Через сколько я увижу пользу от сайта?",
-       "a": "Заявки и звонки начинаются быстро; стабильный поток через SEO формируется за 2–6 месяцев."
+       "q": "Можно ли начать с визитки, а потом расширить сайт?",
+       "a": "Можно, но сказать об этом нужно в самом начале: структуру и админ-панель выбирают с расчётом на рост. Иначе сайт, возможно, придётся не расширять, а собирать заново. На консультации расскажите о планах на год-два: филиалы, новые услуги, онлайн-оплата."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Смогу ли я самостоятельно обновлять сайт?",
+       "a": "С админ-панелью вы меняете тексты, цены, фотографии и новости без разработчика. Лендинг с админ-панелью стоит от 12 млн сум, корпоративный сайт с админ-панелью — от 18 млн сум. Если цены у вас меняются раз-два в год, хватит варианта без панели: правки можно вносить в рамках технической поддержки."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
+     "k": "links",
+     "h": "Услуги по типам сайтов",
+     "items": [
+      {
+       "label": "Заказать сайт",
+       "href": "/ru/uslugi/zakazat-sayt"
+      },
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Лендинг",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Интернет-магазин",
+       "href": "/ru/uslugi/internet-magazini"
+      }
+     ]
     },
     {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
-    },
-    {
-     "k": "p",
-     "text": "Выделите время на анализ конкурентов: как они решили вопрос «цифровизация бизнеса», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "Решения по отраслям",
+     "items": [
+      {
+       "label": "Клиники",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "Рестораны",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Торговля",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Строительство",
+       "href": "/ru/otrasli/stroitelstvo"
+      }
+     ]
     }
    ],
    "keywords": [
     "зачем бизнесу сайт",
     "нужен ли сайт бизнесу",
-    "сайт для бизнеса",
-    "цифровизация",
-    "развитие бизнеса"
+    "какой сайт нужен бизнесу",
+    "сколько стоит сайт",
+    "заказать сайт в Ташкенте",
+    "сайт или Instagram"
    ]
   },
   "en": {
-   "title": "Why a business needs a website: digital presence in 2026",
-   "excerpt": "Why does a business need a website? Customer trust, a new sales channel, automation and a competitive edge — what a website gives your business.",
-   "metaTitle": "Why a business needs a website: digital presence in 2026",
-   "metaDescription": "Why does a business need a website? Customer trust, a new sales channel, automation and a competitive edge — what a website gives your business.",
+   "title": "Why does a business need a website, and which kind fits yours?",
+   "excerpt": "Five questions about your own business show whether you need a website now or can wait, and which type fits: business-card site, landing page, corporate site or online store.",
+   "metaTitle": "Why does a business need a website? A decision guide",
+   "metaDescription": "Does your business need a website? Check with five questions, then pick the type: business-card site, landing page, corporate site or online store.",
    "category": "Business & digital",
-   "coverAlt": "why business needs a website — Why a business needs a website: digital presence in 2026",
-   "lead": "Many entrepreneurs think \"social media is enough for me.\" But before choosing a serious service or product, a customer searches for the company on Google — and doesn't trust a business without a website. In this article we look at what exactly a website gives your business and why it's essential today.",
+   "coverAlt": "Article cover: Why does a business need a website, and which kind fits yours",
+   "lead": "The website question usually comes up when a customer asks \"do you have a website?\" or a competitor appears above you in search. But not every business needs a site right now, and not all need the same one. Here is how to decide from your own business: how customers find you, what they compare, what they ask and how you sell.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A business needs a website in three cases: customers look for your service on Google, Yandex or map apps; they compare you with others before getting in touch; and your staff answer the same questions about prices, address and opening hours every day. The site then answers those questions for you and takes the enquiry. Which site you need depends on how you sell. A small local service that works by appointment needs a business-card site, and a single offer needs a landing page: each from 4 million UZS, 1–2 weeks. A firm with several services and business clients needs a corporate site: from 8 million UZS, 2–3 weeks. A catalogue with payment and delivery needs an online store: from 15 million UZS, 3–4 weeks. [Ordering a website from Innosoft Systems](/en/services/order-website) starts with a free consultation, followed by a proposal within one day. If customers come only through recommendations and you have enough work, the site can wait."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Do you need a site now? Five questions about your business"
     },
     {
      "k": "p",
-     "text": "A professional website shows the seriousness of your business. When a customer sees services, prices, a portfolio and contacts in one place, it's easier to decide. A company without a website looks \"unreliable\" or \"small\" to many. Today a website isn't a business card but digital proof of trust."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
-    },
-    {
-     "k": "h2",
-     "text": "A sales channel that works 24 hours"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't rest: it accepts customers at night and on weekends, collects requests and answers questions. The customer reaches you at a convenient time, and you see all inquiries in one system. This matters especially for busy entrepreneurs — the website sells on your behalf."
-    },
-    {
-     "k": "h2",
-     "text": "A free flow of customers from Google"
-    },
-    {
-     "k": "p",
-     "text": "A well-configured website brings a free, steady flow of customers from Google via SEO. People search \"restaurant nearby\", \"clinic in Tashkent\" and find the business with a website. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "A free flow of customers from Google — Why a business needs a website: digital presence in 2026"
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website isn't just a presentation tool — it automates business processes. Online booking, orders, payments, requests and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole sales and support chain into a single system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Market competition is moving to digital channels. If your competitor has a website and you don't, the customer goes to them. Conversely, with a professional website and SEO you appear first and capture the customer. A business that digitizes early takes a leading position in its region."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the pages most essential for your business, then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Think of your last ten to fifteen customers and answer yes or no to each question. Two or more yes answers mean you need a site now and only the type is in question. With one or none, do not rush."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Do people search for your kind of service?",
+       "d": "Queries such as \"stomatologiya Chilonzor\" (a dentist in Chilanzar) or \"ustanovka konditsionera tsena\" (air-conditioner installation price) call for a page that Google and Yandex can show."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Are you compared with others before the first contact?",
+       "d": "If customers look at the prices and work of three or four companies before getting in touch, without a site you are missing from that comparison."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Do you answer the same questions by hand every day?",
+       "d": "If customers first ask \"how much is it?\", \"where are you?\" and \"what time do you close?\", those answers belong on one page."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Does someone who messages you after closing time go unanswered?",
+       "d": "An enquiry form or online booking helps you keep an enquiry that arrives in the evening or at the weekend."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Is your company vetted before a contract is signed?",
+       "d": "Business clients ask for company details, a list of services and completed work; one link is easier than sending files each time."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "When can a website wait?"
+    },
+    {
+     "k": "p",
+     "text": "Putting the site off is right in three cases. First: customers come only through recommendations and there are enough of them, as with a tradesperson with regular customers or a workshop booked up by two or three large contracts. Second: your services and prices still change every month; test the offer on Telegram or Instagram first. Third: there is nobody to answer enquiries, and a site that replies two days later will not pay for itself. In the meantime, fill in your listing on Google Maps, Yandex Maps and 2GIS: address, opening hours, phone number, photos."
+    },
+    {
+     "k": "h2",
+     "text": "A small service by appointment: the business-card site"
+    },
+    {
+     "k": "p",
+     "text": "The test: before visiting, the customer wants to know where you are, what the service costs and when you have a free slot. A barbershop, a dental surgery, a car repair shop and a private tutor work this way. A business-card site is enough for them: services with prices, photos of the work, a map, call and Telegram buttons, and a booking request form. It costs from 4 million UZS and takes 1–2 weeks. A corporate site is justified once each service needs its own page or you open branches."
+    },
+    {
+     "k": "h2",
+     "text": "One offer and paid advertising: when is a landing page enough?"
+    },
+    {
+     "k": "p",
+     "text": "The test: right now you sell one thing and plan to advertise it, such as one training course, one residential complex, a seasonal service or a new product. A landing page is one long page: the offer, who it is for, the price, common questions and an enquiry form, with no other sections to distract a visitor who comes from an advert. It costs from 4 million UZS and takes 1–2 weeks; the version with an admin panel and animations starts at 12 million UZS."
+    },
+    {
+     "k": "h2",
+     "text": "Several services and work under contract: the corporate site"
+    },
+    {
+     "k": "p",
+     "text": "The test: your client is another company, several people take the decision, and you are vetted before the contract is signed. A construction firm, a logistics company, a manufacturer or an accounting firm sells this way. Here you need [a corporate website for a multi-service company](/en/services/corporate-websites): a separate page for each service, completed projects, company information and legal details, and a form for requesting a quote. It costs from 8 million UZS and takes 2–3 weeks; the version with an admin panel, for adding projects and news yourself, starts at 18 million UZS."
+    },
+    {
+     "k": "h2",
+     "text": "A catalogue with payment and delivery: the online store"
+    },
+    {
+     "k": "p",
+     "text": "The test: you have dozens or hundreds of products, and customers choose them on their own and pay without talking to a salesperson, as with clothing, cosmetics, spare parts and household appliances. An online store has a catalogue, a cart, payment through Payme, Click or Uzum, and delivery terms. It costs from 15 million UZS and takes 3–4 weeks; the extended version starts at 30 million UZS. If goods are made to order or the price is calculated each time (furniture, windows, wholesale lots), skip the cart: a corporate site with a catalogue and a price request form will suit you better."
+    },
+    {
+     "k": "p",
+     "text": "The starting prices of all four types are listed on [the pricing page](/en/pricing)."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "If you hesitate between two types, start with the smaller one: a complete business-card site is more useful than a large site with half-empty sections."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Telegram bot and CRM: when to add them and when to wait"
+    },
+    {
+     "k": "p",
+     "text": "A Telegram bot is needed when customers repeat the same action: they reorder, ask about free slots or want to know where their order is. Bots are priced individually. A CRM is needed when two or more managers handle the enquiries: it shows who answered which customer and which enquiry was forgotten. A custom CRM system starts at 25 million UZS and takes 1.5–3 months. If one person comfortably keeps all the enquiries in one spreadsheet, a CRM is premature."
+    },
+    {
+     "k": "h2",
+     "text": "What to prepare before you order: texts, photos, a price list"
+    },
+    {
+     "k": "p",
+     "text": "The launch date depends on your materials as well as on the developer: when texts and photos are late, the work stands still. Bring the following to the consultation."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "Presentation, sales or automation"
+       "t": "Services or products",
+       "d": "Two or three sentences on each: what it is and who it is for."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Prices",
+       "d": "An exact price or a \"from ...\" figure; if the price is calculated each time, say what it depends on."
       },
       {
-       "t": "Connect online requests, payment or booking"
+       "t": "Your own photos",
+       "d": "The premises, the team and completed work, not pictures taken from the internet."
       },
       {
-       "t": "Set up SEO and a Google Business Profile"
-      },
-      {
-       "t": "Automate processes with a Telegram bot/CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Common questions",
+       "d": "Ten questions customers ask by phone and on Telegram, with your answers."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "What a website will not do, and where owners choose wrongly"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "website for business"
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A website will not fix a poor service, replace a manager who does not reply or bring customers on launch day: people reach it through search (SEO), advertising or links from your social media, and search results do not appear overnight. The first mistake in choosing is ordering a large online store for an idea that has no sales yet. The second is fitting several services for different customers into one landing page. The third is hiding prices: a customer who asks about the price first and cannot find it may go elsewhere. The fourth is never updating the site: outdated prices and a dead phone number are worse than no site."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it isn't yours and doesn't give Google traffic. A website gives full control and trust."
+       "q": "I have Instagram and a Telegram channel. Do I still need a website?",
+       "a": "Not necessarily, if recommendations and social media bring you enough customers. A site is needed when people search for the service on Google or Yandex and compare prices and terms: there the information stays in order and does not slide down a feed."
       },
       {
-       "q": "Does a small business need a website?",
-       "a": "Yes, especially a small one — a professional website puts you on par with large competitors."
+       "q": "What does the cheapest website cost and how long does it take?",
+       "a": "At Innosoft Systems a business-card site and a landing page start at 4 million UZS and take 1–2 weeks. A corporate site starts at 8 million UZS and an online store at 15 million UZS. The final amount depends on the scope of work; a proposal follows within one day of a free consultation."
       },
       {
-       "q": "How soon will I see benefit from a website?",
-       "a": "Requests and calls start quickly; a steady flow via SEO forms in 2–6 months."
+       "q": "Can I start with a business-card site and expand it later?",
+       "a": "Yes, but say so at the start: the structure and the admin panel are chosen with growth in mind. Otherwise the site may have to be rebuilt rather than extended. At the consultation, describe your plans for the next year or two: branches, new services, online payment."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Will I be able to update the site myself?",
+       "a": "With an admin panel you can change texts, prices, photos and news without a developer. A landing page with an admin panel starts at 12 million UZS, a corporate site with one at 18 million UZS. If your prices change once or twice a year, a version without a panel is enough: changes can be made as part of technical support."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
+     "k": "links",
+     "h": "Services by site type",
+     "items": [
+      {
+       "label": "Order a website",
+       "href": "/en/services/order-website"
+      },
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      }
+     ]
     },
     {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Solutions by industry",
+     "items": [
+      {
+       "label": "Clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "Restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Construction",
+       "href": "/en/industries/construction"
+      }
+     ]
     }
    ],
    "keywords": [
-    "why business needs a website",
-    "website for business",
-    "digital transformation",
-    "business growth",
-    "do i need a website"
+    "why a business needs a website",
+    "does my business need a website",
+    "which type of website do I need",
+    "website cost in Uzbekistan",
+    "order a website in Tashkent"
    ]
   }
  }

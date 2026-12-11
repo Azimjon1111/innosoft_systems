@@ -6,872 +6,566 @@
   "en": "why-cleaning-company-needs-a-website"
  },
  "date": "2026-05-26",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Tozalash (klining) xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Tozalash (klining) xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Tozalash (klining) xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Tozalash (klining) xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn buyurtma va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Klining kompaniyasiga nega sayt kerak? Landingda nimalar bo'lishi kerak",
+   "excerpt": "Klining mijozi narxni, tozalashga nima kirishini va uyga kim kelishini tez bilmoqchi bo'ladi. Klining kompaniyasi landingini bloklar bo'yicha ko'rib chiqamiz: tarkibi, narxi va xatolar.",
+   "metaTitle": "Klining kompaniyasiga nega sayt kerak: landing",
+   "metaDescription": "Klining kompaniyasi landingida nima bo'lishi kerak: xizmatlar, narx kalkulyatori, kafolatlar va ariza shakli. Kerakli integratsiyalar, narx, muddat va xatolar.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Tozalash (klining) xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Tozalash (klining) xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"tozalash xizmati Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Tozalash (klining) xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Klining kompaniyasiga nega sayt kerak? Landingda nimalar bo'lishi kerak",
+   "lead": "Klining biror sabab bilan buyurtma qilinadi: ta'mir tugadi, ijarachi chiqib ketdi, ofisga doimiy pudratchi kerak. Odam bir nechta kompaniyani ketma-ket ochadi va narxi bilan shartlarini bir daqiqada tushungan joyiga ariza qoldiradi. Quyida klining kompaniyasi sahifasida nimalar bo'lishi kerakligi bloklar bo'yicha ko'rib chiqilgan: tashrif arizaga aylanishi uchun nima zarur va bunday sahifa nimaga qodir emas.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Klining kompaniyasiga sayt reklama yoki qidiruvdan kelgan odam ariza qoldirishi uchun kerak. Tozalash xizmatini izlayotgan odam uch narsani tez bilmoqchi bo'ladi: uning uyi yoki ofisi uchun bu taxminan qancha turadi, narxga nima kiradi va uyga kim keladi. Bularning hammasi bitta sahifaga sig'adi, shuning uchun ko'p hollarda [klining kompaniyasi uchun landing sahifa](/uz/xizmatlar/lending-saytlar) yetarli: xizmatlar ro'yxati, narx kalkulyatori, o'z obyektlaringizda olingan «oldin va keyin» suratlari, kafolatlar va qisqa ariza shakli bilan. Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; boshqaruv paneli va animatsiyali varianti 12 mln so'mdan boshlanadi. Har bir xizmat turi bo'yicha qidiruvda alohida ko'rinmoqchi bo'lsangiz, 8 mln so'mdan boshlanadigan korporativ sayt o'rinliroq. Landing mijozni o'zi olib kelmaydi: unga reklama yoki boshqa manbalardan tashrif kerak, takroriy buyurtmalar esa ish sifatiga bog'liq."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Mijoz klining kompaniyasini qanday qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Klining odatda aniq vaziyatda kerak bo'ladi: ta'mir tugadi, mehmon kutilyapti, ijarachi chiqib ketdi, ofisni muntazam tozalash kerak. Odam qidiruvga «uy tozalash xizmati Toshkent», «ta'mirdan keyin tozalash narxi», «divanni kimyoviy tozalash», «ofis tozalash xizmati» deb yozadi. Shuning uchun bu sohada qidiruv reklamasi o'rinli: [Google Ads'dagi kontekst reklama](/uz/xizmatlar/kontekst-reklama) aynan shunday so'rovlar bo'yicha ko'rsatiladi va odamni to'g'ridan-to'g'ri landingga olib keladi. Instagram va Telegramda «oldin va keyin» videolari ko'rgazmali chiqadi, e'lonlar saytlari va xaritalardagi profil ham ariza olib kelishi mumkin."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi ekran: qaysi xizmat, qaysi hududda va narx qanchadan boshlanadi"
+    },
+    {
+     "k": "p",
+     "text": "Landingga kirgan odam dastlabki soniyalardayoq to'g'ri joyga kelganini tushunishi kerak. Birinchi ekranda nima qilishingiz («Toshkentda uy va ofislarni tozalash»), boshlang'ich narx yoki uning qanday hisoblanishi, qaysi tumanlarga borishingiz va qanchalik tez kela olishingiz yoziladi. Yonida bitta tugma — «Narxni hisoblash» yoki «Ariza qoldirish» — va bosilganda qo'ng'iroq boshlanadigan telefon raqami turadi. Xonadonlar va korporativ mijozlar uchun taklif har xil, shuning uchun ularni boshidanoq ikki yo'nalishga ajratgan ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Xizmatlar va kalkulyator: tozalashga nima kiradi va u qancha turadi"
+    },
+    {
+     "k": "p",
+     "text": "Tozalashdagi tushunmovchilik ko'pincha «bu narxga kirarmidi?» degan savoldan boshlanadi. Shuning uchun har bir tozalash turi yonida aniq ro'yxat turishi kerak: nima qilinadi va qaysi ishlar uchun alohida haq olinadi. Shu ro'yxat keyin ishni qabul qilishda ham asos bo'ladi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Muntazam tozalash",
+       "d": "Chang artish, pol yuvish, hammom va oshxona yuzalari; necha kishi keladi va taxminan qancha vaqt ketadi."
       },
       {
-       "t": "Onlayn buyurtma va narxlar — mijoz uchun qulaylik"
+       "t": "To'liq (general) tozalash",
+       "d": "Muntazam tozalashga qo'shimcha: derazalar, mebel ichi, kafel choklari, qo'l yetishi qiyin joylar."
       },
       {
-       "t": "Google'da \"tozalash xizmati Toshkent\" bo'yicha topilish"
+       "t": "Ta'mirdan keyingi tozalash",
+       "d": "Qurilish changi, bo'yoq va yelim izlari; qurilish chiqindisini olib chiqish narxga kiradimi-yo'qmi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Yumshoq mebel va gilamlarni kimyoviy tozalash",
+       "d": "Narx nimaga qarab hisoblanadi — o'rindiqlar soni yoki kvadrat metr — va qurishiga qancha vaqt ketadi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Ofis va tijorat binolari",
+       "d": "Shartnoma va jadval asosida; pul o'tkazish yo'li bilan to'lov va hisobot hujjatlari."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
      "k": "p",
-     "text": "Tozalash (klining) xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Narx kalkulyatori — klining kompaniyasi landingining eng foydali bloklaridan biri. Mijoz maydonni kiritadi, tozalash turini tanlaydi, qo'shimcha ishlarni belgilaydi (derazalar, balkon, muzlatkich yoki pech ichi) va taxminiy summani ko'radi. Kalkulyator formulasini siz berasiz: bir kvadrat metr narxi, eng kam buyurtma summasi va qo'shimcha ishlar narxi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Muhim",
+     "text": "Kalkulyatordagi summa yonida uning taxminiy ekanini va yakuniy narx obyekt joyida ko'rilgandan keyin tasdiqlanishini yozing. Saytda bir narx, joyida boshqa narx aytilsa, mijoz buni aldov deb qabul qiladi."
     },
     {
      "k": "h2",
-     "text": "Onlayn buyurtma va narxlar — mijoz uchun qulaylik"
+     "text": "Ishonch bloki: uyga kim keladi va nimaga javobgar"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn buyurtma va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Klining mijozi notanish odamlarni uyiga kiritadi, shuning uchun narxdan keyingi savol — ishonch. Landingda jamoaning haqiqiy suratlari ko'rsatiladi, xodimlar qanday tanlanishi, qanday vositalar va uskunalar ishlatilishi aytiladi. Kafolatlar aniq bo'lishi kerak: ish mijozga yoqmasa, nima qilasiz va biror narsa shikastlansa, kim javob beradi. «Oldin va keyin» suratlari faqat o'z obyektlaringizda olinadi va mijozning roziligi bilan joylanadi. Sharhlar uchun xaritalardagi profilingizga havola bering: u yerda mijoz ularni mustaqil manbada o'qiydi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"tozalash xizmati Toshkent\" bo'yicha topilish"
+     "text": "Ariza shakli: buyurtma menejerga qanday yetib boradi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"tozalash xizmati Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Shakl qisqa bo'lsin: ism, telefon, tozalash turi va qulay kun. Maydon va manzilni menejer telefonda aniqlashtiradi. Ariza Telegram bot orqali menejerlar guruhiga darhol kelishi mumkin; bot narxi kelishuv asosida belgilanadi. Bu muhim: klining izlayotgan odam odatda bir nechta kompaniyaga yozadi va birinchi bo'lib javob berganining imkoniyati ko'proq. Google Analytics yoki Yandex Metrika qaysi reklama ariza olib kelayotganini ko'rsatadi. Onlayn to'lov (Payme, Click, Uzum) shart emas: odatda ish qabul qilingandan keyin to'lanadi, uni oldindan to'lov olsangizgina ulash o'rinli. CRM tizimi bir nechta brigada va kuniga o'nlab ariza bo'lganda kerak bo'ladi; u 25 mln so'mdan boshlanadi. Savat va mijoz kabineti klining landingiga kerak emas."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn buyurtma va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Tozalash (klining) xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn buyurtma va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Tozalash (klining) xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Klining kompaniyalari saytlarida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Narx umuman ko'rsatilmagan",
+       "d": "«Narx kelishiladi» degan yozuvni ko'rgan odam narxi yozilgan kompaniyaga o'tib ketadi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Internetdan olingan «oldin va keyin» suratlari",
+       "d": "Bunday suratni mijoz boshqa saytlarda ham ko'rgan bo'lishi mumkin."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Xizmatga nima kirishi yozilmagan",
+       "d": "Ishni qabul qilishda tortishuv chiqadi: mijoz derazalar ham yuviladi deb o'ylagan."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Xizmat ko'rsatiladigan hudud yozilmagan",
+       "d": "Shahar chetidan yoki viloyatdan yozgan mijozga rad javobi beriladi, vaqt esa ketib bo'lgan."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn buyurtma va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn buyurtma va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Klining kompaniyasi uchun landing qancha turadi"
     },
     {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
+     "text": "Landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; yakuniy narx bloklar soni va kalkulyatorning murakkabligiga bog'liq. Narx va aksiyalarni o'zingiz o'zgartirib turmoqchi bo'lsangiz, boshqaruv paneli va animatsiyali variant mos keladi: 12 mln so'mdan. Xizmatlaringiz ko'p bo'lsa va ularning har biri — ta'mirdan keyingi tozalash, mebelni kimyoviy tozalash, ofislar — qidiruvda o'z sahifasi bilan chiqishini istasangiz, korporativ sayt kerak: 8 mln so'mdan, 2–3 hafta. Reklama byudjeti bu narxlarga kirmaydi. Tafsilotlar [landing va saytlar narxi](/uz/narxlar) sahifasida. Innosoft Systems bepul maslahat beradi va undan keyin bir kun ichida aniq taklif yuboradi."
     },
     {
      "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+     "text": "Landing klining kompaniyasi uchun nimani qilib bermaydi"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
+     "text": "Landing tashrifni arizaga aylantiradi, lekin tashrifni o'zi olib kelmaydi: reklama to'xtasa, arizalar ham kamayadi. Bitta sahifa qidiruvda birdaniga ko'p so'rov bo'yicha ko'tarila olmaydi — buning uchun alohida sahifalar va SEO kerak. Takroriy buyurtmalar va tavsiyalar saytga emas, tozalash sifatiga va xodimlarning muomalasiga bog'liq. Yolg'iz yoki bitta brigada bilan ishlasangiz va jadvalingiz tanishlar tavsiyasi bilan to'lib turgan bo'lsa, sayt bilan hozircha shoshilmasangiz ham bo'ladi: avval qo'shimcha buyurtmalarni bajara oladigan odamlarni toping."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Klining kompaniyasi egalari beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Tozalash (klining) xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn buyurtma va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Klining uchun landing yetarlimi yoki to'liq sayt kerakmi?",
+       "a": "Boshlash uchun landing yetarli: u reklama yoki Instagramdan kelgan odamga narx va shartlarni ko'rsatadi va arizani qabul qiladi. Xizmatlar ko'p bo'lsa va ularning har biri bo'yicha qidiruvdan mijoz olmoqchi bo'lsangiz, har bir xizmat uchun alohida sahifasi bor korporativ sayt kerak bo'ladi. Landingdan boshlab, keyinroq kengaytirish mumkin."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"tozalash xizmati Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Klining kompaniyasi uchun sayt qancha turadi?",
+       "a": "Landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi, boshqaruv paneli va animatsiyali varianti 12 mln so'mdan boshlanadi. Bir nechta xizmat sahifasiga ega korporativ sayt 8 mln so'mdan boshlanadi. Aniq narx maslahatdan keyin aytiladi: u bloklar soni va kalkulyatorning murakkabligiga bog'liq."
       },
       {
-       "q": "Saytda onlayn buyurtma va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn buyurtma va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Har bir obyekt har xil bo'lsa, saytda narx yozish kerakmi?",
+       "a": "Kerak. Aniq summa o'rniga hisoblash tartibini ko'rsating: bir kvadrat metr narxi, eng kam buyurtma summasi va qo'shimcha ishlar narxi. Kalkulyator shu asosda taxminiy summani chiqaradi, yakuniy narxni esa menejer obyekt tafsilotlarini aniqlashtirgach tasdiqlaydi. Narx umuman bo'lmasa, odam ariza qoldirmay chiqib ketishi mumkin."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Korporativ mijozlar uchun alohida sahifa kerakmi?",
+       "a": "Ofis va tijorat binolarini tozalasangiz — ha, hech bo'lmaganda alohida blok kerak. Tashkilotni boshqa narsalar qiziqtiradi: shartnoma, jadval, pul o'tkazish yo'li bilan to'lov, hisobot hujjatlari, doimiy mas'ul xodim. Bu ma'lumot xonadonlar uchun taklif bilan aralashib ketsa, ikkala mijoz ham o'ziga keragini topa olmaydi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+     "k": "links",
+     "h": "Landing va reklama haqidagi sahifalar",
+     "items": [
+      {
+       "label": "Landing sahifa yaratish",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Kontekst reklama",
+       "href": "/uz/xizmatlar/kontekst-reklama"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Tozalash (klining) xizmati uchun sayt",
-    "Tozalash (klining) xizmati sayt yasash",
-    "Tozalash (klining) xizmati veb-sayt",
-    "tozalash xizmati Toshkent",
-    "Tozalash (klining) xizmati SEO"
+    "klining kompaniyasiga sayt kerakmi",
+    "klining kompaniyasi uchun sayt",
+    "tozalash xizmati uchun landing",
+    "klining sayti narxi",
+    "uy tozalash xizmati sayti"
    ]
   },
   "ru": {
-   "title": "Зачем сайт клининговой компании? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт клининговой компании? Доверие клиентов, онлайн-заказ и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт клининговой компании? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт клининговой компании? Доверие клиентов, онлайн-заказ и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем клининговой компании сайт? Что должно быть на лендинге",
+   "excerpt": "Клиент клининга хочет быстро узнать, сколько стоит уборка, что в неё входит и кто придёт в дом. Разбираем по блокам лендинг клининговой компании, его стоимость и типичные ошибки.",
+   "metaTitle": "Зачем клининговой компании сайт: блоки лендинга",
+   "metaDescription": "Что должно быть на лендинге клининговой компании: услуги, калькулятор цены, гарантии и форма заявки. Какие интеграции нужны, цены, сроки и ошибки.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт клининговой компании? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Клининговая компания» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «клининг Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт клининговой компании и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем клининговой компании сайт? Что должно быть на лендинге",
+   "lead": "Клининг заказывают по случаю: закончился ремонт, съехал арендатор, офису нужен постоянный подрядчик. Человек открывает сайты нескольких компаний подряд и оставляет заявку там, где за минуту понял цену и условия. Ниже — разбор по блокам: что должно быть на странице клининговой компании, чтобы посещение стало заявкой, и чего такая страница сделать не может.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен клининговой компании, чтобы превращать в заявку человека, который пришёл из рекламы или поиска. Тот, кто ищет уборку, хочет быстро узнать три вещи: сколько это примерно стоит для его квартиры или офиса, что входит в цену и кто придёт в дом. Всё это помещается на одной странице, поэтому в большинстве случаев достаточно [лендинга для клининговой компании](/ru/uslugi/lending-sayty): со списком услуг, калькулятором цены, фото «до и после» с ваших объектов, гарантиями и короткой формой заявки. В Innosoft Systems лендинг стоит от 4 млн сум и делается за 1–2 недели; вариант с панелью управления и анимацией — от 12 млн сум. Если вы хотите отдельно показываться в поиске по каждому виду услуг, уместнее корпоративный сайт от 8 млн сум. Сам лендинг клиентов не приводит: ему нужны посетители из рекламы или других источников, а повторные заказы зависят от качества работы."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как клиент ищет клининговую компанию"
+    },
+    {
+     "k": "p",
+     "text": "Клининг обычно нужен в конкретной ситуации: закончился ремонт, ждут гостей, съехал арендатор, офису нужна регулярная уборка. Человек пишет в поиске: «уборка квартир Ташкент», «уборка после ремонта цена», «химчистка дивана на дому», «клининг офисов». Поэтому в этой сфере уместна поисковая реклама: [контекстная реклама в Google Ads](/ru/uslugi/kontekstnaya-reklama) показывается именно по таким запросам и приводит человека прямо на лендинг. В Instagram и Telegram наглядно смотрятся видео «до и после»; заявки могут давать также сайты объявлений и профиль на картах."
+    },
+    {
+     "k": "h2",
+     "text": "Первый экран: какая услуга, в каком районе и от какой цены"
+    },
+    {
+     "k": "p",
+     "text": "Человек, попавший на лендинг, должен в первые же секунды понять, что пришёл по адресу. На первом экране написано, что вы делаете («Уборка квартир и офисов в Ташкенте»), начальная цена или принцип её расчёта, в какие районы вы выезжаете и как скоро можете приехать. Рядом — одна кнопка, «Рассчитать цену» или «Оставить заявку», и телефон, по нажатию на который начинается звонок. Предложения для квартир и для корпоративных клиентов разные, поэтому их лучше с самого начала развести по двум направлениям."
+    },
+    {
+     "k": "h2",
+     "text": "Услуги и калькулятор: что входит в уборку и сколько она стоит"
+    },
+    {
+     "k": "p",
+     "text": "Недопонимание в клининге чаще всего начинается с вопроса «а это входило в цену?» Поэтому рядом с каждым видом уборки должен стоять точный перечень: что делается и что оплачивается отдельно. Этот же перечень потом служит основой при приёмке работы."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Поддерживающая уборка",
+       "d": "Пыль, полы, ванная и кухонные поверхности; сколько человек приезжает и сколько примерно времени это занимает."
       },
       {
-       "t": "Онлайн-заказ и цены — удобство для клиента"
+       "t": "Генеральная уборка",
+       "d": "Дополнительно к поддерживающей: окна, мебель внутри, швы плитки, труднодоступные места."
       },
       {
-       "t": "Поиск в Google по запросу «клининг Ташкент»"
+       "t": "Уборка после ремонта",
+       "d": "Строительная пыль, следы краски и клея; входит ли в цену вынос строительного мусора."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Химчистка мягкой мебели и ковров",
+       "d": "Как считается цена — по числу посадочных мест или по квадратным метрам — и сколько времени сохнет изделие."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Офисы и коммерческие помещения",
+       "d": "По договору и графику; оплата перечислением и отчётные документы."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Клининговая компания» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Калькулятор цены — один из самых полезных блоков лендинга клининговой компании. Клиент вводит площадь, выбирает вид уборки, отмечает дополнительные работы (окна, балкон, холодильник или духовка изнутри) и видит примерную сумму. Формулу калькулятора задаёте вы: цена за квадратный метр, минимальная сумма заказа и стоимость дополнительных работ."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Важно",
+     "text": "Рядом с суммой в калькуляторе напишите, что она примерная, а окончательная цена подтверждается после осмотра на месте. Если на сайте одна цена, а на объекте называют другую, клиент воспринимает это как обман."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заказ и цены — удобство для клиента"
+     "text": "Блок доверия: кто придёт в дом и за что отвечает"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заказ и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Клиент клининга впускает в дом незнакомых людей, поэтому следующий после цены вопрос — доверие. На лендинге показывают настоящие фото бригады, рассказывают, как отбирают сотрудников, какими средствами и оборудованием работают. Гарантии должны быть конкретными: что вы делаете, если работа не понравилась, и кто отвечает, если что-то повреждено. Фото «до и после» берут только со своих объектов и размещают с согласия клиента. Для отзывов дайте ссылку на свой профиль на картах: там клиент читает их в независимом источнике."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «клининг Ташкент»"
+     "text": "Форма заявки: как заказ попадает к менеджеру"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «клининг Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Форма должна быть короткой: имя, телефон, вид уборки и удобный день. Площадь и адрес менеджер уточняет по телефону. Заявка может сразу приходить в группу менеджеров через Telegram-бота; стоимость бота определяется по договорённости. Это важно: тот, кто ищет клининг, обычно пишет в несколько компаний, и у той, что ответила первой, шансов больше. Google Analytics или Яндекс Метрика покажут, какая реклама даёт заявки. Онлайн-оплата (Payme, Click, Uzum) необязательна: обычно платят после приёмки работы, и подключать её стоит, только если вы берёте предоплату. CRM-система нужна, когда бригад несколько, а заявок десятки в день; она стоит от 25 млн сум. Корзина и кабинет клиента лендингу клининговой компании не нужны."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заказ и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Клининговая компания», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заказ и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Типичные ошибки сайтов клининговых компаний"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Цена не указана вообще",
+       "d": "Увидев надпись «цена договорная», человек уходит в компанию, где цена указана."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Фото «до и после» из интернета",
+       "d": "Такой снимок клиент мог видеть и на других сайтах."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Не написано, что входит в услугу",
+       "d": "При приёмке возникает спор: клиент думал, что окна тоже помоют."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Не указана зона выезда",
+       "d": "Клиенту с окраины или из области приходится отказывать, а время уже потрачено."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заказ и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заказ и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Сколько стоит лендинг для клининговой компании"
     },
     {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
+     "text": "Лендинг стоит от 4 млн сум и делается за 1–2 недели; итоговая цена зависит от числа блоков и сложности калькулятора. Если вы хотите сами менять цены и акции, подойдёт вариант с панелью управления и анимацией: от 12 млн сум. Если услуг много и вы хотите, чтобы каждая из них — уборка после ремонта, химчистка мебели, офисы — показывалась в поиске своей страницей, нужен корпоративный сайт: от 8 млн сум, 2–3 недели. Рекламный бюджет в эти цены не входит. Подробности — в разделе [со стоимостью лендингов и сайтов](/ru/tseny). Innosoft Systems консультирует бесплатно и в течение дня после разговора присылает конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
+     "text": "Чего лендинг не сделает для клининговой компании"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
+     "text": "Лендинг превращает посещение в заявку, но сам посетителей не приводит: остановилась реклама — стало меньше заявок. Одна страница не может подняться в поиске сразу по многим запросам — для этого нужны отдельные страницы и SEO. Повторные заказы и рекомендации зависят не от сайта, а от качества уборки и от того, как ведут себя сотрудники. Если вы работаете в одиночку или одной бригадой и график заполнен по рекомендациям знакомых, с сайтом пока можно не спешить: сначала найдите людей, которые смогут выполнить дополнительные заказы."
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Вопросы владельцев клининговых компаний"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт клининговой компании?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заказ и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Клинингу достаточно лендинга или нужен полноценный сайт?",
+       "a": "Для старта достаточно лендинга: он показывает цену и условия человеку, пришедшему из рекламы или Instagram, и принимает заявку. Если услуг много и вы хотите получать клиентов из поиска по каждой из них, понадобится корпоративный сайт с отдельной страницей на каждую услугу. Начать можно с лендинга, а расширить его позже."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «клининг Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для клининговой компании?",
+       "a": "Лендинг стоит от 4 млн сум и делается за 1–2 недели, вариант с панелью управления и анимацией — от 12 млн сум. Корпоративный сайт с несколькими страницами услуг стоит от 8 млн сум. Точную цену называют после консультации: она зависит от числа блоков и сложности калькулятора."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заказ и цены»?",
-       "a": "Да, мы подключим «онлайн-заказ и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли писать цены, если каждый объект разный?",
+       "a": "Нужно. Вместо точной суммы покажите принцип расчёта: цену за квадратный метр, минимальную сумму заказа и стоимость дополнительных работ. Калькулятор на этой основе выдаёт примерную сумму, а окончательную цену менеджер подтверждает, уточнив детали объекта. Если цены нет совсем, человек может уйти, не оставив заявку."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Нужна ли отдельная страница для корпоративных клиентов?",
+       "a": "Если вы убираете офисы и коммерческие помещения — да, нужен хотя бы отдельный блок. Организацию интересует другое: договор, график, оплата перечислением, отчётные документы, постоянный ответственный сотрудник. Когда эта информация смешана с предложением для квартир, ни тот, ни другой клиент не находит того, что ему нужно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Страницы о лендингах и рекламе",
+     "items": [
+      {
+       "label": "Разработка лендинга",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Контекстная реклама",
+       "href": "/ru/uslugi/kontekstnaya-reklama"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт клининговой компании",
-    "создание сайта клининговой компании",
-    "Клининговая компания сайт",
-    "клининг Ташкент",
-    "SEO клининговой компании"
+    "зачем клининговой компании сайт",
+    "сайт для клининговой компании",
+    "лендинг для клининга",
+    "сколько стоит сайт клининговой компании",
+    "сайт по уборке квартир"
    ]
   },
   "en": {
-   "title": "Why does a cleaning company need a website?",
-   "excerpt": "Why does a cleaning company need a website? Customer trust, online order and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a cleaning company need a website?",
-   "metaDescription": "Why does a cleaning company need a website? Customer trust, online order and prices, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a cleaning company need a website? What goes on the landing page",
+   "excerpt": "A cleaning client wants to know the price, what the clean includes and who will come to their home. A block-by-block look at a cleaning company's landing page, its cost and mistakes.",
+   "metaTitle": "Why a cleaning company needs a website: landing page",
+   "metaDescription": "What a cleaning company's landing page needs: services, a price calculator, guarantees and a request form. Useful integrations, prices, timeline and mistakes.",
    "category": "Business & digital",
-   "coverAlt": "Why does a cleaning company need a website?",
-   "lead": "Owners of a cleaning company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"cleaning service Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a cleaning company and why it is essential today.",
+   "coverAlt": "Article cover: Why does a cleaning company need a website? What goes on the landing page",
+   "lead": "Cleaning is ordered for a specific reason: a renovation is finished, a tenant has moved out, an office needs a regular contractor. A person opens several company sites in a row and sends a request to the one where the price and terms were clear within a minute. Below is a block-by-block breakdown of what a cleaning company's page needs to turn a visit into a request, and what such a page cannot do.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A cleaning company needs a website to turn a visitor from an advert or from search into a request. Someone looking for a cleaning service wants to find out three things quickly: roughly what it will cost for their flat or office, what the price includes and who will come to their home. All of this fits on one page, so in most cases [a landing page for a cleaning company](/en/services/landing-websites) is enough: a list of services, a price calculator, before-and-after photos from your own jobs, guarantees and a short request form. At Innosoft Systems it starts from 4 million UZS and takes 1–2 weeks; the version with an admin panel and animations starts from 12 million UZS. If you want to appear in search separately for each type of service, a corporate website from 8 million UZS is more suitable. A landing page does not bring clients by itself: it needs visitors from advertising or other sources, and repeat orders depend on the quality of the work."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How a client looks for a cleaning company"
+    },
+    {
+     "k": "p",
+     "text": "Cleaning is usually needed in a specific situation: a renovation is finished, guests are expected, a tenant has moved out, an office needs regular cleaning. The person types into search \"uy tozalash xizmati Toshkent\" (\"home cleaning service Tashkent\"), \"uborka posle remonta tsena\" (\"post-renovation cleaning price\"), or a query for sofa cleaning at home or office cleaning. Search advertising is therefore a logical fit for this business: [search ads in Google Ads](/en/services/google-ads) are shown for exactly these queries and bring the person straight to the landing page. On Instagram and Telegram, before-and-after videos work well, and classified-ad sites and a map profile can bring requests too."
+    },
+    {
+     "k": "h2",
+     "text": "First screen: which service, in which area and from what price"
+    },
+    {
+     "k": "p",
+     "text": "A person who lands on the page should understand within the first seconds that they are in the right place. The first screen says what you do (\"Flat and office cleaning in Tashkent\"), the starting price or how it is calculated, which districts you cover and how soon you can come. Next to it are a single button, \"Calculate the price\" or \"Send a request\", and a phone number that starts a call when tapped. The offers for households and for corporate clients differ, so it is better to split them into two sections from the start."
+    },
+    {
+     "k": "h2",
+     "text": "Services and calculator: what a clean includes and what it costs"
+    },
+    {
+     "k": "p",
+     "text": "Misunderstandings in cleaning most often start with the question \"was that included in the price?\" So next to each type of cleaning there should be an exact list of what is done and what is paid for separately. The same list later serves as the basis for signing off the work."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Regular cleaning",
+       "d": "Dusting, floors, the bathroom and kitchen surfaces; how many people come and roughly how long it takes."
       },
       {
-       "t": "Online order and prices — convenience for the client"
+       "t": "Deep cleaning",
+       "d": "On top of regular cleaning: windows, the inside of furniture, tile grout, hard-to-reach places."
       },
       {
-       "t": "Being found on Google for \"cleaning service Tashkent\""
+       "t": "Post-renovation cleaning",
+       "d": "Construction dust, traces of paint and glue; whether the removal of construction waste is included."
       },
       {
-       "t": "Process automation"
+       "t": "Upholstery and carpet cleaning",
+       "d": "What the price is based on, the number of seats or square metres, and how long drying takes."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Offices and commercial premises",
+       "d": "Under a contract and to a schedule; payment by bank transfer, with accounting documents."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
      "k": "p",
-     "text": "Before choosing a cleaning company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "A price calculator is one of the most useful blocks on a cleaning company's landing page. The client enters the area, chooses the type of cleaning, ticks the extras (windows, a balcony, the inside of the fridge or oven) and sees an approximate amount. You supply the formula: the price per square metre, the minimum order amount and the cost of extras."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Important",
+     "text": "Next to the amount in the calculator, state that it is approximate and that the final price is confirmed after an inspection on site. If the site shows one price and a different one is quoted on site, the client feels deceived."
     },
     {
      "k": "h2",
-     "text": "Online order and prices — convenience for the client"
+     "text": "Trust block: who comes to the home and what they are responsible for"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online order and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A cleaning client lets strangers into their home, so the next question after price is trust. The landing page shows real photos of the team and explains how staff are selected and which products and equipment are used. Guarantees must be specific: what you do if the client is not satisfied with the work, and who is responsible if something is damaged. Before-and-after photos come only from your own jobs and are published with the client's consent. For reviews, link to your map profile: there the client reads them on an independent source."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"cleaning service Tashkent\""
+     "text": "Request form: how an order reaches the manager"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"cleaning service Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The form should be short: name, phone number, type of cleaning and a convenient day. The manager confirms the area and the address by phone. A request can go straight to the managers' group through a Telegram bot; the bot is priced individually. This matters: someone looking for cleaning usually writes to several companies, and the one that answers first has a better chance. Google Analytics or Yandex Metrika shows which advert brings requests. Online payment (Payme, Click, Uzum) is optional: payment is usually made after the work is accepted, so connect it only if you take a prepayment. A CRM system is needed when there are several teams and dozens of requests a day; it starts from 25 million UZS. A cleaning company's landing page does not need a cart or a client account."
     },
     {
      "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online order and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a cleaning company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online order and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Typical mistakes on cleaning company websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "No price at all",
+       "d": "Seeing \"price negotiable\", a person moves on to a company where the price is shown."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Before-and-after photos from the internet",
+       "d": "The client may have seen the same picture on other sites."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No list of what the service includes",
+       "d": "A dispute arises at handover: the client assumed the windows would be washed too."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "The service area is not stated",
+       "d": "A client from the outskirts or the region has to be turned down, and the time has already been wasted."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online order and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online order and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "How much a landing page for a cleaning company costs"
     },
     {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
+     "text": "A landing page starts from 4 million UZS and takes 1–2 weeks; the final price depends on the number of blocks and the complexity of the calculator. If you want to change prices and special offers yourself, the version with an admin panel and animations fits: from 12 million UZS. If you have many services and want each one (post-renovation cleaning, upholstery cleaning, offices) to appear in search with its own page, you need a corporate website: from 8 million UZS, 2–3 weeks. The advertising budget is not included in these prices. Details are in the section on [the cost of landing pages and websites](/en/pricing). Innosoft Systems gives a free consultation and sends a proposal within one day of it."
     },
     {
      "k": "h2",
-     "text": "The technical side: what we choose and why"
+     "text": "What a landing page will not do for a cleaning company"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
+     "text": "A landing page turns a visit into a request, but it does not bring visitors: when the advertising stops, requests drop. One page cannot rank in search for many queries at once; that takes separate pages and SEO. Repeat orders and recommendations depend not on the site but on the quality of the cleaning and on how the staff behave. If you work alone or with one team and your schedule is full thanks to word of mouth, the website can wait for now: first find people who can carry out the extra orders."
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "Questions cleaning company owners ask"
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "Is a landing page enough for a cleaning company, or do I need a full website?",
+       "a": "A landing page is enough to start: it shows the price and terms to a visitor from an advert or Instagram and takes the request. If you want clients from search for each of many services, you will need a corporate website with a page for every service. You can start with a landing page and expand later."
+      },
+      {
        "q": "How much does a website for a cleaning company cost?",
-       "a": "The price depends on the number of pages, the \"online order and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A landing page starts from 4 million UZS and takes 1–2 weeks; the version with an admin panel and animations starts from 12 million UZS. A corporate website with several service pages starts from 8 million UZS. The exact price is given after the consultation and depends on the number of blocks and the complexity of the calculator."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"cleaning service Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Should I publish prices if every job is different?",
+       "a": "Yes. Instead of an exact amount, show how the price is calculated: the price per square metre, the minimum order amount and the cost of extras. The calculator gives an approximate amount on that basis, and the manager confirms the final price after checking the details. With no price at all, a person may leave without sending a request."
       },
       {
-       "q": "Will the site have online order and prices?",
-       "a": "Yes, we add online order and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Do I need a separate page for corporate clients?",
+       "a": "If you clean offices and commercial premises, yes, at least a separate block. An organisation cares about different things: a contract, a schedule, payment by bank transfer, accounting documents and a dedicated contact person. When this information is mixed with the offer for households, neither type of client finds what they need."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Pages on landing pages and advertising",
+     "items": [
+      {
+       "label": "Landing page development",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Google Ads",
+       "href": "/en/services/google-ads"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a cleaning company",
+    "why does a cleaning company need a website",
     "cleaning company website",
-    "cleaning service Tashkent",
-    "cleaning company SEO",
-    "cleaning company online"
+    "landing page for a cleaning service",
+    "cleaning company website cost",
+    "cleaning service website in Uzbekistan"
    ]
   }
  }

@@ -6,884 +6,527 @@
   "en": "why-hostel-needs-a-website"
  },
  "date": "2026-03-12",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Xostel biznesiga nega veb-sayt kerak?",
-   "excerpt": "Xostel uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn joy bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Xostel biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Xostel uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn joy bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima…",
+   "title": "Xostelga nega veb-sayt kerak?",
+   "excerpt": "Xostel sayti karavot narxi, yo'l ko'rsatmasi va ishlaydigan bron shakli bo'lgandagina to'g'ridan-to'g'ri bron keltiradi. Odatiy xatolar va to'g'ri tuzilma haqida.",
+   "metaTitle": "Xostelga nega sayt kerak: xatolar, sahifalar, narx",
+   "metaDescription": "Xostel saytlari qayerda xato qiladi va to'g'ri sayt nimalardan iborat: xona va karavot narxlari, yo'l, bron shakli. Vizitka sayt 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Xostel biznesiga nega veb-sayt kerak?",
-   "lead": "Xostel egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"Toshkentda xostel\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Xostel biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Xostelga nega veb-sayt kerak",
+   "lead": "Xostelingizdagi joylarning ko'pi bron platformalari orqali sotiladi va har bir bron uchun, odatda, vositachilik haqi to'laysiz. Ikkinchi marta kelayotgan mehmon, jamoasini joylashtirmoqchi bo'lgan murabbiy yoki bir oyga joy qidirayotgan talaba esa xostelingizni nomi bo'yicha qidiradi. Topgani — xaritadagi kartochka va anchadan beri yangilanmagan Instagram sahifasi. O'z saytingiz bunday mehmonlarni vositachisiz qabul qiladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Xostelga sayt to'g'ridan-to'g'ri bron olish uchun kerak: xostelni nomi bo'yicha qidirgan mehmon narxni, xonalarni va yo'lni o'z saytingizda ko'radi va so'rovni vositachisiz yuboradi. Bu ayniqsa doimiy mehmonlar, guruhlar va uzoq muddatga joylashadiganlar uchun muhim, chunki ular bilan narxni bevosita kelishish mumkin. Ko'pchilik xostellarga [xostel uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli: xona turlari va bir kecha narxi, qulayliklar, yashash qoidalari, xarita va bron so'rovi shakli, uch tilda. Innosoft Systems bunday saytni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi. Bir necha filial yoki ko'p sahifali tuzilma kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Sayt bron platformalarining o'rnini bosmaydi: birinchi marta kelayotgan sayyoh sizni ko'pincha o'sha yerdan topadi. Lekin yomon qurilgan sayt foyda bermaydi, shuning uchun odatiy xatolardan boshlaymiz."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn joy bron qilish — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"Toshkentda xostel\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi xato: xona suratlari bor, karavot narxi yo'q"
     },
     {
      "k": "p",
-     "text": "Xostel xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Xostel tanlayotgan odamning birinchi savoli — bir kecha qancha turadi. Ko'p xostel saytlarida chiroyli suratlar bor, narx o'rnida esa «qo'ng'iroq qiling» degan yozuv turadi. Mehmon qo'ng'iroq qilmaydi, narx ko'rinib turgan joyga o'tib ketadi. Narxni xona turlari bo'yicha yozing: olti o'rinli umumiy xonadagi karavot, ayollar xonasi, ikki kishilik alohida xona. Yoniga narxga nima kirishini qo'shing: nonushta, choyshab va sochiq, shkafcha, Wi-Fi. Narx mavsumga qarab o'zgarsa, boshlang'ich narxni ko'rsating va uzoq muddatga chegirma bor-yo'qligini ayting."
     },
     {
      "k": "h2",
-     "text": "Onlayn joy bron qilish — mijoz uchun qulaylik"
+     "text": "Ikkinchi xato: sayt faqat bitta tilda yozilgan"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn joy bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Xostelda bir vaqtning o'zida turli mehmonlar yashaydi: chet ellik sayyoh, imtihon topshirgani kelgan viloyatlik abituriyent, xizmat safaridagi usta. Faqat rus tilidagi saytni chet ellik tushunmaydi, faqat ingliz tilidagisi mahalliy mehmonga noqulay. Xostel sayti o'zbek, rus va ingliz tillarida bo'lishi, narx va qoidalar esa uchala versiyada bir xil turishi kerak. Tarjimani avtomatik tarjimonga ishonib topshirmang: «joylashish vaqti», «tinchlik soatlari» yoki «depozit» noto'g'ri tarjima qilinsa, mehmon bilan nizo aynan shundan boshlanadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"Toshkentda xostel\" bo'yicha topilish"
+     "text": "Uchinchi xato: «markazdamiz» deb yozilgan, yo'l ko'rsatilmagan"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"Toshkentda xostel\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "«Shahar markazida» degan so'z shaharni bilmaydigan odamga hech narsa anglatmaydi. Mehmon aeroportdan yoki vokzaldan sizgacha qanday yetib borishni bilmoqchi: qaysi metro bekati, undan necha daqiqa piyoda yuriladi, taksi haydovchisiga nima deyish kerak. Kechasi keladigan mehmonga kirish eshigining surati va yarim tundan keyin ichkariga qanday kirish haqidagi qisqa izoh ayniqsa asqotadi. Sahifaga Google Maps yoki Yandex Maps xaritasini joylang, manzilni esa nusxalab olish mumkin bo'lgan matn bilan yozing. Yaqin atrofdagi diqqatga sazovor joylarni va ulargacha bo'lgan masofani ham qo'shing: sayyoh turar joyni shunga qarab ham tanlaydi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "To'rtinchi xato: bron so'rovi javobsiz qoladi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn joy bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Xostel uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn joy bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Xostel biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Saytda «Bron qilish» tugmasi bor, lekin so'rov hech kim ochmaydigan pochta qutisiga tushadi. Mehmon javob kutmaydi va boshqa joyni band qiladi. Shaklda kelish va ketish sanalari, mehmonlar soni, xona turi va aloqa ma'lumoti bo'lsa, yetarli. So'rov administratorning Telegramiga darhol kelishi kerak; chet ellik mehmon uchun javobni elektron pochta yoki WhatsApp orqali olish imkonini ham qoldiring. Shakl ostiga odatda qancha vaqt ichida javob berishingizni yozing va shu va'dada turing."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Ogohlantirish",
+     "text": "Joylar bron platformalarida ham sotilayotgan bo'lsa, saytda tasdiqsiz, bir zumda bron qilish imkonini yoqmang. Platformada hozirgina sotilgan karavot saytda hali bo'sh ko'rinadi va bitta joy ikki mehmonga sotilib qolishi mumkin. Kichik xostel uchun so'rov va administrator tasdig'i ishonchliroq."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "To'g'ri qurilgan xostel sayti qaysi sahifalardan iborat"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn joy bron qilish yoki avtomatlashtirish"
+       "t": "Xonalar va narxlar",
+       "d": "Har bir xona turi alohida: nechta karavot bor, bir kecha narxi, haqiqiy suratlar."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Qulayliklar",
+       "d": "Oshxona, kir yuvish, konditsioner, issiq suv, yuk saqlash xonasi, shkafchalar — mehmon ularni ro'yxat bo'yicha tekshiradi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn joy bron qilish imkoniyatini ulang"
+       "t": "Yashash qoidalari",
+       "d": "Joylashish va chiqish vaqti, tinchlik soatlari, kech kelish, mehmon olib kirish mumkinmi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Qanday yetib kelish",
+       "d": "Xarita, metro va vokzaldan yo'l, kirish eshigining surati."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
+       "t": "Bron va aloqa",
+       "d": "So'rov shakli, telefon, Telegram, elektron pochta."
       },
       {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ko'p beriladigan savollar",
+       "d": "To'lov usullari, hujjatlar, ro'yxatga qo'yish, yukni saqlash."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Chet ellik mehmonlar ro'yxatga qo'yish haqida tez-tez so'raydi. Bu savolga saytda qisqa javob bering, lekin matn amaldagi tartibga mos bo'lishi kerak: uni o'zingiz tekshirib, yangilab turing."
+    },
+    {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Mehmon xostelni qayerdan topadi: bron platformalari, xaritalar, qidiruv"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Birinchi marta kelayotgan sayyoh odatda xostellarni xalqaro bron platformalarida narx va sharhlar bo'yicha solishtiradi. Mahalliy mehmon esa ko'proq qidiruvga yozadi: «Toshkentda arzon xostel», «vokzal yaqinida xostel», «Samarqandda xostel narxlari», «talabalar uchun xostel». Google Maps, Yandex Maps va 2GISdagi kartochka ham muhim: mehmon u yerda sharhlarni o'qiydi va sayt havolasini bosadi. Sayt shu yo'llarning hammasini bir nuqtaga yig'adi. Qidiruvda faqat xostel nomi bo'yicha emas, boshqa so'rovlar bo'yicha ham ko'rinish uchun sahifalar matni va tuzilishini qidiruv tizimlariga moslab tayyorlash kerak — bu [saytni SEO orqali rivojlantirish](/uz/xizmatlar/seo-xizmatlar), alohida oylik xizmat."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Xostel saytiga qaysi integratsiyalar kerak, qaysilari ortiqcha"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
+     "k": "p",
+     "text": "Zarur minimum — so'rov haqida administratorga Telegramda bildirishnoma va xarita. Mahalliy mehmonlardan oldindan to'lov olmoqchi bo'lsangiz, Payme yoki Click orqali to'lovni ulash mumkin; bu alohida kelishiladi. Bandlikni bron platformalari bilan avtomatik sinxronlash — texnik jihatdan murakkab, individual loyiha: u karavotlar ko'p bo'lib, qo'lda hisob yuritish xatolarga olib kela boshlaganda o'zini oqlaydi. Savat, shaxsiy kabinet va CRM yigirma-o'ttiz o'rinli xostelga kerak emas: ular saytni qimmatlashtiradi, mehmonga esa hech narsa bermaydi."
     },
     {
      "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Xostel sayti qancha turadi va qachon tayyor bo'ladi"
+    },
+    {
+     "k": "p",
+     "text": "Bitta binodagi xostelga vizitka sayt yetarli: 4 mln so'mdan, 1–2 hafta. Bir necha shahardagi filiallar, har bir xona uchun alohida sahifa va blog kerak bo'lsa, korporativ sayt mos keladi — 8 mln so'mdan, 2–3 hafta. Narxlarni mavsumga qarab o'zingiz o'zgartirmoqchi bo'lsangiz, boshqaruv panelli korporativ sayt 18 mln so'mdan boshlanadi. Qolgan variantlarni [narxlar sahifasida](/uz/narxlar) solishtirish mumkin. Muddat ko'pincha suratlarga bog'liq: xonalar, oshxona va hammomning kunduzgi yorug'likda olingan haqiqiy suratlari tayyor bo'lsa, ish tez ketadi. Maslahat bepul: xostelingiz haqida gaplashganimizdan so'ng Innosoft Systems bir kun ichida aniq taklif yuboradi."
+    },
+    {
+     "k": "h2",
+     "text": "Sayt xostel uchun nima qila olmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt bron platformalaridagi sharhlar va reytingning o'rnini bosmaydi: mamlakatga birinchi marta kelayotgan sayyoh ko'pincha baribir o'sha yerda tanlaydi. Yangi mehmonlar oqimini ham sayt o'zi yaratmaydi — buning uchun xaritadagi kartochka, qidiruv va tavsiyalar ishlashi kerak. Xostelingiz o'n-o'n besh o'rinli bo'lsa, platformalar orqali doim to'lib tursa va vositachilik haqi sizga og'irlik qilmasa, sayt bilan kutib tursangiz bo'ladi. U guruhlar, uzoq muddatli mehmonlar va qayta keluvchilar bilan bevosita ishlamoqchi bo'lganingizda kerak bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Xostel biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn joy bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Xostel bron platformalarida bor. Unga sayt nimaga kerak?",
+       "a": "Platforma sizni yangi mehmonga ko'rsatadi, lekin har bir bron uchun, odatda, vositachilik haqi oladi. Sayt doimiy mehmonlar, guruhlar va uzoq muddatga joylashadiganlar bilan bevosita ishlash imkonini beradi. Ular birga shunday ishlaydi: platforma xostel bilan tanishtiradi, sayt keyingi bronlarni vositachisiz qabul qiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"Toshkentda xostel\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Xostel uchun sayt qancha turadi?",
+       "a": "Xostel uchun vizitka sayt Innosoft Systems'da 4 mln so'mdan boshlanadi, muddati 1–2 hafta. Bir necha filial yoki ko'p sahifali tuzilma uchun korporativ sayt kerak: 8 mln so'mdan, boshqaruv panelli varianti 18 mln so'mdan. Yakuniy narx sahifalar soni, tillar va qo'shimcha funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda onlayn joy bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn joy bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda onlayn to'lov qabul qilish kerakmi?",
+       "a": "Shart emas. Ko'p xostellarda mehmon joylashayotganda to'laydi, sayt esa faqat bron so'rovini qabul qiladi. Oldindan to'lov guruhlar va mavsum qizg'in paytidagi bronlar uchun foydali: uni Payme yoki Click orqali ulash mumkin. Chet ellik mehmonlar uchun to'lov usulini alohida o'ylab ko'rish kerak."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Sayt uchun qanday suratlar kerak?",
+       "a": "Har bir xona turining kunduzgi yorug'likda olingan suratlari, karavot va shkafchaning yaqin kadri, oshxona, hammom, umumiy zona va ko'chadan kirish eshigi kerak bo'ladi. Suratlar hozirgi holatni ko'rsatishi lozim: mehmon joyida boshqa manzarani ko'rsa, sharhda shuni yozadi. Internetdan olingan tayyor suratlarni ishlatmang."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Xostel uchun sayt",
-    "Xostel sayt yasash",
-    "Xostel veb-sayt",
+    "xostel uchun sayt",
+    "xostel sayti yaratish",
     "Toshkentda xostel",
-    "Xostel SEO"
+    "xostelga bron qilish",
+    "vizitka sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт хостелу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт хостелу? Доверие клиентов, онлайн-бронь мест, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт хостелу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт хостелу? Доверие клиентов, онлайн-бронь мест, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем хостелу нужен сайт?",
+   "excerpt": "Сайт хостела приносит прямые брони, только если на нём есть цена за койку, маршрут и работающая форма заявки. Разбираем типичные ошибки и правильную структуру.",
+   "metaTitle": "Зачем хостелу сайт: ошибки, страницы и цена",
+   "metaDescription": "Где ошибаются сайты хостелов и из чего состоит правильный: номера и цены за койку, маршрут, форма брони. Сайт-визитка — от 4 млн сум, 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт хостелу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Хостел» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «хостел Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт хостелу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем хостелу нужен сайт",
+   "lead": "Большая часть мест в вашем хостеле продаётся через платформы бронирования, и за каждую бронь вы, как правило, платите комиссию. А гость, который едет к вам во второй раз, тренер, которому нужно разместить команду, и студент, которому нужно место на месяц, ищут вас по названию. Находят они карточку на карте и давно не обновлявшийся Instagram. Собственный сайт принимает таких гостей без посредника.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен хостелу, чтобы получать прямые брони: гость, который ищет вас по названию, видит цены, номера и маршрут на вашем сайте и отправляет заявку без посредника. Особенно это важно для постоянных гостей, групп и тех, кто заселяется надолго: с ними можно договориться о цене напрямую. Большинству хостелов подойдёт [сайт-визитка для хостела](/ru/uslugi/sayt-vizitka): типы номеров и цена за ночь, удобства, правила проживания, карта и форма заявки на трёх языках. Innosoft Systems делает такой сайт за 1–2 недели, цена — от 4 млн сум. Если у вас несколько филиалов или нужна многостраничная структура, подойдёт корпоративный сайт от 8 млн сум. Платформы бронирования сайт не заменит: турист, который едет впервые, чаще всего находит вас именно там. Но плохо сделанный сайт пользы не принесёт, поэтому начнём с типичных ошибок."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-бронь мест — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «хостел Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Первая ошибка: фотографии номеров есть, цены за койку нет"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Хостел» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Первый вопрос человека, который выбирает хостел, — сколько стоит ночь. На многих сайтах хостелов есть красивые фотографии, а вместо цены написано «звоните». Гость не звонит — он уходит туда, где цена видна. Укажите цену по типам номеров: койка в шестиместном общем номере, женский номер, отдельный двухместный. Рядом напишите, что входит в стоимость: завтрак, постельное бельё и полотенце, шкафчик, Wi-Fi. Если цена меняется по сезонам, покажите стартовую цену и напишите, есть ли скидка при долгом проживании."
     },
     {
      "k": "h2",
-     "text": "Онлайн-бронь мест — удобство для клиента"
+     "text": "Вторая ошибка: сайт написан только на одном языке"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-бронь мест» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "В хостеле одновременно живут разные гости: иностранный турист, абитуриент из области, приехавший на экзамены, мастер в командировке. Сайт только на русском не поймёт иностранец, а сайт только на английском неудобен местному гостю. Сайт хостела должен быть на узбекском, русском и английском, причём цены и правила во всех трёх версиях обязаны совпадать. Не доверяйте перевод автоматическому переводчику: если «время заезда», «тихие часы» или «депозит» переведены неверно, спор с гостем начнётся именно с этого."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «хостел Ташкент»"
+     "text": "Третья ошибка: написано «мы в центре», а как добраться — нет"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «хостел Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Слова «в центре города» ничего не говорят человеку, который города не знает. Гость хочет понять, как добраться до вас из аэропорта или с вокзала: какая станция метро, сколько минут идти пешком, что сказать таксисту. Тому, кто приезжает ночью, особенно пригодятся фотография входа и короткое пояснение, как попасть внутрь после полуночи. Поставьте на страницу карту Google Maps или Яндекс Карт, а адрес напишите текстом, чтобы его можно было скопировать. Добавьте ближайшие достопримечательности и расстояние до них: турист выбирает жильё в том числе по этому признаку."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Четвёртая ошибка: заявка на бронь остаётся без ответа"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-бронь мест», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Хостел», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-бронь мест, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Кнопка «Забронировать» на сайте есть, но заявка уходит на почту, которую никто не открывает. Гость ответа не ждёт и бронирует другое место. В форме достаточно дат заезда и выезда, числа гостей, типа номера и контакта для связи. Заявка должна сразу приходить администратору в Telegram; иностранному гостю оставьте возможность получить ответ по электронной почте или в WhatsApp. Под формой напишите, в течение какого времени вы обычно отвечаете, и держите это обещание."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Если места продаются и на платформах бронирования, не включайте на сайте мгновенную бронь без подтверждения. Койка, только что проданная на платформе, на сайте ещё будет выглядеть свободной, и одно место может достаться двум гостям. Небольшому хостелу надёжнее заявка и подтверждение администратора."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Из каких страниц состоит правильно сделанный сайт хостела"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-бронь мест или автоматизация"
+       "t": "Номера и цены",
+       "d": "Каждый тип номера отдельно: число коек, цена за ночь, настоящие фотографии."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Удобства",
+       "d": "Кухня, стирка, кондиционер, горячая вода, камера хранения, шкафчики — гость сверяется по списку."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-бронь мест»"
+       "t": "Правила проживания",
+       "d": "Время заезда и выезда, тихие часы, поздний заезд, возможность приводить гостей."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Как добраться",
+       "d": "Карта, путь от метро и вокзала, фотография входа."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
+       "t": "Бронь и контакты",
+       "d": "Форма заявки, телефон, Telegram, электронная почта."
       },
       {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Частые вопросы",
+       "d": "Способы оплаты, документы, регистрация, хранение багажа."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Иностранные гости часто спрашивают о регистрации. Ответьте на этот вопрос на сайте коротко, но текст должен соответствовать действующему порядку: проверяйте его сами и обновляйте."
+    },
+    {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Где гость находит хостел: платформы бронирования, карты, поиск"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Турист, который едет впервые, обычно сравнивает хостелы на международных платформах бронирования — по цене и отзывам. Местный гость чаще идёт в поиск: «хостел в Ташкенте недорого», «хостел рядом с вокзалом», «хостел в Самарканде цены», «хостел для студентов». Важна и карточка в Google Maps, Яндекс Картах и 2GIS: там гость читает отзывы и переходит по ссылке на сайт. Сайт сводит все эти пути в одну точку. Чтобы появляться в поиске не только по названию хостела, тексты и структуру страниц нужно готовить под поисковые системы — это [SEO-продвижение сайта](/ru/uslugi/seo-uslugi), отдельная ежемесячная услуга."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Какие интеграции нужны сайту хостела, а какие лишние"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
+     "k": "p",
+     "text": "Необходимый минимум — уведомление о заявке администратору в Telegram и карта. Если вы хотите брать предоплату с местных гостей, можно подключить оплату через Payme или Click; это обсуждается отдельно. Автоматическая синхронизация занятости с платформами бронирования — технически сложный индивидуальный проект: он оправдан, когда коек много и ручной учёт начинает приводить к ошибкам. Корзина, личный кабинет и CRM хостелу на двадцать-тридцать мест не нужны: сайт они удорожают, а гостю ничего не дают."
     },
     {
      "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сколько стоит сайт хостела и когда он будет готов"
+    },
+    {
+     "k": "p",
+     "text": "Хостелу в одном здании достаточно сайта-визитки: от 4 млн сум, 1–2 недели. Если нужны страницы филиалов в нескольких городах, отдельная страница для каждого номера и блог, подойдёт корпоративный сайт — от 8 млн сум, 2–3 недели. Хотите сами менять цены по сезонам — корпоративный сайт с админ-панелью стоит от 18 млн сум. Остальные варианты можно сравнить [на странице цен](/ru/tseny). Срок чаще всего зависит от фотографий: когда настоящие снимки номеров, кухни и санузлов, сделанные при дневном свете, готовы, работа идёт быстро. Консультация бесплатная: после разговора о вашем хостеле Innosoft Systems в течение одного дня присылает конкретное предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Чего сайт для хостела не сделает"
+    },
+    {
+     "k": "p",
+     "text": "Сайт не заменит отзывы и рейтинг на платформах бронирования: турист, который впервые едет в страну, чаще всего всё равно выбирает там. Поток новых гостей сайт сам тоже не создаст — для этого должны работать карточка на картах, поиск и рекомендации. Если у вас хостел на десять-пятнадцать мест, он постоянно заполнен через платформы и комиссия вас не тяготит, с сайтом можно подождать. Он понадобится, когда вы захотите напрямую работать с группами, с гостями на долгий срок и с теми, кто возвращается."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт хостелу?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-бронь мест» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Хостел уже есть на платформах бронирования. Зачем ему сайт?",
+       "a": "Платформа показывает вас новому гостю, но за каждую бронь, как правило, берёт комиссию. Сайт позволяет напрямую работать с постоянными гостями, группами и теми, кто заселяется надолго. Вместе они работают так: платформа знакомит с хостелом, сайт принимает следующие брони без посредника."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «хостел Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для хостела?",
+       "a": "Сайт-визитка для хостела в Innosoft Systems стоит от 4 млн сум, срок — 1–2 недели. Для нескольких филиалов или многостраничной структуры нужен корпоративный сайт — от 8 млн сум; вариант с админ-панелью — от 18 млн сум. Итоговая цена зависит от числа страниц, языков и дополнительных функций."
       },
       {
-       "q": "Будет ли на сайте «онлайн-бронь мест»?",
-       "a": "Да, мы подключим «онлайн-бронь мест» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли принимать на сайте онлайн-оплату?",
+       "a": "Не обязательно. Во многих хостелах гость платит при заселении, а сайт только принимает заявку на бронь. Предоплата полезна для групп и для броней в высокий сезон: её можно подключить через Payme или Click. Способ оплаты для иностранных гостей стоит продумать отдельно."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Какие фотографии нужны для сайта?",
+       "a": "Понадобятся снимки каждого типа номера при дневном свете, крупный план койки и шкафчика, кухня, санузел, общая зона и вход с улицы. Фотографии должны показывать нынешнее состояние: если гость увидит на месте другую картину, он напишет об этом в отзыве. Готовые снимки из интернета не используйте."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт хостелу",
-    "создание сайта хостелу",
-    "Хостел сайт",
-    "хостел Ташкент",
-    "SEO хостелу"
+    "сайт для хостела",
+    "создание сайта хостела",
+    "зачем хостелу сайт",
+    "хостел в Ташкенте",
+    "сайт-визитка цена"
    ]
   },
   "en": {
    "title": "Why does a hostel need a website?",
-   "excerpt": "Why does a hostel need a website? Customer trust, online bed booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a hostel need a website?",
-   "metaDescription": "Why does a hostel need a website? Customer trust, online bed booking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "A hostel website brings direct bookings only if it shows the price per bed, directions and a booking form that works. Typical mistakes and the right structure.",
+   "metaTitle": "Why a hostel needs a website: mistakes, pages, price",
+   "metaDescription": "Where hostel websites go wrong and what a good one contains: rooms and bed prices, directions, a booking form. A business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a hostel need a website?",
-   "lead": "Owners of a hostel often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"hostel Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a hostel and why it is essential today.",
+   "coverAlt": "Article cover: Why does a hostel need a website",
+   "lead": "Most beds in your hostel are sold through booking platforms, and as a rule you pay a commission on every booking. But a guest coming for the second time, a coach who has to accommodate a team or a student who needs a bed for a month searches for you by name. What they find is a map listing and a long-neglected Instagram page. Your own website takes these guests without a middleman.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A hostel needs a website to receive direct bookings: a guest who searches for you by name sees the prices, the rooms and the directions on your own site and sends a request without a middleman. This matters most for returning guests, groups and long stays, because with them you can agree the price directly. For most hostels [a business-card website for a hostel](/en/services/business-card-websites) is enough: room types and the price per night, facilities, house rules, a map and a booking request form, in three languages. Innosoft Systems builds such a site in 1–2 weeks, from 4 million UZS. With several branches or a multi-page structure, a corporate website from 8 million UZS fits better. A site does not replace booking platforms: a first-time traveller usually finds you there. But a badly built site brings nothing, so let us start with the typical mistakes."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online bed booking — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"hostel Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Mistake one: room photos but no price per bed"
     },
     {
      "k": "p",
-     "text": "Before choosing a hostel, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "The first question of anyone choosing a hostel is what a night costs. Many hostel sites have attractive photos and the words 'call us' where the price should be. The guest does not call; they go where the price is visible. State the price by room type: a bed in a six-bed dorm, the female dorm, a private twin room. Add what the price includes: breakfast, bed linen and a towel, a locker, Wi-Fi. If the price changes with the season, show a starting price and say whether long stays get a discount."
     },
     {
      "k": "h2",
-     "text": "Online bed booking — convenience for the client"
+     "text": "Mistake two: the site is written in one language only"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online bed booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Different guests stay in a hostel at the same time: a foreign traveller, a school-leaver from the regions who has come for entrance exams, a tradesman on a work trip. A foreigner will not understand a Russian-only site, and an English-only site is awkward for a local guest. A hostel site should be in Uzbek, Russian and English, with the same prices and rules in all three versions. Do not leave the translation to an automatic tool: if 'check-in time', 'quiet hours' or 'deposit' is translated wrongly, that is exactly where a dispute with a guest begins."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"hostel Tashkent\""
+     "text": "Mistake three: 'we are in the centre' with no directions"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"hostel Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The words 'in the city centre' mean nothing to a person who does not know the city. The guest wants to know how to reach you from the airport or the railway station: which metro station, how many minutes on foot, what to tell the taxi driver. For someone arriving at night, a photo of the entrance and a short note on how to get in after midnight are especially useful. Embed a Google Maps or Yandex Maps map and write the address as text so that it can be copied. Add the nearest sights and the distance to them: travellers choose accommodation partly by this."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Mistake four: a booking request that nobody answers"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online bed booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a hostel that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online bed booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "The site has a 'Book' button, but the request lands in an inbox nobody opens. The guest does not wait and books elsewhere. The form needs only the arrival and departure dates, the number of guests, the room type and contact details. The request should reach the administrator on Telegram at once; for foreign guests, leave the option of a reply by email or WhatsApp. Under the form, state how quickly you usually reply, and keep that promise."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Warning",
+     "text": "If your beds are also sold on booking platforms, do not switch on instant booking without confirmation on the site. A bed just sold on a platform will still look free on the site, and one bed may be sold to two guests. For a small hostel, a request plus the administrator's confirmation is safer."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "The pages of a well-built hostel website"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online bed booking or automation"
+       "t": "Rooms and prices",
+       "d": "Each room type separately: the number of beds, the price per night, real photos."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Facilities",
+       "d": "Kitchen, laundry, air conditioning, hot water, luggage storage, lockers: guests check them against their own list."
       },
       {
-       "t": "Add online bed booking on the website or in a Telegram bot"
+       "t": "House rules",
+       "d": "Check-in and check-out times, quiet hours, late arrival, whether visitors are allowed."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "How to get here",
+       "d": "A map, the route from the metro and the railway station, a photo of the entrance."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
+       "t": "Booking and contact details",
+       "d": "A request form, phone, Telegram, email."
       },
       {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Frequently asked questions",
+       "d": "Payment methods, documents, registration, luggage storage."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Foreign guests often ask about registration. Answer this briefly on the site, but the text must match the current procedure, so check it yourself and keep it up to date."
+    },
+    {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Where guests find a hostel: booking platforms, maps and search"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "A first-time traveller usually compares hostels on international booking platforms by price and reviews. A local guest more often searches: 'Toshkentda arzon xostel' (a cheap hostel in Tashkent), 'khostel ryadom s vokzalom' (a hostel near the railway station), 'hostel in Samarkand price'. The listing on Google Maps, Yandex Maps and 2GIS matters too: guests read reviews there and click through to the site. The site brings all these routes to one place. To appear in search for more than the hostel's name, the page text and structure need [search engine optimisation for the site](/en/services/seo-services), which is a separate monthly service."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "Which integrations a hostel site needs and which are unnecessary"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
+     "k": "p",
+     "text": "The bare minimum is a Telegram notification that delivers requests to the administrator, and a map. If you want to take a prepayment from local guests, payment through Payme or Click can be added; this is agreed separately. Automatic synchronisation of availability with booking platforms is a technically complex, individually priced project: it pays off when there are many beds and manual tracking starts to cause errors. A cart, a client account and a CRM are not needed for a hostel with twenty or thirty beds: they make the site more expensive and give the guest nothing."
     },
     {
      "k": "h2",
-     "text": "Common questions"
+     "text": "What a hostel website costs and when it will be ready"
+    },
+    {
+     "k": "p",
+     "text": "For a hostel in one building a business-card site is enough: from 4 million UZS, 1–2 weeks. Branches in several cities, a separate page for each room and a blog call for a corporate website: from 8 million UZS, 2–3 weeks. If you want to change prices by season yourself, a corporate site with an admin panel starts from 18 million UZS. You can compare the other options on [the pricing page](/en/pricing). The timeline mostly depends on photos: when real daylight pictures of the rooms, kitchen and bathrooms are ready, the work moves quickly. The consultation is free: after a conversation about your hostel, Innosoft Systems sends a proposal within one day."
+    },
+    {
+     "k": "h2",
+     "text": "What a website will not do for a hostel"
+    },
+    {
+     "k": "p",
+     "text": "A site does not replace reviews and ratings on booking platforms: a traveller visiting the country for the first time will most often still choose there. Nor does a site create a flow of new guests by itself; for that, the map listing, search and recommendations have to work. If your hostel has ten to fifteen beds, is always full through the platforms and the commission does not trouble you, the site can wait. It becomes useful when you want to work directly with groups, long-stay guests and returning visitors."
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "The hostel is already on booking platforms. Why does it need a website?",
+       "a": "A platform shows you to a new guest but, as a rule, takes a commission on every booking. A site lets you work directly with returning guests, groups and long stays. The two work together: the platform introduces the hostel, and the site takes the next bookings without a middleman."
+      },
+      {
        "q": "How much does a website for a hostel cost?",
-       "a": "The price depends on the number of pages, the \"online bed booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A business-card site for a hostel at Innosoft Systems starts from 4 million UZS and takes 1–2 weeks. Several branches or a multi-page structure need a corporate website from 8 million UZS, or from 18 million UZS with an admin panel. The final price depends on the number of pages, languages and extra features."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"hostel Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Should the site accept online payment?",
+       "a": "Not necessarily. In many hostels the guest pays on arrival and the site only takes the booking request. A prepayment is useful for groups and for bookings in the high season: it can be set up through Payme or Click. The payment method for foreign guests should be thought through separately."
       },
       {
-       "q": "Will the site have online bed booking?",
-       "a": "Yes, we add online bed booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "What photos does the site need?",
+       "a": "You will need daylight pictures of each room type, a close-up of a bed and a locker, the kitchen, the bathroom, the common area and the street entrance. The photos must show the hostel as it is now: if a guest finds something different on arrival, that is what the review will say. Do not use stock pictures from the internet."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a hostel",
     "hostel website",
-    "hostel Tashkent",
-    "hostel SEO",
-    "hostel online"
+    "website for a hostel in Uzbekistan",
+    "hostel direct booking website",
+    "hostel in Tashkent",
+    "business-card website price"
    ]
   }
  }

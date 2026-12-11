@@ -6,884 +6,479 @@
   "en": "why-nail-studio-needs-a-website"
  },
  "date": "2026-06-03",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Manikür studiyasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Manikür studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, ustaga onlayn yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Manikür studiyasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Manikür studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, ustaga onlayn yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Manikyur studiyasiga nega veb-sayt kerak?",
+   "excerpt": "Mijoz manikyur studiyasini qanday tanlaydi va sayt har qadamda nima qiladi: narxlar, usta ishlari, sterilizatsiya, bo'sh vaqtga yozilish. Vizitka sayt 4 mln so'mdan.",
+   "metaTitle": "Manikyur studiyasiga nega sayt kerak?",
+   "metaDescription": "Manikyur studiyasi saytida nima bo'lishi kerak: xizmatlar narxi, ustalar ishlari, sterilizatsiya tartibi va onlayn yozilish. Vizitka sayt 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Manikür studiyasi biznesiga nega veb-sayt kerak?",
-   "lead": "Manikür studiyasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"manikür Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Manikür studiyasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Manikyur studiyasiga nega veb-sayt kerak",
+   "lead": "Juma kuni kechqurun mijozingizning tirnog'i sindi, ertaga esa u to'yga borishi kerak. U direktingizga yozadi, siz esa shu payt boshqa mijoz bilan bandsiz. Javobingiz bir soatdan keyin boradi, bu orada u xaritadan boshqa studiyani topib, yozilib ham bo'ladi. Quyida manikyur studiyasi mijozining ehtiyoj paydo bo'lgan paytdan keyingi tashrifgacha bo'lgan yo'lini ko'rib chiqamiz va har bir qadamda sayt usta o'rniga qaysi savolga javob berishini ko'rsatamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Manikyur studiyasiga sayt usta band bo'lgan paytda mijozning savollariga javob berish va uni bo'sh vaqtga yozish uchun kerak. Mijoz yozilishdan oldin to'rt narsani bilmoqchi bo'ladi: qoplamali manikyur qancha turadi, usta qanday ishlaydi, asboblar qanday sterilizatsiya qilinadi va qaysi kuni, soat nechada bo'sh vaqt bor. Instagramda bu ma'lumotlar lenta, saqlangan storislar va direkt orasida sochilib yotadi, saytda esa bir joyda turadi. Ikkitadan to'rttagacha ustasi bor studiyaga [manikyur studiyasi uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli: Innosoft Systems'da u 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir necha filial yoki o'quv kurslari bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Sayt Instagramdagi ishlar lentasining o'rnini bosmaydi — u lentani ko'rib qiziqqan odamni yozilishgacha olib boradi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Ustaga onlayn yozilish — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"manikür Toshkent\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Tirnoq sindi yoki bayram yaqin: mijoz manikyur studiyasini qayerdan qidiradi?"
     },
     {
      "k": "p",
-     "text": "Manikür studiyasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Manikyur uchun odatda uyga yoki ishxonaga yaqin joy tanlanadi, shuning uchun qidiruv ko'pincha xaritadan boshlanadi: Google Maps, Yandex Maps va 2GIS. Qidiruvga «manikyur Chilonzor», «gel-lak narxi Toshkent», «manikyur pedikyur yaqin atrofda» deb yozishadi. Ikkinchi yo'l — Instagram: odam dugonasining tirnog'ini ko'rib, ustaning sahifasini so'raydi. Doimiy mijozlar esa Telegram orqali yozilishga o'rganib qolgan. Xaritadagi profilda sayt manzili uchun joy bor; u bo'sh tursa yoki faqat Instagramga olib borsa, shoshib turgan odam narx va bo'sh vaqtni topguncha boshqa studiyaga o'tib ketishi mumkin."
     },
     {
      "k": "h2",
-     "text": "Ustaga onlayn yozilish — mijoz uchun qulaylik"
+     "text": "Usta ishlari: Instagram lentasi va saytdagi galereya bir-birini qanday to'ldiradi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi ustaga onlayn yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Yangi ishlar har kuni Instagramga joylanadi va shunday qolishi kerak — sayt lentani takrorlamaydi. Saytda har bir ustaning o'z sahifasi bo'ladi: ismi, surati, qaysi texnikada ishlashi (apparatli manikyur, uzaytirish, murakkab dizayn) va o'zi bajargan o'n-o'n besh ish. Mijoz uchun bu muhim: studiyaning umumiy lentasida qaysi ishni kim qilgani ko'rinmaydi, u esa o'ziga yoqqan dizaynni qilgan ustaga yozilmoqchi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"manikür Toshkent\" bo'yicha topilish"
+     "text": "«Gel-lak bilan qancha bo'ladi?» — narxlar sahifasiga nima yoziladi?"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"manikür Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Direktda eng ko'p beriladigan savollardan biri — narx haqida. Unga saytda surat emas, matn ko'rinishida javob bering: suratdagi narxni telefon ekranida kattalashtirib o'qishga to'g'ri keladi. Xizmatlarni mijoz tushunadigan tarzda nomlang: «manikyur va gel-lak qoplama», «eski qoplamani olib tashlash», «uzaytirish», «bitta tirnoq dizayni», «pedikyur». Har biriga davomiyligini qo'shing — odam tushlik tanaffusida ulgurish-ulgurmasligini bilishi kerak. Boshqa studiyada qilingan qoplamani olib tashlash uchun alohida haq olsangiz, oldindan yozing: kassadagi kutilmagan qo'shimcha to'lov yomon taassurot qoldiradi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Asboblar qanday tozalanadi: mijoz so'ramaydigan, lekin o'ylaydigan savol"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Ustaga onlayn yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Manikür studiyasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, ustaga onlayn yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Manikür studiyasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Manikyurda teri bilan ishlanadi, shuning uchun mijoz asboblar tozaligi haqida o'ylaydi, lekin buni ustadan so'rashga ko'pincha iymanadi. Saytda bu tartibni o'zingiz, oddiy so'zlar bilan tasvirlang: asboblar har bir mijozdan keyin qanday bosqichlardan o'tadi, qanday uskunada sterilizatsiya qilinadi, yopiq paket mijozning ko'z o'ngida ochiladimi, tirnoq egovlari va baflar bir martalikmi. Bir-ikkita haqiqiy surat qo'shing: sterilizator, yopiq paketlar, ish stoli. Faqat amalda bajarayotgan ishingizni yozing. Mijoz studiyalarni solishtirganda aynan shunday tafsilotlarga qaraydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Saytda manikyur yoki pedikyur tirnoq kasalliklarini davolaydi deb yozmang. Tibbiy muammo belgilari ko'rinsa, mijozga shifokorga murojaat qilishni maslahat berishingizni ayting — bu ham ishonchni oshiradi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Ustaning bo'sh vaqtiga yozilish: onlayn band qilish va Telegram bot"
+    },
+    {
+     "k": "p",
+     "text": "Mijoz yo'lining eng nozik joyi shu: narxni ko'rdi, ustani tanladi, endi vaqt kerak. Eng sodda variant — saytdagi tugma administratorning Telegramiga yoki telefoniga olib boradi. Qulayrog'i — [yozilishni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar): mijoz xizmat, usta va bo'sh vaqtni tanlaydi, bot esa tashrifdan oldin eslatma yuborishi va bekor qilingan vaqtni bo'shatishi mumkin. Bunday bot narxi kelishuv asosida belgilanadi. Kelmay qolgan mijoz ustaning bir yarim-ikki soatini bo'sh qoldiradi, shu bois eslatma manikyur studiyasida bezak emas, ish quroli. Payme yoki Click orqali oldindan to'lov bayram arafasida va sovg'a sertifikatlari uchun o'rinli. Savat, yetkazib berish va alohida CRM tizimi kichik studiyaga kerak emas."
+    },
+    {
+     "k": "h2",
+     "text": "Uch-to'rt haftadan keyin: sayt mijozni keyingi tashrifga qanday qaytaradi?"
+    },
+    {
+     "k": "p",
+     "text": "Tirnoq o'sgani sari qoplamani odatda bir necha haftada yangilash kerak bo'ladi, demak, har bir mijoz — bo'lajak takroriy tashrif. Bot orqali yozilgan mijozga ma'lum vaqtdan keyin qoplamani yangilash haqida eslatma yuborish mumkin — ustaning bo'sh vaqtlari ko'rsatilgan havola bilan. Saytda sovg'a sertifikati sahifasi bo'lsa, doimiy mijoz uni dugonasiga sovg'a qiladi va sizga yangi odam keladi. Sharhlar uchun alohida sahifa shart emas: xaritadagi profilingizga havola qo'ying va tashrifdan keyin mijozdan o'sha yerda fikr qoldirishni so'rang."
+    },
+    {
+     "k": "h2",
+     "text": "Manikyur studiyasi saytlarida takrorlanadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, ustaga onlayn yozilish yoki avtomatlashtirish"
+       "t": "Narxlar surat ko'rinishida",
+       "d": "Telefonda o'qish qiyin, narx o'zgarganda esa suratni qayta tayyorlashga to'g'ri keladi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "«Narxi direktda»",
+       "d": "Mijoz yozib, javob kutishdan ko'ra narxi ko'rinib turgan studiyani tanlashi mumkin."
       },
       {
-       "t": "Saytga yoki Telegram botga ustaga onlayn yozilish imkoniyatini ulang"
+       "t": "Ish muallifi ko'rsatilmagan",
+       "d": "Odam o'ziga yoqqan dizaynni qilgan ustaga yozila olmaydi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Manzil mo'ljalsiz",
+       "d": "Studiya turar joy binosining birinchi qavatida yoki biznes markaz ichida bo'lsa, kirish joyi suratini qo'ying, qavat va mo'ljalni yozing."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Manikyur studiyasi sayti qancha turadi va qachon shoshilmasa ham bo'ladi?"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Bitta manzili va bir necha ustasi bor studiyaga vizitka sayt yetadi: 4 mln so'mdan, 1–2 hafta. Bir necha filial ochsangiz yoki manikyur kurslarini o'tkazsangiz, korporativ saytga o'tish vaqti keladi: 8 mln so'mdan, 2–3 hafta. Narxlar va ustalar ro'yxatini o'zingiz o'zgartiradigan boshqaruv panelli korporativ sayt 18 mln so'mdan boshlanadi. Maslahat bepul, undan keyin Innosoft Systems bir kun ichida aniq taklif beradi. Boshqa turdagi saytlar [narxlar jadvalida](/uz/narxlar) ko'rsatilgan."
     },
     {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "k": "p",
+     "text": "Uyda yoki ijaraga olingan bitta stolda yolg'iz ishlaydigan usta bo'lsangiz va jadvalingiz kelgusi ikki haftaga doimiy mijozlar bilan to'la bo'lsa, sayt hozircha kerak emas: Instagram va Telegram yetadi. U ikkinchi-uchinchi usta kelib, bo'sh soatlar paydo bo'lganda kerak bo'ladi. Yana bir chegara: sayt mijozni birinchi tashrifga olib keladi, uning qaytishi esa qoplama necha hafta turganiga va ustaning muomalasiga bog'liq."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Manikür studiyasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, ustaga onlayn yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Mijozlarim Instagram orqali yoziladi. Sayt nimani qo'shadi?",
+       "a": "Instagram — ishlarni ko'rsatish uchun qulay joy, undan voz kechish kerak emas. Lekin xaritadan yoki qidiruvdan kelgan odam u yerda narxlar ro'yxatini, sterilizatsiya tartibini va bo'sh vaqtni tez topa olmaydi; usta band bo'lsa, direktdagi savol javobsiz qoladi. Sayt shu savollarga javob beradi, Instagram esa yangi ishlar bilan qiziqtiradi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"manikür Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Manikyur studiyasi uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir necha filiali yoki o'quv kurslari bor studiya uchun korporativ sayt 8 mln so'mdan, 2–3 hafta. Yozilish uchun Telegram bot narxi kelishuv asosida belgilanadi. Yakuniy summa sahifalar soni va funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda ustaga onlayn yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, ustaga onlayn yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda onlayn yozilish bo'lishi shartmi?",
+       "a": "Shart emas. Ikki-uch ustali studiyada saytdagi tugma administratorning Telegramiga yoki telefoniga olib borsa ham yetadi. Ustalar ko'payib, administrator xabarlarga ulgurmay qolsa, bo'sh vaqtni ko'rsatadigan va eslatma yuboradigan bot qo'shiladi. Uni keyinroq, sayt ishlab turgan paytda ham ulash mumkin."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Sayt uchun nimalarni tayyorlash kerak?",
+       "a": "Narxi va davomiyligi ko'rsatilgan xizmatlar ro'yxati, har bir ustaning surati va o'zi bajargan o'n-o'n besh ishning surati, sterilizatsiya tartibining qisqa tavsifi, studiya va kirish joyining suratlari, aniq manzil va ish vaqti. Suratlarni kunduzgi yorug'likda, filtrsiz oling: mijoz qoplamaning haqiqiy rangini ko'rishi kerak."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Manikür studiyasi uchun sayt",
-    "Manikür studiyasi sayt yasash",
-    "Manikür studiyasi veb-sayt",
-    "manikür Toshkent",
-    "Manikür studiyasi SEO"
+    "manikyur studiyasi uchun sayt",
+    "manikyur saloniga sayt",
+    "manikyurga onlayn yozilish",
+    "manikyur Toshkent",
+    "vizitka sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт маникюрной студии? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт маникюрной студии? Доверие клиентов, онлайн-запись к мастеру, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт маникюрной студии? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт маникюрной студии? Доверие клиентов, онлайн-запись к мастеру, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем маникюрной студии сайт?",
+   "excerpt": "Как клиент выбирает маникюрную студию и что сайт делает на каждом шаге: цены, работы мастеров, стерилизация, запись на свободное время. Сайт-визитка — от 4 млн сум.",
+   "metaTitle": "Зачем сайт маникюрной студии: путь клиента",
+   "metaDescription": "Что должно быть на сайте маникюрной студии: цены на услуги, работы мастеров, порядок стерилизации и онлайн-запись. Сайт-визитка — от 4 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт маникюрной студии? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Маникюрная студия» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «маникюр Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт маникюрной студии и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем маникюрной студии сайт",
+   "lead": "Пятница, вечер: у вашей клиентки сломался ноготь, а завтра ей идти на свадьбу. Она пишет вам в директ, но вы в это время заняты другим клиентом. Ответ уйдёт через час, а за этот час она успеет найти на карте другую студию и записаться. Ниже пройдём путь клиента маникюрной студии от появления потребности до следующего визита и покажем, на какие вопросы сайт отвечает вместо мастера.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен маникюрной студии, чтобы отвечать на вопросы клиента, пока мастер занят, и записывать его на свободное время. До записи человек хочет знать четыре вещи: сколько стоит маникюр с покрытием, как работает мастер, как стерилизуют инструменты и в какой день и час есть окно. В Instagram эти сведения разбросаны между лентой, закреплёнными сторис и директом, а на сайте собраны в одном месте. Студии, где работают от двух до четырёх мастеров, хватит [сайта-визитки для маникюрной студии](/ru/uslugi/sayt-vizitka): в Innosoft Systems он стоит от 4 млн сум и готов за 1–2 недели. Если у вас несколько филиалов или обучающие курсы, подойдёт корпоративный сайт от 8 млн сум. Ленту работ в Instagram сайт не заменяет — он доводит до записи человека, которого эта лента заинтересовала."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-запись к мастеру — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «маникюр Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Сломался ноготь или скоро праздник: где клиент ищет маникюрную студию?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Маникюрная студия» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "На маникюр обычно ходят рядом с домом или работой, поэтому поиск часто начинается с карт: Google Maps, Яндекс Карт и 2GIS. В поиске пишут «маникюр Чиланзар», «маникюр гель-лак цена Ташкент», «маникюр и педикюр рядом». Второй путь — Instagram: человек видит ногти подруги и просит ссылку на страницу мастера. Постоянные клиенты привыкли записываться через Telegram. В профиле на карте есть место для адреса сайта; если оно пустует или в нём стоит только ссылка на Instagram, человек, который торопится, может уйти в другую студию раньше, чем найдёт цену и свободное время."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись к мастеру — удобство для клиента"
+     "text": "Работы мастера: как лента Instagram и галерея на сайте дополняют друг друга?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись к мастеру» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Новые работы каждый день появляются в Instagram, и так должно остаться — сайт ленту не дублирует. На сайте у каждого мастера своя страница: имя, фотография, техники, в которых он работает (аппаратный маникюр, наращивание, сложный дизайн), и десять-пятнадцать его собственных работ. Для клиента это важно: в общей ленте студии не видно, кто какую работу сделал, а записаться он хочет к тому мастеру, чей дизайн ему понравился."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «маникюр Ташкент»"
+     "text": "«Сколько будет с гель-лаком?» — что писать на странице цен?"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «маникюр Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Один из самых частых вопросов в директе — о цене. Ответьте на него на сайте текстом, а не картинкой: цену на картинке приходится увеличивать на экране телефона. Называйте услуги так, как их понимает клиент: «маникюр с покрытием гель-лаком», «снятие старого покрытия», «наращивание», «дизайн одного ногтя», «педикюр». К каждой добавьте длительность — человеку нужно понять, успеет ли он в обеденный перерыв. Если снятие покрытия, сделанного в другой студии, оплачивается отдельно, напишите об этом заранее: неожиданная доплата на кассе оставляет плохое впечатление."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Как обрабатывают инструменты: вопрос, который клиент не задаёт, но держит в голове"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись к мастеру», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Маникюрная студия», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись к мастеру, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "В маникюре работают с кожей, поэтому клиент думает о чистоте инструментов, но спросить об этом мастера часто стесняется. Опишите порядок на сайте сами, простыми словами: какие этапы обработки инструменты проходят после каждого клиента, в каком оборудовании их стерилизуют, вскрывают ли запечатанный пакет при клиенте, одноразовые ли пилки и бафы. Добавьте одну-две настоящие фотографии: стерилизатор, запечатанные пакеты, рабочий стол. Пишите только о том, что действительно делаете. Сравнивая студии, клиент смотрит именно на такие детали."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Не пишите на сайте, что маникюр или педикюр лечит заболевания ногтей. Скажите, что при признаках медицинской проблемы вы советуете клиенту обратиться к врачу, — это тоже укрепляет доверие."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Запись на свободное время мастера: онлайн-запись и Telegram-бот"
+    },
+    {
+     "k": "p",
+     "text": "Это самое уязвимое место на пути клиента: цену он увидел, мастера выбрал, теперь нужно время. Простейший вариант — кнопка на сайте, которая открывает чат с администратором в Telegram или набирает его номер. Удобнее [Telegram-бот для записи к мастеру](/ru/uslugi/telegram-boty): клиент выбирает услугу, мастера и свободное время, а бот может прислать напоминание перед визитом и освободить время при отмене. Стоимость такого бота определяется по договорённости. Клиент, который не пришёл, оставляет мастера без работы на полтора-два часа, поэтому напоминание в маникюрной студии — не украшение, а рабочий инструмент. Предоплата через Payme или Click уместна в предпраздничные дни и для подарочных сертификатов. Корзина, доставка и отдельная CRM-система небольшой студии не нужны."
+    },
+    {
+     "k": "h2",
+     "text": "Через три-четыре недели: как сайт возвращает клиента на следующий визит?"
+    },
+    {
+     "k": "p",
+     "text": "Покрытие обычно отрастает за несколько недель, а значит, каждый клиент — будущий повторный визит. Клиенту, который записался через бота, можно через заданное время отправить напоминание о том, что пора обновить покрытие, — со ссылкой на свободные окна мастера. Если на сайте есть страница подарочного сертификата, постоянный клиент дарит его подруге, и к вам приходит новый человек. Отдельная страница отзывов не обязательна: поставьте ссылку на свой профиль на карте и после визита просите клиента оставить отзыв там."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах маникюрных студий"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись к мастеру или автоматизация"
+       "t": "Цены картинкой",
+       "d": "На телефоне читать трудно, а при изменении цен картинку приходится готовить заново."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "«Цена в директ»",
+       "d": "Вместо того чтобы писать и ждать ответа, клиент может выбрать студию, где цена видна сразу."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись к мастеру»"
+       "t": "Не указан автор работы",
+       "d": "Человек не может записаться к мастеру, чей дизайн ему понравился."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Адрес без ориентира",
+       "d": "Если студия находится на первом этаже жилого дома или внутри бизнес-центра, добавьте фото входа, укажите этаж и ориентир."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Сколько стоит сайт маникюрной студии и когда можно не спешить?"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Студии с одним адресом и несколькими мастерами хватит сайта-визитки: от 4 млн сум, 1–2 недели. Если вы открываете несколько филиалов или проводите курсы маникюра, пора переходить на корпоративный сайт: от 8 млн сум, 2–3 недели. Корпоративный сайт с панелью управления, где вы сами меняете цены и список мастеров, стоит от 18 млн сум. Консультация бесплатная; после неё Innosoft Systems в течение дня даёт конкретное предложение. Остальные типы сайтов перечислены [в таблице цен](/ru/tseny)."
     },
     {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "k": "p",
+     "text": "Если вы работаете в одиночку — дома или за арендованным столом — и запись на две недели вперёд заполнена постоянными клиентами, сайт пока не нужен: хватит Instagram и Telegram. Он понадобится, когда придут второй и третий мастер и появятся свободные часы. И ещё одно ограничение: сайт приводит клиента на первый визит, а вернётся ли он, зависит от того, сколько недель продержалось покрытие, и от общения с мастером."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт маникюрной студии?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись к мастеру» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Клиенты записываются ко мне через Instagram. Что добавит сайт?",
+       "a": "Instagram — удобное место, чтобы показывать работы, и отказываться от него не нужно. Но человек, который пришёл с карты или из поиска, не найдёт там быстро прайс, порядок стерилизации и свободное время, а если мастер занят, вопрос в директе останется без ответа. Сайт отвечает на эти вопросы, а Instagram привлекает новыми работами."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «маникюр Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для маникюрной студии?",
+       "a": "В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Корпоративный сайт для студии с несколькими филиалами или курсами — от 8 млн сум, 2–3 недели. Стоимость Telegram-бота для записи определяется по договорённости. Итоговая сумма зависит от количества страниц и функций."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись к мастеру»?",
-       "a": "Да, мы подключим «онлайн-запись к мастеру» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательна ли онлайн-запись на сайте?",
+       "a": "Нет. В студии с двумя-тремя мастерами достаточно кнопки, которая открывает чат с администратором в Telegram или набирает его номер. Когда мастеров становится больше и администратор не успевает отвечать на сообщения, добавляют бота, который показывает свободное время и присылает напоминания. Подключить его можно и позже, когда сайт уже работает."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Что подготовить для сайта?",
+       "a": "Список услуг с ценами и длительностью, фотографию каждого мастера и десять-пятнадцать снимков его работ, короткое описание порядка стерилизации, фотографии студии и входа, точный адрес и часы работы. Снимайте при дневном свете и без фильтров: клиент должен видеть настоящий цвет покрытия."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Сайты-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт маникюрной студии",
-    "создание сайта маникюрной студии",
-    "Маникюрная студия сайт",
+    "сайт для маникюрной студии",
+    "зачем сайт мастеру маникюра",
+    "онлайн-запись на маникюр",
     "маникюр Ташкент",
-    "SEO маникюрной студии"
+    "сайт-визитка цена"
    ]
   },
   "en": {
    "title": "Why does a nail studio need a website?",
-   "excerpt": "Why does a nail studio need a website? Customer trust, online booking with a master, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a nail studio need a website?",
-   "metaDescription": "Why does a nail studio need a website? Customer trust, online booking with a master, customers from Google and process automation — what a website gives your…",
+   "excerpt": "How a client chooses a nail studio and what the website does at each step: prices, each technician's work, sterilisation, booking a free slot. A business-card site from 4 million UZS.",
+   "metaTitle": "Why a nail studio needs a website",
+   "metaDescription": "What a nail studio website needs: service prices, each technician's work, the sterilisation routine and online booking. Business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a nail studio need a website?",
-   "lead": "Owners of a nail studio often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"nail salon Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a nail studio and why it is essential today.",
+   "coverAlt": "Article cover: Why does a nail studio need a website",
+   "lead": "It is Friday evening: a client has broken a nail and has a wedding to attend tomorrow. She messages you on Instagram, but you are busy with another client. Your reply goes out an hour later, and in that hour she has found another studio on the map and booked. Below we follow a nail studio's client from the moment the need arises to the next visit, and show which questions the website answers in the technician's place.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A nail studio needs a website to answer a client's questions while the technician is busy and to book that client into a free slot. Before booking, people want to know four things: how much a manicure with gel polish costs, how the technician works, how the tools are sterilised, and when there is a free slot. On Instagram this information is scattered across the feed, the highlights and direct messages; on a website it sits in one place. For a studio with two to four technicians, [a business-card website for a nail studio](/en/services/business-card-websites) is enough: at Innosoft Systems it starts from 4 million UZS and takes 1–2 weeks. If you have several branches or run training courses, a corporate website from 8 million UZS is the better fit. A website does not replace your Instagram feed; it takes someone who liked that feed as far as a booking."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online booking with a master — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"nail salon Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "A broken nail or a celebration coming up: where does a client look for a nail studio?"
     },
     {
      "k": "p",
-     "text": "Before choosing a nail studio, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "People usually go for a manicure near home or work, so the search often starts on a map: Google Maps, Yandex Maps and 2GIS. In search engines they type 'manikyur Chilonzor' (manicure in Chilanzar), 'manikyur gel-lak tsena Tashkent' (gel polish manicure price, Tashkent) or 'manikyur i pedikyur ryadom' (manicure and pedicure nearby). The second route is Instagram: someone sees a friend's nails and asks for the technician's page. Regular clients are used to booking on Telegram. A map profile has a field for a website address; if it is empty or leads only to Instagram, a person in a hurry may move on to another studio before finding the price and a free slot."
     },
     {
      "k": "h2",
-     "text": "Online booking with a master — convenience for the client"
+     "text": "The technician's work: how do the Instagram feed and the website gallery complement each other?"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online booking with a master\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "New work goes on Instagram every day, and it should stay that way; the website does not duplicate the feed. On the website each technician has a page of their own: name, photo, the techniques they work in (e-file manicure, extensions, complex nail art) and ten to fifteen examples of their own work. This matters to the client: the studio's shared feed does not show who did which set, and the client wants to book the technician whose design they liked."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"nail salon Tashkent\""
+     "text": "'How much with gel polish?': what goes on the price page?"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"nail salon Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "One of the most frequent questions in direct messages is about price. Answer it on the website as text, not as an image: a price in an image has to be enlarged on a phone screen. Name the services the way the client understands them: 'manicure with gel polish', 'removal of old gel polish', 'extensions', 'nail art per nail', 'pedicure'. Add the duration to each one, because people need to know whether it fits into a lunch break. If removing gel polish applied at another studio is charged separately, say so in advance: an unexpected extra at the till leaves a bad impression."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "How the tools are cleaned: the question clients do not ask but keep in mind"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking with a master, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a nail studio that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking with a master, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "A manicure involves working with skin, so clients think about how clean the tools are, yet many feel awkward asking the technician. Describe the routine on the website yourself, in plain words: which stages the tools go through after each client, what equipment they are sterilised in, whether the sealed pouch is opened in front of the client, and whether files and buffers are single-use. Add one or two real photos: the steriliser, sealed pouches, the work table. Write only about what you actually do. A client comparing studios looks at exactly these details."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Do not write on the website that a manicure or pedicure treats nail conditions. Say that if you notice signs of a medical problem you advise the client to see a doctor; that builds trust too."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Booking a free slot with a technician: online booking and a Telegram bot"
+    },
+    {
+     "k": "p",
+     "text": "This is the most fragile point on the client's path: they have seen the price and chosen a technician, and now they need a time. The simplest option is a button on the website that leads to the administrator's Telegram or phone. More convenient is [a Telegram bot for booking appointments](/en/services/telegram-bots): the client picks a service, a technician and a free slot, and the bot can send a reminder before the visit and release the slot if the booking is cancelled. A bot like this is priced individually. A client who does not turn up leaves the technician idle for an hour and a half to two hours, so in a nail studio a reminder is a working tool, not decoration. Prepayment through Payme or Click makes sense before public holidays and for gift certificates. A small studio does not need a shopping cart, delivery or a separate CRM system."
+    },
+    {
+     "k": "h2",
+     "text": "Three or four weeks later: how does the website bring the client back?"
+    },
+    {
+     "k": "p",
+     "text": "Gel polish usually grows out within a few weeks, which makes every client a future repeat visit. A client who booked through the bot can be sent a reminder after a set time that the polish is due for renewal, with a link to the technician's free slots. If the website has a gift certificate page, a regular client can give one to a friend, and a new person comes to you. A separate reviews page is not essential: link to your map profile and ask clients to leave a review there after the visit."
+    },
+    {
+     "k": "h2",
+     "text": "Recurring mistakes on nail studio websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online booking with a master or automation"
+       "t": "The price list as an image",
+       "d": "It is hard to read on a phone, and the image has to be remade every time prices change."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "'Price in direct messages'",
+       "d": "Instead of writing and waiting for a reply, a client may choose a studio where the price is visible straight away."
       },
       {
-       "t": "Add online booking with a master on the website or in a Telegram bot"
+       "t": "No name next to the work",
+       "d": "A person cannot book the technician whose design they liked."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "An address without a landmark",
+       "d": "If the studio is on the ground floor of a residential block or inside a business centre, add a photo of the entrance and give the floor and a landmark."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "How much does a nail studio website cost, and when can it wait?"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "For a studio with one address and a few technicians, a business-card website is enough: from 4 million UZS, 1–2 weeks. If you open several branches or run manicure courses, it is time to move to a corporate website: from 8 million UZS, 2–3 weeks. A corporate website with an admin panel, where you change prices and the list of technicians yourself, starts from 18 million UZS. The consultation is free, and Innosoft Systems sends a quote within a day afterwards. Other types of site are listed in [the website price table](/en/pricing)."
     },
     {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "k": "p",
+     "text": "If you work alone, at home or at a rented table, and your diary is full of regular clients two weeks ahead, you do not need a website yet: Instagram and Telegram are enough. It becomes useful when a second and a third technician join and there are free hours to fill. One more limit: a website brings a client to the first visit, but whether they return depends on how many weeks the polish lasted and on how the technician treated them."
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "My clients book through Instagram. What does a website add?",
+       "a": "Instagram is a convenient place to show your work, and there is no need to give it up. But a person who comes from a map or from search will not quickly find the price list, the sterilisation routine or a free slot there, and if the technician is busy a direct message stays unanswered. The website answers those questions, while Instagram attracts people with new work."
+      },
+      {
        "q": "How much does a website for a nail studio cost?",
-       "a": "The price depends on the number of pages, the \"online booking with a master\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a business-card website starts from 4 million UZS and takes 1–2 weeks. A corporate website for a studio with several branches or courses starts from 8 million UZS and takes 2–3 weeks. A Telegram bot for bookings is priced individually. The final amount depends on the number of pages and functions."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"nail salon Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Does the website have to include online booking?",
+       "a": "No. In a studio with two or three technicians, a button leading to the administrator's Telegram or phone is enough. When there are more technicians and the administrator can no longer keep up with messages, a bot that shows free slots and sends reminders is added. It can be added later, once the website is already running."
       },
       {
-       "q": "Will the site have online booking with a master?",
-       "a": "Yes, we add online booking with a master on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "What do I need to prepare for the website?",
+       "a": "A list of services with prices and durations, a photo of each technician and ten to fifteen photos of their work, a short description of the sterilisation routine, photos of the studio and the entrance, the exact address and opening hours. Take the photos in daylight and without filters: the client should see the true colour of the polish."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a nail studio",
     "nail studio website",
-    "nail salon Tashkent",
-    "nail studio SEO",
-    "nail studio online"
+    "website for a nail salon in Uzbekistan",
+    "nail salon online booking",
+    "manicure Tashkent",
+    "business-card website price"
    ]
   }
  }

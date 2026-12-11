@@ -6,880 +6,566 @@
   "en": "why-cafe-needs-a-website"
  },
  "date": "2026-06-09",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Kafe biznesiga nega veb-sayt kerak?",
-   "excerpt": "Kafe uchun veb-sayt nega zarur? Mijoz ishonchi, menyu va yetkazib berish buyurtmasi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Kafe biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Kafe uchun veb-sayt nega zarur? Mijoz ishonchi, menyu va yetkazib berish buyurtmasi, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Kafega nega sayt kerak va uni ikki haftada qanday ishga tushirish mumkin?",
+   "excerpt": "Kafe sayti mehmonga menyu, narx, manzil va ish vaqtini bir joyda ko'rsatadi. Vizitka saytni ikki haftada ishga tushirish rejasi va har bosqichda nimani tayyorlash kerakligi.",
+   "metaTitle": "Kafega nega sayt kerak: menyu, manzil va ishga tushirish",
+   "metaDescription": "Kafe uchun vizitka sayt nima beradi, unda qaysi sahifalar bo'lishi kerak, narxi va muddati qancha. Ikki haftalik reja: menyu, suratlar, xaritalar va QR-kod.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Kafe biznesiga nega veb-sayt kerak?",
-   "lead": "Kafe egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"yaqin atrofdagi kafe\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Kafe biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Kafega nega sayt kerak va uni ikki haftada qanday ishga tushirish mumkin",
+   "lead": "Mehmon kafega kelishdan oldin telefonida uch narsani tekshiradi: menyu va narxlar, zal qanday ko'rinishi, hozir ochiqmi. Ko'pincha javobni Instagramdagi eskirgan «Menyu» hikoyasidan yoki Directdagi yozishmadan izlaydi, administrator esa kun bo'yi bir xil savolga javob yozadi. Kichik sayt shu savollarga bir marta va aniq javob beradi. Quyida uni ikki haftada qanday ishga tushirish va har bosqichda nimani tayyorlash kerakligi yozilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Kafega sayt mehmon qaror qabul qilishda tayanadigan ma'lumotni bir joyga jamlash uchun kerak: narxlari ko'rsatilgan menyu, zal va taomlarning haqiqiy suratlari, manzil va mo'ljal, ish vaqti, stol band qilish yoki tug'ilgan kunni o'tkazish shartlari. Bu ma'lumot Google va Yandex qidiruvida chiqishi mumkin, Instagram sahifangizdagi havoladan ham, stoldagi QR-koddan ham ochiladi. Bitta zalli yoki ikki-uch filialli kafega ko'p hollarda [kafe uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli: Innosoft Systems'da bunday sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Savat va onlayn to'lovli to'liq internet-do'kon esa faqat o'z yetkazib berish xizmatingiz tushumning katta qismini bergan taqdirdagina kerak bo'ladi; u 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Sayt taomni mazaliroq qilmaydi va xizmatni tuzatmaydi, lekin «menyuni tashlab yuboring» degan xabarlarni kamaytirishga va birinchi marta kelayotgan mehmonga yo'l topishga yordam beradi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Mehmon kafeni qanday qidiradi va nimaga qarab tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Kafe ko'pincha «hozir va shu atrofda» qidiriladi. Odam xaritani ochib «yaqin atrofdagi kafe» yoki «Chilonzorda nonushta» deb yozadi, Google'da «bolalar xonasi bor kafe» yoki «tug'ilgan kun uchun kafe» kabi so'rovlarni teradi. Ruscha qidiradiganlar ham ko'p, shuning uchun saytning ikki tilda bo'lgani ma'qul. Asosiy kanallar — Google Maps, Yandex Maps va 2GISdagi profil, Instagram va Telegram kanali. Mehmon odatda ikki-uch joyni suratlar, o'rtacha chek, joylashuv va ish vaqtiga qarab solishtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Boshlashdan oldin: kafe sayti aynan qaysi ishni bajarishi kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Ishni dizayndan emas, bitta savoldan boshlang: sayt kafengizda aynan qaysi yukni yengillashtirishi kerak? Administrator kuniga ko'p marta menyu suratini yuborayotgan bo'lsa, asosiy sahifa menyu bo'ladi. Tushumning sezilarli qismi tug'ilgan kunlar va banketlardan kelsa, tadbirlar sahifasi va ariza shakli muhimroq. Shu bosqichda mas'ullarni ham belgilang: arizalarga kim javob beradi va narxlarni kim yangilaydi. Dasturchiga murojaat qilishdan oldin menyu, suratlar va har bir filial ma'lumotini yig'ib qo'ysangiz, ish ancha tez ketadi."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi hafta: menyu, suratlar va sahifalar tuzilishi"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi haftada saytning tuzilishi va dizayni kelishiladi, siz esa matn va suratlarni topshirasiz. Eng ko'p vaqt menyuga ketadi: har bir taomning nomi, tarkibi yoki qisqa ta'rifi, hajmi va narxi o'zbek va rus tillarida yoziladi. Matn ko'rinishidagi menyu telefonda bemalol o'qiladi, qidiruv tizimlari uni ko'radi, narx o'zgarganda esa bitta qatorni tuzatish kifoya. Vizitka sayt ixcham bo'ladi va odatda quyidagi bo'limlardan iborat; har biri uchun nima tayyorlash kerakligi yonida ko'rsatilgan."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Menyu",
+       "d": "Bo'limlar bo'yicha, narx va hajm har bir qatorda; menyuni surat emas, Word yoki Excel fayli ko'rinishida topshiring."
       },
       {
-       "t": "Menyu va yetkazib berish buyurtmasi — mijoz uchun qulaylik"
+       "t": "Zal va muhit",
+       "d": "O'z kafengizda olingan 15–20 ta kadr: umumiy zal, ayvon, alohida xona, bolalar burchagi, siz faxrlanadigan taomlar."
       },
       {
-       "t": "Google'da \"yaqin atrofdagi kafe\" bo'yicha topilish"
+       "t": "Stol band qilish",
+       "d": "Sana, vaqt, mehmonlar soni va telefon so'raladigan qisqa shakl yoki bir bosishda qo'ng'iroq."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Tadbirlar",
+       "d": "Tug'ilgan kun va banket shartlari: sig'im, depozit, o'z torti bilan kelish mumkinligi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Manzil va ish vaqti",
+       "d": "Xarita, mo'ljal, avtoturargoh, har bir filialning telefoni, bayram kunlari va Ramazon oyidagi jadval."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Ikkinchi hafta: telefonda tekshirish, tipik xatolar va ishga tushirish"
     },
     {
      "k": "p",
-     "text": "Kafe xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Menyu va yetkazib berish buyurtmasi — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi menyu va yetkazib berish buyurtmasi imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"yaqin atrofdagi kafe\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"yaqin atrofdagi kafe\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Menyu va yetkazib berish buyurtmasi, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Kafe uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, menyu va yetkazib berish buyurtmasi, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Kafe biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Ikkinchi haftada sahifalar yig'iladi, matnlar joylanadi va sayt sinovdan o'tadi. Sinovni o'zingiz ham o'tkazing, buni kompyuterda emas, telefonda qiling: kafe sayti odatda yo'l-yo'lakay ochiladi. Menyu mobil internetda tez ochilyaptimi, raqam bosilganda qo'ng'iroq boshlanyaptimi, «Yo'l ko'rsatish» tugmasi xaritani ochyaptimi — shularni tekshiring. Shu bilan birga, saytni kafelarga xos xatolar ro'yxati bilan solishtiring."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Menyu PDF yoki surat ko'rinishida",
+       "d": "Telefonda uni kattalashtirib o'qishga to'g'ri keladi, narx o'zgarsa, butun fayl qayta tayyorlanadi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Ish vaqti va manzil ko'rinmaydi",
+       "d": "Chiroyli suratlar bor, lekin kafe hozir ochiqmi va unga qanday borish kerakligi yozilmagan."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Internetdan olingan taom suratlari",
+       "d": "Mehmonga suratdagidan boshqacha taom keladi va ishonch pasayadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Stol band qilish arizasi hech kim o'qimaydigan pochtaga ketadi",
+       "d": "Mehmon javob kutadi, kafe esa ariza kelganini bilmaydi."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Saytdagi narxlar uchun bitta xodimni mas'ul qilib qo'ying. Saytdagi narx zaldagi menyudan farq qilsa, mehmon buni hisob kelganda biladi va norozi bo'lib ketadi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, menyu va yetkazib berish buyurtmasi yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga menyu va yetkazib berish buyurtmasi imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+     "text": "Ishga tushgan hafta: xaritalar, Instagram va stoldagi QR-kod"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+     "text": "Yangi sayt haqida mehmon o'zi bilib qolmaydi, shuning uchun birinchi kunlardanoq havolani u sizni ko'radigan hamma joyga qo'ying. Google Maps, Yandex Maps va 2GISdagi profilga sayt manzilini kiriting hamda u yerdagi ish vaqti va telefon saytdagi bilan bir xil ekanini tekshiring. Instagram va Telegram kanali tavsifiga havola qo'shing, menyu so'raganlarga esa surat emas, shu havolani yuboring. Menyu sahifasiga olib boradigan QR-kodni stollarga va kirish eshigiga joylang. Qidiruvdan keladigan mehmonlar uchun vaqt kerak: bu jarayonni [saytni qidiruv tizimlarida ilgari surish](/uz/xizmatlar/seo-xizmatlar) tezlashtiradi, lekin natija haftalar bilan emas, oylar bilan o'lchanadi."
     },
     {
      "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+     "text": "Kafe saytiga qaysi integratsiyalar kerak, qaysilari ortiqcha"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
+     "text": "Kafe uchun eng foydali ulanishlar — xarita va Telegram. Xarita mehmonni eshikkacha olib keladi, stol band qilish arizasi esa Telegram bot orqali administratorlar guruhiga tushishi mumkin; botni ishlab chiqish narxi kelishuv asosida belgilanadi. Onlayn to'lov (Payme, Click, Uzum) faqat buyurtmani saytning o'zida qabul qilsangiz yoki banket uchun oldindan to'lov olsangizgina kerak bo'ladi. Bitta zalli kafe uchun CRM tizimi ortiqcha: arizalar oqimi odatda katta emas va uni Telegramning o'zida kuzatish mumkin."
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Kafe uchun vizitka sayt qancha turadi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Bitta zalli kafe uchun vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; yakuniy narx sahifalar soni, tillar va menyu hajmiga bog'liq. Filiallar bir nechta, menyu katta bo'lsa va uni o'zingiz tahrirlaydigan boshqaruv paneli kerak bo'lsa, korporativ sayt mos keladi: u 8 mln so'mdan, boshqaruv panelli varianti 18 mln so'mdan boshlanadi, muddati 2–3 hafta. O'z kuryerlaringiz bilan yetkazib bersangiz va buyurtmani saytda qabul qilmoqchi bo'lsangiz, bu endi internet-do'kon: 15 mln so'mdan, 3–4 hafta. Barcha variantlarni [narxlar sahifasida](/uz/narxlar) solishtirish mumkin. Innosoft Systems'da maslahat bepul, undan keyin bir kun ichida aniq taklif olasiz."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Sayt kafe uchun nimani hal qilmaydi"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
+     "k": "p",
+     "text": "Sayt mehmonni eshikkacha olib keladi, qolganini oshxona va ofitsiantlar hal qiladi. Taom yoki xizmat yoqmasa, hech qanday sahifa mehmonni qayta olib kelmaydi, xaritalardagi yomon sharhlarni ham sayt o'chirmaydi. Agar sizda o'tkinchilar oqimi hisobiga ishlaydigan kichik qahvaxona bo'lsa, hozircha xaritalardagi to'ldirilgan profil va Instagram yetarli bo'lishi mumkin. Menyu kengayganda yoki tadbirlar qabul qila boshlaganingizda saytga qaytsangiz bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Kafe egalari beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Kafe biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, menyu va yetkazib berish buyurtmasi va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Instagram sahifam bor. Kafega sayt baribir kerakmi?",
+       "a": "Instagram muhitni ko'rsatadi, lekin undan to'liq menyu, narx va ish vaqtini topish qiyin: ular hikoyalar va eski postlar orasida qolib ketadi. Sayt shu ma'lumotni bitta sahifada, qidiruv tizimlari ko'radigan matn ko'rinishida saqlaydi. Ikkalasi birga yaxshiroq ishlaydi: Instagram qiziqtiradi, sayt savollarga javob beradi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"yaqin atrofdagi kafe\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Kafe sayti qancha turadi va qancha vaqtda tayyor bo'ladi?",
+       "a": "Vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Filiallar bir nechta bo'lsa va boshqaruv paneli kerak bo'lsa, korporativ sayt mos keladi: 8 mln so'mdan, panelli varianti 18 mln so'mdan. Aniq narx maslahatdan keyin aytiladi: u sahifalar soni, tillar va menyu hajmiga bog'liq."
       },
       {
-       "q": "Saytda menyu va yetkazib berish buyurtmasi imkoniyati bo'ladimi?",
-       "a": "Ha, menyu va yetkazib berish buyurtmasi imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Menyudagi narxlarni o'zim o'zgartira olamanmi?",
+       "a": "Ha, agar sayt boshqaruv paneli bilan qurilgan bo'lsa: narx, taom nomi va suratni xodimingiz dasturchisiz almashtiradi. Oddiy vizitka saytda o'zgartirishlar texnik xizmat doirasida kiritiladi. Menyu mavsumiy bo'lsa va narxlar tez-tez o'zgarsa, panelni boshidanoq rejalashtirgan ma'qul."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Saytdagi menyuni stollarda QR-menyu sifatida ishlatsa bo'ladimi?",
+       "a": "Bo'ladi. QR-kod saytdagi menyu sahifasiga olib boradi, shuning uchun alohida QR-menyu xizmati kerak emas. Narx bitta joyda yangilanadi va zalda ham, internetda ham bir xil ko'rinadi. Muhimi, sahifa telefonda tez ochilsin va shrift yirik bo'lsin; qog'oz menyuni baribir zaxirada saqlang."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Vizitka sayt yaratish",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Restoran va kafelar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Kafe uchun sayt",
-    "Kafe sayt yasash",
-    "Kafe veb-sayt",
-    "yaqin atrofdagi kafe",
-    "Kafe SEO"
+    "kafega sayt kerakmi",
+    "kafe uchun sayt",
+    "kafe uchun vizitka sayt",
+    "kafe menyusi sayti",
+    "kafe sayti narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт кафе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт кафе? Доверие клиентов, меню и заказ доставки, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт кафе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт кафе? Доверие клиентов, меню и заказ доставки, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем кафе сайт и как запустить его за две недели?",
+   "excerpt": "Сайт кафе показывает гостю меню с ценами, зал, адрес и часы работы в одном месте. Как запустить сайт-визитку за две недели и что владельцу подготовить на каждом этапе.",
+   "metaTitle": "Зачем кафе сайт: меню, бронь и план запуска",
+   "metaDescription": "Что даёт кафе сайт-визитка, какие страницы на нём нужны, сколько он стоит и за какой срок делается. План на две недели: меню, фото, карты и QR-код.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт кафе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Кафе» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «кафе рядом» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт кафе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем кафе сайт и как запустить его за две недели",
+   "lead": "Перед тем как прийти в кафе, гость проверяет в телефоне три вещи: что есть в меню и сколько это стоит, как выглядит зал и открыто ли кафе сейчас. Чаще всего ответ он ищет в устаревшей сторис «Меню» или в переписке в Direct, а администратор весь день отвечает на один и тот же вопрос. Небольшой сайт отвечает на него один раз и точно. Ниже — как запустить такой сайт за две недели и что подготовить на каждом этапе.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен кафе, чтобы собрать в одном месте всё, по чему гость принимает решение: меню с ценами, настоящие фото зала и блюд, адрес с ориентиром, часы работы, условия брони столика и проведения дня рождения. Эта информация может появляться в поиске Google и Яндекса, открывается по ссылке из Instagram и по QR-коду на столе. Для кафе с одним залом или двумя-тремя филиалами в большинстве случаев достаточно простого формата: подойдёт [сайт-визитка для кафе](/ru/uslugi/sayt-vizitka) — в Innosoft Systems он стоит от 4 млн сум и делается за 1–2 недели. Полноценный интернет-магазин с корзиной и онлайн-оплатой нужен, только если собственная доставка даёт большую часть выручки; он стоит от 15 млн сум и занимает 3–4 недели. Сайт не сделает еду вкуснее и не исправит сервис, но помогает сократить число сообщений «скиньте меню» и подсказывает дорогу гостю, который идёт к вам впервые."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Как гость ищет кафе и по чему выбирает"
+    },
+    {
+     "k": "p",
+     "text": "Кафе чаще всего ищут «здесь и сейчас». Человек открывает карту и пишет «кафе рядом» или «где позавтракать в Ташкенте», в Google набирает «кафе с детской комнатой» или «кафе для дня рождения». Многие ищут на узбекском, поэтому сайту нужны обе языковые версии. Основные каналы — профиль в Google Maps, Яндекс Картах и 2GIS, Instagram и Telegram-канал. Обычно гость сравнивает два-три места по фото, среднему чеку, расположению и часам работы."
+    },
+    {
+     "k": "h2",
+     "text": "До старта: какую задачу сайт должен решать в кафе?"
+    },
+    {
+     "k": "p",
+     "text": "Начинайте не с дизайна, а с одного вопроса: что именно сайт должен облегчить в вашем кафе? Если администратор по многу раз в день отправляет фото меню, главной страницей станет меню. Если заметную часть выручки дают дни рождения и банкеты, важнее страница мероприятий и форма заявки. На этом же этапе назначьте ответственных: кто отвечает на заявки и кто обновляет цены. Работа пойдёт заметно быстрее, если до обращения к разработчику собрать меню, фото и данные по каждому филиалу."
+    },
+    {
+     "k": "h2",
+     "text": "Первая неделя: меню, фотографии и структура страниц"
+    },
+    {
+     "k": "p",
+     "text": "В первую неделю согласовывают структуру и дизайн сайта, а вы передаёте тексты и фото. Больше всего времени уходит на меню: название каждого блюда, состав или короткое описание, выход и цена — на узбекском и русском. Меню в виде текста спокойно читается с телефона, его видят поисковые системы, а при смене цены достаточно поправить одну строку. Сайт-визитка компактный и обычно состоит из таких разделов; рядом указано, что для каждого подготовить."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Меню",
+       "d": "По разделам, с ценой и выходом в каждой строке; передайте его файлом Word или Excel, а не фотографией."
       },
       {
-       "t": "Меню и заказ доставки — удобство для клиента"
+       "t": "Зал и атмосфера",
+       "d": "15–20 снимков из вашего кафе: общий зал, веранда, отдельная комната, детский уголок, блюда, которыми вы гордитесь."
       },
       {
-       "t": "Поиск в Google по запросу «кафе рядом»"
+       "t": "Бронь столика",
+       "d": "Короткая форма с датой, временем, числом гостей и телефоном или звонок в одно нажатие."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Мероприятия",
+       "d": "Условия для дня рождения и банкета: вместимость, депозит, можно ли прийти со своим тортом."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Адрес и часы работы",
+       "d": "Карта, ориентир, парковка, телефон каждого филиала, график на праздничные дни и на месяц Рамадан."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Вторая неделя: проверка с телефона, типичные ошибки и запуск"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Кафе» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Меню и заказ доставки — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «меню и заказ доставки» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «кафе рядом»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «кафе рядом» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Меню и заказ доставки», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Кафе», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, меню и заказ доставки, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "На второй неделе страницы собирают, наполняют текстами и тестируют. Проверьте сайт и сами, причём с телефона, а не с компьютера: сайт кафе обычно открывают на ходу. Посмотрите, быстро ли грузится меню через мобильный интернет, начинается ли звонок по нажатию на номер, открывает ли карту кнопка «Проложить маршрут». Заодно сверьте сайт со списком ошибок, типичных для кафе."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Меню в PDF или картинкой",
+       "d": "На телефоне его приходится увеличивать, а при смене цены — заново готовить весь файл."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Не видно часов работы и адреса",
+       "d": "Красивые фото есть, а открыто ли кафе сейчас и как до него добраться — не написано."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Фото блюд из интернета",
+       "d": "Гостю приносят не то, что было на снимке, и доверие падает."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Форма брони уходит на почту, которую никто не читает",
+       "d": "Гость ждёт ответа, а в кафе не знают о заявке."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Назначьте одного сотрудника ответственным за цены на сайте. Если цена на сайте расходится с меню в зале, гость узнаёт об этом, когда приносят счёт, и уходит недовольным."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, меню и заказ доставки или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «меню и заказ доставки»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
+     "text": "Неделя запуска: карты, Instagram и QR-код на столе"
     },
     {
      "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+     "text": "Сам гость о новом сайте не узнает, поэтому с первых дней поставьте ссылку везде, где он вас видит. Добавьте адрес сайта в профиль в Google Maps, Яндекс Картах и 2GIS и проверьте, что часы работы и телефон там совпадают с сайтом. Добавьте ссылку в описание Instagram и Telegram-канала, а тем, кто просит меню, отправляйте не фото, а её. QR-код, ведущий на страницу меню, разместите на столах и у входа. Гости из поиска появляются не сразу: ускорить процесс помогает [поисковое продвижение сайта](/ru/uslugi/seo-uslugi), но результат здесь измеряется месяцами, а не неделями."
     },
     {
      "k": "h2",
-     "text": "Что мы используем в 2026 году"
+     "text": "Какие интеграции нужны сайту кафе, а какие лишние"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
+     "text": "Самые полезные подключения для кафе — карта и Telegram. Карта доводит гостя до двери, а заявка на бронь может приходить в группу администраторов через Telegram-бота; стоимость разработки бота определяется по договорённости. Онлайн-оплата (Payme, Click, Uzum) нужна, только если вы принимаете заказы прямо на сайте или берёте предоплату за банкет. CRM-система для кафе с одним залом избыточна: поток заявок обычно невелик, и за ним можно следить прямо в Telegram."
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Сколько стоит сайт-визитка для кафе"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Сайт-визитка для кафе с одним залом стоит от 4 млн сум и делается за 1–2 недели; итоговая цена зависит от числа страниц, языков и объёма меню. Если филиалов несколько, меню большое и нужна панель управления, чтобы править его самостоятельно, подойдёт корпоративный сайт: от 8 млн сум, вариант с панелью управления — от 18 млн сум, срок 2–3 недели. Если вы доставляете своими курьерами и хотите принимать заказы на сайте, это уже интернет-магазин: от 15 млн сум, 3–4 недели. Все варианты можно сравнить [на странице с ценами](/ru/tseny). Консультация в Innosoft Systems бесплатная, конкретное предложение вы получаете в течение дня после неё."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Чего сайт для кафе не решит"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
+     "k": "p",
+     "text": "Сайт доводит гостя до двери — дальше всё решают кухня и официанты. Если еда или обслуживание не понравились, никакая страница гостя не вернёт, и плохие отзывы на картах сайт тоже не уберёт. Если у вас маленькая кофейная точка, которая живёт за счёт потока прохожих, пока может хватить заполненного профиля на картах и Instagram. К сайту стоит вернуться, когда меню вырастет или вы начнёте принимать мероприятия."
     },
     {
      "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Вопросы, которые задают владельцы кафе"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт кафе?",
-       "a": "Цена зависит от числа страниц, функции «меню и заказ доставки» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "У меня есть Instagram. Сайт кафе всё равно нужен?",
+       "a": "Instagram показывает атмосферу, но найти в нём полное меню, цены и часы работы трудно: они теряются среди сторис и старых постов. Сайт хранит эту информацию на одной странице в виде текста, который видят поисковые системы. Вместе они работают лучше: Instagram вызывает интерес, сайт отвечает на вопросы."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «кафе рядом» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для кафе и за какой срок он делается?",
+       "a": "Сайт-визитка стоит от 4 млн сум и делается за 1–2 недели. Если филиалов несколько и нужна панель управления, подойдёт корпоративный сайт: от 8 млн сум, с панелью — от 18 млн сум. Точную цену называют после консультации: она зависит от числа страниц, языков и объёма меню."
       },
       {
-       "q": "Будет ли на сайте «меню и заказ доставки»?",
-       "a": "Да, мы подключим «меню и заказ доставки» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Смогу ли я сам менять цены в меню?",
+       "a": "Да, если сайт сделан с панелью управления: цену, название блюда и фото ваш сотрудник меняет без разработчика. На простой визитке правки вносятся в рамках технической поддержки. Если меню сезонное и цены меняются часто, панель лучше заложить с самого начала."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Можно ли использовать меню на сайте как QR-меню на столах?",
+       "a": "Можно. QR-код ведёт на страницу меню, поэтому отдельный сервис QR-меню не нужен. Цена обновляется в одном месте и выглядит одинаково и в зале, и в интернете. Важно, чтобы страница быстро открывалась с телефона, а шрифт был крупным; бумажное меню всё же держите в запасе."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Создание сайта-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Решения для ресторанов и кафе",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт кафе",
-    "создание сайта кафе",
-    "Кафе сайт",
-    "кафе рядом",
-    "SEO кафе"
+    "зачем кафе сайт",
+    "сайт для кафе",
+    "сайт-визитка для кафе",
+    "сайт кафе с меню",
+    "сколько стоит сайт для кафе"
    ]
   },
   "en": {
-   "title": "Why does a cafe need a website?",
-   "excerpt": "Why does a cafe need a website? Customer trust, menu and delivery order, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a cafe need a website?",
-   "metaDescription": "Why does a cafe need a website? Customer trust, menu and delivery order, customers from Google and process automation — what a website gives your business.",
+   "title": "Why does a cafe need a website? A two-week launch plan",
+   "excerpt": "A cafe website shows guests the menu with prices, the interior, the address and opening hours in one place. A two-week launch plan for a business-card site and what to prepare at each stage.",
+   "metaTitle": "Why a cafe needs a website: menu, booking, launch plan",
+   "metaDescription": "What a business-card website does for a cafe, which pages it needs, what it costs and how long it takes. A two-week plan: menu, photos, maps and a QR code.",
    "category": "Business & digital",
-   "coverAlt": "Why does a cafe need a website?",
-   "lead": "Owners of a cafe often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"cafe near me\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a cafe and why it is essential today.",
+   "coverAlt": "Article cover: Why does a cafe need a website? A two-week launch plan",
+   "lead": "Before coming to a cafe, a guest checks three things on their phone: the menu with prices, the look of the interior and whether the place is open. The answer is usually buried in an outdated \"Menu\" story on Instagram or in direct messages, and the manager answers the same question all day. A small website answers it once. Here is how to launch one in two weeks and what to prepare at each stage.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A cafe needs a website to put everything a guest needs to decide in one place: the menu with prices, real photos of the interior and the dishes, the address with a landmark, opening hours, and the terms for booking a table or a birthday party. This information can appear in Google and Yandex search, and it opens from your Instagram link or a QR code on the table. For a cafe with one dining room or two or three branches, [a business-card website for a cafe](/en/services/business-card-websites) is usually enough: at Innosoft Systems it starts from 4 million UZS and takes 1–2 weeks. A full online store with a cart and online payment is justified only when your own delivery brings in a large part of the revenue; it starts from 15 million UZS and takes 3–4 weeks. A website will not improve the food or the service, but it helps cut the \"send me the menu\" messages and shows a first-time guest how to find you."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "How guests look for a cafe and how they choose"
+    },
+    {
+     "k": "p",
+     "text": "People usually look for a cafe \"here and now\". A person opens a map app and types \"kafe ryadom\" (\"cafe nearby\") or \"Chilonzorda nonushta\" (\"breakfast in Chilonzor\"), or searches Google for a cafe with a children's room or a birthday venue. People search in both Uzbek and Russian, so the site needs both languages. The main channels are your profiles on Google Maps, Yandex Maps and 2GIS, Instagram and a Telegram channel. A guest usually compares two or three places by photos, average bill, location and opening hours."
+    },
+    {
+     "k": "h2",
+     "text": "Before you start: what job should the cafe website do?"
+    },
+    {
+     "k": "p",
+     "text": "Start not with the design but with one question: what exactly should the site take off your cafe's hands? If the manager sends a photo of the menu many times a day, the menu becomes the main page. If a significant part of the revenue comes from birthdays and banquets, the events page and the enquiry form matter more. Decide at this stage who answers enquiries and who updates the prices. The work goes much faster if you collect the menu, the photos and the details of each branch before contacting a developer."
+    },
+    {
+     "k": "h2",
+     "text": "Week one: the menu, the photos and the page structure"
+    },
+    {
+     "k": "p",
+     "text": "In the first week the structure and design are agreed, and you hand over the text and photos. The menu takes the most time: each dish needs a name, ingredients or a short description, a portion size and a price, in Uzbek and Russian. A menu published as text is easy to read on a phone, search engines can see it, and a price change means correcting a single line. A business-card website is compact and usually has the following sections; each line says what to prepare for it."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Menu",
+       "d": "By section, with the price and portion size on every line; hand it over as a Word or Excel file, not as a photograph."
       },
       {
-       "t": "Menu and delivery order — convenience for the client"
+       "t": "Interior and atmosphere",
+       "d": "15–20 pictures taken in your own cafe: the main room, the terrace, a private room, the children's corner, the dishes you are proud of."
       },
       {
-       "t": "Being found on Google for \"cafe near me\""
+       "t": "Table booking",
+       "d": "A short form with the date, time, number of guests and phone number, or a one-tap call."
       },
       {
-       "t": "Process automation"
+       "t": "Events",
+       "d": "Terms for a birthday or a banquet: capacity, deposit, whether guests may bring their own cake."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Address and opening hours",
+       "d": "A map, a landmark, parking, the phone number of each branch, the opening hours for public holidays and Ramadan."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Week two: testing on a phone, typical mistakes and launch"
     },
     {
      "k": "p",
-     "text": "Before choosing a cafe, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Menu and delivery order — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"menu and delivery order\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"cafe near me\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"cafe near me\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Menu and delivery order, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a cafe that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, menu and delivery order, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "In the second week the pages are built, filled with text and tested. Test the site yourself too, on a phone rather than a computer: a cafe website is usually opened on the go. Check that the menu loads quickly on mobile data, that tapping the number starts a call and that the \"Get directions\" button opens the map. Also check the site against the mistakes typical of cafe websites."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "The menu is a PDF or an image",
+       "d": "Guests have to zoom in on a phone, and a price change means redoing the whole file."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Opening hours and address are hard to find",
+       "d": "There are attractive photos, but nothing says whether the cafe is open now or how to get there."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Photos of dishes taken from the internet",
+       "d": "The guest is served something unlike the picture, and trust drops."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "The booking form goes to an inbox nobody reads",
+       "d": "The guest waits for a reply while the cafe does not know about the request."
       }
      ]
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "Make one employee responsible for the prices on the site. If a price on the site differs from the menu on the table, the guest finds out when the bill arrives and leaves unhappy."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, menu and delivery order or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add menu and delivery order on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
+     "text": "Launch week: maps, Instagram and a QR code on the table"
     },
     {
      "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+     "text": "Guests will not learn about the new site by themselves, so from the first day put the link everywhere they see you. Add the site address to your profiles on Google Maps, Yandex Maps and 2GIS, and check that the opening hours and phone number there match the site. Add the link to your Instagram and Telegram channel descriptions, and when someone asks for the menu, send the link rather than a photo. Place a QR code leading to the menu page on the tables and at the entrance. Visitors from search take time to appear: [search engine optimisation for the site](/en/services/seo-services) speeds this up, but the result is measured in months, not weeks."
     },
     {
      "k": "h2",
-     "text": "What we use in 2026"
+     "text": "Which integrations a cafe website needs and which are unnecessary"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
+     "text": "The most useful integrations for a cafe are a map and Telegram. The map brings the guest to the door, and a booking request can go to the managers' group through a Telegram bot; bot development is priced individually. Online payment (Payme, Click, Uzum) is needed only if you take orders on the site itself or collect a prepayment for a banquet. A CRM system is excessive for a cafe with one dining room: the flow of requests is usually small and can be tracked on Telegram."
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "How much a business-card website for a cafe costs"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "A business-card website for a cafe with one dining room starts from 4 million UZS and takes 1–2 weeks; the final price depends on the number of pages, the languages and the size of the menu. If you have several branches and a large menu and want an admin panel to edit it yourself, a corporate website fits: from 8 million UZS, or from 18 million UZS with an admin panel, in 2–3 weeks. If you deliver with your own couriers and want to take orders on the site, that is an online store: from 15 million UZS, 3–4 weeks. All the options are compared [on the pricing page](/en/pricing). The consultation at Innosoft Systems is free, and you receive a proposal within one day of it."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "What a website will not solve for a cafe"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
+     "k": "p",
+     "text": "The site brings the guest to the door; the kitchen and the waiters decide the rest. If the food or the service disappoints, no page will bring the guest back, and the site will not remove poor reviews on map services. If you run a small coffee kiosk that lives on passing foot traffic, a fully completed map profile and Instagram may be enough for now. Come back to the website when the menu grows or you start hosting events."
     },
     {
      "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "Questions cafe owners ask"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a cafe cost?",
-       "a": "The price depends on the number of pages, the \"menu and delivery order\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "I already have an Instagram page. Does the cafe still need a website?",
+       "a": "Instagram shows the atmosphere, but the full menu, prices and opening hours get lost there among stories and old posts. A website keeps them on one page as text that search engines can see. The two work better together: Instagram creates interest, and the site answers the questions."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"cafe near me\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a cafe website cost and how long does it take?",
+       "a": "A business-card website starts from 4 million UZS and takes 1–2 weeks. With several branches and an admin panel, a corporate website fits: from 8 million UZS, or from 18 million UZS with the panel. The exact price is given after the consultation and depends on the pages, the languages and the size of the menu."
       },
       {
-       "q": "Will the site have menu and delivery order?",
-       "a": "Yes, we add menu and delivery order on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can I change the menu prices myself?",
+       "a": "Yes, if the site is built with an admin panel: your employee changes a price, a dish name or a photo without a developer. On a simple business-card site, changes are made as part of technical support. If the menu is seasonal and prices change often, plan the panel from the start."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Can the menu on the site serve as the QR menu on the tables?",
+       "a": "Yes. The QR code leads to the menu page, so a separate QR menu service is not needed. A price is updated in one place and is the same in the cafe and online. The page must open quickly on a phone and use a large font; keep a paper menu in reserve."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Business-card website development",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Solutions for restaurants and cafes",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a cafe",
+    "why does a cafe need a website",
     "cafe website",
-    "cafe near me",
-    "cafe SEO",
-    "cafe online"
+    "business-card website for a cafe",
+    "cafe menu website",
+    "cafe website cost in Uzbekistan"
    ]
   }
  }

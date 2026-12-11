@@ -6,7 +6,8 @@
   "en": "why-medical-lab-needs-a-website"
  },
  "date": "2026-05-26",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,516 @@
  ],
  "content": {
   "uz": {
-   "title": "Tibbiy laboratoriya biznesiga nega veb-sayt kerak?",
-   "excerpt": "Tibbiy laboratoriya uchun veb-sayt nega zarur? Mijoz ishonchi, tahlil natijalarini onlayn olish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Tibbiy laboratoriya biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Tibbiy laboratoriya uchun veb-sayt nega zarur? Mijoz ishonchi, tahlil natijalarini onlayn olish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Tibbiy laboratoriyaga nega veb-sayt kerak?",
+   "excerpt": "Tibbiy laboratoriya sayti qarordan birinchi arizalargacha qanday ishga tushiriladi: tahlillar katalogi, punktlar, tayyorgarlik qoidalari, narx va har bosqichda sizdan nima kerakligi.",
+   "metaTitle": "Tibbiy laboratoriyaga nega sayt kerak?",
+   "metaDescription": "Laboratoriya saytini ishga tushirish rejasi: tahlillar katalogi va narxlar, punktlar xaritasi, uyga chaqirish, natijalarni onlayn berish, narx 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Tibbiy laboratoriya biznesiga nega veb-sayt kerak?",
-   "lead": "Tibbiy laboratoriya egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"tahlil topshirish\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Tibbiy laboratoriya biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Tibbiy laboratoriyaga nega veb-sayt kerak",
+   "lead": "Shifokor bemorga tahlillar ro'yxati yozilgan yo'llanma beradi. Bemor uydan chiqmasdan turib uch narsani bilmoqchi bo'ladi: bu tahlillar qancha turadi, eng yaqin punkt qayerda va soat nechada ochiladi, topshirishdan oldin qanday tayyorlanish kerak. Javobni telefon orqali olish uchun u telefonda navbat kutadi va ro'yxatdagi nomlarni operatorga harflab aytib beradi. Sayt shu uch savolga qo'ng'iroqsiz javob beradi.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Tibbiy laboratoriyaga sayt qo'ng'iroq o'rniga javob beradigan ma'lumotxona sifatida kerak: har bir tahlilning narxi, tayyor bo'lish muddati va tayyorgarlik qoidalari, punktlarning manzili va ish vaqti, uyga chaqirish uchun ariza. Bunday ma'lumot Instagram yoki Telegram kanaliga sig'maydi: tahlillar yuzlab, bemor esa ular orasidan aynan o'ziga keragini qidiradi. Laboratoriyaga [tahlillar katalogi bor korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; narxlar va punktlar ish vaqtini xodimlaringiz o'zi yangilashi uchun boshqaruv panelli variant 18 mln so'mdan. Natijalarni onlayn berish alohida bosqich bo'lib, uning narxi kelishuv asosida belgilanadi. Quyida qarordan birinchi arizalargacha bo'lgan yo'l haftama-hafta berilgan."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Bemor laboratoriyani qanday qidiradi va nimaga qarab tanlaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv ikki xil bo'ladi. Birinchisi — tahlil nomi bilan: «D vitamini tahlili narxi», «qalqonsimon bez gormonlari tahlili», «umumiy qon tahlili qayerda topshiriladi». Ikkinchisi — joy bilan: «yaqin atrofdagi laboratoriya», «uyga chiqib tahlil olish Toshkent». Birinchi xil so'rovlarga Google va Yandex'dagi tahlil sahifalari, ikkinchisiga Google Maps, Yandex Maps va 2GIS xaritalaridagi kartochkalar javob beradi. Tanlashda bemor narxga, punktning uyi yoki ish joyiga yaqinligiga, ertalabki ish vaqtiga va natija qachon chiqishiga qaraydi. Sayt rejalashtirilayotganda shu to'rt narsa birinchi o'ringa qo'yiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Boshlashdan oldin: laboratoriya sayti nima qilishi kerakligini hal qiling"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi qaror — hajm. Birinchi bosqichga odatda ma'lumotxona yetadi: tahlillar katalogi, narxlar, punktlar, tayyorgarlik qoidalari, uyga chaqirish arizasi. Natijalarni onlayn ko'rish, onlayn to'lov va bemor kabineti ikkinchi bosqichga qoldiriladi, chunki ular laboratoriya axborot tizimi bilan bog'lanishni va shaxsiy ma'lumotlarni himoyalashni talab qiladi. Ikkinchi qaror — mas'ullar: laboratoriyada sayt uchun bitta odam mas'ul bo'ladi, tibbiy matnlarni esa shifokor-laborant tekshiradi. Busiz loyiha kelishuvlar bosqichida to'xtab qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi hafta: tahlillar ro'yxati, punktlar va hujjatlarni yig'ish"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Tahlillar jadvali",
+       "d": "Laboratoriya tizimidan eksport: nomi, kodi, narxi, tayyor bo'lish muddati, biomaterial turi."
       },
       {
-       "t": "Tahlil natijalarini onlayn olish — mijoz uchun qulaylik"
+       "t": "Tayyorgarlik qoidalari",
+       "d": "Har bir tahlil yoki tahlillar guruhi uchun laboratoriyaning shifokor tasdiqlagan o'z yo'riqnomasi."
       },
       {
-       "t": "Google'da \"tahlil topshirish\" bo'yicha topilish"
+       "t": "Punktlar ro'yxati",
+       "d": "Manzil, mo'ljal, ish vaqti, namuna olish soatlari, telefon va xaritadagi nuqta."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Hujjatlar",
+       "d": "Ruxsat beruvchi hujjatlar nusxalari va sifat nazorati haqidagi ma'lumotlar."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Suratlar",
+       "d": "Punktlarning tashqi va ichki ko'rinishi, uskunalar; internetdan olingan rasmlar emas."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Kompleks tahlillar",
+       "d": "Tayyor to'plamlarning tarkibi va narxi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
      "k": "p",
-     "text": "Tibbiy laboratoriya xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Bu haftada asosiy ish laboratoriya zimmasida. Jadval Excel faylida, bir xil ustunlar bilan berilsa, katalog tez yig'iladi; skaner qilingan narxnomani esa qo'lda qayta terishga to'g'ri keladi va bu xatolarga sabab bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Tahlil natijalarini onlayn olish — mijoz uchun qulaylik"
+     "text": "Ikkinchi hafta: tahlil sahifasi va katalog qidiruvi qanday ko'rinadi?"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi tahlil natijalarini onlayn olish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Bu haftada dizayn va tuzilma tasdiqlanadi. Katalogda asosiy o'rinni qidiruv maydoni egallaydi: bemor yo'llanmadagi nomni yozadi va tahlilni topadi. Shuning uchun har bir tahlilning o'zbekcha va ruscha nomi, qisqartmasi hamda xalq orasida ishlatiladigan nomi yoziladi: kimdir «TTG» deb, kimdir «qalqonsimon bez gormoni» deb qidiradi. Tahlil sahifasida narx, muddat, biomaterial, tayyorgarlik qoidalari va uni topshirish mumkin bo'lgan punktlar turadi. Sizdan namunaviy sahifalarni ko'rib chiqish va nomlarni tekshirish talab qilinadi. Tibbiy saytlar tuzilmasi haqida [klinikalar uchun yechimlar](/uz/sohalar/klinikalar) sahifasida ham yozilgan."
     },
     {
      "k": "h2",
-     "text": "Google'da \"tahlil topshirish\" bo'yicha topilish"
+     "text": "Uchinchi hafta: katalogni to'ldirish, arizalar va xodimlarni tayyorlash"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"tahlil topshirish\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Katalog to'ldiriladi, punktlar xaritaga joylanadi, uyga chaqirish formasi ulanadi. Forma arizani pochtaga emas, operatorlarning Telegram guruhiga yuborishi kerak: xabarda manzil, qulay vaqt va tahlillar ro'yxati ko'rinadi. Xodimlar bilan ikki narsa kelishiladi: narx o'zgarganda saytni kim va qaysi kuni yangilaydi, arizaga kim va qancha vaqt ichida javob beradi. Sayt albatta telefonda tekshiriladi: qo'lida yo'llanma turgan bemor uni telefondan ochadi. Onlayn to'lov bu bosqichda shart emas; Payme, Click yoki Uzum orqali oldindan to'lovni uyga chaqirish xizmati uchun qo'shish mumkin."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Ishga tushirish: laboratoriyaga birinchi arizalar qayerdan keladi?"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Tahlil natijalarini onlayn olish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Sayt ochilgan kuni xaritalardagi kartochkalarga uning havolasi qo'yiladi, ish vaqti va manzillar sayt bilan solishtiriladi. Punktlardagi ro'yxatga olish stoliga QR-kod qo'yiladi: bemor navbatda turib narx va tayyorgarlik qoidalarini ko'radi. Havola Telegram kanali va Instagram profiliga ham joylanadi, shifokorlarga esa bemorga tahlil sahifasi havolasini yuborish taklif qilinadi. Birinchi arizalar odatda shu manbalardan keladi; qidiruvdan tashriflar keyinroq boshlanadi. Bir oydan so'ng Google Analytics yoki Yandex Metrikada qaysi tahlillar ko'proq qidirilganini va operatorlarga beriladigan savollar o'zgargan-o'zgarmaganini ko'ring."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "Laboratoriya saytlarida qaysi xatolar uchraydi?"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Tibbiy laboratoriya uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, tahlil natijalarini onlayn olish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Tibbiy laboratoriya biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Bu sohada bir xil xatolar takrorlanadi. Narxnoma PDF yoki skaner qilingan rasm ko'rinishida joylanadi: u telefonda o'qilmaydi va qidiruvda topilmaydi. Tahlil nomlari faqat bir tilda yoziladi. Tayyorgarlik qoidalari bitta umumiy sahifaga yig'iladi va bemor o'z tahliliga tegishlisini topa olmaydi. Punkt soat yettida ochiladi, saytda esa eski vaqt turadi. Narxlar yangilanmaydi va kassadagi summa saytdagidan farq qiladi. Alohida xavf — natijalarni himoyalanmagan havola orqali berish: tahlil natijasi shaxsiy tibbiy ma'lumot, uni faqat egasi ocha olishi kerak."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Diqqat",
+     "text": "Saytdagi tibbiy ma'lumot tashxis qo'ymasligi va davolashni tavsiya qilmasligi kerak. Natijani shifokor izohlashini yozing va sayt tibbiy faoliyatga qo'yiladigan amaldagi talablarga mosligini tekshirib oling."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, tahlil natijalarini onlayn olish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga tahlil natijalarini onlayn olish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Natijalar kabineti, bot, to'lov: ikkinchi bosqichda nima qo'shiladi?"
     },
     {
      "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+     "text": "Birinchi bosqich ishlab ketgach, natijalarni onlayn berish haqida o'ylash mumkin. Bu oddiy sahifa emas, [laboratoriya tizimiga ulangan veb-ilova](/uz/xizmatlar/veb-ilovalar): bemor kod yoki telefon raqami orqali kiradi va faqat o'z natijasini ko'radi. Uni ishlab chiqish mumkin, narxi esa kelishuv asosida belgilanadi, chunki hammasi laboratoriya axborot tizimining imkoniyatlariga bog'liq. Natija tayyor bo'lgani haqida xabar beradigan Telegram bot ham shu bosqichda qo'shiladi. Korporativ mijozlar ko'p bo'lsa, ular uchun alohida ariza sahifasi ochiladi. Savat va yetkazib berish moduli laboratoriyaga kerak emas."
     },
     {
      "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+     "text": "Laboratoriya sayti qancha turadi va nimani hal qilmaydi?"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Bir-ikkita punkti bor va narxlari kam o'zgaradigan laboratoriyaga 8 mln so'mdan boshlanadigan korporativ sayt yetadi, u 2–3 haftada tayyor bo'ladi. Tahlillar yuzlab bo'lsa va narxlar tez-tez yangilansa, boshqaruv panelli variant kerak, u 18 mln so'mdan. Yakuniy summa tahlillar soni, tillar va integratsiyalarga bog'liq; maslahat bepul, aniq taklif bir kun ichida beriladi. Sayt hal qilmaydigan narsalar ham bor: u punktdagi navbatni qisqartirmaydi, natijani tezlashtirmaydi va shifokor tavsiyasining o'rnini bosmaydi. Bemorlaringizning deyarli barchasi bitta klinikaning yo'llanmasi bilan kelsa, katta saytga shoshilmang: 4 mln so'mdan boshlanadigan vizitka sayt va to'ldirilgan xarita kartochkasi kifoya."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Tibbiy laboratoriya biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, tahlil natijalarini onlayn olish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Tibbiy laboratoriya uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxlar va punktlar ma'lumotini o'zingiz yangilashingiz uchun boshqaruv panelli variant 18 mln so'mdan. Natijalarni onlayn berish alohida ishlab chiqiladi, uning narxi kelishuv asosida belgilanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"tahlil topshirish\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Natijalarni sayt orqali berish xavfsizmi?",
+       "a": "To'g'ri qurilsa, xavfsiz. Bemor faqat o'z natijasini ko'rishi kerak: kirish kod yoki tasdiqlangan telefon raqami orqali amalga oshiriladi, ochiq havola berilmaydi. Bu bo'lim laboratoriya axborot tizimiga ulanadi va alohida loyihalanadi. Shaxsiy va tibbiy ma'lumotlar bilan ishlashga qo'yiladigan amaldagi talablarni oldindan tekshirib oling."
       },
       {
-       "q": "Saytda tahlil natijalarini onlayn olish imkoniyati bo'ladimi?",
-       "a": "Ha, tahlil natijalarini onlayn olish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Tahlillar narxini saytga yozish shartmi?",
+       "a": "Ha, bemor aynan shuni qidiradi. Narxi yozilmagan tahlil bo'yicha u qo'ng'iroq qiladi yoki narxini ko'rsatgan laboratoriyani tanlaydi. Har bir tahlil sahifasida narx, muddat va tayyorgarlik qoidalari tursin. Narx o'zgarganda saytni o'sha kuni yangilaydigan mas'ul xodimni belgilang, aks holda kassada tushunmovchilik chiqadi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Saytni ishga tushirish uchun laboratoriyadan nima kerak?",
+       "a": "Tahlillar jadvali (nom, narx, muddat, biomaterial), tayyorgarlik qoidalari, punktlar manzili va ish vaqti, hujjatlar nusxalari hamda o'z suratlaringiz. Bundan tashqari, loyiha uchun mas'ul bitta xodim va tibbiy matnlarni tekshiradigan shifokor kerak. Materiallar birinchi haftada to'liq berilsa, muddatga rioya qilish osonlashadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Tibbiy loyihalar uchun",
+     "items": [
+      {
+       "label": "Korporativ sayt yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "Veb-ilovalar",
+       "href": "/uz/xizmatlar/veb-ilovalar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Tibbiy laboratoriya uchun sayt",
-    "Tibbiy laboratoriya sayt yasash",
-    "Tibbiy laboratoriya veb-sayt",
-    "tahlil topshirish",
-    "Tibbiy laboratoriya SEO"
+    "tibbiy laboratoriya uchun sayt",
+    "laboratoriya sayti yaratish",
+    "tahlillar katalogi sayt",
+    "laboratoriya sayti narxi",
+    "tahlil natijalari onlayn"
    ]
   },
   "ru": {
-   "title": "Зачем сайт медицинской лаборатории? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт медицинской лаборатории? Доверие клиентов, получение результатов анализов онлайн, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт медицинской лаборатории? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт медицинской лаборатории? Доверие клиентов, получение результатов анализов онлайн, клиенты из Google и автоматизация процессов — что сайт даёт…",
+   "title": "Зачем медицинской лаборатории сайт?",
+   "excerpt": "Как запускается сайт медицинской лаборатории от решения до первых заявок: каталог анализов, пункты, правила подготовки, стоимость и то, что нужно от вас на каждом этапе.",
+   "metaTitle": "Зачем медицинской лаборатории сайт: план запуска",
+   "metaDescription": "План запуска сайта лаборатории: каталог анализов и цены, карта пунктов, выезд на дом, выдача результатов онлайн и стоимость от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт медицинской лаборатории? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Медицинская лаборатория» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «сдать анализы» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт медицинской лаборатории и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем медицинской лаборатории сайт",
+   "lead": "Врач даёт пациенту направление со списком анализов. Ещё не выйдя из дома, пациент хочет узнать три вещи: сколько стоят эти анализы, где ближайший пункт и когда он открывается, как подготовиться к сдаче. Чтобы получить ответ по телефону, он ждёт на линии и по буквам диктует оператору названия из списка. Сайт отвечает на эти три вопроса без звонка.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен медицинской лаборатории как справочная, которая отвечает без звонка: цена каждого анализа, срок готовности и правила подготовки, адреса и часы работы пунктов, заявка на выезд на дом. В Instagram или Telegram-канал такая информация не помещается: анализов сотни, а пациент ищет среди них именно свой. Лаборатории подходит [корпоративный сайт с каталогом анализов](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели; вариант с панелью управления, в которой сотрудники сами обновляют цены и часы работы пунктов, — от 18 млн сум. Выдача результатов онлайн — отдельный этап, его стоимость определяется по договорённости. Ниже путь от решения до первых заявок расписан по неделям."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как пациент ищет лабораторию и по каким признакам выбирает?"
+    },
+    {
+     "k": "p",
+     "text": "Ищут двумя способами. Первый — по названию анализа: «анализ на витамин D цена», «сдать гормоны щитовидной железы», «где сдать общий анализ крови». Второй — по месту: «лаборатория рядом», «анализы на дому Ташкент». На запросы первого типа отвечают страницы анализов в Google и Яндексе, на запросы второго — карточки в Google Maps, Яндекс Картах и 2GIS. При выборе пациент смотрит на цену, близость к дому или работе, утренние часы работы пункта и срок готовности результата. Эти четыре вещи при планировании сайта ставят на первое место."
+    },
+    {
+     "k": "h2",
+     "text": "До старта: решите, что должен делать сайт лаборатории"
+    },
+    {
+     "k": "p",
+     "text": "Первое решение — объём. Для первого этапа обычно хватает справочной: каталог анализов, цены, пункты, правила подготовки, заявка на выезд на дом. Просмотр результатов онлайн, онлайн-оплату и кабинет пациента оставляют на второй этап: они требуют связи с лабораторной информационной системой и защиты персональных данных. Второе решение — ответственные: со стороны лаборатории за сайт отвечает один человек, а медицинские тексты проверяет врач-лаборант. Без этого проект останавливается на согласованиях."
+    },
+    {
+     "k": "h2",
+     "text": "Первая неделя: собираем список анализов, пункты и документы"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Таблица анализов",
+       "d": "Выгрузка из лабораторной системы: название, код, цена, срок готовности, вид биоматериала."
       },
       {
-       "t": "Получение результатов анализов онлайн — удобство для клиента"
+       "t": "Правила подготовки",
+       "d": "Собственная инструкция лаборатории для каждого анализа или группы анализов, утверждённая врачом."
       },
       {
-       "t": "Поиск в Google по запросу «сдать анализы»"
+       "t": "Список пунктов",
+       "d": "Адрес, ориентир, часы работы, часы приёма биоматериала, телефон и точка на карте."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Документы",
+       "d": "Копии разрешительных документов и сведения о контроле качества."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Фотографии",
+       "d": "Пункты снаружи и внутри, оборудование; не картинки из интернета."
       },
       {
-       "t": "С чего начать?"
+       "t": "Комплексы анализов",
+       "d": "Состав и цена готовых наборов."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Медицинская лаборатория» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "На этой неделе основная работа лежит на лаборатории. Если таблица передана в Excel с одинаковыми столбцами, каталог собирается быстро; отсканированный прайс приходится перенабирать вручную, и он становится источником ошибок."
     },
     {
      "k": "h2",
-     "text": "Получение результатов анализов онлайн — удобство для клиента"
+     "text": "Вторая неделя: как выглядят страница анализа и поиск по каталогу?"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «получение результатов анализов онлайн» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "На этой неделе утверждают дизайн и структуру. Главное место в каталоге занимает строка поиска: пациент вводит название из направления и находит анализ. Поэтому у каждого анализа указывают узбекское и русское название, сокращение и разговорное название: один ищет «ТТГ», другой — «гормон щитовидки». На странице анализа стоят цена, срок, биоматериал, правила подготовки и пункты, где его можно сдать. От вас требуется просмотреть типовые страницы и проверить названия. Об устройстве медицинских сайтов рассказано и на странице [решений для клиник](/ru/otrasli/kliniki)."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «сдать анализы»"
+     "text": "Третья неделя: наполнение каталога, заявки и подготовка сотрудников"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «сдать анализы» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Каталог наполняют, пункты размещают на карте, подключают форму выезда на дом. Форма должна отправлять заявку не на почту, а в Telegram-группу операторов: в сообщении видны адрес, удобное время и список анализов. С сотрудниками договариваются о двух вещах: кто и в какой день обновляет сайт при изменении цен и кто и за какое время отвечает на заявку. Сайт обязательно проверяют на телефоне: пациент с направлением в руках открывает его именно с телефона. Онлайн-оплата на этом этапе не обязательна; предоплату через Payme, Click или Uzum можно добавить для выезда на дом."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Запуск: откуда лаборатории приходят первые заявки?"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Получение результатов анализов онлайн», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "В день запуска ссылку на сайт ставят в карточки на картах, а часы работы и адреса сверяют с сайтом. На стойку регистрации в пунктах ставят QR-код: пациент смотрит цены и правила подготовки, пока стоит в очереди. Ссылку размещают в Telegram-канале и профиле Instagram, а врачам предлагают отправлять пациенту ссылку на страницу анализа. Первые заявки обычно приходят из этих источников; переходы из поиска начинаются позже. Через месяц посмотрите в Google Analytics или Яндекс Метрике, какие анализы искали чаще и изменились ли вопросы, с которыми звонят операторам."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Какие ошибки встречаются на сайтах лабораторий?"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Медицинская лаборатория», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, получение результатов анализов онлайн, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "В этой сфере повторяются одни и те же ошибки. Прайс выкладывают в PDF или сканом: на телефоне он не читается и в поиске не находится. Названия анализов пишут только на одном языке. Правила подготовки собирают на одной общей странице, и пациент не находит то, что относится к его анализу. Пункт открывается в семь, а на сайте стоит старое время. Цены не обновляют, и сумма в кассе отличается от суммы на сайте. Отдельный риск — выдача результатов по незащищённой ссылке: результат анализа — это личные медицинские данные, и доступ к ним должен быть только у их владельца."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Медицинская информация на сайте не должна ставить диагноз и рекомендовать лечение. Напишите, что результат расшифровывает врач, и проверьте, что сайт соответствует действующим требованиям к медицинской деятельности."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, получение результатов анализов онлайн или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «получение результатов анализов онлайн»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Кабинет с результатами, бот, оплата: что добавляют на втором этапе?"
     },
     {
      "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+     "text": "Когда первый этап заработал, можно думать о выдаче результатов онлайн. Это не обычная страница, а [веб-приложение, связанное с лабораторной системой](/ru/uslugi/veb-prilojeniya): пациент входит по коду или номеру телефона и видит только свой результат. Такое приложение можно разработать, а его стоимость определяется по договорённости: всё зависит от возможностей лабораторной информационной системы. На этом же этапе добавляют Telegram-бота, который сообщает, что результат готов. Если корпоративных клиентов много, для них открывают отдельную страницу с заявкой. Корзина и модуль доставки лаборатории не нужны."
     },
     {
      "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
+     "text": "Сколько стоит сайт лаборатории и чего он не решит?"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Лаборатории с одним-двумя пунктами и редко меняющимися ценами хватит корпоративного сайта от 8 млн сум; он готов за 2–3 недели. Если анализов сотни и цены обновляются часто, нужен вариант с панелью управления — от 18 млн сум. Итоговая сумма зависит от числа анализов, языков и интеграций; консультация бесплатная, конкретное предложение вы получаете в течение дня. Есть и то, чего сайт не решит: он не сократит очередь в пункте, не ускорит результат и не заменит рекомендацию врача. Если почти все пациенты приходят по направлениям одной клиники, с большим сайтом можно не спешить: достаточно сайта-визитки от 4 млн сум и заполненной карточки на карте."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт медицинской лаборатории?",
-       "a": "Цена зависит от числа страниц, функции «получение результатов анализов онлайн» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для медицинской лаборатории?",
+       "a": "В Innosoft Systems корпоративный сайт стоит от 8 млн сум и готов за 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете цены и сведения о пунктах, — от 18 млн сум. Выдача результатов онлайн разрабатывается отдельно, её стоимость определяется по договорённости."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «сдать анализы» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Безопасно ли выдавать результаты через сайт?",
+       "a": "Если всё сделано правильно, безопасно. Пациент должен видеть только свой результат: вход выполняется по коду или подтверждённому номеру телефона, открытых ссылок не выдают. Этот раздел связывают с лабораторной информационной системой и проектируют отдельно. Заранее уточните действующие требования к работе с персональными и медицинскими данными."
       },
       {
-       "q": "Будет ли на сайте «получение результатов анализов онлайн»?",
-       "a": "Да, мы подключим «получение результатов анализов онлайн» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли писать на сайте цены анализов?",
+       "a": "Да, именно это пациент и ищет. Если цена анализа не указана, он звонит или выбирает лабораторию, где она есть. На странице каждого анализа должны быть цена, срок и правила подготовки. Назначьте сотрудника, который обновляет сайт в день изменения цен, иначе в кассе возникают недоразумения."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Что нужно от лаборатории для запуска сайта?",
+       "a": "Таблица анализов (название, цена, срок, биоматериал), правила подготовки, адреса и часы работы пунктов, копии документов и собственные фотографии. Кроме того, нужны один сотрудник, который отвечает за проект, и врач, который проверяет медицинские тексты. Если материалы переданы полностью в первую неделю, выдержать срок намного проще."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Для медицинских проектов",
+     "items": [
+      {
+       "label": "Разработка корпоративных сайтов",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "Веб-приложения",
+       "href": "/ru/uslugi/veb-prilojeniya"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт медицинской лаборатории",
-    "создание сайта медицинской лаборатории",
-    "Медицинская лаборатория сайт",
-    "сдать анализы",
-    "SEO медицинской лаборатории"
+    "сайт для медицинской лаборатории",
+    "создание сайта лаборатории",
+    "каталог анализов на сайте",
+    "сайт лаборатории цена",
+    "результаты анализов онлайн"
    ]
   },
   "en": {
-   "title": "Why does a medical lab need a website?",
-   "excerpt": "Why does a medical lab need a website? Customer trust, online lab results, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a medical lab need a website?",
-   "metaDescription": "Why does a medical lab need a website? Customer trust, online lab results, customers from Google and process automation — what a website gives your business.",
+   "title": "Why does a medical laboratory need a website?",
+   "excerpt": "How a medical laboratory website is launched, from the decision to the first requests: the test catalogue, collection points, preparation rules, cost and what you prepare at each stage.",
+   "metaTitle": "Why a medical laboratory needs a website",
+   "metaDescription": "A launch plan for a laboratory website: test catalogue and prices, a map of collection points, home visits, results online and cost from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a medical lab need a website?",
-   "lead": "Owners of a medical lab often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"blood test lab\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a medical lab and why it is essential today.",
+   "coverAlt": "Article cover: Why does a medical laboratory need a website",
+   "lead": "A doctor gives a patient a referral with a list of tests. Before leaving home, the patient wants to know three things: how much these tests cost, where the nearest collection point is and when it opens, and how to prepare. To get the answer by phone they wait on the line and read out the names from the list to an operator. A website answers these three questions without a call.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A medical laboratory needs a website as an information desk that answers in place of a phone call: the price of every test, the turnaround time and preparation rules, the addresses and opening hours of collection points, and a request form for a home visit. This does not fit into Instagram or a Telegram channel: there are hundreds of tests, and the patient is looking for one in particular. The right format is [a corporate website with a test catalogue](/en/services/corporate-websites). At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where your staff update prices and opening hours themselves, starts from 18 million UZS. Releasing results online is a separate stage and is priced individually. Below, the path from the decision to the first requests is set out week by week."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How does a patient look for a laboratory and how do they choose?"
+    },
+    {
+     "k": "p",
+     "text": "People search in two ways. The first is by test name: 'D vitamini tahlili narxi' (vitamin D test price), for example. The second is by place: 'laboratoriya ryadom' (laboratory near me) or 'uyga chiqib tahlil olish Toshkent' (home sample collection Tashkent). The first kind is answered by test pages on Google and Yandex, the second by listings on Google Maps, Yandex Maps and 2GIS. When choosing, a patient looks at the price, the distance from home or work, the morning opening hours and when the result will be ready. Plan the site around these four things."
+    },
+    {
+     "k": "h2",
+     "text": "Before the start: decide what the laboratory website has to do"
+    },
+    {
+     "k": "p",
+     "text": "The first decision is scope. For the first stage an information desk is usually enough: the test catalogue, prices, collection points, preparation rules and a home-visit request. Viewing results online, online payment and a patient account are left for a second stage, because they require integration with the laboratory information system and protection of personal data. The second decision is who is responsible: one person on the laboratory's side is responsible for the site, and a laboratory doctor checks the medical content. Without this the project stalls at the approval stage."
+    },
+    {
+     "k": "h2",
+     "text": "Week one: collecting the test list, collection points and documents"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Test table",
+       "d": "An export from the laboratory system: name, code, price, turnaround time, type of sample."
       },
       {
-       "t": "Online lab results — convenience for the client"
+       "t": "Preparation rules",
+       "d": "The laboratory's own instructions for each test or group of tests, approved by a doctor."
       },
       {
-       "t": "Being found on Google for \"blood test lab\""
+       "t": "List of collection points",
+       "d": "Address, landmark, opening hours, sample collection hours, phone number and a pin on the map."
       },
       {
-       "t": "Process automation"
+       "t": "Documents",
+       "d": "Copies of permits and information about quality control."
       },
       {
-       "t": "An edge over competitors"
+       "t": "Photos",
+       "d": "The collection points outside and inside, and the equipment; not pictures from the internet."
       },
       {
-       "t": "Where to start?"
+       "t": "Test packages",
+       "d": "The contents and price of ready-made sets."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
      "k": "p",
-     "text": "Before choosing a medical lab, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "This week most of the work falls on the laboratory. If the table is handed over in Excel with uniform columns, the catalogue is assembled quickly; a scanned price list has to be retyped by hand and becomes a source of errors."
     },
     {
      "k": "h2",
-     "text": "Online lab results — convenience for the client"
+     "text": "Week two: what do the test page and the catalogue search look like?"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online lab results\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "This week the design and structure are approved. The search box is the main element of the catalogue: the patient types a name from the referral and finds the test. So every test is given its Uzbek and Russian names, the abbreviation and the everyday name: one person searches for 'TSH', another for 'thyroid hormone'. The test page shows the price, turnaround time, sample type, preparation rules and the points where the test can be taken. Your part is to review the sample pages and check the names. How medical websites are structured is also described on the page about [solutions for clinics](/en/industries/clinics)."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"blood test lab\""
+     "text": "Week three: populating the catalogue, requests and staff preparation"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"blood test lab\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The catalogue is populated, the points are placed on the map and the home-visit form is connected. The form should send the request to the operators' Telegram group, not to email: the message shows the address, the preferred time and the list of tests. Two things are agreed with the staff: who updates the site, and on which day, when prices change; and who replies to a request and how quickly. The site must be tested on a phone, because a patient holding a referral opens it on a phone. Online payment is optional at this stage; prepayment through Payme, Click or Uzum can be added for home visits."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Launch: where do a laboratory's first requests come from?"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online lab results, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "On launch day the link to the site is added to the map listings, and the opening hours and addresses are checked against the site. A QR code is placed on the reception desk at each point, so that a patient can look at prices and preparation rules while queuing. The link goes into the Telegram channel and the Instagram profile, and doctors are invited to send patients a link to the test page. The first requests usually come from these sources; visits from search start later. After a month, check in Google Analytics or Yandex Metrika which tests were searched for most often and whether operators now get different questions."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "Which mistakes are found on laboratory websites?"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a medical lab that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online lab results, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "The same mistakes recur in this field. The price list is published as a PDF or a scan: it cannot be read on a phone and is not found in search. Test names are written in one language only. Preparation rules are gathered on one general page, and the patient cannot find what applies to their test. A collection point opens at seven, but the site shows the old time. Prices are not updated, and the amount at the till differs from the one on the site. A separate risk is releasing results through an unprotected link: a test result is personal medical data, and only its owner should be able to open it."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Medical information on the site must not make a diagnosis or recommend treatment. State that results are interpreted by a doctor, and check that the site complies with the current requirements for medical practice."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online lab results or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online lab results on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "Results account, bot, payment: what is added at the second stage?"
     },
     {
      "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+     "text": "Once the first stage is working, you can think about releasing results online. This is not an ordinary page but [a web application linked to the laboratory system](/en/services/web-applications): the patient logs in with a code or phone number and sees only their own result. It can be set up, and it is priced individually, since everything depends on what the laboratory information system allows. A Telegram bot that tells the patient a result is ready is added at the same stage. If you have many corporate clients, a separate request page is created for them. A laboratory has no need of a cart or a delivery module."
     },
     {
      "k": "h2",
-     "text": "The technical side: what we choose and why"
+     "text": "How much does a laboratory website cost and what will it not solve?"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A laboratory with one or two collection points and prices that rarely change can manage with a corporate site from 8 million UZS, ready in 2–3 weeks. With hundreds of tests and frequent price updates you need the version with an admin panel, from 18 million UZS. The final amount depends on the number of tests, languages and integrations; the consultation is free, and you receive a proposal within one day. A site will not shorten the queue at a collection point, speed up a result or replace a doctor's recommendation. If nearly all your patients come with referrals from one clinic, there is no hurry with a large site: a business-card site from 4 million UZS and a complete map listing are enough."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a medical lab cost?",
-       "a": "The price depends on the number of pages, the \"online lab results\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a medical laboratory cost?",
+       "a": "At Innosoft Systems a corporate site starts from 8 million UZS and is ready in 2–3 weeks. The version with an admin panel, where you update prices and collection point details yourself, starts from 18 million UZS. Releasing results online is developed separately and is priced individually."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"blood test lab\" and isn't yours. A website gives full control and trust."
+       "q": "Is it safe to release results through the site?",
+       "a": "If it is built properly, yes. A patient must see only their own result: they log in with a code or a confirmed phone number, and no open links are issued. This section is linked to the laboratory information system and designed separately. Check the current requirements for handling personal and medical data in advance."
       },
       {
-       "q": "Will the site have online lab results?",
-       "a": "Yes, we add online lab results on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Do we have to publish test prices on the site?",
+       "a": "Yes, that is what the patient looks for. If the price of a test is missing, they call or choose a laboratory that shows it. Every test page should give the price, the turnaround time and the preparation rules. Appoint a member of staff to update the site on the day prices change, otherwise misunderstandings arise at the till."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "What does the laboratory have to provide for the launch?",
+       "a": "The test table (name, price, turnaround time, sample type), the preparation rules, the addresses and opening hours of the points, copies of documents and your own photos. You also need one member of staff responsible for the project and a doctor who checks the medical content. If all the materials arrive in the first week, the deadline is much easier to meet."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "For medical projects",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "Web applications",
+       "href": "/en/services/web-applications"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a medical lab",
-    "medical lab website",
-    "blood test lab",
-    "medical lab SEO",
-    "medical lab online"
+    "website for a medical laboratory",
+    "laboratory website development",
+    "test catalogue website",
+    "laboratory website cost",
+    "test results online"
    ]
   }
  }

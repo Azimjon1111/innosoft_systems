@@ -6,7 +6,8 @@
   "en": "why-it-company-needs-a-website"
  },
  "date": "2026-04-10",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,793 +17,528 @@
  ],
  "content": {
   "uz": {
-   "title": "IT kompaniya biznesiga nega veb-sayt kerak?",
-   "excerpt": "IT kompaniya uchun veb-sayt nega zarur? Mijoz ishonchi, loyihaga so'rov qoldirish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "IT kompaniya biznesiga nega veb-sayt kerak?",
-   "metaDescription": "IT kompaniya uchun veb-sayt nega zarur? Mijoz ishonchi, loyihaga so'rov qoldirish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "IT kompaniyaga nega veb-sayt kerak?",
+   "excerpt": "Buyurtmachi IT kompaniya saytidan nimani qidiradi: loyihalar, jamoa, ish jarayoni, brif shakli. Korporativ sayt tarkibi, odatiy xatolar va 8 mln so'mdan boshlanadigan narx.",
+   "metaTitle": "IT kompaniyaga nega sayt kerak: loyihalar, jamoa, brif",
+   "metaDescription": "Buyurtmachi IT kompaniyani qanday tekshiradi va saytda nima bo'lishi kerak: loyihalar, jamoa, ish jarayoni, brif shakli, vakansiyalar. Narx 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "IT kompaniya biznesiga nega veb-sayt kerak?",
-   "lead": "IT kompaniya egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"IT kompaniya Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan IT kompaniya biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: IT kompaniyaga nega veb-sayt kerak",
+   "lead": "Distribyutor kompaniyaning operatsion direktori ombor hisobi uchun tizim buyurtma qilmoqchi. Tanishi unga sizning kompaniyangizni tavsiya qildi. Qo'ng'iroq qilishdan oldin u nomingizni Google'da qidirib, saytingizni ochadi: «to'liq siklli IT yechimlar» degan sarlavha, texnologiyalar belgilari va uch yil oldingi yangilik. O'z vazifasiga o'xshash loyihani topa olmaydi va ro'yxatidagi keyingi kompaniyaga o'tadi. Tavsiya ishladi, sayt esa uni yo'qqa chiqardi.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "IT kompaniyaga sayt buyurtmachining tekshiruvidan o'tish uchun kerak. Dasturiy mahsulot buyurtma qiladigan kompaniya pudratchiga katta pul va bir necha oylik vaqtini ishonib topshiradi, shuning uchun murojaat qilishdan oldin sizni o'rganadi: nimaga ixtisoslashgansiz, qanday loyihalar qilgansiz, jamoada kimlar bor va ish qanday tashkil etilgan. Bu savollarga [IT kompaniya uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) javob beradi: xizmatlar sahifalari, batafsil yozilgan loyihalar, jamoa, ish jarayoni, brif shakli va vakansiyalar. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; loyiha va vakansiyalarni o'zingiz qo'shadigan boshqaruv panelli variant 18 mln so'mdan. Bitta mahsulot sotadigan jamoaga landing yetishi mumkin, lekin buyurtma asosida ishlaydigan kompaniya uchun bu kam. Quyida bitta buyurtmachining yo'lini qadam-baqadam ko'rib chiqamiz."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi qadam: buyurtmachi IT kompaniyani qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "IT kompaniya xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "IT xizmatlarida tavsiya kuchli ishlaydi: pudratchini ko'pincha tanishlardan so'rashadi. Lekin tavsiya saytning o'rnini bosmaydi, u odamni saytingizga yuboradi. Tavsiyasi yo'qlar qidiruvga yozadi: «mobil ilova ishlab chiqish Toshkent», «CRM tizim buyurtma qilish», «IT autsorsing O'zbekiston». Xorijlik buyurtmachi inglizcha qidiradi va LinkedIn sahifangizni ham ko'radi. Tenderda qatnashsangiz, saytingizni komissiya a'zolari ham ochib ko'rishi mumkin. Qidiruvdan mijoz kelishi uchun har bir xizmat alohida sahifada yozilishi kerak; [xizmat sahifalarini qidiruvga moslash](/uz/xizmatlar/seo-xizmatlar) aynan shu vazifaga qaratilgan."
     },
     {
      "k": "h2",
-     "text": "Loyihaga so'rov qoldirish — mijoz uchun qulaylik"
+     "text": "Ikkinchi qadam: bosh sahifa «nima ish qilasiz» degan savolga javob beradi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi loyihaga so'rov qoldirish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Buyurtmachi bosh sahifada bitta narsani tekshiradi: bu kompaniya menga kerakli ishni qiladimi. «Innovatsion raqamli yechimlar» kabi sarlavha bunga javob bermaydi. Aniq yozing: veb-tizimlar, mobil ilovalar, ERP joriy etish, autstaffing — qaysi biri sizniki. Hammasini qilsangiz ham, asosiy ikki-uch yo'nalishni oldinga chiqaring. Yonida qaysi sohalar bilan ishlaganingiz tursin: savdo, logistika, moliya, ta'lim. Distribyutor direktori «ombor va savdo uchun tizimlar» degan satrni ko'rsa, sahifada qoladi; ko'rmasa, texnologiyalaringiz qanchalik zamonaviy bo'lmasin, sahifani yopadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"IT kompaniya Toshkent\" bo'yicha topilish"
+     "text": "Uchinchi qadam: loyihalar sahifasidan o'z vazifasiga o'xshashini izlaydi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"IT kompaniya Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Loyihaga so'rov qoldirish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan IT kompaniya uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, loyihaga so'rov qoldirish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, IT kompaniya biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Mijozlar logotiplari qatori yetarli emas: logotip aynan nima qilinganini aytmaydi. Har bir loyiha qisqa hikoya sifatida, bir xil tartibda yoziladi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Vazifa",
+       "d": "Buyurtmachi qanday muammo bilan kelgan — uning tilida, texnik atamalarsiz."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Yechim",
+       "d": "Nima qurildi: modullar, foydalanuvchi rollari, boshqa tizimlar bilan integratsiyalar."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Texnologiyalar va jamoa",
+       "d": "Qaysi stek ishlatilgan, loyihada necha kishi va qancha vaqt ishlagan."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, loyihaga so'rov qoldirish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga loyihaga so'rov qoldirish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Natija",
+       "d": "Buyurtmachi ruxsat bergan doirada: tizim nimaning o'rnini bosdi va undan kimlar foydalanmoqda."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "To'rtinchi qadam: jamoa va ish jarayonini tekshiradi"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Loyiha ma'qul kelgach, buyurtmachi xavfni baholaydi: bu jamoa ishni oxiriga yetkazadimi. Bu yerda stok suratlardagi jilmaygan odamlar emas, haqiqiy jamoa kerak: rahbar, texnik direktor, loyiha menejerlari — ismi va lavozimi bilan. Ish jarayoni bosqichma-bosqich yoziladi: tahlil va texnik topshiriq, dizayn, ishlab chiqish, testlash, topshirish, qo'llab-quvvatlash. To'lov bosqichlarga qanday bog'langanini va manba kodi kimda qolishini ham shu yerda aytish mumkin. Yuridik nom, manzil va rekvizitlar, IT Park rezidenti bo'lsangiz, shu maqom ham saytda turishi kerak: buyurtmachining yuristi aynan shularni qidiradi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Beshinchi qadam: brif shakli orqali murojaat qiladi"
+    },
+    {
+     "k": "p",
+     "text": "Ism va telefon raqamini so'raydigan oddiy shakl IT kompaniyaga kam ma'lumot beradi: menejer baribir qo'ng'iroq qilib, hammasini qaytadan so'raydi. Brif shakli loyiha turi, taxminiy muddat, byudjet oralig'i va vazifaning qisqa tavsifini so'raydi, texnik topshiriq faylini biriktirishga imkon beradi. Besh-oltita maydon yetarli. Ariza savdo bo'limining CRM tizimiga yoki Telegramdagi ish guruhiga tushishi mumkin; kichik jamoaga Telegram xabarnomasi yetadi. Onlayn to'lov, savat yoki bron taqvimi esa IT kompaniya saytiga kerak emas: buyurtma asosidagi ishlab chiqish tugma bosib sotib olinmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Oltinchi qadam: taklifdan shartnomagacha sayt savdo bo'limiga yordam beradi"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi suhbatdan keyin ham sayt ishlashda davom etadi. Menejer tijorat taklifiga o'xshash loyihalar havolasini qo'shadi. Buyurtmachi tomonida qaror bir kishining qo'lida emas: operatsion direktor taklifni bosh direktorga, u esa moliyachiga yuboradi va ularning har biri saytni alohida ochadi. Rahbar kompaniya jiddiy yoki jiddiy emasligiga qaraydi, moliyachi to'lov tartibini, texnik mutaxassis esa stekni izlaydi. Shuning uchun xizmat sahifalarida «qanday ishlaymiz» va «narx nimalardan tashkil topadi» bo'limlari bo'lgani ma'qul. Aniq summa yozish shart emas, lekin narxga nima ta'sir qilishini tushuntirish muzokarani qisqartirishga yordam beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Ikkinchi o'quvchi: nomzod dasturchi va vakansiyalar sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "IT kompaniya saytini buyurtmachidan tashqari yana bir kishi diqqat bilan o'qiydi — kompaniyangizga ishga kirmoqchi bo'lgan dasturchi. U vakansiyani ish e'lonlari saytida yoki Telegram kanalida ko'radi, keyin kompaniyani tekshiradi: qanday loyihalar, qaysi stek, jamoada kimlar bor. Vakansiyalar sahifasida ochiq o'rinlar, talablar, ish formati va tanlov bosqichlari yoziladi. Yopilgan vakansiyalarni o'z vaqtida olib tashlash kerak. Xorijiy buyurtmachilar bilan ishlasangiz, saytning inglizcha versiyasi zarur; u so'zma-so'z tarjima emas, shu auditoriya uchun yozilgan matn bo'lishi kerak."
+    },
+    {
+     "k": "h2",
+     "text": "IT kompaniyalar saytidagi odatiy xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+       "t": "Umumiy so'zlar",
+       "d": "«To'liq sikl», «innovatsion yechimlar», «individual yondashuv» — bu iboralar deyarli har bir saytda bor va buyurtmachiga hech narsa anglatmaydi."
       },
       {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+       "t": "Texnologiya belgilaridan iborat devor",
+       "d": "O'nlab logotip ixtisosni ko'rsatmaydi; asosiy stekni va unda qilingan loyihalarni ko'rsating."
       },
       {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+       "t": "Eskirgan portfolio",
+       "d": "Oxirgi loyiha bir necha yil oldingi bo'lsa, buyurtmachi kompaniya hozir ham ishlayaptimi, deb shubhalanadi."
       },
       {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+       "t": "Saytning o'zi sifatsiz",
+       "d": "Sekin ochiladigan yoki telefonda buziladigan sayt IT kompaniya uchun yomon tavsiyanoma: buyurtmachi ishingiz sifatini avvalo shunga qarab baholaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Korporativ sayt narxi, muddati va u nimani hal qilmaydi"
+    },
+    {
+     "k": "p",
+     "text": "IT kompaniya uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Loyihalar va vakansiyalar tez-tez qo'shilsa, boshqaruv panelli variant o'rinli: 18 mln so'mdan. Bitta mahsulotni investorlarga taqdim etish kerak bo'lsa, bu boshqa vazifa — [startaplar uchun sayt](/uz/xizmatlar/startap-saytlar), 25 mln so'mdan. Bepul konsultatsiyadan keyin Innosoft Systems bir kun ichida aniq taklif beradi. Muddatning katta qismi matnlarga ketadi: loyiha tavsiflarini tayyorlash va buyurtmachilardan ruxsat olish vaqt talab qiladi. Sayt hal qilmaydigan narsalar ham bor: u siz uchun muzokara olib bormaydi va yomon bajarilgan loyihani yashira olmaydi. Jamoangiz ikki-uch kishidan iborat bo'lib, barcha ishlar bitta doimiy buyurtmachidan kelayotgan bo'lsa, saytni birinchi tashqi loyihagacha kechiktirsa bo'ladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "IT kompaniya biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, loyihaga so'rov qoldirish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "IT kompaniya uchun sayt qancha turadi?",
+       "a": "Xizmatlar, loyihalar, jamoa va brif shakli bo'lgan korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Loyiha va vakansiyalarni o'zingiz qo'shadigan boshqaruv panelli variant 18 mln so'mdan. Individual dizayn kelishuv asosida baholanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"IT kompaniya Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Loyihalarimiz bo'yicha maxfiylik shartnomasi imzolangan. Portfolioda nimani ko'rsatamiz?",
+       "a": "Loyihani nomsiz yozing: «yirik oziq-ovqat distribyutori uchun ombor hisobi tizimi». Vazifa, yechim, texnologiyalar va jamoa hajmidan nimani ochiq aytish mumkinligini har bir holatda buyurtmachi bilan kelishib oling. Yangi mijoz uchun kompaniya nomidan ko'ra vazifaning o'z ishiga qanchalik o'xshashligi muhimroq."
       },
       {
-       "q": "Saytda loyihaga so'rov qoldirish imkoniyati bo'ladimi?",
-       "a": "Ha, loyihaga so'rov qoldirish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytni o'zimiz qila olamiz. Nega tashqaridan buyurtma qilish kerak?",
+       "a": "Qila olasiz, texnik jihatdan bu qiyin emas. Qiyinchilik boshqa joyda: o'z saytingiz doim mijoz loyihalaridan keyin navbatda turadi va cho'zilib ketishi mumkin, matn va dizayn esa dasturchilarning asosiy ishi emas. Jamoa band bo'lsa, tashqi pudratchi saytni kelishilgan muddatda topshiradi, sizga esa mazmunni tasdiqlash qoladi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Saytda narxlarni yozish kerakmi?",
+       "a": "Buyurtma asosidagi ishlab chiqishda aniq narxni oldindan aytish qiyin, shuning uchun narxlar ro'yxati shart emas. Uning o'rniga narxga nima ta'sir qilishini, qaysi hamkorlik modellarini taklif qilishingizni — qat'iy narx, soatbay ish yoki ajratilgan jamoa — va eng kichik loyiha hajmini yozing. Bu byudjeti mos kelmaydigan murojaatlarni kamaytirishga yordam beradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Tegishli sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "UX/UI dizayn",
+       "href": "/uz/xizmatlar/ux-ui-dizayn"
+      },
+      {
+       "label": "Innosoft Systems loyihalari",
+       "href": "/uz/loyihalar"
+      }
+     ]
     }
    ],
    "keywords": [
     "IT kompaniya uchun sayt",
-    "IT kompaniya sayt yasash",
-    "IT kompaniya veb-sayt",
-    "IT kompaniya Toshkent",
-    "IT kompaniya SEO"
+    "IT kompaniya sayti yaratish",
+    "dasturiy ta'minot kompaniyasi sayti",
+    "IT kompaniya portfoliosi",
+    "korporativ sayt narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт IT-компании? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт IT-компании? Доверие клиентов, заявка на проект, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт IT-компании? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт IT-компании? Доверие клиентов, заявка на проект, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем IT-компании сайт?",
+   "excerpt": "Что заказчик ищет на сайте IT-компании: проекты, команду, процесс работы, форму брифа. Состав корпоративного сайта, типичные ошибки и стоимость от 8 млн сум.",
+   "metaTitle": "Зачем IT-компании сайт: проекты, команда, бриф",
+   "metaDescription": "Как заказчик проверяет IT-компанию и что должно быть на её сайте: проекты, команда, процесс, форма брифа, вакансии. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт IT-компании? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «IT-компания» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «IT компания Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт IT-компании и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем IT-компании сайт",
+   "lead": "Операционный директор дистрибьюторской компании хочет заказать систему складского учёта. Знакомый посоветовал ему вашу компанию. Прежде чем звонить, он ищет ваше название в Google и открывает сайт: заголовок «IT-решения полного цикла», значки технологий и новость трёхлетней давности. Проекта, похожего на его задачу, он не находит и переходит к следующей компании из списка. Рекомендация сработала, а сайт свёл её на нет.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен IT-компании, чтобы пройти проверку заказчика. Компания, которая заказывает программный продукт, доверяет подрядчику большие деньги и несколько месяцев времени, поэтому до обращения изучает вас: на чём вы специализируетесь, какие проекты сделали, кто в команде и как построена работа. На эти вопросы отвечает [корпоративный сайт IT-компании](/ru/uslugi/korporativnye-sayty): страницы услуг, подробно описанные проекты, команда, процесс работы, форма брифа и вакансии. В Innosoft Systems такой сайт стоит от 8 млн сум и делается за 2–3 недели; вариант с панелью управления, в которой вы сами добавляете проекты и вакансии, — от 18 млн сум. Команде, которая продаёт один продукт, может хватить лендинга, но для компании, работающей на заказ, этого мало. Ниже пройдём путь одного заказчика шаг за шагом."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Шаг первый: где заказчик ищет IT-компанию"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «IT-компания» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "В IT-услугах рекомендации значат много: подрядчика часто ищут через знакомых. Но рекомендация не отменяет сайт — она отправляет человека на него. Те, у кого рекомендации нет, пишут в поиске: «разработка мобильного приложения Ташкент», «заказать CRM-систему», «IT-аутсорсинг Узбекистан». Зарубежный заказчик ищет на английском и заодно смотрит вашу страницу в LinkedIn. Если вы участвуете в тендерах, сайт могут открыть и члены комиссии. Чтобы клиенты приходили из поиска, каждую услугу описывают на отдельной странице; на это и направлена [поисковая оптимизация страниц услуг](/ru/uslugi/seo-uslugi)."
     },
     {
      "k": "h2",
-     "text": "Заявка на проект — удобство для клиента"
+     "text": "Шаг второй: главная страница отвечает на вопрос «чем вы занимаетесь»"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «заявка на проект» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "На главной заказчик проверяет одно: делает ли эта компания то, что ему нужно. Заголовок вроде «Инновационные цифровые решения» на это не отвечает. Напишите конкретно: веб-системы, мобильные приложения, внедрение ERP, аутстаффинг — что из этого ваше. Даже если вы делаете всё, выведите вперёд два-три главных направления. Рядом укажите отрасли, с которыми работали: торговля, логистика, финансы, образование. Если директор дистрибьютора увидит строку «системы для склада и торговли», он останется на странице; если нет — закроет её, какими бы современными ни были ваши технологии."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «IT компания Ташкент»"
+     "text": "Шаг третий: на странице проектов он ищет задачу, похожую на свою"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «IT компания Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Заявка на проект», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «IT-компания», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, заявка на проект, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ряда логотипов клиентов недостаточно: логотип не говорит, что именно было сделано. Каждый проект описывают как короткую историю, в одном и том же порядке."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Задача",
+       "d": "С какой проблемой пришёл заказчик — его языком, без технических терминов."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Решение",
+       "d": "Что построено: модули, роли пользователей, интеграции с другими системами."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Технологии и команда",
+       "d": "Какой стек использован, сколько человек и как долго работали над проектом."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, заявка на проект или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «заявка на проект»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Результат",
+       "d": "В тех пределах, которые разрешил заказчик: что заменила система и кто ею пользуется."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Шаг четвёртый: он проверяет команду и процесс работы"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Когда проект понравился, заказчик оценивает риск: доведёт ли эта команда дело до конца. Здесь нужны не улыбающиеся люди со стоковых фото, а настоящая команда: руководитель, технический директор, менеджеры проектов — с именами и должностями. Процесс описывают по этапам: анализ и техническое задание, дизайн, разработка, тестирование, сдача, поддержка. Тут же можно сказать, как оплата привязана к этапам и у кого остаётся исходный код. На сайте должны быть также юридическое название, адрес и реквизиты, а если вы резидент IT Park — и этот статус: юрист заказчика ищет именно их."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Шаг пятый: он обращается через форму брифа"
+    },
+    {
+     "k": "p",
+     "text": "Обычная форма с именем и телефоном даёт IT-компании мало: менеджер всё равно позвонит и расспросит обо всём заново. Форма брифа запрашивает тип проекта, примерный срок, диапазон бюджета и краткое описание задачи и позволяет прикрепить файл с техническим заданием. Пяти-шести полей достаточно. Заявка может попадать в CRM отдела продаж или в рабочую группу в Telegram; небольшой команде хватит уведомления в Telegram. А вот онлайн-оплата, корзина и календарь записи сайту IT-компании не нужны: заказную разработку не покупают нажатием кнопки."
+    },
+    {
+     "k": "h2",
+     "text": "Шаг шестой: от предложения до договора сайт помогает отделу продаж"
+    },
+    {
+     "k": "p",
+     "text": "После первого разговора сайт продолжает работать. Менеджер добавляет в коммерческое предложение ссылки на похожие проекты. Решение на стороне заказчика принимает не один человек: операционный директор пересылает предложение генеральному, тот — финансисту, и каждый открывает сайт отдельно. Руководитель смотрит, серьёзная ли это компания, финансист ищет порядок оплаты, технический специалист — стек. Поэтому на страницах услуг стоит иметь разделы «как мы работаем» и «из чего складывается цена». Точную сумму называть необязательно, но объяснение того, что влияет на стоимость, помогает сократить переговоры."
+    },
+    {
+     "k": "h2",
+     "text": "Второй читатель: разработчик-кандидат и страница вакансий"
+    },
+    {
+     "k": "p",
+     "text": "Кроме заказчика, сайт IT-компании внимательно читает ещё один человек — разработчик, который собирается к вам устроиться. Он видит вакансию на сайте объявлений о работе или в Telegram-канале, а потом проверяет компанию: какие проекты, какой стек, кто в команде. На странице вакансий указывают открытые позиции, требования, формат работы и этапы отбора. Закрытые вакансии нужно вовремя убирать. Если вы работаете с зарубежными заказчиками, необходима английская версия сайта — не дословный перевод, а текст, написанный для этой аудитории."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах IT-компаний"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+       "t": "Общие слова",
+       "d": "«Полный цикл», «инновационные решения», «индивидуальный подход» — эти фразы есть почти на каждом сайте и ничего не говорят заказчику."
       },
       {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+       "t": "Стена из значков технологий",
+       "d": "Десятки логотипов не показывают специализацию; покажите основной стек и проекты, сделанные на нём."
       },
       {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+       "t": "Устаревшее портфолио",
+       "d": "Если последнему проекту несколько лет, заказчик сомневается, работает ли компания сейчас."
       },
       {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
+       "t": "Некачественный собственный сайт",
+       "d": "Сайт, который медленно открывается или ломается на телефоне, — плохая рекомендация для разработчика: о качестве вашей работы заказчик судит прежде всего по нему."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Цена корпоративного сайта, сроки и то, чего он не решит"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт для IT-компании стоит от 8 млн сум и делается за 2–3 недели. Если проекты и вакансии добавляются часто, уместен вариант с панелью управления: от 18 млн сум. Если нужно представить инвесторам один продукт, это другая задача — [сайт для стартапа](/ru/uslugi/sayty-dlya-startapov), от 25 млн сум. После бесплатной консультации Innosoft Systems в течение одного дня даёт конкретное предложение. Большая часть срока уходит на тексты: подготовка описаний проектов и согласование с заказчиками требуют времени. Есть и то, чего сайт не решит: он не проведёт за вас переговоры и не скроет плохо сделанный проект. Если в команде два-три человека и вся работа идёт от одного постоянного заказчика, сайт можно отложить до первого внешнего проекта."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт IT-компании?",
-       "a": "Цена зависит от числа страниц, функции «заявка на проект» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для IT-компании?",
+       "a": "Корпоративный сайт с услугами, проектами, командой и формой брифа в Innosoft Systems стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления, в которой вы сами добавляете проекты и вакансии, — от 18 млн сум. Индивидуальный дизайн оценивается по договорённости."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «IT компания Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Наши проекты под соглашением о неразглашении. Что показывать в портфолио?",
+       "a": "Опишите проект без названия: «система складского учёта для крупного дистрибьютора продуктов питания». Что именно можно рассказать открыто — задачу, решение, технологии, размер команды, — в каждом случае согласуйте с заказчиком. Новому клиенту важнее не имя компании, а то, насколько задача похожа на его собственную."
       },
       {
-       "q": "Будет ли на сайте «заявка на проект»?",
-       "a": "Да, мы подключим «заявка на проект» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Мы можем сделать сайт сами. Зачем заказывать на стороне?",
+       "a": "Можете: технически это несложно. Сложность в другом: внутренний сайт всегда стоит в очереди после клиентских проектов и может затянуться, а тексты и дизайн — не основная работа разработчиков. Если команда загружена, внешний подрядчик сдаст сайт в оговорённый срок, а вам останется согласовать содержание."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Нужно ли указывать цены на сайте?",
+       "a": "В заказной разработке точную цену трудно назвать заранее, поэтому прайс-лист необязателен. Вместо него напишите, что влияет на стоимость, какие модели сотрудничества вы предлагаете — фиксированная цена, почасовая работа или выделенная команда — и каков минимальный объём проекта. Это помогает отсеять обращения с неподходящим бюджетом."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "UX/UI-дизайн",
+       "href": "/ru/uslugi/ux-ui-dizayn"
+      },
+      {
+       "label": "Проекты Innosoft Systems",
+       "href": "/ru/proekty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт IT-компании",
+    "сайт для IT-компании",
     "создание сайта IT-компании",
-    "IT-компания сайт",
-    "IT компания Ташкент",
-    "SEO IT-компании"
+    "сайт компании по разработке ПО",
+    "портфолио IT-компании",
+    "корпоративный сайт цена"
    ]
   },
   "en": {
    "title": "Why does an IT company need a website?",
-   "excerpt": "Why does an IT company need a website? Customer trust, project request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an IT company need a website?",
-   "metaDescription": "Why does an IT company need a website? Customer trust, project request, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "What a client looks for on an IT company's website: case studies, team, process and a brief form. What a corporate site contains, typical mistakes and costs.",
+   "metaTitle": "Why an IT company needs a website: projects, team, brief",
+   "metaDescription": "How a client vets an IT company and what its website must show: case studies, team, process, a brief form and vacancies. Corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an IT company need a website?",
-   "lead": "Owners of an IT company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"IT company Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an IT company and why it is essential today.",
+   "coverAlt": "Article cover: Why does an IT company need a website",
+   "lead": "The operations director of a distribution company wants to commission a warehouse management system. An acquaintance has recommended your company. Before calling, he searches for your name on Google and opens your site: a headline reading \"Full-cycle IT solutions\", a row of technology icons and a news item from three years ago. He finds no project resembling his task and moves on to the next company on his list. The recommendation worked; the website cancelled it out.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "An IT company needs a website to pass the client's vetting. A business that commissions software entrusts a contractor with a large budget and several months of its time, so before making contact it studies you: what you specialise in, which projects you have delivered, who is on the team and how the work is run. [A corporate website for an IT company](/en/services/corporate-websites) answers these questions with service pages, detailed case studies, the team, the work process, a brief form and vacancies. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; a version with an admin panel, where you add case studies and vacancies yourself, starts from 18 million UZS. A team selling a single product may manage with a landing page, but for a company doing custom development that is not enough. Below we follow one client's path step by step."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Step one: where a client looks for an IT company"
     },
     {
      "k": "p",
-     "text": "Before choosing an IT company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Recommendations carry a lot of weight in IT services: people often ask acquaintances for a contractor. But a recommendation does not replace the website; it sends the person to it. Those with no recommendation type into a search engine: \"razrabotka mobilnogo prilozheniya Tashkent\" (mobile app development in Tashkent), \"CRM tizim buyurtma qilish\" (order a CRM system), \"IT outsourcing Uzbekistan\". A foreign client searches in English and also looks at your LinkedIn page. If you take part in tenders, members of the tender committee may open your site too. For clients to arrive from search, each service needs its own page; that is the purpose of [search engine optimisation for service pages](/en/services/seo-services)."
     },
     {
      "k": "h2",
-     "text": "Project request — convenience for the client"
+     "text": "Step two: the home page answers \"what do you do\""
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"project request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "On the home page the client checks one thing: does this company do what I need? A headline such as \"Innovative digital solutions\" does not answer that. Be specific: web systems, mobile apps, ERP implementation, outstaffing, whichever of these is yours. Even if you do everything, put your two or three main areas first. Beside them, name the industries you have worked with: retail, logistics, finance, education. If the distributor's director sees the line \"systems for warehousing and trade\", he stays on the page; if not, he closes it, however modern your technologies are."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"IT company Tashkent\""
+     "text": "Step three: on the projects page he looks for a task like his own"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"IT company Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Project request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an IT company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, project request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "A row of client logos is not enough: a logo does not say what was actually done. Each project should be written up as a short story, in the same order."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "The task",
+       "d": "What problem the client came with, in the client's language, without technical terms."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "The solution",
+       "d": "What was built: modules, user roles, integrations with other systems."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Technologies and team",
+       "d": "Which stack was used, how many people worked on the project and for how long."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, project request or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add project request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "The result",
+       "d": "Within the limits the client has allowed: what the system replaced and who uses it."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Step four: he checks the team and the work process"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "Once a project appeals, the client assesses the risk: will this team see the job through? What is needed here is not smiling people from stock photos but the real team: the head of the company, the technical director and the project managers, with names and positions. The process is described stage by stage: analysis and specification, design, development, testing, handover, support. This is also the place to say how payments are tied to stages and who keeps the source code. The legal name, address and company details, and your status as an IT Park resident if you have it, should be on the site too: the client's lawyer looks for exactly these."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "Step five: he gets in touch through a brief form"
+    },
+    {
+     "k": "p",
+     "text": "An ordinary form asking for a name and phone number gives an IT company little: the manager will call and ask everything again anyway. A brief form asks for the type of project, the approximate timeline, the budget range and a short description of the task, and lets the client attach a specification file. Five or six fields are enough. The request can go into the sales team's CRM or the team's group on Telegram; for a small team a Telegram notification is sufficient. Online payment, a cart and a booking calendar, however, have no place on an IT company's site: custom development is not bought at the click of a button."
+    },
+    {
+     "k": "h2",
+     "text": "Step six: from proposal to contract, the site helps the sales team"
+    },
+    {
+     "k": "p",
+     "text": "After the first conversation the website keeps working. The manager adds links to similar projects to the proposal. On the client's side the decision is not made by one person: the operations director forwards the proposal to the chief executive, who forwards it to the finance manager, and each of them opens the site separately. The executive checks whether the company is serious, the finance manager looks for the payment terms, the technical specialist for the stack. So it is worth having \"how we work\" and \"what the price consists of\" sections on the service pages. You need not state an exact amount, but explaining what affects the cost helps shorten the negotiations."
+    },
+    {
+     "k": "h2",
+     "text": "The second reader: a developer candidate and the vacancies page"
+    },
+    {
+     "k": "p",
+     "text": "Besides the client, one more person reads an IT company's website closely: a developer who is thinking of joining you. They see the vacancy on a job board or in a Telegram channel and then check the company: which projects, which stack, who is on the team. The vacancies page lists the open positions, the requirements, the working arrangements and the selection stages. Closed vacancies should be removed promptly. If you work with foreign clients, an English version of the site is necessary: not a word-for-word translation but text written for that audience."
+    },
+    {
+     "k": "h2",
+     "text": "Typical mistakes on IT company websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A clear specification tailored to your business"
+       "t": "Generic phrases",
+       "d": "\"Full cycle\", \"innovative solutions\", \"a tailored approach\": such phrases appear on almost every site and tell the client nothing."
       },
       {
-       "t": "A fast, secure and mobile-friendly solution"
+       "t": "A wall of technology icons",
+       "d": "Dozens of logos do not show a specialism; show the main stack and the projects built on it."
       },
       {
-       "t": "An SEO-optimized structure for high Google rankings"
+       "t": "An outdated portfolio",
+       "d": "If the latest project is several years old, the client doubts whether the company is still operating."
       },
       {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
+       "t": "A poor website of your own",
+       "d": "A site that opens slowly or breaks on a phone is a bad reference for a developer: the client judges the quality of your work by it first."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Common questions"
+     "text": "Corporate website cost, timeline and what it will not solve"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website for an IT company starts from 8 million UZS and takes 2–3 weeks. If case studies and vacancies are added often, the version with an admin panel makes sense: from 18 million UZS. If you need to present a single product to investors, that is a different task, [a website for a startup](/en/services/startup-websites), from 25 million UZS. After a free consultation Innosoft Systems gives you a proposal within one day. Most of that time goes on the content: preparing project descriptions and getting clients' approval takes a while. There are things a website will not solve: it will not negotiate for you or hide a badly delivered project. If your team is two or three people and all the work comes from one long-term client, the site can be postponed until the first outside project."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an IT company cost?",
-       "a": "The price depends on the number of pages, the \"project request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate website with services, case studies, the team and a brief form from Innosoft Systems starts from 8 million UZS and takes 2–3 weeks. A version with an admin panel, where you add case studies and vacancies yourself, starts from 18 million UZS. Custom design is priced by agreement."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"IT company Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Our projects are under non-disclosure agreements. What do we show in the portfolio?",
+       "a": "Describe the project without the name: \"a warehouse management system for a large food distributor\". Agree with the client in each case what may be disclosed: the task, the solution, the technologies, the size of the team. A new client cares less about the company name than about how closely the task resembles their own."
       },
       {
-       "q": "Will the site have project request?",
-       "a": "Yes, we add project request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "We can build the site ourselves. Why order it from someone else?",
+       "a": "You can; technically it is not difficult. The difficulty lies elsewhere: an internal site always queues behind client projects and may drag on, and copywriting and design are not a developer's main work. If your team is busy, an outside contractor delivers the site by the agreed date and you only have to approve the content."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Should prices be shown on the site?",
+       "a": "In custom development an exact price is hard to name in advance, so a price list is not required. Instead, state what affects the cost, which engagement models you offer (fixed price, time and materials, or a dedicated team) and the minimum project size. This helps filter out enquiries with an unsuitable budget."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "UX/UI design",
+       "href": "/en/services/ux-ui-design"
+      },
+      {
+       "label": "Innosoft Systems projects",
+       "href": "/en/projects"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an IT company",
     "IT company website",
-    "IT company Tashkent",
-    "IT company SEO",
-    "IT company online"
+    "website for a software company",
+    "corporate website for an IT company",
+    "IT company portfolio page",
+    "corporate website cost"
    ]
   }
  }

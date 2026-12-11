@@ -6,7 +6,8 @@
   "en": "why-restaurant-needs-a-website"
  },
  "date": "2026-05-23",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,862 +17,477 @@
  ],
  "content": {
   "uz": {
-   "title": "Restoran biznesiga nega veb-sayt kerak?",
-   "excerpt": "Restoran uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn menyu va stol bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Restoran biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Restoran uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn menyu va stol bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Restoranga nega veb-sayt kerak?",
+   "excerpt": "Mehmon restoranni xaritadan topib, stol band qilguncha qanday yo'l bosadi va har bir qadamda sayt nima qiladi: menyu, zallar, banket, bron va narxlar.",
+   "metaTitle": "Restoranga nega sayt kerak: menyu, bron va banket",
+   "metaDescription": "Restoran sayti mehmonga nima beradi: narxli menyu, zallar surati, stol band qilish, banket so'rovi. Korporativ sayt 8 mln so'mdan, 2–3 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Restoran biznesiga nega veb-sayt kerak?",
-   "lead": "Restoran egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"Toshkentda restoran\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Restoran biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Restoranga nega veb-sayt kerak",
+   "lead": "Juma kuni kechqurun. Olti kishilik oila tug'ilgan kunni qayerda nishonlashni tanlayapti. Telefonda xarita ochiq, ro'yxatda o'nga yaqin restoran bor. Birining menyusi surat ko'rinishida va narxlari eski, ikkinchisining telefoni javob bermaydi, uchinchisida zal sig'imi yozilmagan. Stol to'rtinchisida band qilinadi. Quyida mehmonning shu yo'lini qadam-baqadam bosib o'tamiz va har bir qadamda sayt nima qilishini ko'rsatamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "Restoranga sayt mehmon kelishga qaror qilishidan oldin so'raydigan narsalarni ko'rsatish uchun kerak: narxlari yozilgan menyu, zallarning haqiqiy suratlari va sig'imi, ish vaqti, manzil va avtoturargoh. Ikkinchi vazifasi — stol va banket so'rovlarini qabul qilish, ayniqsa administrator qo'ng'iroqlarga javob berishga ulgurmaydigan kechki soatlarda. Zali, banket xizmati va doimiy menyusi bor restoranga [restoran uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Menyu va narxlar tez-tez o'zgargani uchun restoranga boshqaruv panelli variant qulayroq, u 18 mln so'mdan boshlanadi. O'z yetkazib berish xizmatingiz va onlayn to'lov kerak bo'lsa, bu endi internet-do'kon bo'lib, 15 mln so'mdan boshlanadi. Sayt oshxona va xizmat sifatini o'zgartirmaydi, lekin qiziqqan mehmonni yo'lda yo'qotib qo'ymaslikka yordam beradi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Mehmon restoranni qayerdan qidiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Yo'l aniq sababdan boshlanadi: oilaviy kechki ovqat, ish yuzasidan tushlik, tug'ilgan kun, ellik kishilik banket. Mehmon Google Maps, Yandex Maps yoki 2GISni ochib, «restoran» deb yozadi yoki qidiruvga aniqroq so'rov kiritadi: «oilaviy restoran Toshkent», «jonli musiqali restoran», «banket zali narxlari». Instagramda interyer va taomlarni ko'radi. Xarita va Instagram birinchi taassurotni beradi, lekin to'liq menyu, zallar sig'imi va banket shartlari u yerga sig'maydi. Shu paytda mehmon kartochkadagi sayt havolasini bosadi."
+    },
+    {
+     "k": "h2",
+     "text": "Menyu sahifasi: mehmon avval narxga qaraydi"
+    },
+    {
+     "k": "p",
+     "text": "Saytga kirgan mehmonning birinchi savoli — nima bor va qancha turadi. Menyu matn ko'rinishida, bo'limlarga ajratilgan va narxlari bilan bo'lishi kerak. PDF yoki suratni telefonda kattalashtirib o'qishga to'g'ri keladi, narxlar o'zgargandan keyin esa eski fayl saytda turaveradi. Matnli menyu qidiruvda ham ishlaydi: «norin», «steyk» yoki «vegetarian taomlar» deb qidirgan odam aynan shu sahifaga tushishi mumkin. Zaldagi QR-kod ham shu sahifaga olib borsa, menyu bitta joyda yangilanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Zal tanlash: suratlar, sig'im va avtoturargoh"
+    },
+    {
+     "k": "p",
+     "text": "Keyingi savol — qayerda o'tiramiz. Olti kishilik oila alohida xona, yosh bolali ota-onalar bolalar maydonchasi, ish uchrashuvi belgilayotgan odam esa tinch burchak qidiradi. Har bir zal uchun haqiqiy suratlar, o'rinlar soni va xususiyatlari beriladi: umumiy zal, VIP xonalar, yozgi ayvon. Ish vaqti, xarita, mo'ljal va avtoturargoh haqidagi ma'lumot ham shu yerda turadi. Jonli musiqali kechalar bo'lsa, ularning jadvali ham kerak: kimdir aynan musiqa uchun keladi, kimdir esa tinch oqshomni tanlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Stol band qilish: telefon javob bermaydigan kechki soatlar"
+    },
+    {
+     "k": "p",
+     "text": "Mehmon qaror qildi va stol band qilmoqchi. Juma va shanba kunlari kechqurun zal to'la, administrator mehmonlarni kutib olyapti, telefon esa jiringlab turibdi. Javob olmagan mehmon qayta qo'ng'iroq qilmasligi mumkin. Saytdagi bron shakli sana, vaqt, mehmonlar soni va zalni so'raydi, so'rov esa administratorning Telegramiga keladi. Asosiysi — tasdiq: mehmon stol o'zi uchun band qilinganini bilishi kerak, aks holda u kelib, joy topa olmasligi mumkin. Yo'qotishni o'zingiz chamalab ko'ring: bir hafta davomida javobsiz qolgan qo'ng'iroqlarni sanang va bitta stolning o'rtacha chekiga ko'paytiring. Bu yo'qotayotgan summangizning yuqori chegarasidir."
+    },
+    {
+     "k": "h2",
+     "text": "Banket so'rovi: zal sig'imi va kishi boshiga menyu"
+    },
+    {
+     "k": "p",
+     "text": "Banket — oddiy stoldan ancha katta buyurtma, uni tanlayotgan odam esa bir yo'la bir nechta restoranni solishtiradi. U zalga necha kishi sig'ishini, kishi boshiga menyu variantlarini, oldindan to'lov shartlarini hamda o'z torti, bezagi va musiqasini olib kelish mumkinligini bilmoqchi bo'ladi. Bu ma'lumotlar saytda bo'lmasa, har bir so'rov uzoq telefon suhbatiga aylanadi. Alohida banket sahifasi va qisqa shakl — sana, mehmonlar soni, tadbir turi — menejerga tayyor so'rov beradi. Menejer esa mijozga aniq taklif bilan qayta qo'ng'iroq qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Tashrifdan keyin: sharh, qayta kelish va yetkazib berish"
+    },
+    {
+     "k": "p",
+     "text": "Mehmon ketgandan keyin ham yo'l tugamaydi. U xaritada sharh qoldiradi; sayt bunga ta'sir qilmaydi, lekin sharhlarga javob berish sizning qo'lingizda. Qaytib kelishga sababni sayt beradi: mavsumiy menyu, bayram dasturi, yangi taomlar e'loni. Taomni uyga buyurtma qilmoqchi bo'lganlar uchun ikki yo'l bor. Yetkazib berish ilovalari orqali ishlasangiz, saytda ularga havola berish kifoya. O'z kuryerlaringiz bo'lsa, savat va onlayn to'lovli buyurtma bo'limi kerak bo'ladi, bu esa boshqa hajmdagi loyiha."
+    },
+    {
+     "k": "h2",
+     "text": "Restoran saytiga qaysi integratsiyalar kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Deyarli har bir restoranga uch narsa kerak: bron so'rovlari keladigan Telegram, manzil ko'rsatilgan xarita va tashriflarni hisoblaydigan Google Analytics yoki Yandex Metrika. Bronni qabul qilib, mehmonga tasdiq yuboradigan Telegram bot kelishuv asosida ishlab chiqiladi. Payme, Click yoki Uzum orqali to'lov yetkazib berish buyurtmalari va banket uchun oldindan to'lovda o'rinli; zalda ovqatlanadigan mehmonga u kerak emas. Stollar sxemasi bo'lgan onlayn bron va kassa tizimi bilan bog'lanish katta zalli yoki bir nechta filialli restoranda o'zini oqlaydi. Sodiqlik dasturi va mehmonlar bazasi uchun CRM ham asosan restoranlar tarmog'iga kerak bo'ladi. Batafsil ma'lumot [restoran va kafelar uchun yechimlar](/uz/sohalar/restoranlar) sahifasida berilgan."
+    },
+    {
+     "k": "h2",
+     "text": "Restoran sayti qancha turadi va qancha vaqtda tayyor bo'ladi?"
+    },
+    {
+     "k": "p",
+     "text": "Menyu, zallar, banket sahifasi va bron shakli bor korporativ sayt 8 mln so'mdan boshlanadi, muddati 2–3 hafta. Boshqaruv panelli variant 18 mln so'mdan boshlanadi: menyu, narxlar va e'lonlarni xodimingiz o'zi yangilaydi, restoran uchun bu deyarli zarur. O'z yetkazib berish xizmatingiz uchun savat va Payme, Click, Uzum to'lovlari kerak bo'lsa, loyiha internet-do'kon toifasiga o'tadi: 15 mln so'mdan, 3–4 hafta. Kichik kafe yoki choyxonaga menyu, manzil va telefon ko'rsatilgan vizitka sayt yetadi, u 4 mln so'mdan boshlanadi. Barcha variantlar [narxlar ro'yxatida](/uz/narxlar) bor; maslahat bepul, aniq taklif bir kun ichida beriladi."
+    },
+    {
+     "k": "h2",
+     "text": "Restoran saytlaridagi xatolar va sayt hal qilmaydigan narsalar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "PDF yoki surat ko'rinishidagi menyu",
+       "d": "Telefonda o'qish qiyin, narxlar o'zgargandan keyin esa saytda eski fayl qolib ketadi."
       },
       {
-       "t": "Onlayn menyu va stol bron qilish — mijoz uchun qulaylik"
+       "t": "Interyerning renderlari yoki eski suratlari",
+       "d": "Mehmon suratdagidan boshqacha zalga kelsa, birinchi taassurot buziladi."
       },
       {
-       "t": "Google'da \"Toshkentda restoran\" bo'yicha topilish"
+       "t": "Tasdiqsiz bron shakli",
+       "d": "So'rov yuborilgan, lekin stol band qilinmagan, mehmon esa buni eshik oldida bilib qoladi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Yangilanmagan ish vaqti",
+       "d": "Ramazon va bayram kunlaridagi ish tartibi ko'rsatilmasa, mehmon yopiq eshikka keladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
-    },
-    {
      "k": "p",
-     "text": "Restoran xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Onlayn menyu va stol bron qilish — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn menyu va stol bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"Toshkentda restoran\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"Toshkentda restoran\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn menyu va stol bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Restoran uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn menyu va stol bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Restoran biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn menyu va stol bron qilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn menyu va stol bron qilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt oshxona, xizmat va xaritadagi sharhlarning o'rnini bosmaydi: mehmon odatda avval reytingga qaraydi, keyin saytga o'tadi. Dam olish kunlari zali bronsiz ham to'ladigan restoranga onlayn bron shart emas, unga narxlari ko'rsatilgan menyu va banket sahifasi yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Restoran biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn menyu va stol bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Restoran uchun sayt qancha turadi?",
+       "a": "Innosoft Systems'da restoran uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Menyuni o'zingiz yangilashingiz uchun boshqaruv panelli variant 18 mln so'mdan boshlanadi. Onlayn buyurtma va to'lovli yetkazib berish bo'limi kerak bo'lsa, internet-do'kon 15 mln so'mdan boshlanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"Toshkentda restoran\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Xaritada ham, Instagramda ham bormiz. Sayt baribir kerakmi?",
+       "a": "Xarita manzil va sharhlarni, Instagram esa muhitni ko'rsatadi. Narxlari yozilgan to'liq menyu, zallar sig'imi va banket shartlari u yerda tartibli ko'rinishda turmaydi. Sayt shu savollarga javob beradi va bron so'rovini qabul qiladi. Xaritadagi kartochka va Instagram profilidagi havola aynan saytga olib borishi kerak."
       },
       {
-       "q": "Saytda onlayn menyu va stol bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn menyu va stol bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytda stol band qilish qanday ishlaydi?",
+       "a": "Mehmon shaklda sana, vaqt, mehmonlar soni va zalni ko'rsatadi. So'rov administratorning Telegramiga keladi, u bo'sh joy borligini tekshirib, mehmonga tasdiq yuboradi. Katta restoranlar uchun stollar sxemasi va avtomatik tasdiqli tizimni sozlash mumkin, lekin bu alohida funksiya bo'lib, narxi kelishuv asosida belgilanadi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Restoran saytiga ingliz tilidagi versiya kerakmi?",
+       "a": "Sayyohlar va chet ellik mehmonlar keladigan restoranga kerak. Ular menyu va manzilni ingliz tilida qidiradi, tarjima qilingan menyu esa ofitsiantning ishini ham yengillashtiradi. Innosoft Systems saytlarni o'zbek, rus va ingliz tillarida tayyorlaydi, uchinchi tilni keyinroq qo'shish ham mumkin."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Restoran uchun foydali sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Restoranlar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Restoran uchun sayt",
-    "Restoran sayt yasash",
-    "Restoran veb-sayt",
-    "Toshkentda restoran",
-    "Restoran SEO"
+    "restoran uchun sayt",
+    "restoran sayti narxi",
+    "onlayn stol band qilish",
+    "restoran menyusi sayti",
+    "banket zali sayti"
    ]
   },
   "ru": {
-   "title": "Зачем сайт ресторану? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт ресторану? Доверие клиентов, онлайн-меню и бронь столика, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт ресторану? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт ресторану? Доверие клиентов, онлайн-меню и бронь столика, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем ресторану сайт?",
+   "excerpt": "Какой путь проходит гость от поиска на карте до брони столика и что на каждом шаге делает сайт ресторана: меню, залы, банкет, бронь и цены.",
+   "metaTitle": "Зачем ресторану сайт: меню, бронь и банкеты",
+   "metaDescription": "Что сайт ресторана даёт гостю: меню с ценами, фото залов, бронь столика, заявка на банкет. Корпоративный сайт — от 8 млн сум, срок — 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт ресторану? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Ресторан» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «ресторан в Ташкенте» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт ресторану и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем ресторану сайт",
+   "lead": "Пятница, вечер. Семья из шести человек выбирает, где отметить день рождения. В телефоне открыта карта, в списке около десятка ресторанов. У одного меню выложено фотографией и цены старые, у второго не отвечает телефон, у третьего не указана вместимость зала. Столик бронируют в четвёртом. Ниже пройдём этот путь гостя шаг за шагом и покажем, что на каждом шаге делает сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен ресторану, чтобы показать гостю то, о чём он спрашивает, прежде чем решит прийти: меню с ценами, настоящие фотографии и вместимость залов, часы работы, адрес и парковку. Вторая задача — принимать заявки на столик и банкет, особенно в вечерние часы, когда администратор не успевает отвечать на звонки. Ресторану с залом, банкетами и постоянным меню подходит [корпоративный сайт для ресторана](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и готов через 2–3 недели. Меню и цены меняются часто, поэтому ресторану удобнее вариант с панелью управления; он стоит от 18 млн сум. Если нужна собственная доставка с онлайн-оплатой, это уже интернет-магазин, который стоит от 15 млн сум. Сайт не меняет качество кухни и сервиса, но помогает не потерять заинтересованного гостя по дороге."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Где гость ищет ресторан?"
+    },
+    {
+     "k": "p",
+     "text": "Путь начинается с повода: семейный ужин, деловой обед, день рождения, банкет на пятьдесят человек. Гость открывает Google Maps, Яндекс Карты или 2GIS и пишет «ресторан» либо вводит в поиске более точный запрос: «семейный ресторан Ташкент», «ресторан с живой музыкой», «банкетный зал цены». В Instagram он смотрит интерьер и блюда. Карта и Instagram дают первое впечатление, но полное меню, вместимость залов и условия банкета там не помещаются. В этот момент гость нажимает на ссылку на сайт в карточке."
+    },
+    {
+     "k": "h2",
+     "text": "Страница меню: сначала гость смотрит на цены"
+    },
+    {
+     "k": "p",
+     "text": "Первый вопрос гостя на сайте — что есть и сколько стоит. Меню должно быть текстовым, разбитым на разделы и с ценами. PDF или фотографию на телефоне приходится увеличивать, а после смены цен старый файл так и остаётся на сайте. Текстовое меню работает и в поиске: человек, который ищет «норин», «стейк» или «вегетарианские блюда», может попасть именно на эту страницу. Если QR-код в зале ведёт на эту же страницу, меню обновляется в одном месте."
+    },
+    {
+     "k": "h2",
+     "text": "Выбор зала: фотографии, вместимость и парковка"
+    },
+    {
+     "k": "p",
+     "text": "Следующий вопрос — где мы будем сидеть. Семья из шести человек ищет отдельную кабинку, родители с маленькими детьми — детскую площадку, а тот, кто назначает деловую встречу, — тихий угол. Для каждого зала публикуют настоящие фотографии, число мест и особенности: общий зал, VIP-кабинки, летняя терраса. Здесь же размещаются часы работы, карта, ориентир и сведения о парковке. Если бывают вечера с живой музыкой, нужно и их расписание: кто-то придёт именно ради музыки, а кто-то выберет тихий вечер."
+    },
+    {
+     "k": "h2",
+     "text": "Бронь столика: вечерние часы, когда телефон не отвечает"
+    },
+    {
+     "k": "p",
+     "text": "Гость принял решение и хочет забронировать столик. В пятницу и субботу вечером зал полон, администратор встречает гостей, а телефон звонит не переставая. Гость, которому не ответили, может не перезвонить. Форма брони на сайте спрашивает дату, время, число гостей и зал, а заявка приходит администратору в Telegram. Главное — подтверждение: гость должен знать, что столик за ним закреплён, иначе он может приехать и не найти места. Прикиньте потерю сами: за неделю посчитайте звонки, оставшиеся без ответа, и умножьте их число на средний чек одного стола. Это верхняя граница того, что вы теряете."
+    },
+    {
+     "k": "h2",
+     "text": "Заявка на банкет: вместимость зала и меню на человека"
+    },
+    {
+     "k": "p",
+     "text": "Банкет — заказ намного крупнее обычного стола, и тот, кто его выбирает, сравнивает сразу несколько ресторанов. Он хочет знать, сколько человек вмещает зал, какие есть варианты меню на человека, каковы условия предоплаты и можно ли привезти свой торт, оформление и музыку. Если этих сведений на сайте нет, каждая заявка превращается в долгий телефонный разговор. Отдельная банкетная страница и короткая форма — дата, число гостей, тип мероприятия — дают менеджеру готовый запрос, и он перезванивает клиенту уже с конкретным предложением."
+    },
+    {
+     "k": "h2",
+     "text": "После визита: отзыв, возвращение и доставка"
+    },
+    {
+     "k": "p",
+     "text": "Когда гость ушёл, путь не заканчивается. Он оставляет отзыв на карте; сайт на это не влияет, но отвечать на отзывы в ваших силах. Повод вернуться даёт сайт: сезонное меню, праздничная программа, анонсы новых блюд. Для тех, кто хочет заказать еду домой, есть два пути. Если вы работаете через приложения доставки, на сайте достаточно ссылки на них. Если у вас свои курьеры, понадобится раздел заказа с корзиной и онлайн-оплатой, а это уже проект другого объёма."
+    },
+    {
+     "k": "h2",
+     "text": "Какие интеграции нужны сайту ресторана?"
+    },
+    {
+     "k": "p",
+     "text": "Почти каждому ресторану нужны три вещи: Telegram, куда приходят заявки на бронь, карта с адресом и Google Analytics или Яндекс Метрика для подсчёта посещений. Стоимость Telegram-бота, который принимает бронь и отправляет гостю подтверждение, определяется по договорённости. Оплата через Payme, Click или Uzum уместна для заказов на доставку и предоплаты за банкет; гостю, который ужинает в зале, она не нужна. Онлайн-бронь со схемой столов и связь с кассовой системой оправданы в ресторане с большим залом или несколькими филиалами. CRM для программы лояльности и базы гостей — тоже в основном инструмент сетей. Подробнее — на странице [решений для ресторанов и кафе](/ru/otrasli/restorany)."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт ресторана и за какой срок он готов?"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт с меню, залами, банкетной страницей и формой брони стоит от 8 млн сум, срок — 2–3 недели. Вариант с панелью управления стоит от 18 млн сум: меню, цены и анонсы обновляет ваш сотрудник, и ресторану это почти необходимо. Если для собственной доставки нужны корзина и оплата через Payme, Click и Uzum, проект переходит в категорию интернет-магазина: от 15 млн сум, 3–4 недели. Небольшому кафе или чайхане хватит сайта-визитки с меню, адресом и телефоном; он стоит от 4 млн сум. Все варианты есть [в общей таблице цен](/ru/tseny); консультация бесплатная, конкретное предложение вы получаете в течение дня."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах ресторанов и то, чего сайт не решает"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Меню в PDF или на фотографии",
+       "d": "На телефоне его трудно читать, а после смены цен на сайте остаётся старый файл."
       },
       {
-       "t": "Онлайн-меню и бронь столика — удобство для клиента"
+       "t": "Рендеры или старые фотографии интерьера",
+       "d": "Если гость приходит в зал, который выглядит иначе, первое впечатление испорчено."
       },
       {
-       "t": "Поиск в Google по запросу «ресторан в Ташкенте»"
+       "t": "Форма брони без подтверждения",
+       "d": "Заявка отправлена, а столик не закреплён, и гость узнаёт об этом у входа."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Необновлённые часы работы",
+       "d": "Если не указан график работы на Рамадан и праздники, гость приезжает к закрытой двери."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Ресторан» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
-    },
-    {
-     "k": "h2",
-     "text": "Онлайн-меню и бронь столика — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-меню и бронь столика» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «ресторан в Ташкенте»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «ресторан в Ташкенте» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-меню и бронь столика», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Ресторан», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-меню и бронь столика, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-меню и бронь столика или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-меню и бронь столика»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт не заменит кухню, сервис и отзывы на карте: гость обычно сначала смотрит на рейтинг, а потом переходит на сайт. Ресторану, где в выходные зал заполняется и без брони, онлайн-бронь не обязательна: ему хватит меню с ценами и банкетной страницы."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт ресторану?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-меню и бронь столика» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для ресторана?",
+       "a": "В Innosoft Systems корпоративный сайт для ресторана стоит от 8 млн сум и готов через 2–3 недели. Вариант с панелью управления, в которой вы сами обновляете меню, стоит от 18 млн сум. Если нужен раздел доставки с онлайн-заказом и оплатой, интернет-магазин стоит от 15 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «ресторан в Ташкенте» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы есть и на карте, и в Instagram. Сайт всё равно нужен?",
+       "a": "Карта показывает адрес и отзывы, а Instagram — атмосферу. Полного меню с ценами, вместимости залов и условий банкета там в упорядоченном виде нет. Сайт отвечает на эти вопросы и принимает заявку на бронь. Ссылка в карточке на карте и в профиле Instagram должна вести именно на сайт."
       },
       {
-       "q": "Будет ли на сайте «онлайн-меню и бронь столика»?",
-       "a": "Да, мы подключим «онлайн-меню и бронь столика» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Как на сайте работает бронь столика?",
+       "a": "Гость указывает в форме дату, время, число гостей и зал. Заявка приходит администратору в Telegram, он проверяет, есть ли свободные места, и отправляет гостю подтверждение. Для больших ресторанов можно настроить систему со схемой столов и автоматическим подтверждением, но это отдельная функция, и её стоимость определяется по договорённости."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Нужна ли сайту ресторана английская версия?",
+       "a": "Ресторану, куда приходят туристы и иностранные гости, нужна. Они ищут меню и адрес на английском, а переведённое меню облегчает работу и официанту. Innosoft Systems делает сайты на узбекском, русском и английском языках; третий язык можно добавить и позже."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Полезные страницы для ресторана",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для ресторанов",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт ресторану",
-    "создание сайта ресторану",
-    "Ресторан сайт",
-    "ресторан в Ташкенте",
-    "SEO ресторану"
+    "сайт для ресторана",
+    "сайт ресторана цена",
+    "онлайн-бронь столика",
+    "сайт с меню ресторана",
+    "сайт для банкетного зала"
    ]
   },
   "en": {
    "title": "Why does a restaurant need a website?",
-   "excerpt": "Why does a restaurant need a website? Customer trust, online menu and table booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a restaurant need a website?",
-   "metaDescription": "Why does a restaurant need a website? Customer trust, online menu and table booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "The path a guest takes from a map search to a table booking, and what a restaurant website does at each step: menu, halls, banquets, bookings and prices.",
+   "metaTitle": "Why a restaurant needs a website: menu and bookings",
+   "metaDescription": "What a restaurant website gives a guest: a menu with prices, photos of the halls, table booking, banquet enquiries. From 8 million UZS, 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a restaurant need a website?",
-   "lead": "Owners of a restaurant often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"restaurant in Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a restaurant and why it is essential today.",
+   "coverAlt": "Article cover: Why does a restaurant need a website",
+   "lead": "Friday evening. A family of six is choosing where to celebrate a birthday. A map is open on the phone, with about ten restaurants in the list. One has its menu posted as a photo with old prices, the second does not answer the phone, the third does not give the capacity of its hall. The table is booked at the fourth. Below we follow this guest's path and show what a website does at each step.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "A restaurant needs a website to show a guest what they ask about before deciding to come: a menu with prices, real photos and the capacity of the halls, opening hours, the address and parking. Its second job is to take table and banquet enquiries, especially in the evening, when the administrator cannot keep up with phone calls. For a restaurant with a dining hall, banquets and a permanent menu, [a corporate website for a restaurant](/en/services/corporate-websites) is the right fit. At Innosoft Systems it starts from 8 million UZS and is ready in 2–3 weeks. Because menus and prices change often, the version with an admin panel, from 18 million UZS, is more convenient for a restaurant. If you need your own delivery with online payment, that counts as an online store, which starts from 15 million UZS. A site does not change the quality of the kitchen or the service, but it helps you not to lose an interested guest along the way."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "Where does a guest look for a restaurant?"
+    },
+    {
+     "k": "p",
+     "text": "The path starts with an occasion: a family dinner, a business lunch, a birthday, a banquet for fifty. The guest opens Google Maps, Yandex Maps or 2GIS and types \"restaurant\", or enters a more precise query into search: \"oilaviy restoran Toshkent\" (family restaurant in Tashkent), \"restoran s zhivoy muzykoy\" (restaurant with live music), \"banket zali narxlari\" (banquet hall prices). On Instagram they look at the interior and the dishes. The map and Instagram give a first impression, but the full menu, hall capacity and banquet terms do not fit there. At this point the guest taps the website link in the listing."
+    },
+    {
+     "k": "h2",
+     "text": "The menu page: the guest looks at prices first"
+    },
+    {
+     "k": "p",
+     "text": "The guest's first question on the site is what is on offer and how much it costs. The menu should be text, divided into sections and with prices. A PDF or a photo has to be zoomed in on a phone, and after prices change the old file simply stays on the site. A text menu also works in search: someone looking for \"norin\", \"steak\" or \"vegetarian dishes\" may land on exactly this page. If the QR code in the dining room leads to the same page, the menu is updated in one place."
+    },
+    {
+     "k": "h2",
+     "text": "Choosing a hall: photos, capacity and parking"
+    },
+    {
+     "k": "p",
+     "text": "The next question is where the party will sit. A family of six looks for a private room, parents with small children for a play area, and someone arranging a business meeting for a quiet corner. For each hall, publish real photos, the number of seats and its features: the main hall, VIP rooms, a summer terrace. The opening hours, a map, a landmark and parking information belong here too. If you have live music evenings, their schedule is needed as well: some people come precisely for the music, others choose a quiet night."
+    },
+    {
+     "k": "h2",
+     "text": "Booking a table: evening hours when the phone goes unanswered"
+    },
+    {
+     "k": "p",
+     "text": "The guest has decided and wants to book a table. On Friday and Saturday evenings the restaurant is full, the administrator is greeting guests and the phone keeps ringing. A guest who gets no answer may not call back. The booking form on the site asks for the date, the time, the number of guests and the hall, and the enquiry arrives in the administrator's Telegram. Confirmation is the key part: the guest must know the table is held, otherwise they may arrive and find no table. Estimate the loss yourself: count the unanswered calls over a week and multiply by your average bill per table. That is the upper limit of what you lose."
+    },
+    {
+     "k": "h2",
+     "text": "A banquet enquiry: hall capacity and a per-person menu"
+    },
+    {
+     "k": "p",
+     "text": "A banquet is a much larger order than an ordinary table, and the person choosing one compares several restaurants at once. They want to know how many people the hall holds, which per-person menu options exist, what the deposit terms are, and whether they can bring their own cake, decorations and music. If the site lacks this information, every enquiry turns into a long phone conversation. A separate banquet page and a short form with the date, the number of guests and the type of event give the manager a complete request. The manager then calls the client back with a specific proposal."
+    },
+    {
+     "k": "h2",
+     "text": "After the visit: a review, a return and delivery"
+    },
+    {
+     "k": "p",
+     "text": "The path does not end when the guest leaves. They leave a review on the map; the site has no influence on that, but replying to reviews is in your hands. The site gives a reason to return: a seasonal menu, a holiday programme, announcements of new dishes. For those who want to order food for delivery there are two routes. If you work through delivery apps, a link to them on the site is enough. If you have your own couriers, you will need an ordering section with a cart and online payment, and that is a project of a different scope."
+    },
+    {
+     "k": "h2",
+     "text": "Which integrations does a restaurant website need?"
+    },
+    {
+     "k": "p",
+     "text": "Almost every restaurant needs three things: Telegram, where booking enquiries arrive, a map with the address, and Google Analytics or Yandex Metrika to count visits. A Telegram bot that takes bookings and sends the guest a confirmation is priced individually. Payment through Payme, Click or Uzum makes sense for delivery orders and banquet deposits; a guest dining in does not need it. Online booking with a table plan and a link to the point-of-sale system pay off in a restaurant with a large hall or several branches. A CRM for a loyalty programme and a guest database is also mainly a tool for chains. More detail is on the page about [solutions for restaurants and cafes](/en/industries/restaurants)."
+    },
+    {
+     "k": "h2",
+     "text": "How much does a restaurant website cost, and how long does it take?"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website with a menu, halls, a banquet page and a booking form starts from 8 million UZS and takes 2–3 weeks. The version with an admin panel starts from 18 million UZS: your own staff update the menu, prices and announcements, which is almost a necessity for a restaurant. If your own delivery needs a cart and payment through Payme, Click and Uzum, the project moves into the online store category: from 15 million UZS, 3–4 weeks. For a small cafe or teahouse, a business-card site with a menu, an address and a phone number is enough, from 4 million UZS. All the options are in [the full price list](/en/pricing); the consultation is free, and you receive a proposal within one day."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on restaurant websites, and what a site will not solve"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "A menu as a PDF or a photo",
+       "d": "It is hard to read on a phone, and after a price change the old file stays on the site."
       },
       {
-       "t": "Online menu and table booking — convenience for the client"
+       "t": "Renders or old photos of the interior",
+       "d": "If the guest walks into a room that looks different, the first impression is spoiled."
       },
       {
-       "t": "Being found on Google for \"restaurant in Tashkent\""
+       "t": "A booking form with no confirmation",
+       "d": "The enquiry was sent but the table was not held, and the guest finds out at the door."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Opening hours not updated",
+       "d": "If the schedule for Ramadan and public holidays is missing, the guest arrives at a closed door."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
      "k": "p",
-     "text": "Before choosing a restaurant, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
-    },
-    {
-     "k": "h2",
-     "text": "Online menu and table booking — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online menu and table booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"restaurant in Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"restaurant in Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online menu and table booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a restaurant that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online menu and table booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online menu and table booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online menu and table booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A site will not replace the kitchen, the service or the reviews on the map: a guest usually looks at the rating first and only then goes to the site. A restaurant whose hall fills up at weekends without bookings does not have to offer online booking; a menu with prices and a banquet page are enough."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a restaurant cost?",
-       "a": "The price depends on the number of pages, the \"online menu and table booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate website for a restaurant starts from 8 million UZS and is ready in 2–3 weeks. The version with an admin panel, so that you can update the menu yourself, starts from 18 million UZS. If you need a delivery section with online ordering and payment, an online store starts from 15 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"restaurant in Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We are on the map and on Instagram. Do we still need a site?",
+       "a": "The map shows the address and reviews, and Instagram shows the atmosphere. The full menu with prices, the capacity of the halls and the banquet terms are not laid out in order there. The site answers these questions and takes the booking enquiry. The link in your map listing and in your Instagram profile should lead to the site."
       },
       {
-       "q": "Will the site have online menu and table booking?",
-       "a": "Yes, we add online menu and table booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "How does table booking work on the site?",
+       "a": "The guest enters the date, the time, the number of guests and the hall in a form. The enquiry arrives in the administrator's Telegram; they check availability and send the guest a confirmation. For large restaurants a system with a table plan and automatic confirmation can be set up, but that is a separate function and is priced individually."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Should a restaurant website have an English version?",
+       "a": "A restaurant visited by tourists and foreign guests does need one. They search for the menu and the address in English, and a translated menu makes the waiter's work easier too. Innosoft Systems builds sites in Uzbek, Russian and English, and the third language can also be added later."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful pages for a restaurant",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a restaurant",
     "restaurant website",
-    "restaurant in Tashkent",
-    "restaurant SEO",
-    "restaurant online"
+    "restaurant website cost Uzbekistan",
+    "online table booking",
+    "restaurant menu website",
+    "banquet hall website Tashkent"
    ]
   }
  }

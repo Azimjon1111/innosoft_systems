@@ -6,795 +6,554 @@
   "en": "why-wedding-hall-needs-a-website"
  },
  "date": "2026-01-10",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "To'yxona biznesiga nega veb-sayt kerak?",
-   "excerpt": "To'yxona uchun veb-sayt nega zarur? Mijoz ishonchi, sana bron qilish va narx, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "To'yxona biznesiga nega veb-sayt kerak?",
-   "metaDescription": "To'yxona uchun veb-sayt nega zarur? Mijoz ishonchi, sana bron qilish va narx, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "To'yxonaga nega veb-sayt kerak?",
+   "excerpt": "To'y sanasi belgilangach, oila to'yxonani qanday tanlaydi: sig'im, bir kishilik narx, zal suratlari, bo'sh sanalar. Landing sahifa har bir qadamda nima qilishi haqida.",
+   "metaTitle": "To'yxonaga nega sayt kerak: oila zalni qanday tanlaydi",
+   "metaDescription": "To'yxona uchun landing: sig'im, menyu va narxlar, zal suratlari, stollar sxemasi, bo'sh sanalar va ko'rishga yozilish. Landing 4 mln so'mdan, 1–2 haftada.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "To'yxona biznesiga nega veb-sayt kerak?",
-   "lead": "To'yxona egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"to'yxona Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan To'yxona biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: To'yxonaga nega veb-sayt kerak",
+   "lead": "To'yxonani bir kishi tanlamaydi. Sana belgilangach, ikki tomonning ota-onalari, aka-ukalar, ba'zan yoshlarning o'zi variantlarni yig'adi va oilaviy Telegram guruhida muhokama qiladi. Hammani bir xil savollar qiziqtiradi: zalga necha kishi sig'adi, bir kishiga qancha tushadi, kerakli sana bo'shmi. Javobni o'nlab videolar orasidan qidirish kerak bo'lsa, oila avval ma'lumoti aniq yozilgan zallarni ko'rgani boradi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz biznesni raqamlashtirish bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+     "text": "To'yxonaga sayt oilaning asosiy savollariga bitta sahifada javob berish uchun kerak: zal sig'imi, bir kishilik menyu narxi, narxga nimalar kirishi, zalning ko'rinishi va kerakli sana bo'sh yoki bandligi. Bu sahifaning havolasi oilaviy guruhga yuboriladi va hamma bir xil ma'lumotni ko'radi, administratoringiz esa bir xil savollarga qayta-qayta javob bermaydi. Bitta zali bor to'yxonaga ko'p sahifali sayt shart emas, [to'yxona uchun landing sahifa](/uz/xizmatlar/lending-saytlar) yetadi: suratlar va video, sig'im, menyu variantlari, joylashuv va zalni ko'rishga yozilish formasi. Innosoft Systems jamoasida landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; band sanalarni o'zingiz belgilab boradigan boshqaruv panelli va animatsiyali varianti 12 mln so'mdan. Quyida oilaning yo'li qadam-baqadam ko'rsatilgan."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "To'y sanasi belgilandi: oila to'yxonani qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "To'yxona xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Qidiruv odatda so'rab-surishtirishdan boshlanadi: yaqinda to'y qilgan qarindosh va qo'shnilardan so'rashadi. Instagramda zallarning videolari ko'riladi, xaritadan uyga yaqin to'yxonalar izlanadi, qidiruvga «to'yxona Chilonzor», «to'yxona narxlari Toshkent», «200 kishilik to'yxona» deb yoziladi; rus tilida «banketniy zal na 200 chelovek». Google Maps, Yandex Maps va 2GISdagi kartochka manzil va sharhlarni ko'rsatadi. Lekin sig'im, menyu narxi va bo'sh sanalar bu kanallarda odatda tartibli ko'rinmaydi, shuning uchun oila baribir qo'ng'iroq qilishga yoki borib ko'rishga majbur bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi ekran: zal sig'imi, manzil va bir kishilik narx"
+    },
+    {
+     "k": "p",
+     "text": "Havolani ochgan odam birinchi ekrandayoq uch narsani ko'rishi kerak: zalga necha kishi sig'ishi, to'yxona qayerda joylashgani va narx qanchadan boshlanishi. Shu uchtasi to'g'ri kelmasa, qolgan ma'lumotning ahamiyati yo'q: 200 mehmon kutayotgan oila 100 kishilik zalni ko'rib o'tirmaydi. Narxni yashirmang: «...dan boshlab» ko'rinishidagi bir kishilik narx oilaga byudjetni chamalash imkonini beradi. Birinchi ekranda bitta aniq tugma bo'lsin: «Sana bo'shligini bilish»."
+    },
+    {
+     "k": "h2",
+     "text": "Zalni bormasdan ko'rish: suratlar, video va stollar sxemasi"
+    },
+    {
+     "k": "p",
+     "text": "Keyingi savol — zal qanday ko'rinadi. Oila uchun bu amaliy masala: mehmonlar qanday o'tiradi, sahna hamma joydan ko'rinadimi, erkaklar va ayollar uchun alohida zal bormi. Landingda quyidagilar bo'lsin:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bo'sh va bezatilgan zal suratlari",
+       "d": "Ikkalasi ham kerak: biri zalning haqiqiy o'lchamini, ikkinchisi to'y kunidagi ko'rinishini ko'rsatadi."
+      },
+      {
+       "t": "Qisqa video",
+       "d": "Kirish joyidan sahnagacha yurib olingan bir daqiqalik video masofa va balandlikni suratdan yaxshiroq ko'rsatadi."
+      },
+      {
+       "t": "Stollar joylashuvi sxemasi",
+       "d": "Nechta stol borligi, har biriga necha kishi o'tirishi, sahna va raqs maydoni qayerdaligi."
+      },
+      {
+       "t": "Kirish joyi, avtoturargoh va nahorgi osh uchun sharoit",
+       "d": "Mehmonlar qayerdan kirishi, mashinalar qayerga qo'yilishi va osh berish mumkin bo'lsa, uning tartibi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Menyu va paketlar: bir kishilik narxga nima kiradi"
+    },
+    {
+     "k": "p",
+     "text": "To'yxonalar narxni har xil hisoblaydi, shuning uchun bu yerda adashish oson. Ikki-uchta menyu variantini bir kishilik narxi bilan yonma-yon ko'rsating va har biriga nimalar kirishini yozing. Narxga kiradigan xizmatlarni alohida sanab o'ting: zal ijarasi, ofitsiantlar xizmati, idish-tovoq, bezak, ovoz va yorug'lik apparaturasi, zaxira elektr manbai. Qo'shimcha haq olinadigan narsalarni ham ochiq yozing. To'liq menyuni PDF fayl sifatida yuklab olish imkonini bering: uni ham guruhga yuborishadi. Oila kelishilgan summaning to'y arafasida o'sib ketishidan xavotirlanadi; sahifadagi aniq ro'yxat shu xavotirni kamaytiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Sana bo'shmi: bandlik taqvimi va so'rov formasi"
+    },
+    {
+     "k": "p",
+     "text": "Administratorga eng ko'p beriladigan savollardan biri — falon sana bo'shmi. To'y mavsumida, ayniqsa dam olish kunlari, sanalar ancha oldin band qilinadi. Landingda buni ikki xil hal qilish mumkin. Soddasi — so'rov formasi: sana, mehmonlar soni, telefon. So'rov administratorga darhol yetib borishi uchun [so'rovlarni Telegram bot orqali qabul qilishni](/uz/xizmatlar/telegram-botlar) sozlash mumkin; bot kelishuv asosida ishlab chiqiladi. Qulayrog'i — band va bo'sh kunlar ko'rinib turadigan taqvim: uni administrator boshqaruv panelidan yangilab turadi. Taqvim faqat muntazam yangilansa foydali: eskirgan taqvim bitta sanani ikki oilaga va'da qilib qo'yish xavfini tug'diradi."
+    },
+    {
+     "k": "h2",
+     "text": "Oilaviy kengash: havola guruhga yuboriladi"
+    },
+    {
+     "k": "p",
+     "text": "Qaror bir kunda qabul qilinmaydi. Variantlarni yig'gan odam havolalarni oilaviy guruhga yuboradi, kattalar esa ularni telefonda ochadi. Shuning uchun sahifa telefonda tez ochilishi, matni yirik va tushunarli bo'lishi kerak; mijozlaringiz orasida o'zbek tilida ham, rus tilida ham so'zlashadigan oilalar bo'lsa, sahifaning ikkala tildagi varianti kerak. Havola Telegramda yuborilganda zal surati va to'yxona nomi ko'rinib tursin: o'nta havola orasida siznikini shu ajratib turadi. Muhokamadan keyin oila zalni ko'rgani keladi, shuning uchun sahifada ko'rishga yozilish formasi, xaritadagi joylashuv va mo'ljal bo'lsin."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Zalni ko'rgani kelgan oilaga saytda yozilgan narxlarning o'zini ayting. Saytda bir narx, joyida boshqa narx bo'lsa, ishonch birinchi uchrashuvdayoq yo'qoladi."
     },
     {
      "k": "h2",
-     "text": "Sana bron qilish va narx — mijoz uchun qulaylik"
+     "text": "Oldindan to'lov va shartnoma: sayt qayerda to'xtaydi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi sana bron qilish va narx imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Yo'lning oxirgi qadami — sanani band qilish. Saytning ishi shu yerda tugaydi: oila zalni o'z ko'zi bilan ko'radi, shartlarni kelishib oladi va oldindan to'lovni joyida, shartnoma asosida beradi. Shuning uchun to'yxona landingiga onlayn to'lov, savatcha yoki mijoz kabineti kerak emas. CRM ham bitta zal uchun ortiqcha: so'rovlarni Telegram guruhida va oddiy jadvalda yuritsa bo'ladi. Sayt zalni bor holidan chiroyliroq qilib bermaydi: suratlar haqiqatga to'g'ri kelmasa, oila buni zalni ko'rgani kelganda payqaydi. Sanalari tavsiyalar hisobiga ancha oldindan band bo'lgan to'yxona esa sayt qilishga shoshilmasa ham bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"to'yxona Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"to'yxona Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Sana bron qilish va narx, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan To'yxona uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, sana bron qilish va narx, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, To'yxona biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "To'yxona landingida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Sig'im yozilmagan",
+       "d": "«Keng va shinam zal» degan so'zlar unga necha kishi sig'ishini bildirmaydi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Faqat bezatilgan zal suratlari",
+       "d": "Bezak har to'yda boshqacha bo'ladi; oila zalning o'zini ko'rmoqchi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Bir kishilik narx yashirilgan",
+       "d": "Byudjetni chamalay olmagan oila narxi yozilgan zallarni ko'rgani boradi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "O'zi ishga tushadigan og'ir video",
+       "d": "Mobil internetda sahifa ochilmay qolishi mumkin; video tugma bosilganda ochilsin."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, sana bron qilish va narx yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga sana bron qilish va narx imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
+     "text": "To'yxona uchun landing qancha turadi"
     },
     {
      "k": "p",
-     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Bitta zalli to'yxona uchun landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Band sanalar taqvimini, menyu va narxlarni dasturchisiz o'zingiz yangilamoqchi bo'lsangiz, boshqaruv panelli va animatsiyali variant 12 mln so'mdan; narxlari har mavsumda o'zgaradigan to'yxonada bu variant ko'pincha o'zini oqlaydi. Bir nechta zal yoki filial bo'lsa, har biriga alohida sahifa kerak bo'ladi va 8 mln so'mdan boshlanadigan korporativ sayt to'g'ri keladi. Telegram bot alohida baholanadi. Variantlarni [sayt turlari va narxlari sahifasida](/uz/narxlar) solishtirish mumkin. Muddat ko'pincha suratlarga bog'liq: zalni bo'sh va bezatilgan holda sifatli suratga oldirish sizning zimmangizda. Innosoft Systems konsultatsiyani bepul o'tkazadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "To'yxona biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, sana bron qilish va narx va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "To'yxona uchun sayt qancha turadi?",
+       "a": "Bitta zalli to'yxona uchun landing Innosoft Systems'da 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Band sanalar va narxlarni o'zingiz yangilaydigan boshqaruv panelli varianti 12 mln so'mdan. Bir nechta zal yoki filial bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Yakuniy narx funksiyalar to'plamiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"to'yxona Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Instagramda videolarimiz ko'p, sayt nimaga kerak?",
+       "a": "Video zalning muhitini ko'rsatadi, lekin sig'im, bir kishilik narx, menyu va bo'sh sanalarni videolar orasidan topish qiyin. Landing shu ma'lumotlarni bitta sahifaga jamlaydi va uni oilaviy guruhga bitta havola qilib yuborish mumkin. Shu havolani Instagram profilingizga qo'ying: video qiziqtiradi, sahifa esa savollarga javob beradi."
       },
       {
-       "q": "Saytda sana bron qilish va narx imkoniyati bo'ladimi?",
-       "a": "Ha, sana bron qilish va narx imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Narxlarni saytga yozsak, raqobatchilar ko'rib olmaydimi?",
+       "a": "Narxingizni bilmoqchi bo'lgan raqobatchi mijoz bo'lib qo'ng'iroq qilib ham bilib oladi. Yashirilgan narx esa haqiqiy mijozga xalaqit beradi: oila byudjetni chamalay olmaydi va boshqa zalga o'tib ketadi. «...dan boshlab» ko'rinishidagi bir kishilik narxni va menyu variantlarini yozish yetarli, aniq summa uchrashuvda kelishiladi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+       "q": "Bo'sh sanalar taqvimini saytda ko'rsatish shartmi?",
+       "a": "Shart emas, lekin qulay. Taqvim bo'lmasa, sana, mehmonlar soni va telefon so'raladigan forma yetadi: administrator javob beradi. Taqvim bo'lsa, uni har safar sana band qilingandan keyin yangilab turish kerak, buning uchun esa boshqaruv panelli variant zarur. Yangilanmaydigan taqvimdan ko'ra taqvimsiz sahifa yaxshiroq."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Qo'shimcha sahifalar",
+     "items": [
+      {
+       "label": "Landing sahifalar",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Restoranlar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "To'yxona uchun sayt",
-    "To'yxona sayt yasash",
-    "To'yxona veb-sayt",
-    "to'yxona Toshkent",
-    "To'yxona SEO"
+    "to'yxona uchun sayt",
+    "to'yxona sayti",
+    "to'yxonaga sayt yaratish",
+    "to'yxona uchun landing",
+    "banket zali sayti narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт свадебному залу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт свадебному залу? Доверие клиентов, бронь даты и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт свадебному залу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт свадебному залу? Доверие клиентов, бронь даты и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем свадебному залу сайт?",
+   "excerpt": "Как семья выбирает тойхону, когда дата свадьбы назначена: вместимость, цена на человека, фото зала, свободные даты. И что на каждом шаге делает лендинг.",
+   "metaTitle": "Зачем свадебному залу сайт: как семья выбирает тойхону",
+   "metaDescription": "Лендинг для тойхоны: вместимость, меню и цены, фото зала, схема столов, свободные даты и запись на просмотр. Лендинг — от 4 млн сум, срок 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт свадебному залу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Свадебный зал» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «свадебный зал Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт свадебному залу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем свадебному залу сайт",
+   "lead": "Тойхону выбирает не один человек. Когда дата назначена, родители с обеих сторон, братья, а иногда и сами молодые собирают варианты и обсуждают их в семейной группе в Telegram. Всех интересует одно и то же: сколько человек вмещает зал, во сколько обойдётся один гость, свободна ли нужная дата. Если ответ приходится искать среди десятков видео, семья сначала едет смотреть залы, о которых всё написано ясно.",
    "blocks": [
     {
      "k": "p",
-     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «цифровизация бизнеса», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+     "text": "Сайт нужен свадебному залу, чтобы на одной странице ответить на главные вопросы семьи: какова вместимость зала, сколько стоит меню на человека, что входит в цену, как выглядит зал и свободна ли нужная дата. Ссылку на эту страницу отправляют в семейную группу, и все видят одно и то же, а администратору не приходится раз за разом отвечать на одинаковые вопросы. Тойхоне с одним залом многостраничный сайт не нужен — хватит [лендинга для свадебного зала](/ru/uslugi/lending-sayty): фото и видео, вместимость, варианты меню, расположение и форма записи на просмотр зала. В Innosoft Systems лендинг стоит от 4 млн сум и делается за 1–2 недели; вариант с панелью управления и анимацией, где вы сами отмечаете занятые даты, — от 12 млн сум. Ниже путь семьи разобран по шагам."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Дата свадьбы назначена: где семья ищет тойхону"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Свадебный зал» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Поиск обычно начинается с расспросов: спрашивают родственников и соседей, которые недавно играли свадьбу. В Instagram смотрят видео залов, на карте ищут тойхоны поближе к дому, в поиске набирают «тойхона Ташкент цены», «банкетный зал на 200 человек», «свадебный зал Юнусабад»; на узбекском — «to'yxona narxlari Toshkent». Карточка в Google Maps, Яндекс Картах и 2GIS показывает адрес и отзывы. Но вместимость, цена меню и свободные даты в этих каналах обычно не собраны в понятном виде, поэтому семье всё равно приходится звонить или ехать смотреть."
+    },
+    {
+     "k": "h2",
+     "text": "Первый экран: вместимость зала, адрес и цена на человека"
+    },
+    {
+     "k": "p",
+     "text": "Открыв ссылку, человек уже на первом экране должен увидеть три вещи: сколько гостей вмещает зал, где находится тойхона и с какой суммы начинается цена. Если эти три пункта не подходят, остальное неважно: семья, которая ждёт 200 гостей, не будет рассматривать зал на 100 человек. Не прячьте цену: стоимость на человека в формате «от» позволяет семье прикинуть бюджет. На первом экране должна быть одна понятная кнопка: «Узнать, свободна ли дата»."
+    },
+    {
+     "k": "h2",
+     "text": "Посмотреть зал, не выезжая: фото, видео и схема столов"
+    },
+    {
+     "k": "p",
+     "text": "Следующий вопрос — как выглядит зал. Для семьи это практический вопрос: как рассядутся гости, видна ли сцена отовсюду, есть ли отдельные залы для мужчин и женщин. На лендинге должны быть:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Фото пустого и украшенного зала",
+       "d": "Нужны оба: первое показывает реальный размер зала, второе — как он выглядит в день свадьбы."
+      },
+      {
+       "t": "Короткое видео",
+       "d": "Минутный проход от входа до сцены показывает расстояния и высоту лучше, чем фотография."
+      },
+      {
+       "t": "Схема расстановки столов",
+       "d": "Сколько столов, сколько человек за каждым, где сцена и танцпол."
+      },
+      {
+       "t": "Вход, парковка и условия для утреннего плова",
+       "d": "Откуда заходят гости, где ставят машины и, если в зале можно проводить плов, как он организован."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Меню и пакеты: что входит в цену на человека"
+    },
+    {
+     "k": "p",
+     "text": "Тойхоны считают цену по-разному, поэтому здесь легко запутаться. Покажите рядом два-три варианта меню с ценой на человека и напишите, что входит в каждый. Услуги, включённые в цену, перечислите отдельно: аренда зала, работа официантов, посуда, оформление, звуковая и световая аппаратура, резервный источник электричества. Открыто напишите и о том, за что берётся доплата. Дайте возможность скачать полное меню в PDF: его тоже перешлют в группу. Семья опасается, что согласованная сумма вырастет накануне свадьбы; чёткий список на странице снимает это опасение."
+    },
+    {
+     "k": "h2",
+     "text": "Свободна ли дата: календарь занятости и форма запроса"
+    },
+    {
+     "k": "p",
+     "text": "Один из самых частых вопросов администратору — свободна ли такая-то дата. В свадебный сезон, особенно на выходные, даты бронируют заранее. На лендинге это решается двумя способами. Простой — форма запроса: дата, число гостей, телефон. Чтобы запрос сразу попадал к администратору, можно настроить [приём запросов через Telegram-бота](/ru/uslugi/telegram-boty); бот разрабатывается отдельно, по договорённости. Более удобный — календарь, где видны занятые и свободные дни: администратор обновляет его в панели управления. Календарь полезен, только если его ведут регулярно: с устаревшим календарём есть риск пообещать одну дату двум семьям."
+    },
+    {
+     "k": "h2",
+     "text": "Семейный совет: ссылка уходит в группу"
+    },
+    {
+     "k": "p",
+     "text": "Решение принимают не за один день. Тот, кто собирал варианты, отправляет ссылки в семейную группу, а старшие открывают их с телефона. Поэтому страница должна быстро открываться на телефоне, а текст — быть крупным и понятным; если среди ваших клиентов есть и узбекоязычные, и русскоязычные семьи, нужны обе языковые версии. При отправке ссылки в Telegram должны быть видны фото зала и название тойхоны: это выделит вашу ссылку среди десятка других. После обсуждения семья приезжает смотреть зал, поэтому на странице нужны форма записи на просмотр, карта и ориентир."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Семье, которая приехала смотреть зал, называйте те же цены, что указаны на сайте. Если на сайте одна цена, а на месте другая, доверие теряется на первой же встрече."
     },
     {
      "k": "h2",
-     "text": "Бронь даты и цены — удобство для клиента"
+     "text": "Предоплата и договор: где сайт останавливается"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «бронь даты и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Последний шаг пути — бронирование даты. Здесь работа сайта заканчивается: семья смотрит зал своими глазами, согласовывает условия и вносит предоплату на месте, по договору. Поэтому лендингу тойхоны не нужны онлайн-оплата, корзина или личный кабинет. CRM для одного зала тоже лишняя: запросы можно вести в группе Telegram и в обычной таблице. Сайт не сделает зал красивее, чем он есть: если фотографии не соответствуют действительности, семья заметит это на просмотре. А тойхоне, у которой даты по рекомендациям расписаны далеко вперёд, с сайтом можно не спешить."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «свадебный зал Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «свадебный зал Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Бронь даты и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Свадебный зал», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, бронь даты и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки на лендингах свадебных залов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Не указана вместимость",
+       "d": "Слова «просторный и уютный зал» не говорят, сколько человек в нём поместится."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Только фото украшенного зала",
+       "d": "Оформление на каждой свадьбе своё; семья хочет увидеть сам зал."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Цена на человека скрыта",
+       "d": "Семья, которая не может прикинуть бюджет, едет смотреть залы, где цена указана."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Тяжёлое видео с автозапуском",
+       "d": "На мобильном интернете страница может не открыться; пусть видео запускается по кнопке."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, бронь даты и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «бронь даты и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "Сколько стоит лендинг для тойхоны"
     },
     {
      "k": "p",
-     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Лендинг для тойхоны с одним залом стоит от 4 млн сум и делается за 1–2 недели. Если вы хотите сами, без программиста, обновлять календарь занятых дат, меню и цены, вариант с панелью управления и анимацией стоит от 12 млн сум; в тойхоне, где цены меняются каждый сезон, он часто себя оправдывает. Если залов или филиалов несколько, каждому нужна своя страница, и тогда подойдёт корпоративный сайт от 8 млн сум. Telegram-бот оценивается отдельно. Варианты можно сравнить [на странице с типами сайтов и ценами](/ru/tseny). Срок чаще всего зависит от фотографий: качественно снять зал пустым и украшенным — ваша задача. Консультацию в Innosoft Systems проводят бесплатно."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт свадебному залу?",
-       "a": "Цена зависит от числа страниц, функции «бронь даты и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для свадебного зала?",
+       "a": "Лендинг для тойхоны с одним залом в Innosoft Systems стоит от 4 млн сум и делается за 1–2 недели. Вариант с панелью управления, где вы сами обновляете занятые даты и цены, — от 12 млн сум. Если залов или филиалов несколько, подойдёт корпоративный сайт от 8 млн сум. Итоговая цена зависит от набора функций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «свадебный зал Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У нас много видео в Instagram — зачем сайт?",
+       "a": "Видео передаёт атмосферу зала, но найти среди роликов вместимость, цену на человека, меню и свободные даты трудно. Лендинг собирает эти сведения на одной странице, и её можно отправить в семейную группу одной ссылкой. Поставьте эту ссылку в профиле Instagram: видео заинтересует, а страница ответит на вопросы."
       },
       {
-       "q": "Будет ли на сайте «бронь даты и цены»?",
-       "a": "Да, мы подключим «бронь даты и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Если написать цены на сайте, разве их не увидят конкуренты?",
+       "a": "Конкурент, который хочет узнать вашу цену, узнает её и по телефону, позвонив под видом клиента. А вот настоящему клиенту скрытая цена мешает: семья не может прикинуть бюджет и уходит в другой зал. Достаточно указать цену на человека в формате «от» и варианты меню, а точную сумму согласовать при встрече."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      },
-      {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+       "q": "Обязательно ли показывать на сайте календарь свободных дат?",
+       "a": "Не обязательно, но удобно. Без календаря хватит формы, где спрашивают дату, число гостей и телефон: ответит администратор. Если календарь есть, его нужно обновлять после каждой брони, а для этого нужен вариант с панелью управления. Страница без календаря лучше, чем календарь, который не обновляют."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Дополнительные страницы",
+     "items": [
+      {
+       "label": "Лендинги",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для ресторанов",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт свадебному залу",
-    "создание сайта свадебному залу",
-    "Свадебный зал сайт",
-    "свадебный зал Ташкент",
-    "SEO свадебному залу"
+    "сайт для тойхоны",
+    "сайт свадебного зала",
+    "лендинг для банкетного зала",
+    "создание сайта для тойхоны",
+    "сайт банкетного зала цена"
    ]
   },
   "en": {
    "title": "Why does a wedding hall need a website?",
-   "excerpt": "Why does a wedding hall need a website? Customer trust, date booking and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a wedding hall need a website?",
-   "metaDescription": "Why does a wedding hall need a website? Customer trust, date booking and prices, customers from Google and process automation — what a website gives your…",
+   "excerpt": "How a family chooses a wedding hall once the date is set: capacity, price per guest, photos of the hall, free dates. And what a landing page does at each step.",
+   "metaTitle": "Why a wedding hall needs a website: how families choose",
+   "metaDescription": "A landing page for a wedding hall: capacity, menu and prices, photos, table layout, free dates and booking a viewing. A landing page from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a wedding hall need a website?",
-   "lead": "Owners of a wedding hall often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"wedding hall Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a wedding hall and why it is essential today.",
+   "coverAlt": "Article cover: Why does a wedding hall need a website",
+   "lead": "A wedding hall is not chosen by one person. Once the date is set, both sets of parents, brothers and sometimes the couple collect options and discuss them in a family Telegram group. Everyone asks the same things: how many guests the hall seats, what it costs per guest, whether the date is free. If the answer is buried in dozens of videos, the family first visits the halls where it is stated clearly.",
    "blocks": [
     {
      "k": "p",
-     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving business digitalization every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+     "text": "A wedding hall needs a website to answer a family's main questions on one page: the capacity of the hall, the menu price per guest, what the price includes, what the hall looks like and whether their date is free. The link to that page goes to the family group and everyone sees the same thing, while your administrator stops answering identical questions. A venue with one hall does not need a multi-page site; [a landing page for a wedding hall](/en/services/landing-websites) is enough: photos and video, capacity, menu options, location and a form for booking a viewing. At Innosoft Systems a landing page starts from 4 million UZS and takes 1–2 weeks; the version with an admin panel and animations, where you mark booked dates yourself, starts from 12 million UZS. Below, the family's path is followed step by step."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The wedding date is set: where the family looks for a hall"
     },
     {
      "k": "p",
-     "text": "Before choosing a wedding hall, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "The search usually starts with asking around: relatives and neighbours who have recently held a wedding. People watch videos of halls on Instagram, look on the map for venues close to home and type into search \"to'yxona narxlari Toshkent\" (wedding hall prices in Tashkent) or \"banketnyy zal na 200 chelovek\" (banquet hall for 200 guests). A listing on Google Maps, Yandex Maps and 2GIS shows the address and reviews. But capacity, menu price and free dates are not usually laid out clearly in these channels, so the family still has to call or come and look."
+    },
+    {
+     "k": "h2",
+     "text": "The first screen: hall capacity, address and price per guest"
+    },
+    {
+     "k": "p",
+     "text": "Whoever opens the link should see three things on the first screen: how many guests the hall seats, where the venue is and what the starting price is. If these three do not fit, nothing else matters: a family expecting 200 guests will not consider a hall for 100. Do not hide the price: a \"from\" price per guest lets the family estimate the budget. The first screen should have one clear button: \"Check whether the date is free\"."
+    },
+    {
+     "k": "h2",
+     "text": "Seeing the hall without visiting: photos, video and the table layout"
+    },
+    {
+     "k": "p",
+     "text": "The next question is what the hall looks like. For the family this is a practical matter: how the guests will be seated, whether the stage is visible from everywhere, whether there are separate halls for men and women. The landing page should have:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Photos of the empty and the decorated hall",
+       "d": "Both are needed: one shows the real size of the hall, the other how it looks on the wedding day."
+      },
+      {
+       "t": "A short video",
+       "d": "A one-minute walk from the entrance to the stage shows distances and height better than a photo."
+      },
+      {
+       "t": "The table plan",
+       "d": "How many tables there are, how many guests sit at each, where the stage and the dance floor are."
+      },
+      {
+       "t": "Entrance, parking and arrangements for the morning pilaf",
+       "d": "Where guests come in, where cars are parked and, if a morning pilaf (nahorgi osh) can be held in the hall, how it is arranged."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Menu and packages: what the price per guest includes"
+    },
+    {
+     "k": "p",
+     "text": "Wedding halls calculate the price in different ways, so it is easy to get confused here. Show two or three menu options side by side with the price per guest and state what each includes. List the services covered by the price separately: hall hire, waiters, tableware, decoration, sound and lighting equipment, a backup power supply. Say openly what costs extra as well. Let visitors download the full menu as a PDF: it will be forwarded to the group too. A family worries that the agreed sum will grow on the eve of the wedding; a clear list on the page eases that worry."
+    },
+    {
+     "k": "h2",
+     "text": "Is the date free? An availability calendar and a request form"
+    },
+    {
+     "k": "p",
+     "text": "One of the questions an administrator hears most often is whether a certain date is free. In the wedding season, especially at weekends, dates are booked long in advance. A landing page can handle this in two ways. The simple one is a request form: date, number of guests, phone number. So that a request reaches the administrator at once, you can [receive requests through a Telegram bot](/en/services/telegram-bots); the bot is priced individually. The more convenient one is a calendar showing booked and free days, which the administrator updates in the admin panel. A calendar is useful only if it is kept up to date: an outdated one risks promising the same date to two families."
+    },
+    {
+     "k": "h2",
+     "text": "The family council: the link goes to the group"
+    },
+    {
+     "k": "p",
+     "text": "The decision is not made in a day. Whoever collected the options drops the links into the family group, and the elders open them on their phones. So the page must open quickly on a phone and the text must be large and clear; if your clients include both Uzbek-speaking and Russian-speaking families, you need both language versions. When the link is sent on Telegram, a photo of the hall and the venue's name should be visible: that sets your link apart from ten others. After the discussion the family comes to see the hall, so the page needs a form for booking a viewing, a map and a landmark."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Quote a visiting family the same prices as the site states. If the site says one price and the venue says another, trust is lost at the first meeting."
     },
     {
      "k": "h2",
-     "text": "Date booking and prices — convenience for the client"
+     "text": "Deposit and contract: where the site stops"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"date booking and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The last step on the path is reserving the date. Here the site's job ends: the family sees the hall with their own eyes, agrees the terms and pays a deposit on the spot, under a contract. That is why a wedding hall's landing page does not need online payment, a cart or a client account. A CRM is unnecessary for one hall too: a Telegram group and a simple spreadsheet will do. A site will not make the hall more beautiful than it is: if the photos do not match reality, the family will notice at the viewing. A venue whose dates are booked far ahead through recommendations need not hurry with a site."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"wedding hall Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"wedding hall Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Date booking and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a wedding hall that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, date booking and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes on wedding hall landing pages"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Capacity is not stated",
+       "d": "The words \"a spacious and cosy hall\" do not say how many guests it seats."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Photos of the decorated hall only",
+       "d": "Decoration is different at every wedding; the family wants to see the hall itself."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "The price per guest is hidden",
+       "d": "A family that cannot estimate the budget goes to see the halls where a price is stated."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "A heavy video that plays automatically",
+       "d": "On mobile internet the page may fail to open; let the video start when a button is pressed."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, date booking and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add date booking and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
+     "text": "How much a landing page for a wedding hall costs"
     },
     {
      "k": "p",
-     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A landing page for a venue with one hall starts from 4 million UZS and takes 1–2 weeks. To update the calendar of booked dates, the menu and the prices yourself, without a developer, choose the version with an admin panel and animations, from 12 million UZS; for a hall whose prices change every season it often pays off. If there are several halls or branches, each needs its own page, and a corporate site from 8 million UZS is the right fit. A Telegram bot is priced separately. The options can be compared on [the page with site types and prices](/en/pricing). The timeline mostly depends on the photos: having the hall photographed well, both empty and decorated, is your task. Innosoft Systems gives the consultation free of charge."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a wedding hall cost?",
-       "a": "The price depends on the number of pages, the \"date booking and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a landing page for a venue with one hall starts from 4 million UZS and takes 1–2 weeks; with an admin panel for updating booked dates and prices yourself, from 12 million UZS. For several halls or branches, a corporate site from 8 million UZS fits better. The final price depends on the set of features."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"wedding hall Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We have plenty of videos on Instagram. Why a site?",
+       "a": "Video conveys the atmosphere of the hall, but capacity, price per guest, the menu and free dates are hard to find among the clips. A landing page gathers them on one page that can be sent to the family group as a single link. Put that link in your Instagram profile: the video draws interest and the page answers the questions."
       },
       {
-       "q": "Will the site have date booking and prices?",
-       "a": "Yes, we add date booking and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "If we publish prices, won't competitors see them?",
+       "a": "A competitor who wants your price will get it by phone anyway, posing as a client. A hidden price only hinders a real client: the family cannot estimate the budget and moves on to another hall. A \"from\" price per guest and the menu options are enough; the exact sum is agreed at a meeting."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
-      },
-      {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+       "q": "Do we have to show a calendar of free dates on the site?",
+       "a": "It is not required, but it is convenient. Without a calendar, a form asking for the date, the number of guests and a phone number is enough. A calendar must be updated after every booking, and that needs the version with an admin panel. A page without a calendar is better than a calendar nobody updates."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a wedding hall",
-    "wedding hall website",
-    "wedding hall Tashkent",
-    "wedding hall SEO",
-    "wedding hall online"
+    "wedding venue website Uzbekistan",
+    "banquet hall landing page",
+    "toyxona website cost",
+    "why a wedding hall needs a website"
    ]
   }
  }

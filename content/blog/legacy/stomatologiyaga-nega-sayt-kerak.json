@@ -6,7 +6,8 @@
   "en": "why-dental-clinic-needs-a-website"
  },
  "date": "2026-02-14",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,862 +17,615 @@
  ],
  "content": {
   "uz": {
-   "title": "Stomatologiya klinikasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Stomatologiya klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va davolash narxlari, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Stomatologiya klinikasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Stomatologiya klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va davolash narxlari, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Stomatologiya klinikasiga nega veb-sayt kerak?",
+   "excerpt": "Bemor stomatologiyani Instagramda ko'radi, xaritadan topadi, sharhlarni o'qiydi. Har bir kanal nima berishi va klinika saytisiz qaysi savollar javobsiz qolishi haqida.",
+   "metaTitle": "Stomatologiyaga nega sayt kerak: Instagram, xarita, sayt",
+   "metaDescription": "Stomatologiya uchun Instagram, Telegram, xaritalar va o'z saytini solishtiramiz: muolaja sahifalari, shifokorlar, narxlar, qabulga yozilish. Sayt 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Stomatologiya klinikasi biznesiga nega veb-sayt kerak?",
-   "lead": "Stomatologiya klinikasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"stomatolog Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Stomatologiya klinikasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Stomatologiya klinikasiga nega veb-sayt kerak",
+   "lead": "Tishi og'rigan odam eng yaqin ochiq klinikani qidiradi. Implant yoki breket qo'ydirmoqchi bo'lgan odam esa boshqacha yo'l tutadi: bir necha hafta davomida klinikalarni solishtiradi, shifokor kimligini, narx nimalardan tashkil topishini va kafolat bor-yo'qligini bilmoqchi bo'ladi. Instagramdagi chiroyli tabassum suratlari bu savollarga javob bermaydi. Qimmat muolaja haqidagi qaror esa aynan shu javoblar topilgan joyda qabul qilinadi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Stomatologiya klinikasiga sayt bemor qimmat muolajaga qaror qilishidan oldin beradigan savollarga javob berish uchun kerak: muolajani kim qiladi, u qanday bosqichlardan iborat, narxi nimalardan tashkil topadi va qabulga qanday yozilish mumkin. Instagram ishlaringizni ko'rsatadi, xarita manzilingizni ko'rsatadi, «tish implantatsiyasi narxi» yoki «bolalar stomatologi Chilonzor» deb qidirgan odamga esa to'liq javobni sayt beradi. Bir nechta shifokori va yo'nalishi bor klinikaga [stomatologiya uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir muolaja uchun alohida sahifa, shifokorlar sahifasi, narxlar va onlayn yozilish formasi. Innosoft Systems jamoasida bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; narxlar va shifokorlar ro'yxatini o'zingiz yangilab turadigan boshqaruv panelli varianti 18 mln so'mdan. Sayt Instagram, Telegram va xaritalar o'rnini bosmaydi: ular bemorni olib keladi, sayt esa uni qabulga yozilishgacha yetaklaydi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn navbat va davolash narxlari — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"stomatolog Toshkent\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Bemor stomatologiyani qanday qidiradi va nimaga qarab tanlaydi"
     },
     {
      "k": "p",
-     "text": "Stomatologiya klinikasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Talab ikki xil bo'ladi. Birinchisi shoshilinch: tish og'riyapti, plomba tushib qoldi, bolaning tishi sindi. Bunday odam telefonda xaritani ochib, «stomatologiya yaqin atrofda» yoki «24 soat ishlaydigan stomatologiya» deb yozadi; unga masofa, ish vaqti va telefon raqami kerak. Ikkinchisi rejali: implant, breket, vinir, tishlarni oqartirish. Bunda odam qidiruvga «tish implantatsiyasi narxi», «breket qo'yish Toshkent», «bolalar stomatologi Yunusobod» deb yozadi va bir nechta klinikani solishtiradi. Xuddi shu so'rovlar rus tilida ham yoziladi: «implantatsiya zubov sena», «detskiy stomatolog». Rejali bemor uch narsaga qaraydi: shifokorning tajribasi va ixtisosligi, narxning tushunarli bo'lishi va boshqa bemorlarning sharhlari."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram va Telegram: ishlaringiz ko'rinadi, narx va shifokor haqidagi savollar qoladi"
+    },
+    {
+     "k": "p",
+     "text": "Instagram stomatologiya uchun kuchli vitrina: muolajadan oldingi va keyingi suratlar, shifokorning qisqa videolari, klinika ichidan olingan lavhalar ishonch uyg'otadi. Lekin postlar lentada pastga tushib ketadi. Vinir narxini bilmoqchi bo'lgan odam uni yuzlab post orasidan qidirmaydi. U Directga yozadi va administratoringiz kuniga o'nlab marta bir xil savolga javob beradi. Kechqurun yozilgan xabar ertalabgacha javobsiz qolsa, bemor boshqa klinikaga yozadi."
+    },
+    {
+     "k": "p",
+     "text": "Telegram doimiy bemorlar bilan ishlashda qulay: kanal orqali aksiyalar va ish tartibidagi o'zgarishlarni xabar qilasiz, bot orqali qabul vaqtini eslatasiz. Ammo kanalingizni sizni allaqachon taniydigan odam topadi. Klinika nomini eshitmagan yangi bemor u yerga odatda yetib bormaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Xaritalar va sharhlar: yaqin atrofdan klinika izlayotgan bemor uchun"
+    },
+    {
+     "k": "p",
+     "text": "Google Maps, Yandex Maps va 2GISdagi kartochka shoshilinch bemor uchun asosiy kanal. Unda ish vaqti, telefon, kirish joyining surati va sharhlar turadi. Sharhlar stomatologiyada alohida ahamiyatga ega: odam og'riqdan va shifokor xatosidan qo'rqadi, shuning uchun boshqalarning tajribasini o'qiydi. Kartochkaning imkoniyati ham cheklangan: har bir muolajani, uning bosqichlarini va shifokorlarni u yerda tartibli ko'rsatib bo'lmaydi. Kartochkadagi sayt maydoni bo'sh tursa, batafsil ma'lumot izlagan bemor boshqa klinikaning saytiga o'tib ketishi mumkin."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Salbiy sharhni javobsiz qoldirmang. Xotirjam, aniq va bemor haqidagi ma'lumotni oshkor qilmaydigan javob yangi odamga sharhning o'zidan ko'proq narsa aytadi."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbat va davolash narxlari — mijoz uchun qulaylik"
+     "text": "Shifokorlar kataloglari va tibbiy agregatorlar: begona maydondagi raqobat"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbat va davolash narxlari imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Shifokor yoki klinika tanlash uchun mo'ljallangan kataloglar tayyor auditoriya beradi: odam u yerga aynan stomatolog izlab kiradi. Ro'yxatda turish foydali, ayniqsa yaqinda ochilgan klinika uchun. Kamchiligi shuki, sahifangiz yonida boshqa klinikalar turadi, bemor ko'pincha faqat narx bilan reytingni solishtiradi, sahifaning tuzilishini va platforma qoidalarini esa siz belgilamaysiz."
     },
     {
      "k": "h2",
-     "text": "Google'da \"stomatolog Toshkent\" bo'yicha topilish"
+     "text": "O'z saytingiz: har bir muolaja uchun alohida sahifa va shifokorlar"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"stomatolog Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbat va davolash narxlari, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Stomatologiya klinikasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbat va davolash narxlari, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Stomatologiya klinikasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Sayt boshqa kanallardan keyin ochiq qolgan savollarga javob beradi. Stomatologiya saytida quyidagilar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Muolajalar sahifalari",
+       "d": "Implantatsiya, breket, vinir, oqartirish, bolalar stomatologiyasi kabi har bir yo'nalishga alohida sahifa: bosqichlar, necha marta kelish kerakligi, narx oralig'i."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Shifokorlar",
+       "d": "Ism-familiya, surat, ixtisoslik, ta'lim va malaka oshirish haqida ma'lumot. Bemor sog'lig'ini kimga ishonib topshirayotganini bilishni istaydi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Narxlar",
+       "d": "Asosiy xizmatlar uchun «...dan boshlab» ko'rinishidagi narxlar va yakuniy summa ko'rikdan keyin aniqlanishi haqida ochiq izoh."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Ishlar galereyasi",
+       "d": "Muolajadan oldingi va keyingi suratlar, faqat bemorning roziligi bilan va qanday muolaja qilingani ko'rsatilgan holda."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Uskunalar va sterilizatsiya",
+       "d": "Qisqa va aniq ma'lumot: rentgen, asboblarni sterillash tartibi, bir martalik materiallar."
+      },
+      {
+       "t": "Qabulga yozilish",
+       "d": "Ism, telefon va qulay vaqtdan iborat qisqa forma hamda bosilganda o'zi teriladigan telefon raqami."
+      },
+      {
+       "t": "Manzil va ish vaqti",
+       "d": "Mo'ljal, avtoturargoh, dam olish kunlari va shoshilinch holatda qayerga qo'ng'iroq qilish kerakligi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Kanallar birga qanday ishlaydi va sayt nimani qila olmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Bu kanallar bir-birining o'rnini bosmaydi, ketma-ket ishlaydi. Instagram va xarita e'tiborni tortadi, sharhlar ishonch beradi, sayt batafsil javob berib, bemorni yozilish formasiga olib keladi, Telegram esa qabulni eslatadi va bemorni navbatdagi profilaktik ko'rikka qaytaradi. Telefon, manzil va ish vaqti hamma joyda bir xil yozilishi kerak."
+    },
+    {
+     "k": "p",
+     "text": "Sayt yomon sharhlarni tuzatmaydi va shifokorga obro' yaratib bermaydi: u bor narsani ko'rsatadi, xolos. Qo'ng'iroqqa javob bermaydigan administrator muammosini ham sayt hal qilmaydi: formadan kelgan arizaga bir soat ichida javob berilmasa, bemor kutmasligi mumkin. Bitta kreslosi bor va qabul jadvali tanishlar tavsiyasi bilan to'lib turgan xususiy shifokor esa sayt qilishga shoshilmasa ham bo'ladi: unga xaritadagi to'ldirilgan kartochka yetadi."
+    },
+    {
+     "k": "h2",
+     "text": "Stomatologiya saytiga qaysi integratsiyalar kerak, qaysilari ortiqcha"
+    },
+    {
+     "k": "p",
+     "text": "Eng foydalisi — yozilish formasidan kelgan arizaning administratorga darhol yetib borishi. Buni Telegram bot orqali sozlash mumkin: bemor formani to'ldiradi, administratorlar guruhiga xabar keladi. Xuddi shu bot qabuldan bir kun oldin eslatma yuborishi ham mumkin; [bemorlarga eslatma yuboradigan Telegram bot](/uz/xizmatlar/telegram-botlar) alohida, kelishuv asosida ishlab chiqiladi. Klinikada bemorlarni hisobga olish dasturi bo'lsa, saytdan kelgan arizalarni unga bog'lash imkoniyatini loyiha boshida muhokama qiling. Onlayn to'lov, savatcha yoki mobil ilova esa ko'pchilik klinikalarga ortiqcha: davolash narxi ko'rikdan keyin aniqlanadi va bemor odatda klinikaning o'zida to'laydi."
+    },
+    {
+     "k": "h2",
+     "text": "Stomatologiya saytlarida ko'p uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbat va davolash narxlari yoki avtomatlashtirish"
+       "t": "Narx umuman yo'q",
+       "d": "«Narxi konsultatsiyada aytiladi» degan yozuv bemorni narxini yashirmaydigan klinikaga yuboradi. Hech bo'lmasa boshlang'ich narxlarni ko'rsating."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Shifokorlar ko'rinmaydi",
+       "d": "Ismsiz va suratsiz «tajribali mutaxassislar» degan so'zlar hech narsa anglatmaydi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn navbat va davolash narxlari imkoniyatini ulang"
+       "t": "Fotobankdan olingan tabassumlar",
+       "d": "Chet ellik modellarning suratlari o'rniga o'z kabinetingizni, o'z shifokorlaringizni va o'z ishlaringizni ko'rsating."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Hamma xizmat bitta sahifada",
+       "d": "Bunday saytning «implantatsiya narxi» kabi aniq so'rovlar bo'yicha qidiruvda ko'rinishi qiyin."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Natijani va'da qilish",
+       "d": "«Mutlaqo og'riqsiz» yoki «umrbod kafolat» kabi iboralar ishonchni kamaytiradi. Tibbiy xizmatlar reklamasi amaldagi talablarga mos bo'lishi kerak, ularni o'zingiz tekshirib oling."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Stomatologiya sayti qancha turadi va qachon tayyor bo'ladi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Bir nechta yo'nalishi va shifokori bor klinika uchun korporativ sayt 8 mln so'mdan boshlanadi, muddati 2–3 hafta. Narxlarni, aksiyalarni va shifokorlar ro'yxatini dasturchisiz o'zingiz o'zgartirmoqchi bo'lsangiz, boshqaruv panelli variant 18 mln so'mdan. Bitta kabinetda ishlaydigan xususiy stomatologga vizitka sayt yetadi: 4 mln so'mdan, 1–2 haftada. Yakuniy narx sahifalar soni, tillar va integratsiyalarga bog'liq; saytlarning barcha turlari [sayt narxlari jadvalida](/uz/narxlar) keltirilgan. Innosoft Systems'da konsultatsiya bepul, undan keyin bir kun ichida aniq taklif olasiz."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Stomatologiya klinikasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbat va davolash narxlari va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Stomatologiya uchun Instagramning o'zi yetarli emasmi?",
+       "a": "Instagram ishlaringizni ko'rsatish va tanilish uchun yaxshi, lekin narxlar va shifokorlar haqidagi ma'lumot postlar orasida yo'qolib ketadi, Google yoki Yandex'da muolaja nomi bilan qidirgan odam esa profilga kamdan-kam tushadi. Sayt shu bo'shliqni to'ldiradi: muolajalar, narxlar va yozilish formasi doim bir joyda turadi. Ikkala kanal birga ishlagani ma'qul."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"stomatolog Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Stomatologiya uchun sayt qancha turadi?",
+       "a": "Bir nechta shifokori va yo'nalishi bor klinika uchun korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Boshqaruv panelli varianti 18 mln so'mdan. Bitta kabinetli xususiy stomatologga 4 mln so'mdan boshlanadigan vizitka sayt mos keladi. Yakuniy narx sahifalar soni, tillar va integratsiyalarga qarab belgilanadi."
       },
       {
-       "q": "Saytda onlayn navbat va davolash narxlari imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbat va davolash narxlari imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Har bir bemorning holati har xil bo'lsa, saytga narx yozish shartmi?",
+       "a": "Aniq summani faqat ko'rikdan keyin aytish mumkinligi to'g'ri. Lekin bemor taxminiy narxni ham bilmasa, qabulga yozilishga ikkilanadi. Asosiy muolajalar uchun «...dan boshlab» narxini yozing va yakuniy summa ko'rik hamda rentgen natijasiga bog'liqligini tushuntiring. Bu kutilmagan hisobning va bir xil savol bilan qilinadigan qo'ng'iroqlarning oldini olishga yordam beradi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Bemor saytda muayyan shifokorning bo'sh vaqtini o'zi tanlay oladimi?",
+       "a": "Oddiy variantda bemor formani to'ldiradi, administrator esa qo'ng'iroq qilib vaqtni kelishib oladi. Shifokorlar jadvali ko'rinadigan va bo'sh vaqt tanlanadigan onlayn yozilishni ham sozlash mumkin, lekin buning uchun jadval klinikaning hisob dasturi bilan bog'lanishi kerak. Bu ish hajmini oshiradi va kelishuv asosida baholanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar yaratish",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Stomatologiya klinikasi uchun sayt",
-    "Stomatologiya klinikasi sayt yasash",
-    "Stomatologiya klinikasi veb-sayt",
-    "stomatolog Toshkent",
-    "Stomatologiya klinikasi SEO"
+    "stomatologiya uchun sayt",
+    "stomatologiya klinikasi sayti",
+    "stomatologiyaga sayt yaratish",
+    "stomatologiya sayti narxi",
+    "tish klinikasi uchun veb-sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт стоматологии? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт стоматологии? Доверие клиентов, онлайн-запись и цены на лечение, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт стоматологии? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт стоматологии? Доверие клиентов, онлайн-запись и цены на лечение, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем стоматологической клинике сайт?",
+   "excerpt": "Пациент видит стоматологию в Instagram, находит на карте, читает отзывы. Разбираем, что даёт каждый канал и на какие вопросы клиника без сайта не отвечает.",
+   "metaTitle": "Зачем стоматологии сайт: Instagram, карты и свой сайт",
+   "metaDescription": "Сравниваем Instagram, Telegram, карты и собственный сайт стоматологии: страницы услуг, врачи, цены, запись на приём. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт стоматологии? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Стоматология» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «стоматолог Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт стоматологии и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем стоматологической клинике сайт",
+   "lead": "Человек с острой болью ищет ближайшую открытую клинику. Тот, кто собирается ставить имплант или брекеты, ведёт себя иначе: несколько недель сравнивает клиники, хочет знать, кто врач, из чего складывается цена и есть ли гарантия. Красивые улыбки в Instagram на эти вопросы не отвечают. А решение о дорогом лечении принимают там, где ответы нашлись.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен стоматологии, чтобы ответить на вопросы, которые пациент задаёт перед дорогим лечением: кто будет лечить, из каких этапов состоит процедура, из чего складывается цена и как записаться на приём. Instagram показывает ваши работы, карта — адрес, а человеку, который набрал «имплантация зубов цена» или «детский стоматолог Чиланзар», полный ответ даёт сайт. Клинике с несколькими врачами и направлениями подходит [корпоративный сайт для стоматологии](/ru/uslugi/korporativnye-sayty): отдельная страница под каждую услугу, страница врачей, цены и форма онлайн-записи. В Innosoft Systems такой сайт стоит от 8 млн сум и делается за 2–3 недели; вариант с панелью управления, где вы сами обновляете цены и список врачей, — от 18 млн сум. Сайт не заменяет Instagram, Telegram и карты: они приводят пациента, а сайт доводит его до записи на приём."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-запись и цены на лечение — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «стоматолог Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как пациент ищет стоматологию и по каким признакам выбирает"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Стоматология» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Спрос бывает двух видов. Первый — срочный: болит зуб, выпала пломба, ребёнок сломал зуб. Такой человек открывает карту в телефоне и пишет «стоматология рядом» или «круглосуточная стоматология»; ему нужны расстояние, часы работы и телефон. Второй — плановый: имплант, брекеты, виниры, отбеливание. Здесь человек набирает в поиске «имплантация зубов цена», «брекеты Ташкент», «детский стоматолог Юнусабад» и сравнивает несколько клиник. Те же запросы пишут и на узбекском: «tish implantatsiyasi narxi», «breket qo'yish». Плановый пациент смотрит на три вещи: опыт и специализацию врача, понятную цену и отзывы других пациентов."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram и Telegram: работы видны, вопросы о цене и враче остаются"
+    },
+    {
+     "k": "p",
+     "text": "Instagram — сильная витрина для стоматологии: фото до и после лечения, короткие видео врача, кадры из клиники вызывают доверие. Но посты уходят вниз по ленте. Человек, который хочет узнать цену виниров, не станет искать её среди сотен публикаций. Он напишет в Direct, и администратор будет десятки раз в день отвечать на один и тот же вопрос. Если сообщение, отправленное вечером, остаётся без ответа до утра, пациент пишет в другую клинику."
+    },
+    {
+     "k": "p",
+     "text": "Telegram удобен для работы с постоянными пациентами: в канале вы сообщаете об акциях и изменениях в графике, через бота напоминаете о приёме. Но ваш канал находит тот, кто вас уже знает. Новый пациент, который не слышал названия клиники, туда обычно не попадает."
+    },
+    {
+     "k": "h2",
+     "text": "Карты и отзывы: для пациента, который ищет клинику рядом"
+    },
+    {
+     "k": "p",
+     "text": "Карточка в Google Maps, Яндекс Картах и 2GIS — основной канал для срочного пациента. В ней указаны часы работы и телефон, есть фото входа и отзывы. Отзывы в стоматологии значат особенно много: человек боится боли и врачебной ошибки, поэтому читает о чужом опыте. У карточки есть и предел: каждую услугу, её этапы и врачей там подробно не покажешь. Если поле с адресом сайта в карточке пустое, пациент, которому нужны подробности, может уйти на сайт другой клиники."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Не оставляйте отрицательный отзыв без ответа. Спокойный, конкретный ответ, который не раскрывает сведений о пациенте, скажет новому человеку больше, чем сам отзыв."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись и цены на лечение — удобство для клиента"
+     "text": "Каталоги врачей и медицинские агрегаторы: конкуренция на чужой площадке"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись и цены на лечение» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Каталоги, созданные для выбора врача или клиники, дают готовую аудиторию: человек приходит туда именно за стоматологом. Быть в списке полезно, особенно недавно открывшейся клинике. Минус в том, что рядом с вашей страницей стоят другие клиники, пациент чаще всего сравнивает только цену и рейтинг, а структуру страницы и правила площадки определяете не вы."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «стоматолог Ташкент»"
+     "text": "Свой сайт: отдельная страница под каждую услугу и врачи"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «стоматолог Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись и цены на лечение», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Стоматология», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись и цены на лечение, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Сайт отвечает на вопросы, которые остались открытыми после других каналов. На сайте стоматологии должны быть:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Страницы услуг",
+       "d": "Имплантация, брекеты, виниры, отбеливание, детская стоматология — у каждого направления своя страница: этапы, число визитов, диапазон цен."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Врачи",
+       "d": "Имя и фамилия, фото, специализация, образование и повышение квалификации. Пациент хочет знать, кому доверяет своё здоровье."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Цены",
+       "d": "Цены «от» на основные услуги и честная оговорка, что итоговая сумма определяется после осмотра."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Галерея работ",
+       "d": "Фото до и после лечения, только с согласия пациента и с указанием, что именно было сделано."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Оборудование и стерилизация",
+       "d": "Коротко и по делу: рентген, порядок стерилизации инструментов, одноразовые материалы."
+      },
+      {
+       "t": "Запись на приём",
+       "d": "Короткая форма — имя, телефон и удобное время, — а также номер, который набирается по нажатию."
+      },
+      {
+       "t": "Адрес и часы работы",
+       "d": "Ориентир, парковка, выходные дни и телефон для срочных случаев."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Как каналы работают вместе и чего сайт не сделает"
+    },
+    {
+     "k": "p",
+     "text": "Эти каналы не заменяют друг друга, а работают по цепочке. Instagram и карта привлекают внимание, отзывы вызывают доверие, сайт подробно отвечает на вопросы и подводит к форме записи, а Telegram напоминает о приёме и возвращает пациента на очередной профилактический осмотр. Телефон, адрес и часы работы везде должны быть указаны одинаково."
+    },
+    {
+     "k": "p",
+     "text": "Сайт не исправит плохие отзывы и не создаст врачу репутацию: он лишь показывает то, что есть. Не решит он и проблему администратора, который не берёт трубку: если на заявку из формы не ответили в течение часа, пациент может не дождаться. А частному врачу с одним креслом, у которого запись заполнена по рекомендациям знакомых, с сайтом можно не спешить: ему хватит заполненной карточки на картах."
+    },
+    {
+     "k": "h2",
+     "text": "Какие интеграции нужны сайту стоматологии, а какие лишние"
+    },
+    {
+     "k": "p",
+     "text": "Самое полезное — чтобы заявка из формы записи сразу попадала к администратору. Это можно настроить через Telegram-бота: пациент заполняет форму, и в группу администраторов приходит сообщение. Тот же бот может за день до приёма отправлять напоминание; [Telegram-бот для напоминаний пациентам](/ru/uslugi/telegram-boty) разрабатывается отдельно, по договорённости. Если в клинике есть программа учёта пациентов, в начале проекта обсудите, можно ли связать с ней заявки с сайта. А вот онлайн-оплата, корзина или мобильное приложение большинству клиник не нужны: стоимость лечения определяется после осмотра, и платит пациент обычно в самой клинике."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки на сайтах стоматологий"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись и цены на лечение или автоматизация"
+       "t": "Цен нет вообще",
+       "d": "Фраза «стоимость уточняйте на консультации» отправляет пациента в клинику, которая цены не скрывает. Укажите хотя бы начальные."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Врачей не видно",
+       "d": "Слова «опытные специалисты» без имён и фотографий ничего не значат."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись и цены на лечение»"
+       "t": "Улыбки из фотобанка",
+       "d": "Вместо снимков зарубежных моделей покажите свой кабинет, своих врачей и свои работы."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Все услуги на одной странице",
+       "d": "Такому сайту трудно попасть в результаты поиска по точным запросам вроде «имплантация цена»."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Обещание результата",
+       "d": "Формулировки «абсолютно без боли» или «пожизненная гарантия» снижают доверие. Реклама медицинских услуг должна соответствовать действующим требованиям — проверьте их сами."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Сколько стоит сайт стоматологии и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Для клиники с несколькими направлениями и врачами корпоративный сайт стоит от 8 млн сум, срок — 2–3 недели. Если вы хотите сами, без программиста, менять цены, акции и список врачей, вариант с панелью управления стоит от 18 млн сум. Частному стоматологу с одним кабинетом хватит сайта-визитки: от 4 млн сум, 1–2 недели. Итоговая цена зависит от числа страниц, языков и интеграций; все типы сайтов собраны [в таблице цен на сайты](/ru/tseny). Консультация в Innosoft Systems бесплатная, после неё в течение дня вы получаете конкретное предложение."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт стоматологии?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись и цены на лечение» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Разве стоматологии не хватит одного Instagram?",
+       "a": "Instagram хорош, чтобы показывать работы и становиться узнаваемым, но сведения о ценах и врачах теряются среди постов, а человек, который ищет услугу по названию в Google или Яндексе, в профиль попадает редко. Сайт восполняет этот пробел: услуги, цены и форма записи всегда на одном месте. Лучше, когда оба канала работают вместе."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «стоматолог Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для стоматологии?",
+       "a": "Корпоративный сайт для клиники с несколькими врачами и направлениями в Innosoft Systems стоит от 8 млн сум и делается за 2–3 недели. Вариант с панелью управления — от 18 млн сум. Частному стоматологу с одним кабинетом подойдёт сайт-визитка от 4 млн сум. Итоговая цена зависит от числа страниц, языков и интеграций."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись и цены на лечение»?",
-       "a": "Да, мы подключим «онлайн-запись и цены на лечение» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли писать цены, если у каждого пациента свой случай?",
+       "a": "Точную сумму действительно можно назвать только после осмотра. Но, не зная даже примерной цены, пациент не решается записаться. Укажите цены «от» на основные услуги и объясните, что итоговая сумма зависит от осмотра и снимка. Это помогает избежать неожиданных счетов и повторяющихся звонков с одним и тем же вопросом."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Может ли пациент сам выбрать на сайте время у конкретного врача?",
+       "a": "В простом варианте пациент заполняет форму, а администратор перезванивает и согласовывает время. Можно настроить и онлайн-запись с расписанием врачей и выбором свободного времени, но для этого расписание должно быть связано с учётной программой клиники. Это увеличивает объём работ и оценивается по договорённости."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Разработка корпоративных сайтов",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт стоматологии",
+    "сайт для стоматологии",
+    "сайт стоматологической клиники",
     "создание сайта стоматологии",
-    "Стоматология сайт",
-    "стоматолог Ташкент",
-    "SEO стоматологии"
+    "сайт стоматологии цена",
+    "зачем стоматологии сайт"
    ]
   },
   "en": {
    "title": "Why does a dental clinic need a website?",
-   "excerpt": "Why does a dental clinic need a website? Customer trust, online booking and treatment prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a dental clinic need a website?",
-   "metaDescription": "Why does a dental clinic need a website? Customer trust, online booking and treatment prices, customers from Google and process automation — what a website…",
+   "excerpt": "Patients see a dental clinic on Instagram, find it on the map and read the reviews. Here is what each channel does and which questions stay unanswered without a website.",
+   "metaTitle": "Why a dental clinic needs a website, not just Instagram",
+   "metaDescription": "Instagram, Telegram, maps and your own website compared for a dental clinic: treatment pages, dentists, prices, booking. A corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a dental clinic need a website?",
-   "lead": "Owners of a dental clinic often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"dentist Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a dental clinic and why it is essential today.",
+   "coverAlt": "Article cover: Why does a dental clinic need a website",
+   "lead": "Someone with a toothache looks for the nearest open clinic. Someone planning an implant or braces behaves differently: they compare clinics for weeks and want to know who the dentist is, what the price includes and whether there is a guarantee. Smiles on Instagram do not answer those questions. The decision about expensive treatment is made where the answers are found.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A dental clinic needs a website to answer what a patient asks before expensive treatment: who will treat them, what stages the procedure involves, what the price includes and how to book. Instagram shows your work and a map shows your address, but a person who types \"tish implantatsiyasi narxi\" (dental implant price) gets a full answer from a website. A clinic with several dentists is best served by [a corporate website for a dental clinic](/en/services/corporate-websites): a page for each treatment, a page about the dentists, prices and an online booking form. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; the version with an admin panel, where you update prices and the list of dentists yourself, starts from 18 million UZS. The site does not replace Instagram, Telegram or maps: they bring the patient in, and the site leads them to a booking."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online booking and treatment prices — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"dentist Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How patients look for a dentist and what they base their choice on"
     },
     {
      "k": "p",
-     "text": "Before choosing a dental clinic, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "Demand comes in two kinds. The first is urgent: a toothache, a lost filling, a child's chipped tooth. That person opens a map on the phone and types \"stomatologiya yaqin atrofda\" (dentist nearby); they need the distance, the opening hours and a phone number. The second is planned: an implant, braces, veneers, whitening. Here people search for \"implantatsiya zubov tsena\" (dental implant price) or \"bolalar stomatologi Yunusobod\" (children's dentist in Yunusabad), in Russian and in Uzbek, and compare several clinics. A planned patient looks at three things: the dentist's experience and speciality, a price they can understand and other patients' reviews."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram and Telegram: your work is visible, questions about price and dentist remain"
+    },
+    {
+     "k": "p",
+     "text": "Instagram is a strong shop window for a dental clinic: before-and-after photos, short videos by the dentist and shots from inside the clinic build trust. But posts sink down the feed. A person who wants to know the price of veneers will not look for it among hundreds of posts. They will send a direct message, and your administrator will answer the same question dozens of times a day. If an evening message stays unanswered until morning, the patient messages another clinic."
+    },
+    {
+     "k": "p",
+     "text": "Telegram works well with regular patients: a channel announces offers and changes to the schedule, and a bot reminds people of their appointments. But your channel is found by people who already know you. A new patient who has never heard the clinic's name does not usually get there."
+    },
+    {
+     "k": "h2",
+     "text": "Maps and reviews: for the patient looking for a clinic nearby"
+    },
+    {
+     "k": "p",
+     "text": "A listing on Google Maps, Yandex Maps and 2GIS is the main channel for an urgent patient. It holds the opening hours, the phone number, a photo of the entrance and the reviews. Reviews matter a great deal in dentistry: people fear pain and a dentist's mistake, so they read about other people's experience. A listing has its limits too: you cannot lay out every treatment, its stages and your dentists there. If the website field is empty, a patient who wants details may move on to another clinic's site."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Do not leave a negative review unanswered. A calm, specific reply that reveals nothing about the patient tells a new visitor more than the review itself."
     },
     {
      "k": "h2",
-     "text": "Online booking and treatment prices — convenience for the client"
+     "text": "Doctor directories and medical aggregators: competing on someone else's ground"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online booking and treatment prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Directories built for choosing a doctor or a clinic give you a ready audience: people come there specifically to find a dentist. Being listed is useful, especially for a new clinic. The drawback is that other clinics sit next to your page, the patient mostly compares price and rating alone, and you decide neither the structure of the page nor the rules of the platform."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"dentist Tashkent\""
+     "text": "Your own site: a separate page for each treatment, and the dentists"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"dentist Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking and treatment prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a dental clinic that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking and treatment prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "The site answers the questions the other channels leave open. A dental clinic's website should contain:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Treatment pages",
+       "d": "Implants, braces, veneers, whitening, children's dentistry: each gets its own page with the stages, the number of visits and a price range."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Dentists",
+       "d": "Full name, photo, speciality, education and further training. Patients want to know whom they are trusting with their health."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Prices",
+       "d": "\"From\" prices for the main treatments and an honest note that the final amount is set after an examination."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Gallery of work",
+       "d": "Before-and-after photos, only with the patient's consent and with a note on which treatment was done."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Equipment and sterilisation",
+       "d": "Brief and factual: the X-ray unit, how instruments are sterilised, single-use materials."
+      },
+      {
+       "t": "Booking",
+       "d": "A short form with name, phone and a convenient time, plus a phone number that dials when tapped."
+      },
+      {
+       "t": "Address and opening hours",
+       "d": "A landmark, parking, days off and where to call in an emergency."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "How the channels work together, and what a site will not do"
+    },
+    {
+     "k": "p",
+     "text": "These channels do not replace one another; they work in a chain. Instagram and the map attract attention, reviews build trust, the site answers in detail and leads to the booking form, and Telegram reminds the patient of the appointment and brings them back for the next check-up. The phone number, address and opening hours must be written identically everywhere."
+    },
+    {
+     "k": "p",
+     "text": "A site will not fix bad reviews or build a dentist's reputation: it only shows what is already there. Nor will it help if nobody picks up the phone: when a form request gets no reply within an hour, the patient may not wait. A private dentist with one chair, whose diary is full through personal recommendations, need not hurry with a site: a complete map listing is enough."
+    },
+    {
+     "k": "h2",
+     "text": "Which integrations a dental clinic's site needs and which are unnecessary"
+    },
+    {
+     "k": "p",
+     "text": "The most useful one is that a request from the booking form reaches the administrator at once. This can be set up through a Telegram bot: the patient fills in the form and a message arrives in the administrators' group. The same bot can send a reminder a day before the visit; [a Telegram bot for patient reminders](/en/services/telegram-bots) is developed separately and priced individually. If the clinic uses patient-record software, discuss at the start whether site requests can be linked to it. Online payment, a cart and a mobile app, on the other hand, are unnecessary for most clinics: the cost of treatment is set after an examination, and patients usually pay at the clinic itself."
+    },
+    {
+     "k": "h2",
+     "text": "Common mistakes on dental clinic websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online booking and treatment prices or automation"
+       "t": "No prices at all",
+       "d": "\"Ask for the price at the consultation\" sends the patient to a clinic that states its prices openly. Give at least the starting prices."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Invisible dentists",
+       "d": "The words \"experienced specialists\" without names and photos mean nothing."
       },
       {
-       "t": "Add online booking and treatment prices on the website or in a Telegram bot"
+       "t": "Stock-photo smiles",
+       "d": "Instead of pictures of foreign models, show your own surgery, your own dentists and your own work."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "All services on one page",
+       "d": "Such a site struggles to appear in search for precise queries like \"implant price\"."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Promising a result",
+       "d": "Phrases like \"completely painless\" or \"lifetime guarantee\" lower trust. Advertising of medical services must follow the current requirements, so check them yourself."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "How much a dental clinic website costs and when it is ready"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "For a clinic with several specialities and dentists, a corporate site starts from 8 million UZS and takes 2–3 weeks. If you want to change prices, offers and the list of dentists yourself, without a developer, the version with an admin panel starts from 18 million UZS. A private dentist with a single surgery can manage with a business-card site: from 4 million UZS, in 1–2 weeks. The final price depends on the number of pages, languages and integrations; all site types are listed in [the website price table](/en/pricing). The consultation at Innosoft Systems is free, and a quote follows within one day."
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "Isn't Instagram alone enough for a dental clinic?",
+       "a": "Instagram is good for showing your work and becoming known, but prices and information about dentists get lost among the posts, and a person who searches for a treatment by name on Google or Yandex rarely lands on a profile. A site fills that gap: treatments, prices and the booking form are always in one place."
+      },
+      {
        "q": "How much does a website for a dental clinic cost?",
-       "a": "The price depends on the number of pages, the \"online booking and treatment prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate site for a clinic with several dentists starts from 8 million UZS and takes 2–3 weeks; with an admin panel it starts from 18 million UZS. For a private dentist with one surgery, a business-card site from 4 million UZS is enough. The final price depends on the pages, languages and integrations."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"dentist Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Do we have to publish prices if every patient's case is different?",
+       "a": "The exact amount can indeed only be given after an examination. Still, without even an approximate price a patient hesitates to book. Give \"from\" prices for the main treatments and explain that the final sum depends on the examination and the X-ray. This helps to avoid unexpected bills and repeated calls."
       },
       {
-       "q": "Will the site have online booking and treatment prices?",
-       "a": "Yes, we add online booking and treatment prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Can a patient pick a time with a particular dentist on the site?",
+       "a": "In the simple version the patient fills in a form and the administrator calls back to agree a time. Online booking with the dentists' timetable and free slots can also be set up, but the timetable then has to be linked to the clinic's record-keeping software. That increases the scope of work and is priced individually."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate website development",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a dental clinic",
-    "dental clinic website",
-    "dentist Tashkent",
-    "dental clinic SEO",
-    "dental clinic online"
+    "dental clinic website Uzbekistan",
+    "dentist website cost",
+    "dental website development Tashkent",
+    "why a dentist needs a website"
    ]
   }
  }
