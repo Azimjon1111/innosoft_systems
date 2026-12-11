@@ -13,8 +13,9 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { getRelatedPosts, postSlug } from "@/content/blog";
 import type { BlogPost } from "@/content/blog";
-import { blogPath, blogPostPath, servicePath, serviceRoutes } from "@/lib/routes";
-import { CONTACT, SITE_URL, absUrl } from "@/lib/constants";
+import { aboutPath, blogPath, blogPostPath, servicePath, serviceRoutes } from "@/lib/routes";
+import { CONTACT, FOUNDER, SITE_URL, absUrl } from "@/lib/constants";
+import { founderSchema } from "@/components/seo/schemas";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
 
@@ -46,6 +47,8 @@ function renderInline(text: string): ReactNode {
 }
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
+
+const AUTHOR_LABEL: Record<Locale, string> = { uz: "Muallif:", ru: "Автор:", en: "Author:" };
 
 const UPDATED_LABEL: Record<Locale, string> = {
   uz: "Yangilandi:",
@@ -114,7 +117,7 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
         c.lead.split(/\s+/).length
       ),
       articleSection: c.category,
-      author: { "@type": "Organization", name: "Innosoft Systems", url: SITE_URL },
+      author: founderSchema(locale),
       publisher: { "@id": `${SITE_URL}/#organization` },
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
       isPartOf: { "@id": `${SITE_URL}${blogPath(locale)}#blog` },
@@ -171,6 +174,23 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                 <span className="border border-line-strong px-2.5 py-1 text-[12px] font-medium uppercase tracking-[0.1em] text-secondary">
                   {c.category}
                 </span>
+                <Link
+                  href={`${aboutPath(locale)}#founder`}
+                  className="inline-flex items-center gap-2 transition-colors hover:text-foreground"
+                >
+                  <Image
+                    src={FOUNDER.image}
+                    alt={FOUNDER.name}
+                    width={24}
+                    height={24}
+                    className="size-6 rounded-full object-cover"
+                  />
+                  <span>
+                    {AUTHOR_LABEL[locale]}{" "}
+                    <span className="font-medium text-secondary">{FOUNDER.name}</span>
+                    <span className="hidden sm:inline">, {FOUNDER.jobTitle[locale]}</span>
+                  </span>
+                </Link>
                 <time dateTime={post.date}>{formatBlogDate(post.date, locale)}</time>
                 {post.updated && post.updated !== post.date && (
                   <span>

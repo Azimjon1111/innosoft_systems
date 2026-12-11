@@ -1,4 +1,4 @@
-import { SITE_URL, CONTACT, FOUNDING_YEAR } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER } from "@/lib/constants";
 import { routing, type Locale } from "@/i18n/routing";
 import {
   BUILT_SERVICES,
@@ -126,6 +126,7 @@ export function buildLlmsTxt(): string {
 
   out.push("## Key facts", "");
   out.push("- Brand name: Innosoft Systems");
+  out.push(`- Founder: ${FOUNDER.name}, ${FOUNDER.jobTitle[L]}`);
   out.push(`- Office: ${CONTACT.address[L]}, Uzbekistan`);
   out.push(`- In business since ${FOUNDING_YEAR}: ${about.timeline.items.map((i) => `${i.y} — ${i.t}`).join("; ")}`);
   out.push(`- In numbers: ${about.stats.map(stat).join("; ")}`);

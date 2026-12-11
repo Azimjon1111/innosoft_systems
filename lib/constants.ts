@@ -28,6 +28,22 @@ export const OG_LOCALE = {
  */
 export const FOUNDING_YEAR = "2021";
 
+/**
+ * Asoschi — «Biz haqimizda» sahifasi, Organization.founder va maqolalar muallifi
+ * (BlogPosting.author) schema'si shu bir joydan olinadi.
+ */
+export const FOUNDER = {
+  name: "Azimjon Bekmuratov",
+  givenName: "Azimjon",
+  familyName: "Bekmuratov",
+  image: "/assets/img/team/azimjon-bekmuratov.webp",
+  jobTitle: {
+    uz: "CEO va asoschi",
+    ru: "CEO и основатель",
+    en: "CEO & Founder",
+  },
+} as const;
+
 /** NAP — butun sayt va schema bo'ylab bir xil bo'lishi shart */
 export const CONTACT = {
   phoneDisplay: "+998 91 055 55 11",

@@ -1,8 +1,27 @@
-import { SITE_URL, CONTACT, FOUNDING_YEAR } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 import type { PricingContent } from "@/content/pricing";
-import { servicePath } from "@/lib/routes";
+import { servicePath, aboutPath } from "@/lib/routes";
 import { parsePrice } from "@/lib/pricing";
+
+/**
+ * Asoschi — Organization.founder va BlogPosting.author uchun. Shaxsiy Telegram
+ * profili kompaniyaniki emas, shuning uchun u Person.sameAs'da turadi.
+ */
+export function founderSchema(locale: Locale) {
+  return {
+    "@type": "Person",
+    "@id": `${SITE_URL}/#founder`,
+    name: FOUNDER.name,
+    givenName: FOUNDER.givenName,
+    familyName: FOUNDER.familyName,
+    jobTitle: FOUNDER.jobTitle[locale],
+    image: `${SITE_URL}${FOUNDER.image}`,
+    url: `${SITE_URL}${aboutPath(locale)}#founder`,
+    worksFor: { "@id": `${SITE_URL}/#organization` },
+    sameAs: [CONTACT.telegram],
+  };
+}
 
 /**
  * @param knowsAbout — kompaniya ixtisosligi: xizmatlar ro'yxatidagi nomlar
@@ -27,8 +46,8 @@ export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[]
       addressCountry: "UZ",
     },
     // Ish boshlangan yil — «Biz haqimizda» sahifasidagi yo'l xaritasi bilan bir xil.
-    // founder qo'shilmagan: saytda asoschi haqida ochiq ma'lumot yo'q.
     foundingDate: FOUNDING_YEAR,
+    founder: founderSchema(locale),
     areaServed: [
       { "@type": "Country", name: "Uzbekistan", sameAs: "https://en.wikipedia.org/wiki/Uzbekistan" },
       { "@type": "City", name: "Tashkent", sameAs: "https://en.wikipedia.org/wiki/Tashkent" },
@@ -51,7 +70,7 @@ export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[]
         closes: "21:00",
       },
     ],
-    sameAs: [CONTACT.telegram, CONTACT.instagram, CONTACT.linkedin],
+    sameAs: [CONTACT.instagram, CONTACT.linkedin],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: CONTACT.phoneDisplay.replace(/\s/g, ""),

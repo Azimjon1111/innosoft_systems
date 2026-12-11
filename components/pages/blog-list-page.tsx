@@ -12,6 +12,7 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { BLOG_POSTS, postSlug } from "@/content/blog";
 import { blogPath, blogPostPath } from "@/lib/routes";
 import { SITE_URL, absUrl } from "@/lib/constants";
+import { founderSchema } from "@/components/seo/schemas";
 import { cn } from "@/lib/utils";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
@@ -92,6 +93,7 @@ export async function BlogListPage({
         headline: post.content[locale].title,
         description: post.content[locale].excerpt,
         datePublished: post.date,
+        author: founderSchema(locale),
         image: absUrl(post.cover),
         url: `${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}`,
       })),

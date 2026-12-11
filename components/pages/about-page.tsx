@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -11,8 +12,15 @@ import { Counter } from "@/components/ui/counter";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ABOUT } from "@/content/company";
 import { aboutPath, contactPath, projectsPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { CONTACT, FOUNDER, SITE_URL } from "@/lib/constants";
+import { founderSchema } from "@/components/seo/schemas";
 import type { Locale } from "@/i18n/routing";
+
+const FOUNDER_UI: Record<Locale, { eyebrow: string; line: string; cta: string }> = {
+  uz: { eyebrow: "Asoschi", line: "Innosoft Systems asoschisi va rahbari.", cta: "Telegram'da yozish" },
+  ru: { eyebrow: "Основатель", line: "Основатель и руководитель Innosoft Systems.", cta: "Написать в Telegram" },
+  en: { eyebrow: "Founder", line: "Founder and head of Innosoft Systems.", cta: "Message on Telegram" },
+};
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
 
@@ -32,7 +40,9 @@ export function AboutPage({ locale }: { locale: Locale }) {
       inLanguage: locale,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${SITE_URL}/#organization` },
+      mainEntity: { "@id": `${SITE_URL}/#founder` },
     },
+    { "@context": "https://schema.org", ...founderSchema(locale) },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -114,6 +124,46 @@ export function AboutPage({ locale }: { locale: Locale }) {
             </div>
           </Container>
         </Section>
+
+        {/* ── Asoschi ── */}
+        <div id="founder" className="scroll-mt-24">
+          <Section density="mid" labelledBy="about-founder">
+            <Container>
+              <div className="grid items-center gap-x-16 gap-y-8 lg:grid-cols-12">
+                <Reveal className="lg:col-span-4">
+                  <Image
+                    src={FOUNDER.image}
+                    alt={`${FOUNDER.name}, ${FOUNDER.jobTitle[locale]}`}
+                    width={640}
+                    height={640}
+                    sizes="(min-width: 1024px) 360px, 70vw"
+                    className="aspect-square w-full max-w-[360px] border border-line object-cover"
+                  />
+                </Reveal>
+                <Reveal index={1} className="lg:col-span-8">
+                  <p className="text-[13px] font-medium uppercase tracking-[0.14em] text-accent">
+                    {FOUNDER_UI[locale].eyebrow}
+                  </p>
+                  <h2
+                    id="about-founder"
+                    className="mt-3 text-3xl font-semibold leading-[1.1] tracking-[-0.02em] md:text-4xl"
+                  >
+                    {FOUNDER.name}
+                  </h2>
+                  <p className="mt-2 text-lg text-secondary">{FOUNDER.jobTitle[locale]}</p>
+                  <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-secondary">
+                    {FOUNDER_UI[locale].line}
+                  </p>
+                  <div className="mt-6">
+                    <Button href={CONTACT.telegram} variant="secondary" external>
+                      {FOUNDER_UI[locale].cta}
+                    </Button>
+                  </div>
+                </Reveal>
+              </div>
+            </Container>
+          </Section>
+        </div>
 
         {/* ── Tamoyillar ── */}
         <Section density="mid" labelledBy="about-values">
