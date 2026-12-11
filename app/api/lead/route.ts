@@ -30,15 +30,25 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
   }
 
-  let body: { name?: string; phone?: string; service?: string; page?: string; company?: string };
+  let body: {
+    name?: string;
+    phone?: string;
+    service?: string;
+    page?: string;
+    hp?: string;
+    /** Eski (keshlangan) forma shu nom bilan yuboradi */
+    company?: string;
+  };
   try {
     body = await request.json();
   } catch {
     return NextResponse.json({ ok: false, error: "bad_json" }, { status: 400 });
   }
 
-  // Honeypot: botlar to'ldiradigan ko'rinmas maydon
-  if (body.company) return NextResponse.json({ ok: true });
+  // Honeypot: ko'rinmas maydon to'ldirilgan. Arizani TASHLAB YUBORMAYMIZ —
+  // brauzer avtoto'ldirishi ham uni to'ldirishi mumkin va haqiqiy mijoz yo'qoladi.
+  // Belgi qo'yib yetkazamiz; oqimni rate limit ushlab turadi.
+  const suspicious = Boolean(body.hp || body.company);
 
   const name = (body.name ?? "").trim().slice(0, 100);
   const phone = (body.phone ?? "").trim().slice(0, 30);
@@ -56,6 +66,7 @@ export async function POST(request: NextRequest) {
     `📞 Telefon: <b>${esc(phone)}</b>`,
     `🛠 Xizmat: ${esc(service)}`,
     `📄 Sahifa: ${esc(page)}`,
+    ...(suspicious ? ["", "⚠️ <i>Yashirin maydon to'ldirilgan — bot bo'lishi mumkin, tekshirib ko'ring.</i>"] : []),
   ].join("\n");
 
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

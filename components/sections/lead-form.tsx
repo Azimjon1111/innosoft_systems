@@ -36,7 +36,7 @@ export function LeadForm({ variant = "card" }: { variant?: "card" | "bare" }) {
           name: data.get("name"),
           phone: data.get("phone"),
           service: data.get("service"),
-          company: data.get("company"), // honeypot
+          hp: data.get("hp_check"), // honeypot
           page: pathname,
         }),
       });
@@ -138,13 +138,18 @@ export function LeadForm({ variant = "card" }: { variant?: "card" | "bare" }) {
         </select>
       </div>
 
-      {/* Honeypot — odam ko'rmaydi, bot to'ldiradi */}
+      {/* Honeypot — odam ko'rmaydi, bot to'ldiradi. Nomi ATAYLAB ma'nosiz:
+          "company" / "website" kabi nomlarni brauzer avtoto'ldirishi o'zi
+          to'ldirib qo'yadi va haqiqiy mijoz arizasi bot deb yo'qotiladi. */}
       <input
         type="text"
-        name="company"
+        name="hp_check"
         tabIndex={-1}
         autoComplete="off"
         aria-hidden="true"
+        data-1p-ignore
+        data-lpignore="true"
+        data-form-type="other"
         className="absolute -left-[9999px] h-0 w-0 opacity-0"
       />
 
