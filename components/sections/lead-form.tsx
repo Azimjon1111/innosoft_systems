@@ -1,5 +1,6 @@
 "use client";
 
+import { YM_ID } from "@/lib/analytics-ids";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
@@ -42,9 +43,7 @@ export function LeadForm({ variant = "card" }: { variant?: "card" | "bare" }) {
         lead_service: String(data.get("service") ?? ""),
         click_section: form.closest("section")?.id || "form",
       });
-      if (process.env.NEXT_PUBLIC_YM_ID) {
-        window.ym?.(Number(process.env.NEXT_PUBLIC_YM_ID), "reachGoal", "lead");
-      }
+      window.ym?.(YM_ID, "reachGoal", "lead");
     } catch {
       setState("error");
     }

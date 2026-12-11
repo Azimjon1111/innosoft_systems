@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
+import { YM_ID } from "@/lib/analytics-ids";
 
 declare global {
   interface Window {
@@ -44,6 +46,18 @@ function textOf(el: Element): string {
  * Forma maydonlari va ularga yozilgan matn hech qachon yuborilmaydi.
  */
 export function ClickTracker() {
+  // Metrika sahifa almashishini o'zi sezmaydi (SPA) — har o'tishda "hit" yuboramiz.
+  // GA4 buni o'zi qiladi (enhanced measurement: history o'zgarishi).
+  const pathname = usePathname();
+  const prevUrl = useRef<string | null>(null);
+  useEffect(() => {
+    const url = location.href;
+    if (prevUrl.current && prevUrl.current !== url) {
+      window.ym?.(YM_ID, "hit", url, { referer: prevUrl.current });
+    }
+    prevUrl.current = url;
+  }, [pathname]);
+
   useEffect(() => {
     function onClick(e: MouseEvent) {
       const target = e.target as Element | null;
@@ -69,9 +83,7 @@ export function ClickTracker() {
         click_element: el.tagName.toLowerCase(),
       };
       window.gtag?.("event", name, params);
-      if (process.env.NEXT_PUBLIC_YM_ID && name !== "cta_click") {
-        window.ym?.(Number(process.env.NEXT_PUBLIC_YM_ID), "reachGoal", name, params);
-      }
+      if (name !== "cta_click") window.ym?.(YM_ID, "reachGoal", name, params);
     }
 
     // Forma to'ldirishni boshlash — birinchi fokusda bir marta
