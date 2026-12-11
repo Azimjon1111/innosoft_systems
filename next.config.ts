@@ -9,6 +9,15 @@ const nextConfig: NextConfig = {
   // GSC'dagi signal yangi sahifalarga o'tsin, 404 to'planmasin
   async redirects() {
     return [
+      // www → asosiy domen (www'siz). Canonical, sitemap va hreflang hammasi
+      // www'siz manzilni ko'rsatadi; ikkala host 200 qaytarsa Google ularni
+      // alohida indekslaydi va signal bo'linadi. Birinchi turishi shart.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.innosoft-systems.uz" }],
+        destination: "https://innosoft-systems.uz/:path*",
+        permanent: true,
+      },
       // Eski geo-sahifalar (126 ta hudud) → korporativ saytlar xizmati
       { source: "/uz/hududlar/:slug*", destination: "/uz/xizmatlar/korporativ-saytlar", permanent: true },
       { source: "/ru/regiony/:slug*", destination: "/ru/uslugi/korporativnye-sayty", permanent: true },
