@@ -6,880 +6,542 @@
   "en": "why-catering-service-needs-a-website"
  },
  "date": "2026-01-19",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Ketering xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Ketering xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, tadbir uchun onlayn so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Ketering xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Ketering xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, tadbir uchun onlayn so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Ketering xizmatiga nega sayt kerak?",
+   "excerpt": "Ketering buyurtmachisi avval menyu, kishi boshiga narx va xizmat tarkibini ko'rmoqchi bo'ladi. Bir sahifali sayt shu savollarga javob beradi va so'rovni sana hamda mehmonlar soni bilan qabul qiladi.",
+   "metaTitle": "Ketering xizmatiga sayt nega kerak: bo'limma-bo'lim tarkib",
+   "metaDescription": "Ketering sayti buyurtmachiga setlar, kishi boshiga narx va xizmat tarkibini ko'rsatadi. Landing bo'limlari, integratsiyalar va narx: 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Ketering xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Ketering xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"ketering Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Ketering xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Ketering xizmatiga nega sayt kerak",
+   "lead": "Ofis-menejerga juma kuniga ellik kishilik furshet tashkil qilish topshirilgan. U uchta ketering kompaniyasiga yozadi va hammasidan bir xil narsani so'raydi: menyu, kishi boshiga narx, ofitsiant va idish narxga kiradimi. Javoblar PDF fayl va ovozli xabar bo'lib keladi, ularni solishtirish qiyin. Quyida ketering saytining har bir bo'limi shu savollarga qanday javob berishi kerakligi tartib bilan yozilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Ketering xizmatiga sayt buyurtmachi menyu, kishi boshiga narx va xizmat tarkibini qo'ng'iroq qilmasdan ko'rishi, siz esa so'rovni tayyor ma'lumot bilan olishingiz uchun kerak. Ketering tanlayotgan odam — ofis-menejer, tadbir tashkilotchisi yoki oilaviy bayram egasi — bir nechta kompaniyani solishtiradi va narxi hamda setlari darhol ko'ringaniga yozadi. Buning uchun ko'p sahifali sayt shart emas: formatlar, setlar, galereya va so'rov formasi ketma-ket joylashgan [ketering uchun landing sahifa](/uz/xizmatlar/lending-saytlar) yetarli. Innosoft Systems uni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi; menyu va narxni o'zingiz o'zgartiradigan boshqaruv panelli va animatsiyali variant 12 mln so'mdan turadi. Sayt degustatsiya va tavsiyaning o'rnini bosmaydi, lekin birinchi suhbat «menyuni tashlab yuboring» degan gapdan emas, sana va mehmonlar sonidan boshlanadi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Ketering buyurtmachisi sizni qayerdan qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Korporativ buyurtmachi qidiruvdan boshlaydi: «ketering Toshkent», «kofe-breyk narxi», rus tilida «furshet na 50 chelovek tsena». Oilaviy tadbir egasi taom suratiga ishongani uchun ko'proq Instagramga qaraydi va tanishlaridan so'raydi. Uchinchi manba — banket zallari, konferens-zallar va tadbir agentliklarining tavsiyasi. Xaritalar bu yerda ikkinchi o'rinda: mijoz sizga kelmaydi, siz unga borasiz. Qaysi yo'ldan kelmasin, odam oxirida bitta havola so'raydi — menyu va narx turgan sahifani."
+    },
+    {
+     "k": "h2",
+     "text": "Birinchi ekran: format, mehmonlar soni va hudud"
+    },
+    {
+     "k": "p",
+     "text": "Sahifaning eng tepasida buyurtmachi uch savolga javob topishi kerak: qanday tadbirlarga xizmat ko'rsatasiz, necha kishidan boshlab va qayerga borasiz. «Furshet, banket va kofe-breyk, 20 kishidan boshlab, Toshkent shahri va viloyati» degan satr «Sifatli ketering xizmatlari» degan sarlavhadan foydaliroq. Buyurtmani necha kun oldin berish kerakligini ham shu yerda yozing: shoshilinch so'rovlar aynan shu savoldan boshlanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Menyu bo'limi: setlar, kishi boshiga narx va kalkulyator"
+    },
+    {
+     "k": "p",
+     "text": "Ketering menyusi restoran menyusi emas: buyurtmachi taomni donalab tanlamaydi, tayyor to'plam izlaydi. Har bir format uchun ikki-uchta set bering: tarkibi, kishi boshiga narxi va bir mehmonga to'g'ri keladigan taom miqdori grammda. Oxirgisi muhim, chunki tashkilotchining asosiy xavotiri — ovqat yetmay qolishi. Kalkulyator hisobni soddalashtiradi: mehmonlar soni set narxiga ko'paytiriladi, ustiga ofitsiantlar, jihoz ijarasi va yetkazib berish qo'shiladi. Mijoz taxminiy summani ko'radi, siz esa byudjeti aniq so'rov olasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Xizmat va jihozlar bo'limi: narxga nima kiradi"
+    },
+    {
+     "k": "p",
+     "text": "Ikki kompaniyaning bir xil ko'ringan narxi ko'pincha har xil narsani anglatadi: birida idish va ofitsiant narx ichida, ikkinchisida alohida to'lanadi. Buni ro'yxat qilib ochiq yozing."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Ofitsiantlar va oshpaz",
+       "d": "Bitta ofitsiant necha mehmonga xizmat qiladi va xodimlar tadbirda necha soat ishlaydi."
       },
       {
-       "t": "Tadbir uchun onlayn so'rov — mijoz uchun qulaylik"
+       "t": "Idish-tovoq va mebel",
+       "d": "Stollar, dasturxonlar, bir martalik yoki chinni idish — bulardan qaysi biri narxga kiradi."
       },
       {
-       "t": "Google'da \"ketering Toshkent\" bo'yicha topilish"
+       "t": "Yetkazib berish va joyida ishlash",
+       "d": "Qaysi hududlarga bepul borasiz, joyda suv, elektr va oshxona bo'lishi kerakmi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Yig'ishtirish",
+       "d": "Tadbirdan keyin stol va idishlarni kim, qachon olib ketadi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Galereya va shartlar: haqiqiy stollar, oldindan to'lov, degustatsiya"
     },
     {
      "k": "p",
-     "text": "Ketering xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Galereyaga internetdan olingan taom suratlarini emas, o'zingiz bezatgan stollarni qo'ying va ularni formatlar bo'yicha ajrating: ofisdagi kofe-breyk, hovlidagi banket, zaldagi furshet. Yonida shartlar tursin: oldindan to'lov miqdori, mehmonlar sonini qaysi kungacha o'zgartirish mumkin, bekor qilish tartibi, degustatsiya bormi. Vegetarian yoki bolalar menyusini tayyorlasangiz, buni ham ayting. Korporativ mijozlar uchun alohida satr kerak: shartnoma asosida, pul o'tkazish yo'li bilan ishlaysizmi."
     },
     {
      "k": "h2",
-     "text": "Tadbir uchun onlayn so'rov — mijoz uchun qulaylik"
+     "text": "So'rov formasi va integratsiyalar: ketering saytiga nima ulanadi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi tadbir uchun onlayn so'rov imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Formada besh maydon yetarli: sana, mehmonlar soni, format, manzil va telefon. [Ketering so'rovlari uchun Telegram bot](/uz/xizmatlar/telegram-botlar) arizani darhol menejerga yuboradi va siz oshxonada bo'lsangiz ham u yo'qolmaydi. Payme, Click yoki Uzum orqali onlayn to'lov xususiy mijozdan oldindan to'lov olish uchun qulay; kompaniyalar esa hisob-faktura bo'yicha to'laydi."
+    },
+    {
+     "k": "p",
+     "text": "Savat har bir keteringga kerak emas. U faqat tayyor setlarni — tushlik to'plamlari yoki furshet qutilarini — yetkazib berish bilan sotsangiz o'zini oqlaydi; bunda endi landing emas, 15 mln so'mdan boshlanadigan internet-do'kon kerak. Har bir banket alohida hisoblansa, savat faqat chalg'itadi. CRM esa oyiga o'nlab tadbir o'tkaza boshlaganingizda kerak bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"ketering Toshkent\" bo'yicha topilish"
+     "text": "Ketering landingi narxi va korporativ saytga o'tish vaqti"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"ketering Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Bir sahifali landing 4 mln so'mdan boshlanadi, muddati — 1–2 hafta. Menyu va narxlar mavsumga qarab o'zgarsa, boshqaruv panelli va animatsiyali variantni oling: u 12 mln so'mdan boshlanadi. Yo'nalishlaringiz ko'p bo'lib, to'y banketi, korporativ tushlik va kofe-breykka alohida sahifalar kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt to'g'ri keladi: har bir sahifa o'z so'rovi bo'yicha qidiruvda ko'rinishi mumkin. Variantlarni [sayt narxlari sahifasida](/uz/narxlar) solishtiring; konsultatsiya bepul."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Tadbir uchun onlayn so'rov, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Ketering xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, tadbir uchun onlayn so'rov, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Ketering xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Ketering saytlaridagi tipik xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Menyu surat yoki PDF ko'rinishida",
+       "d": "Telefonda o'qib bo'lmaydi, qidiruv tizimi uni ko'rmaydi, narx o'zgarganda esa faylni qaytadan tayyorlashga to'g'ri keladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Restoran saytidagi bitta satr",
+       "d": "«Ketering xizmati ham bor» degan yozuv bilan sizni «furshet buyurtma berish» so'rovi bo'yicha hech kim topmaydi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Minimal buyurtma ko'rsatilmagan",
+       "d": "O'n kishilik tushlik so'rab qilingan qo'ng'iroqlar menejer vaqtini oladi, rad javobi esa qo'ng'iroq qilganni xafa qiladi."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Cheklov",
+     "text": "Sayt oshxonangiz quvvatini oshirmaydi. Dekabrda, korporativ kechalar mavsumida taqvimingiz allaqachon to'lgan bo'lsa, yangi so'rovlar faqat rad javoblarini ko'paytiradi. Ketering siz uchun restoran qoshidagi qo'shimcha xizmat bo'lsa va yiliga bir necha marta buyurtma qilinsa, alohida sayt bilan shoshilmang: restoran saytidagi batafsil yozilgan bitta sahifa yetarli."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, tadbir uchun onlayn so'rov yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga tadbir uchun onlayn so'rov imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Ketering egalarining sayt haqidagi savollari"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Ketering xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, tadbir uchun onlayn so'rov va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Keteringga landing yetarlimi yoki katta sayt kerakmi?",
+       "a": "Bir-ikkita format bilan ishlasangiz, landing yetarli: unga setlar, narxlar, galereya va so'rov formasi sig'adi. Innosoft Systems uni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi. Har bir yo'nalishga alohida sahifa va qidiruvdan mijozlar oqimi kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ saytga o'tasiz."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"ketering Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Narxni ochiq yozsak, raqobatchilar ko'rmaydimi?",
+       "a": "Ko'radi, lekin ular narxingizni mijoz bo'lib qo'ng'iroq qilib ham bilib oladi. Haqiqiy buyurtmachini esa yashirin narx to'xtatadi: kishi boshiga summani ko'rmasa, u byudjetni hisoblay olmaydi va narxini yozgan kompaniyaga ketadi. Set narxini «falon so'mdan» ko'rinishida bersangiz, narxni moslashtirish imkoni o'zingizda qoladi."
       },
       {
-       "q": "Saytda tadbir uchun onlayn so'rov imkoniyati bo'ladimi?",
-       "a": "Ha, tadbir uchun onlayn so'rov imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytga onlayn to'lov ulash kerakmi?",
+       "a": "Xususiy mijozlaringiz ko'p bo'lsa — ha: Payme, Click yoki Uzum orqali olingan oldindan to'lov sanani band qiladi va oxirgi daqiqadagi bekor qilishlarni kamaytirishga yordam beradi. Korporativ buyurtmachilar odatda shartnoma va hisob-faktura bo'yicha to'laydi, ularga rekvizitlar va shartnoma namunasi muhimroq."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Menyu tez-tez o'zgaradi. Uni kim yangilaydi?",
+       "a": "Boshqaruv paneli bo'lsa — o'zingiz: set tarkibi, narxi va suratini bir necha daqiqada almashtirasiz. Bunday variant 12 mln so'mdan turadi. Panelsiz landingda o'zgarishlarni dasturchi kiritadi, shuning uchun menyuni mavsumda bir marta yangilaydigan kompaniyalarga oddiy variant ham yetadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Ketering sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Landing sahifa",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Restoranlar uchun yechimlar",
+       "href": "/uz/sohalar/restoranlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Ketering xizmati uchun sayt",
-    "Ketering xizmati sayt yasash",
-    "Ketering xizmati veb-sayt",
-    "ketering Toshkent",
-    "Ketering xizmati SEO"
+    "ketering uchun sayt",
+    "ketering xizmati sayti",
+    "ketering landing narxi",
+    "furshet buyurtma berish",
+    "kofe-breyk narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт кейтерингу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт кейтерингу? Доверие клиентов, онлайн-заявка на мероприятие, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт кейтерингу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт кейтерингу? Доверие клиентов, онлайн-заявка на мероприятие, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем кейтерингу сайт?",
+   "excerpt": "Заказчик кейтеринга сначала хочет увидеть меню, цену на человека и состав услуги. Одностраничный сайт отвечает на эти вопросы и принимает заявку с датой и числом гостей.",
+   "metaTitle": "Зачем кейтерингу сайт: что должно быть на лендинге",
+   "metaDescription": "Сайт кейтеринга показывает заказчику сеты, цену на человека и состав услуги. Разделы лендинга, интеграции и стоимость: от 4 млн сум за 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт кейтерингу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Кейтеринг» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «кейтеринг Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт кейтерингу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем кейтерингу сайт",
+   "lead": "Офис-менеджеру поручили организовать в пятницу фуршет на пятьдесят человек. Она пишет в три кейтеринговые компании и у всех спрашивает одно и то же: меню, цену на человека, входят ли в неё официанты и посуда. Ответы приходят PDF-файлами и голосовыми сообщениями, и сравнить их трудно. Ниже по порядку разобрано, как каждый раздел сайта кейтеринга должен отвечать на эти вопросы.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен кейтерингу, чтобы заказчик увидел меню, цену на человека и состав услуги без звонка, а вы получили заявку уже с готовыми данными. Человек, который выбирает кейтеринг, — офис-менеджер, организатор мероприятия или хозяин семейного праздника — сравнивает несколько компаний и пишет той, у которой цены и сеты видны сразу. Многостраничный сайт для этого не обязателен: достаточно [лендинга для кейтеринга](/ru/uslugi/lending-sayty), где форматы, сеты, галерея и форма заявки идут друг за другом. Innosoft Systems делает его от 4 млн сум за 1–2 недели; версия с анимацией и панелью управления, где вы сами меняете меню и цены, стоит от 12 млн сум. Дегустацию и рекомендации сайт не заменит, но первый разговор начнётся не с просьбы «пришлите меню», а с даты и числа гостей."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Где заказчик ищет кейтеринг"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный заказчик начинает с поиска: «кейтеринг Ташкент», «фуршет на 50 человек цена», на узбекском — «kofe-breyk narxi». Тот, кто готовит семейный праздник, чаще смотрит Instagram, потому что верит фотографии блюда, и спрашивает знакомых. Третий источник — рекомендации банкетных залов, конференц-залов и ивент-агентств. Карты здесь на втором плане: не клиент едет к вам, а вы к нему. Каким бы путём человек ни пришёл, в конце он просит одну ссылку — на страницу с меню и ценой."
+    },
+    {
+     "k": "h2",
+     "text": "Первый экран: формат, число гостей и география"
+    },
+    {
+     "k": "p",
+     "text": "В самом верху страницы заказчик должен найти ответ на три вопроса: какие мероприятия вы обслуживаете, от скольких человек и куда выезжаете. Строка «Фуршет, банкет и кофе-брейк от 20 человек, Ташкент и область» полезнее заголовка «Качественные услуги кейтеринга». Здесь же напишите, за сколько дней нужно оформить заказ: срочные заявки начинаются именно с этого вопроса."
+    },
+    {
+     "k": "h2",
+     "text": "Раздел меню: сеты, цена на человека и калькулятор"
+    },
+    {
+     "k": "p",
+     "text": "Меню кейтеринга — не ресторанное меню: заказчик не выбирает блюда поштучно, он ищет готовый набор. Для каждого формата дайте два-три сета: состав, цену на человека и выход еды на одного гостя в граммах. Последнее важно, потому что главный страх организатора — что еды не хватит. Калькулятор упрощает расчёт: число гостей умножается на цену сета, сверху добавляются официанты, аренда оборудования и доставка. Клиент видит примерную сумму, а вы получаете заявку с понятным бюджетом."
+    },
+    {
+     "k": "h2",
+     "text": "Раздел об обслуживании и оборудовании: что входит в цену"
+    },
+    {
+     "k": "p",
+     "text": "Одинаковая на вид цена у двух компаний часто означает разное: у одной посуда и официанты включены, у другой оплачиваются отдельно. Распишите это открыто, списком."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Официанты и повар",
+       "d": "Сколько гостей обслуживает один официант и сколько часов персонал работает на мероприятии."
       },
       {
-       "t": "Онлайн-заявка на мероприятие — удобство для клиента"
+       "t": "Посуда и мебель",
+       "d": "Столы, скатерти, одноразовая или фарфоровая посуда — что из этого входит в цену."
       },
       {
-       "t": "Поиск в Google по запросу «кейтеринг Ташкент»"
+       "t": "Доставка и работа на площадке",
+       "d": "В какие районы вы выезжаете бесплатно и нужны ли на месте вода, электричество и кухня."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Уборка",
+       "d": "Кто и когда забирает столы и посуду после мероприятия."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Галерея и условия: настоящие столы, предоплата, дегустация"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Кейтеринг» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "В галерею ставьте не картинки блюд из интернета, а столы, которые накрывали вы, и разделите их по форматам: кофе-брейк в офисе, банкет во дворе, фуршет в зале. Рядом разместите условия: размер предоплаты, до какого дня можно менять число гостей, порядок отмены, есть ли дегустация. Если готовите вегетарианское или детское меню, скажите и об этом. Для корпоративных клиентов нужна отдельная строка: работаете ли вы по договору и принимаете ли оплату перечислением."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заявка на мероприятие — удобство для клиента"
+     "text": "Форма заявки и интеграции: что подключать к сайту кейтеринга"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заявка на мероприятие» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "В форме достаточно пяти полей: дата, число гостей, формат, адрес и телефон. [Telegram-бот для заявок на кейтеринг](/ru/uslugi/telegram-boty) сразу пересылает заявку менеджеру, и она не теряется, даже если вы на кухне. Онлайн-оплата через Payme, Click или Uzum удобна, чтобы принять предоплату от частного клиента; компании же платят по счёту-фактуре."
+    },
+    {
+     "k": "p",
+     "text": "Корзина нужна не каждому кейтерингу. Она оправдана, только если вы продаёте готовые сеты с доставкой — обеденные наборы или фуршетные боксы; тогда нужен уже не лендинг, а интернет-магазин от 15 млн сум. Если каждый банкет считается отдельно, корзина только сбивает с толку. А CRM понадобится, когда вы начнёте проводить десятки мероприятий в месяц."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «кейтеринг Ташкент»"
+     "text": "Цена лендинга для кейтеринга и когда переходить на корпоративный сайт"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «кейтеринг Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Одностраничный лендинг стоит от 4 млн сум, срок — 1–2 недели. Если меню и цены меняются по сезонам, возьмите версию с анимацией и панелью управления — от 12 млн сум. Если направлений много и свадебным банкетам, корпоративным обедам и кофе-брейкам нужны отдельные страницы, подойдёт корпоративный сайт от 8 млн сум: каждая страница может показываться в поиске по своему запросу. Сравните варианты на [странице цен на сайты](/ru/tseny); консультация бесплатная."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заявка на мероприятие», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Кейтеринг», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заявка на мероприятие, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Типичные ошибки на сайтах кейтеринга"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Меню в виде картинки или PDF",
+       "d": "На телефоне его не прочитать, поисковик его не видит, а при смене цен файл приходится делать заново."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Одна строка на сайте ресторана",
+       "d": "С фразой «также оказываем услуги кейтеринга» вас никто не найдёт по запросу «заказать фуршет»."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Не указан минимальный заказ",
+       "d": "Звонки с просьбой об обеде на десять человек отнимают время менеджера, а отказ обижает звонящего."
       }
      ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Ограничение",
+     "text": "Сайт не увеличит мощность вашей кухни. Если в декабре, в сезон корпоративов, календарь уже заполнен, новые заявки только прибавят отказов. Если кейтеринг для вас — дополнительная услуга при ресторане и заказывают его несколько раз в год, с отдельным сайтом можно не спешить: хватит одной подробной страницы на сайте ресторана."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заявка на мероприятие или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заявка на мероприятие»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Вопросы владельцев кейтеринга о сайте"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт кейтерингу?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заявка на мероприятие» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Кейтерингу хватит лендинга или нужен большой сайт?",
+       "a": "Если вы работаете с одним-двумя форматами, лендинга достаточно: на нём помещаются сеты, цены, галерея и форма заявки. Innosoft Systems делает его от 4 млн сум за 1–2 недели. Если каждому направлению нужна своя страница и поток из поиска, переходите на корпоративный сайт от 8 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «кейтеринг Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Если написать цены открыто, их увидят конкуренты?",
+       "a": "Увидят, но они узнают ваши цены и так — позвонив под видом клиента. А настоящего заказчика скрытая цена останавливает: не видя суммы на человека, он не может посчитать бюджет и уходит к компании, которая её написала. Цены сетов в формате «от такой-то суммы» оставляют вам гибкость."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заявка на мероприятие»?",
-       "a": "Да, мы подключим «онлайн-заявка на мероприятие» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужна ли на сайте онлайн-оплата?",
+       "a": "Если у вас много частных клиентов — да: предоплата через Payme, Click или Uzum закрепляет дату и помогает сократить отмены в последний момент. Корпоративные заказчики обычно платят по договору и счёту-фактуре, им важнее реквизиты и образец договора."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Меню часто меняется. Кто будет его обновлять?",
+       "a": "С панелью управления — вы сами: состав сета, цену и фотографию можно заменить за несколько минут. Такая версия стоит от 12 млн сум. В лендинге без панели изменения вносит разработчик, поэтому компаниям, которые обновляют меню раз в сезон, хватает и простого варианта."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта кейтеринга",
+     "items": [
+      {
+       "label": "Лендинг",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Решения для ресторанов",
+       "href": "/ru/otrasli/restorany"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт кейтерингу",
-    "создание сайта кейтерингу",
-    "Кейтеринг сайт",
-    "кейтеринг Ташкент",
-    "SEO кейтерингу"
+    "сайт для кейтеринга",
+    "лендинг для кейтеринга",
+    "сайт кейтеринговой компании цена",
+    "заказать фуршет",
+    "кофе-брейк цена"
    ]
   },
   "en": {
    "title": "Why does a catering service need a website?",
-   "excerpt": "Why does a catering service need a website? Customer trust, online event request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a catering service need a website?",
-   "metaDescription": "Why does a catering service need a website? Customer trust, online event request, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A catering customer first wants to see the menu, the price per person and what the service includes. A one-page site answers this and takes a request with the date and guest count.",
+   "metaTitle": "Why a catering service needs a website",
+   "metaDescription": "A catering website shows set menus, the price per person and what the service includes. Landing page sections, integrations and cost: from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a catering service need a website?",
-   "lead": "Owners of a catering service often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"catering Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a catering service and why it is essential today.",
+   "coverAlt": "Article cover: Why does a catering service need a website",
+   "lead": "An office manager has been asked to arrange a buffet for fifty people on Friday. She writes to three catering companies and asks each the same things: the menu, the price per person, whether waiters and tableware are included. The answers arrive as PDF files and voice messages and are hard to compare. Below, section by section, is how a catering website should answer these questions.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A catering service needs a website so that customers see the menu, the price per person and what the service includes without calling, and you receive requests with the details already filled in. Whoever chooses a caterer, be it an office manager, an event organiser or the host of a family celebration, compares several companies and writes to the one whose prices and set menus are visible at once. A multi-page site is not required: [a landing page for a catering service](/en/services/landing-websites) with formats, set menus, a gallery and a request form is enough. Innosoft Systems builds it from 4 million UZS in 1–2 weeks; the version with animations and an admin panel, where you change the menu and prices yourself, starts from 12 million UZS. A site will not replace a tasting or a recommendation, but the first conversation starts with the date and the number of guests, not with \"send me the menu\"."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "Where customers look for a caterer"
+    },
+    {
+     "k": "p",
+     "text": "A corporate customer starts with search: \"catering Tashkent\", in Russian \"furshet na 50 chelovek tsena\" (buffet for 50 people, price), in Uzbek \"kofe-breyk narxi\" (coffee break price). Someone planning a family celebration looks more at Instagram, trusting a photo of the food, and asks friends. A third source is referrals from banquet halls, conference venues and event agencies. Maps come second here: you travel to the customer, not the customer to you. Whatever the route, the person ends up asking for one link: the page with the menu and the price."
+    },
+    {
+     "k": "h2",
+     "text": "The first screen: format, number of guests and area"
+    },
+    {
+     "k": "p",
+     "text": "At the top of the page the customer should find three answers: which events you serve, from how many guests, and where you travel. A line such as \"Buffets, banquets and coffee breaks from 20 guests, Tashkent city and region\" is more useful than the heading \"Quality catering services\". Also state how many days ahead an order must be placed: urgent requests begin with this question."
+    },
+    {
+     "k": "h2",
+     "text": "The menu section: set menus, price per person and a calculator"
+    },
+    {
+     "k": "p",
+     "text": "A catering menu is not a restaurant menu: the customer does not pick dishes one by one but looks for a ready-made set menu. Give two or three set menus per format: contents, price per person and grams of food per guest. The last matters because an organiser's main fear is running out of food. A calculator does the sum: guests multiplied by the price of the set menu, plus waiters, equipment rental and delivery. The customer sees an estimate, and you get a request with a clear budget."
+    },
+    {
+     "k": "h2",
+     "text": "The service and equipment section: what the price includes"
+    },
+    {
+     "k": "p",
+     "text": "What looks like the same price at two companies often means different things: one includes tableware and waiters, the other charges extra. Spell it out as a list."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Waiters and a chef",
+       "d": "How many guests one waiter serves and how many hours the staff work at the event."
       },
       {
-       "t": "Online event request — convenience for the client"
+       "t": "Tableware and furniture",
+       "d": "Tables, tablecloths, disposable or china plates: which of these the price covers."
       },
       {
-       "t": "Being found on Google for \"catering Tashkent\""
+       "t": "Delivery and work on site",
+       "d": "Which areas you travel to free of charge and whether the venue needs water, electricity and a kitchen."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Clearing up",
+       "d": "Who collects the tables and tableware after the event, and when."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Gallery and terms: real tables, deposit, tasting"
     },
     {
      "k": "p",
-     "text": "Before choosing a catering service, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Fill the gallery with tables you set yourself, not stock food pictures, and group them by format: a coffee break in an office, a banquet in a courtyard, a buffet in a hall. Put the terms next to it: the deposit, the last day to change the guest count, cancellation rules, whether a tasting is offered. If you prepare a vegetarian or children's menu, say so too. Corporate customers need a separate line: whether you work under a contract and accept bank transfers."
     },
     {
      "k": "h2",
-     "text": "Online event request — convenience for the client"
+     "text": "Request form and integrations: what to connect to a catering site"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online event request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Five fields are enough in the form: date, number of guests, format, address and phone. [A Telegram bot for catering requests](/en/services/telegram-bots) forwards the request to a manager at once, so it is not lost even when you are in the kitchen. Payme, Click and Uzum are convenient for taking a deposit from a private customer; companies pay against an invoice."
+    },
+    {
+     "k": "p",
+     "text": "Not every caterer needs a cart. It pays off only if you sell ready-made set menus with delivery, such as set lunches or buffet boxes; in that case you need an online store from 15 million UZS rather than a landing page. If every banquet is priced separately, a cart only confuses. A CRM becomes useful once you run dozens of events a month."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"catering Tashkent\""
+     "text": "The cost of a catering landing page and when to move to a corporate site"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"catering Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "A landing page starts from 4 million UZS and takes 1–2 weeks. If the menu and prices change with the season, choose the version with animations and an admin panel, from 12 million UZS. If you have several lines of business and wedding banquets, corporate lunches and coffee breaks each need a page, a corporate site from 8 million UZS fits better: each page can appear in search for its own query. Compare the options on the [website pricing page](/en/pricing); the consultation is free."
     },
     {
      "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online event request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a catering service that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online event request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Typical mistakes on catering websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "The menu as an image or PDF",
+       "d": "It is unreadable on a phone, invisible to a search engine, and every price change means remaking the file."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "A single line on a restaurant's site",
+       "d": "With \"we also offer catering\" nobody will find you for the query \"order a buffet\"."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "No minimum order stated",
+       "d": "Calls asking for lunch for ten take the manager's time, and the refusal upsets the caller."
       }
      ]
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Limitation",
+     "text": "A website will not add capacity to your kitchen. If your calendar is already full in December, the season of corporate parties, new requests only add refusals. If catering is a side service of your restaurant, ordered a few times a year, a separate site can wait: one detailed page on the restaurant's site is enough."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online event request or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online event request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "Questions catering owners ask about a website"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a catering service cost?",
-       "a": "The price depends on the number of pages, the \"online event request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Is a landing page enough for a caterer, or is a bigger site needed?",
+       "a": "If you work with one or two formats, a landing page is enough: it holds the set menus, prices, a gallery and a request form. Innosoft Systems builds it from 4 million UZS in 1–2 weeks. If each line of business needs its own page and search traffic, move to a corporate site from 8 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"catering Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "If we show prices openly, will competitors see them?",
+       "a": "They will, but they can learn your prices anyway by calling as a customer. A hidden price stops the real customer instead: without a figure per person they cannot work out a budget and go to a company that states it. Prices given as \"from such-and-such an amount\" leave you flexibility."
       },
       {
-       "q": "Will the site have online event request?",
-       "a": "Yes, we add online event request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Does the site need online payment?",
+       "a": "If you have many private customers, yes: a deposit through Payme, Click or Uzum secures the date and helps reduce last-minute cancellations. Corporate customers usually pay under a contract, against an invoice; company details and a sample contract matter more to them."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "The menu changes often. Who will update it?",
+       "a": "With an admin panel, you do: a set menu's contents, price and photo can be replaced in a few minutes. That version starts from 12 million UZS. Without a panel a developer makes the changes, so companies that update the menu once a season manage with the simple version."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a catering website",
+     "items": [
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Solutions for restaurants",
+       "href": "/en/industries/restaurants"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a catering service",
-    "catering service website",
-    "catering Tashkent",
-    "catering service SEO",
-    "catering service online"
+    "catering landing page cost",
+    "catering website Uzbekistan",
+    "order a buffet in Tashkent",
+    "coffee break catering price"
    ]
   }
  }

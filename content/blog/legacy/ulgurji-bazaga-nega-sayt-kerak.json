@@ -6,7 +6,8 @@
   "en": "why-wholesale-supplier-needs-a-website"
  },
  "date": "2026-01-07",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,504 @@
  ],
  "content": {
   "uz": {
-   "title": "Ulgurji savdo bazasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Ulgurji savdo bazasi uchun veb-sayt nega zarur? Mijoz ishonchi, B2B katalog va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Ulgurji savdo bazasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Ulgurji savdo bazasi uchun veb-sayt nega zarur? Mijoz ishonchi, B2B katalog va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Ulgurji savdo bazasiga nega veb-sayt kerak?",
+   "excerpt": "Ulgurji baza sayti sahifama-sahifa: quti va pallet bo'yicha katalog, hajmga qarab narx, buyurtmani takrorlash, 1C'dan qoldiq. Har bir sahifa nima uchun kerak va qancha turadi.",
+   "metaTitle": "Ulgurji bazaga nega sayt kerak: katalog, prays, narx",
+   "metaDescription": "Ulgurji savdo bazasi saytiga qaysi sahifalar kerak: katalog, prays-list, buyurtma savati, 1C bilan qoldiq. Internet-do'kon 15 mln so'mdan, 3–4 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Ulgurji savdo bazasi biznesiga nega veb-sayt kerak?",
-   "lead": "Ulgurji savdo bazasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"ulgurji baza\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Ulgurji savdo bazasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Ulgurji savdo bazasiga nega veb-sayt kerak",
+   "lead": "Ertalab sakkizda menejerning Telegramiga o'nlab xabar tushadi: «bugungi praysni tashlang», «kungaboqar yog'i bormi?», «Namanganga mashina qachon ketadi?». U Excel faylni yangilab, har biriga alohida yuboradi, tushga borib narx o'zgaradi va fayl eskiradi. Do'kon egasi esa kutmaydi, tezroq javob bergan bazadan oladi. Sayt aynan shu takroriy yozishmani o'z zimmasiga oladi. Uni sahifama-sahifa ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Ulgurji savdo bazasiga sayt uch narsa uchun kerak: doimiy xaridor har kuni so'raydigan narx va qoldiqni o'zi ko'radi, yangi do'kon egasi sizni qidiruvdan topadi, buyurtma esa yozishmasiz, tayyor ro'yxat bo'lib keladi. Buning uchun vizitka emas, katalogli sayt, ya'ni [ulgurji baza uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak: quti va pallet bo'yicha narxlar, minimal buyurtma, ombordagi qoldiq, viloyatlarga yetkazib berish shartlari va buyurtma savati. Innosoft Systems studiyasida bunday sayt 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Xaridorning shaxsiy kabineti, mijoz turiga qarab narx va 1C bilan qoldiq almashinuvi qo'shilgan kengaytirilgan varianti 30 mln so'mdan boshlanadi. Yirik xaridor bilan shartlarni baribir menejer kelishadi, sayt esa unga shu ish uchun vaqt bo'shatadi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Do'kon egasi ulgurji ta'minotchini qanday qidiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Ulgurji xaridor shoshib emas, hisob-kitob bilan tanlaydi: narx, minimal partiya, yetkazib berish va hujjatlarga qaraydi. Google va Yandexda u «maishiy kimyo optom Toshkent», «shakar ulgurji narxi», «kanselyariya optom» deb yozadi, shuning uchun har bir tovar guruhiga alohida sahifa va [qidiruv tizimlari uchun optimallashtirish (SEO)](/uz/xizmatlar/seo-xizmatlar) kerak. Telegram kanallar va OLX saytidagi e'lonlar ham ishlaydi, lekin u yerda sizni o'nlab sotuvchi bilan faqat narx bo'yicha solishtirishadi. Uzum Market asosan chakana xaridorga mo'ljallangan, u yerda quti va pallet bilan sotish noqulay. Omborga o'zi keladiganlar uchun Yandex Maps va 2GIS xaritasida aniq nuqta zarur."
+    },
+    {
+     "k": "h2",
+     "text": "Katalog va mahsulot kartochkasi: dona emas, quti va pallet"
+    },
+    {
+     "k": "p",
+     "text": "Chakana do'kon saytida narx bir dona uchun yoziladi. Ulgurji xaridorga boshqa narsa kerak: qutida nechta dona borligi, qutining og'irligi, palletga nechta quti sig'ishi, yaroqlilik muddati, ishlab chiqaruvchi va minimal buyurtma. Kartochkada shu ma'lumotlar bo'lmasa, u baribir menejerga yozadi va sayt o'z ishini bajarmaydi. Katalogni xaridor o'ylaydigan tartibda tuzing: tovar guruhi, brend, o'ram hajmi bo'yicha filtr hamda artikul yoki nom bo'yicha qidiruv. Har bir kartochkada «omborda bor», «kam qoldi» yoki «buyurtma asosida» belgisi tursin."
+    },
+    {
+     "k": "h2",
+     "text": "Prays-list sahifasi: hajmga qarab narx pog'onalari"
+    },
+    {
+     "k": "p",
+     "text": "Ulgurji savdoda narx bitta emas: o'n quti olganga bir narx, pallet olganga boshqa narx. Sayt shu pog'onalarni jadval qilib ko'rsatadi va savatdagi miqdor o'zgarganda narxni o'zi qayta hisoblaydi. Ko'p xaridorlar hali ham faylga o'rgangan, shuning uchun «prays-listni yuklab olish» tugmasi qolsin, lekin fayl katalogdagi joriy narxlardan avtomatik yig'ilsin. Shunda menejer Excelni har kuni qo'lda yangilamaydi, xaridor esa kechagi narx bilan buyurtma bermaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Buyurtma savati va «oldingi buyurtmani takrorlash» tugmasi"
+    },
+    {
+     "k": "p",
+     "text": "Do'kon egasi har hafta deyarli bir xil ro'yxatni oladi. Unga chiroyli vitrina emas, tezlik kerak: tovarni artikul bo'yicha topish, qutilar sonini kiritish va yuborish. Shaxsiy kabinetdagi «oldingi buyurtmani takrorlash» tugmasi buni bir daqiqalik ishga aylantiradi. Savat minimal buyurtma summasini tekshiradi va undan kam buyurtmani qabul qilmaydi; shu tariqa chakana xaridorlar menejerning vaqtini olmaydi. Buyurtma rasmiylashtirilishi bilan menejerga Telegram orqali xabar boradi, xaridor esa buyurtma qabul qilinganini ko'radi."
+    },
+    {
+     "k": "h2",
+     "text": "Yetkazib berish, to'lov va ombor sahifalarida nima yoziladi?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Yetkazib berish",
+       "d": "Qaysi viloyatlarga, haftaning qaysi kunlari va qanday minimal hajmdan boshlab mashina jo'natiladi."
       },
       {
-       "t": "B2B katalog va narxlar — mijoz uchun qulaylik"
+       "t": "Olib ketish",
+       "d": "Ombor manzili, yuk mashinasi kiradigan darvoza, ish vaqti va yuklash tartibi."
       },
       {
-       "t": "Google'da \"ulgurji baza\" bo'yicha topilish"
+       "t": "To'lov va hujjatlar",
+       "d": "Pul o'tkazish, naqd va karta; shartnoma namunasi, rekvizitlar va tovar bilan birga beriladigan hujjatlar."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Menejerlar",
+       "d": "Har bir tovar yo'nalishi bo'yicha mas'ul menejerning ismi va telefoni."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "1C va ombor qoldig'i: qaysi integratsiya shart, qaysisi ortiqcha?"
     },
     {
      "k": "p",
-     "text": "Ulgurji savdo bazasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Ulgurji baza uchun eng muhim integratsiya ombor hisobi bilan bog'lanishdir. Hisobni 1C dasturida yuritsangiz, sayt narx va qoldiqni o'sha yerdan oladi, buyurtmalarni esa qaytarib yuboradi; shunda omborda yo'q tovar saytda «bor» bo'lib turmaydi. Ikkinchi foydali narsa — [buyurtma haqida xabar beradigan Telegram bot](/uz/xizmatlar/telegram-botlar): u menejerga yangi buyurtmani, xaridorga esa buyurtma holatini yuboradi. Payme va Click orqali to'lov mayda ulgurji xaridorlar va oldindan to'lov uchun qulay, yuridik shaxslar esa odatda pul o'tkazish yo'li bilan to'laydi. Onlayn maslahatchi oynasi, bonus dasturi va murakkab animatsiyalar bu yerda ortiqcha."
     },
     {
      "k": "h2",
-     "text": "B2B katalog va narxlar — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi B2B katalog va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"ulgurji baza\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"ulgurji baza\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. B2B katalog va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Ulgurji savdo bazasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, B2B katalog va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Ulgurji savdo bazasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Ulgurji baza saytlarida ko'p uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Chakana do'kon qolipi",
+       "d": "Narx bir dona uchun, savatda «1 dona» turadi; ulgurji xaridor noto'g'ri joyga kirib qolganini tushunadi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Hamma joyda «narxi so'rov bo'yicha»",
+       "d": "Xaridor uchta bazaga yozib o'tirmaydi, narxi ko'rinib turgan joydan buyurtma beradi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Minimal buyurtma ko'rsatilmagan",
+       "d": "Natijada menejer kun bo'yi bir-ikki dona so'ragan odamlarga javob beradi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, B2B katalog va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga B2B katalog va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Suratsiz kartochkalar",
+       "d": "Bir xil nomli tovarning o'rami har xil bo'ladi; xaridor aynan qaysi qutini olishini ko'rishi kerak."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Ulgurji baza sayti qancha turadi?"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Katalog, savat va Payme, Click, Uzum orqali to'lovga ega internet-do'kon 15 mln so'mdan boshlanadi, muddati 3–4 hafta. Assortiment bir necha yuz nomdan iborat va narx hamma uchun bir xil bo'lsa, shu variant yetadi. Xaridorning shaxsiy kabineti, buyurtmalar tarixi, mijoz turiga qarab alohida narxlar va 1C bilan almashinuv kerak bo'lsa, kengaytirilgan variant to'g'ri keladi: 30 mln so'mdan. Aksincha, yigirma-o'ttiz nomdagi tovar sotadigan bazaga prays-list va ariza shakli bor korporativ sayt yetadi: 8 mln so'mdan, 2–3 hafta. Buyurtma boti alohida, kelishuv asosida narxlanadi. Assortiment va 1C sxemasini bepul maslahatda birga ko'rib chiqamiz, shundan so'ng Innosoft Systems aniq taklifni bir kun ichida beradi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Sayt menejer o'rnini qachon bosa olmaydi?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "k": "p",
+     "text": "Yirik xaridor bilan to'lovni kechiktirish, alohida chegirma yoki doimiy yetkazib berish jadvali baribir shaxsan kelishiladi. Sayt bu munosabatning o'rnini bosmaydi, u mayda va o'rta buyurtmalar oqimini tartibga soladi. Agar sizda o'n-o'n besh doimiy yirik xaridor bo'lsa, ombor to'liq band bo'lsa va yangi mijoz qidirmayotgan bo'lsangiz, to'liq internet-do'kon bilan shoshilmasa ham bo'ladi. Bunday holda boshlanishiga prays-list sahifasi bor oddiy sayt yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Ulgurji savdo bazasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, B2B katalog va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Ulgurji baza uchun sayt qancha turadi?",
+       "a": "Katalog va buyurtma savati bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. Shaxsiy kabinet, mijoz turiga qarab narx va 1C bilan almashinuv qo'shilgan kengaytirilgan variant esa 30 mln so'mdan. Yakuniy narx tovarlar soni va integratsiyalarga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"ulgurji baza\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Narxlarni ochiq qo'ysak, raqobatchilar ko'radi. Nima qilish kerak?",
+       "a": "Raqobatchilar narxingizni Telegramda tarqaladigan prays-listdan baribir biladi. Narxni butunlay yashirsangiz, yangi xaridor ham ketadi. O'rta yo'l bor: bazaviy ulgurji narx hammaga ochiq, hajmga qarab chegirma va shaxsiy narxlarni esa menejer tasdiqlagan xaridor kabinetda ko'radi."
       },
       {
-       "q": "Saytda B2B katalog va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, B2B katalog va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytdagi qoldiq 1C bilan qanday mos keladi?",
+       "a": "Sayt va 1C o'rtasida almashinuv sozlanadi: narx va qoldiq belgilangan vaqt oralig'ida saytga uzatiladi, buyurtmalar esa 1C dasturiga qaytadi. Aniq sxema sizdagi 1C konfiguratsiyasiga bog'liq, shuning uchun uni ish boshlanishidan oldin siz bilan birga ko'rib chiqamiz."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Yuridik shaxslar pul o'tkazish bilan to'laydi. Onlayn to'lov kerakmi?",
+       "a": "Shart emas. Yuridik shaxs buyurtmani saytda yig'adi, menejer esa to'lov uchun hisob va shartnomani yuboradi. Payme va Click mayda ulgurji xaridorlar, yakka tartibdagi tadbirkorlar va oldindan to'lov uchun qulay. Saytda ikkala yo'l ham bo'lishi mumkin, xaridor o'ziga mosini tanlaydi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Ulgurji savdo bazasi uchun sayt",
-    "Ulgurji savdo bazasi sayt yasash",
-    "Ulgurji savdo bazasi veb-sayt",
-    "ulgurji baza",
-    "Ulgurji savdo bazasi SEO"
+    "ulgurji baza uchun sayt",
+    "optom savdo sayti",
+    "ulgurji internet-do'kon yaratish",
+    "ulgurji savdo sayti narxi",
+    "saytni 1C bilan integratsiya qilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт оптовой базе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт оптовой базе? Доверие клиентов, B2B-каталог и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт оптовой базе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт оптовой базе? Доверие клиентов, B2B-каталог и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем оптовой базе сайт?",
+   "excerpt": "Сайт оптовой базы по страницам: каталог в коробках и паллетах, цены в зависимости от объёма, повтор заказа, остатки из 1С. Зачем нужна каждая страница и сколько это стоит.",
+   "metaTitle": "Зачем оптовой базе сайт: каталог, прайс, цена",
+   "metaDescription": "Какие страницы нужны сайту оптовой базы: каталог, прайс-лист, корзина заказа, остатки из 1С. Интернет-магазин — от 15 млн сум, срок 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт оптовой базе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Оптовая база» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «оптовая база» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт оптовой базе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем оптовой базе сайт",
+   "lead": "В восемь утра менеджеру в Telegram приходят десятки сообщений: «скиньте прайс на сегодня», «подсолнечное масло есть?», «когда машина в Наманган?». Он обновляет файл Excel и рассылает каждому отдельно, а к обеду цена меняется и файл устаревает. Владелец магазина не ждёт и берёт у той базы, которая ответила быстрее. Эту повторяющуюся переписку сайт берёт на себя. Разберём его по страницам.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен оптовой базе для трёх вещей: постоянный покупатель сам видит цену и остаток, о которых спрашивает каждый день, новый владелец магазина находит вас в поиске, а заказ приходит готовым списком, без переписки. Для этого нужна не визитка, а сайт с каталогом — [интернет-магазин для оптовой базы](/ru/uslugi/internet-magazini): цены за коробку и паллету, минимальный заказ, остаток на складе, условия доставки в регионы и корзина заказа. В Innosoft Systems такой сайт стоит от 15 млн сум и делается за 3–4 недели. Расширенная версия с личным кабинетом покупателя, ценами по типу клиента и обменом остатками с 1С — от 30 млн сум. Условия с крупным покупателем всё равно согласует менеджер, а сайт освобождает ему для этого время."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как владелец магазина ищет оптового поставщика?"
+    },
+    {
+     "k": "p",
+     "text": "Оптовый покупатель выбирает не на бегу, а с расчётом: смотрит цену, минимальную партию, доставку и документы. В Google и Яндексе он набирает «бытовая химия оптом Ташкент», «сахар оптом цена», «канцтовары оптом», поэтому каждой товарной группе нужны отдельная страница и [поисковая оптимизация (SEO)](/ru/uslugi/seo-uslugi). Telegram-каналы и объявления на OLX тоже работают, но там вас сравнивают с десятками продавцов только по цене. Uzum Market рассчитан в первую очередь на розничного покупателя, и продавать там коробками и паллетами неудобно. Тем, кто приезжает на склад сам, нужна точная отметка в Яндекс Картах и 2GIS."
+    },
+    {
+     "k": "h2",
+     "text": "Каталог и карточка товара: не штуки, а коробки и паллеты"
+    },
+    {
+     "k": "p",
+     "text": "На сайте розничного магазина цена указана за штуку. Оптовому покупателю нужно другое: сколько штук в коробке, вес коробки, сколько коробок на паллете, срок годности, производитель и минимальный заказ. Если этого нет в карточке, он всё равно пишет менеджеру, и сайт свою работу не делает. Стройте каталог так, как думает покупатель: товарная группа, бренд, фильтр по фасовке и поиск по артикулу или названию. На каждой карточке должна стоять отметка «в наличии», «заканчивается» или «под заказ»."
+    },
+    {
+     "k": "h2",
+     "text": "Страница прайс-листа: ступени цен в зависимости от объёма"
+    },
+    {
+     "k": "p",
+     "text": "В опте цена не одна: за десять коробок — одна, за паллету — другая. Сайт показывает эти ступени таблицей и сам пересчитывает цену, когда меняется количество в корзине. Многие покупатели привыкли к файлу, поэтому кнопку «скачать прайс-лист» стоит оставить, но файл должен собираться автоматически из текущих цен каталога. Тогда менеджер не правит Excel вручную каждый день, а покупатель не оформляет заказ по вчерашней цене."
+    },
+    {
+     "k": "h2",
+     "text": "Корзина заказа и кнопка «повторить прошлый заказ»"
+    },
+    {
+     "k": "p",
+     "text": "Владелец магазина каждую неделю берёт почти один и тот же список. Ему нужна не красивая витрина, а скорость: найти товар по артикулу, ввести число коробок и отправить. Кнопка «повторить прошлый заказ» в личном кабинете превращает это в минутное дело. Корзина проверяет минимальную сумму и не принимает заказ меньше неё — так розничные покупатели не отнимают время у менеджера. Как только заказ оформлен, менеджер получает уведомление в Telegram, а покупатель видит, что заказ принят."
+    },
+    {
+     "k": "h2",
+     "text": "Что писать на страницах доставки, оплаты и склада?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Доставка",
+       "d": "В какие области, по каким дням недели и от какого минимального объёма отправляется машина."
       },
       {
-       "t": "B2B-каталог и цены — удобство для клиента"
+       "t": "Самовывоз",
+       "d": "Адрес склада, ворота для грузовых машин, часы работы и порядок погрузки."
       },
       {
-       "t": "Поиск в Google по запросу «оптовая база»"
+       "t": "Оплата и документы",
+       "d": "Перечисление, наличные и карта; образец договора, реквизиты и документы, которые выдаются вместе с товаром."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Менеджеры",
+       "d": "Имя и телефон ответственного менеджера по каждому товарному направлению."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "1С и складские остатки: какая интеграция обязательна, а какая лишняя?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Оптовая база» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Главная интеграция для оптовой базы — связь со складским учётом. Если вы ведёте учёт в 1С, сайт берёт оттуда цены и остатки, а заказы отправляет обратно; тогда товар, которого нет на складе, не числится на сайте «в наличии». Вторая полезная вещь — [Telegram-бот с уведомлениями о заказах](/ru/uslugi/telegram-boty): менеджеру он присылает новый заказ, покупателю — его статус. Оплата через Payme и Click удобна мелким оптовикам и подходит для предоплаты, а юридические лица обычно платят перечислением. Окно онлайн-консультанта, бонусная программа и сложная анимация здесь лишние."
     },
     {
      "k": "h2",
-     "text": "B2B-каталог и цены — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «B2B-каталог и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «оптовая база»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «оптовая база» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «B2B-каталог и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Оптовая база», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, B2B-каталог и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Частые ошибки на сайтах оптовых баз"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Шаблон розничного магазина",
+       "d": "Цена за штуку, в корзине стоит «1 шт.» — оптовый покупатель понимает, что зашёл не туда."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Везде «цена по запросу»",
+       "d": "Покупатель не станет писать в три базы и закажет там, где цена видна сразу."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Не указан минимальный заказ",
+       "d": "В итоге менеджер весь день отвечает тем, кому нужна одна-две штуки."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, B2B-каталог и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «B2B-каталог и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Карточки без фото",
+       "d": "У товара с одним названием бывает разная упаковка; покупатель должен видеть, какую именно коробку получит."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сколько стоит сайт оптовой базы?"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Интернет-магазин с каталогом, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум, срок — 3–4 недели. Этого варианта хватает, если в ассортименте несколько сотен позиций, а цена для всех одна. Если нужны личный кабинет покупателя, история заказов, отдельные цены по типу клиента и обмен с 1С, подойдёт расширенная версия — от 30 млн сум. И наоборот: базе, которая продаёт двадцать-тридцать позиций, достаточно корпоративного сайта с прайс-листом и формой заявки — от 8 млн сум, 2–3 недели. Бот для заказов считается отдельно, по договорённости. Ассортимент и схему обмена с 1С мы разбираем на бесплатной консультации; после неё Innosoft Systems за один день готовит конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Когда сайт не заменит менеджера?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "k": "p",
+     "text": "Отсрочку платежа, особую скидку или постоянный график поставок с крупным покупателем всё равно обсуждают лично. Сайт эти отношения не заменяет — он наводит порядок в потоке мелких и средних заказов. Если у вас десять-пятнадцать постоянных крупных покупателей, склад загружен полностью и новых клиентов вы не ищете, с полноценным интернет-магазином можно не спешить. В таком случае для начала хватит простого сайта со страницей прайс-листа."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт оптовой базе?",
-       "a": "Цена зависит от числа страниц, функции «B2B-каталог и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для оптовой базы?",
+       "a": "Интернет-магазин с каталогом и корзиной заказа стоит от 15 млн сум и готов за 3–4 недели. Расширенная версия с личным кабинетом, ценами по типу клиента и обменом с 1С — от 30 млн сум. Итоговая цена зависит от числа товаров и интеграций."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «оптовая база» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Если открыть цены, их увидят конкуренты. Как быть?",
+       "a": "Конкуренты и так знают ваши цены из прайс-листа, который расходится по Telegram. А если скрыть цену совсем, уйдёт и новый покупатель. Есть средний путь: базовая оптовая цена открыта всем, а скидки от объёма и личные цены видит в кабинете тот покупатель, которого подтвердил менеджер."
       },
       {
-       "q": "Будет ли на сайте «B2B-каталог и цены»?",
-       "a": "Да, мы подключим «B2B-каталог и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Как остатки на сайте будут совпадать с 1С?",
+       "a": "Между сайтом и 1С настраивается обмен: цены и остатки передаются на сайт с заданной периодичностью, а заказы возвращаются в 1С. Точная схема зависит от вашей конфигурации 1С, поэтому до начала работ мы разбираем её вместе с вами."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Юридические лица платят перечислением. Нужна ли онлайн-оплата?",
+       "a": "Не обязательно. Юридическое лицо собирает заказ на сайте, а менеджер отправляет счёт и договор. Payme и Click удобны мелким оптовикам и индивидуальным предпринимателям, а также подходят для предоплаты. На сайте могут быть оба способа, и покупатель выбирает тот, который ему подходит."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт оптовой базе",
-    "создание сайта оптовой базе",
-    "Оптовая база сайт",
-    "оптовая база",
-    "SEO оптовой базе"
+    "сайт для оптовой базы",
+    "оптовый интернет-магазин",
+    "создание сайта для оптовой торговли",
+    "сайт оптовой базы цена",
+    "интеграция сайта с 1С"
    ]
   },
   "en": {
    "title": "Why does a wholesale supplier need a website?",
-   "excerpt": "Why does a wholesale supplier need a website? Customer trust, B2B catalog and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a wholesale supplier need a website?",
-   "metaDescription": "Why does a wholesale supplier need a website? Customer trust, B2B catalog and prices, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A wholesale supplier's website page by page: a catalogue in boxes and pallets, volume pricing, repeat orders and stock from 1C. What each page is for and what it costs.",
+   "metaTitle": "Why a wholesale supplier needs a website: pages, cost",
+   "metaDescription": "Which pages a wholesale supplier's website needs in Uzbekistan: catalogue, price list, order cart, 1C stock sync. Online store from 15 million UZS, 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a wholesale supplier need a website?",
-   "lead": "Owners of a wholesale supplier often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"wholesale Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a wholesale supplier and why it is essential today.",
+   "coverAlt": "Article cover: Why does a wholesale supplier need a website",
+   "lead": "At eight in the morning the manager's Telegram fills with messages: \"send today's price list\", \"is sunflower oil in stock?\", \"when does the truck leave for Namangan?\". He updates an Excel file and sends it to each person separately; by noon a price changes and the file is out of date. The shop owner does not wait and buys from whichever supplier answered first. A website takes over this repetitive correspondence. Here it is, page by page.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A wholesale supplier needs a website for three things: regular buyers see for themselves the prices and stock they ask about every day, new shop owners find you in search, and orders arrive as a finished list instead of a chat thread. That takes more than a business-card site; it takes a catalogue site, that is, [an online store for a wholesale supplier](/en/services/e-commerce): prices per box and per pallet, a minimum order, stock on hand, delivery terms for the regions and an order cart. At Innosoft Systems such a site starts from 15 million UZS and takes 3–4 weeks. The extended version, with a buyer account, prices by customer type and stock synchronisation with 1C, starts from 30 million UZS. Terms with a large buyer are still agreed by a manager; the site frees up the manager's time for that."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How does a shop owner look for a wholesale supplier?"
+    },
+    {
+     "k": "p",
+     "text": "A wholesale buyer does not choose in a hurry; they calculate, looking at price, minimum batch, delivery and paperwork. On Google and Yandex they type \"bytovaya khimiya optom Tashkent\" (household chemicals wholesale), \"shakar ulgurji narxi\" (wholesale sugar price) or \"kantstovary optom\" (stationery wholesale), so each product group needs its own page and [search engine optimisation (SEO)](/en/services/seo-services). Telegram channels and OLX listings work too, but there you are compared with dozens of sellers on price alone. Uzum Market is aimed mainly at retail shoppers and is not convenient for selling by the box or pallet. Buyers who collect goods themselves need an exact pin on Yandex Maps and 2GIS."
+    },
+    {
+     "k": "h2",
+     "text": "Catalogue and product card: boxes and pallets, not single items"
+    },
+    {
+     "k": "p",
+     "text": "A retail store shows the price per item. A wholesale buyer needs something else: units per box, box weight, boxes per pallet, shelf life, manufacturer and minimum order. If the card lacks these, the buyer messages the manager anyway and the site has not done its job. Build the catalogue the way a buyer thinks: product group, brand, a filter by pack size, and search by SKU or name. Each card should carry a status: in stock, running low or made to order."
+    },
+    {
+     "k": "h2",
+     "text": "The price list page: price tiers by volume"
+    },
+    {
+     "k": "p",
+     "text": "In wholesale there is no single price: ten boxes go at one rate, a pallet at another. The site shows these tiers as a table and recalculates the price when the quantity in the cart changes. Many buyers are still used to a file, so keep the \"download price list\" button, but have the file generated automatically from the current catalogue prices. The manager no longer edits Excel by hand every day, and the buyer does not order at yesterday's price."
+    },
+    {
+     "k": "h2",
+     "text": "The order cart and the \"repeat last order\" button"
+    },
+    {
+     "k": "p",
+     "text": "A shop owner orders almost the same list every week. They want speed, not a pretty storefront: find an item by SKU, enter the number of boxes, send. A \"repeat last order\" button in the buyer account turns this into a one-minute job. The cart checks the minimum order amount and refuses anything below it, so retail shoppers do not take up the manager's time. Once an order is placed, the manager is notified on Telegram and the buyer sees that it has been accepted."
+    },
+    {
+     "k": "h2",
+     "text": "What goes on the delivery, payment and warehouse pages?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Delivery",
+       "d": "Which regions, on which days of the week and from what minimum volume a truck is sent."
       },
       {
-       "t": "B2B catalog and prices — convenience for the client"
+       "t": "Pick-up",
+       "d": "The warehouse address, the gate for trucks, opening hours and the loading procedure."
       },
       {
-       "t": "Being found on Google for \"wholesale Tashkent\""
+       "t": "Payment and documents",
+       "d": "Bank transfer, cash and card; a sample contract, company details and the documents issued with the goods."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Managers",
+       "d": "The name and phone number of the manager responsible for each product line."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "1C and warehouse stock: which integration is essential and which is unnecessary?"
     },
     {
      "k": "p",
-     "text": "Before choosing a wholesale supplier, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "The key integration for a wholesale supplier is the link to your stock records. If you keep your records in 1C, the site takes prices and stock from there and sends orders back, so an item you do not have is never shown as available. The second useful piece is [a Telegram bot for order notifications](/en/services/telegram-bots): it sends new orders to the manager and the order status to the buyer. Payment through Payme and Click suits small wholesale buyers and prepayments, while legal entities usually pay by bank transfer. A live chat window, a bonus programme and elaborate animation are unnecessary here."
     },
     {
      "k": "h2",
-     "text": "B2B catalog and prices — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"B2B catalog and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"wholesale Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"wholesale Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. B2B catalog and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a wholesale supplier that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, B2B catalog and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Common mistakes on wholesale supplier websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "A retail store template",
+       "d": "The price is per item and the cart starts at one piece, so a wholesale buyer feels they are in the wrong place."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "\"Price on request\" everywhere",
+       "d": "A buyer will not message three suppliers; they order where the price is visible."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No minimum order stated",
+       "d": "The manager then spends the day answering people who want one or two items."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, B2B catalog and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add B2B catalog and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Cards without photos",
+       "d": "Goods with the same name come in different packaging; the buyer must see which box they will receive."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "How much does a wholesale supplier's website cost?"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "An online store with a catalogue, a cart and payment through Payme, Click and Uzum starts from 15 million UZS and takes 3–4 weeks. This is enough if you carry a few hundred items and the price is the same for everyone. If you need a buyer account, order history, separate prices by customer type and synchronisation with 1C, the extended version fits: from 30 million UZS. Conversely, a supplier with twenty or thirty items can manage with a corporate website with a price list and a request form: from 8 million UZS, 2–3 weeks. An order bot is priced individually. We go through your range and the 1C synchronisation at a free consultation, and Innosoft Systems prepares a concrete proposal within a day."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "When can a website not replace the manager?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "k": "p",
+     "text": "Deferred payment, a special discount or a standing delivery schedule for a large buyer are still negotiated in person. The site does not replace that relationship; it brings order to the flow of small and medium orders. If you have ten to fifteen regular large buyers, a fully loaded warehouse and no wish for new customers, a full online store can wait. In that case a simple site with a price list page is enough to begin with."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a wholesale supplier cost?",
-       "a": "The price depends on the number of pages, the \"B2B catalog and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "An online store with a catalogue and an order cart starts from 15 million UZS and is ready in 3–4 weeks. The extended version, with a buyer account, prices by customer type and synchronisation with 1C, starts from 30 million UZS. The final price depends on the number of products and integrations."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"wholesale Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "If we show prices openly, competitors will see them. What should we do?",
+       "a": "Competitors already know your prices from the price list that circulates on Telegram. Hide prices completely and new buyers leave too. There is a middle way: the base wholesale price is open to everyone, while volume discounts and personal prices are shown in the account to buyers a manager has approved."
       },
       {
-       "q": "Will the site have B2B catalog and prices?",
-       "a": "Yes, we add B2B catalog and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "How will stock on the site match 1C?",
+       "a": "A data exchange is set up between the site and 1C: prices and stock are sent to the site at a set interval, and orders go back into 1C. The exact setup depends on your 1C configuration, so we go through it with you before work starts."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Legal entities pay by bank transfer. Do we need online payment?",
+       "a": "Not necessarily. A legal entity builds the order on the site and the manager sends the invoice and contract. Payme and Click are convenient for small wholesale buyers, sole proprietors and prepayments. The site can offer both routes and let the buyer choose."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a wholesale supplier",
     "wholesale supplier website",
-    "wholesale Tashkent",
-    "wholesale supplier SEO",
-    "wholesale supplier online"
+    "B2B online store Uzbekistan",
+    "wholesale website development",
+    "wholesale price list website",
+    "1C integration for online store"
    ]
   }
  }

@@ -6,803 +6,518 @@
   "en": "why-auto-detailing-center-needs-a-website"
  },
  "date": "2026-01-13",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Avto-detailing markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avto-detailing markazi uchun veb-sayt nega zarur? Mijoz ishonchi, xizmatga onlayn yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avto-detailing markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avto-detailing markazi uchun veb-sayt nega zarur? Mijoz ishonchi, xizmatga onlayn yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Avto-detailing markaziga nega sayt kerak?",
+   "excerpt": "Detailing saytlari bir xil xatolar tufayli ariza keltirmaydi: narx yashirin, xizmatlar tushuntirilmagan. Avval shu xatolarni, keyin to'g'ri tuzilgan sahifani ko'rib chiqamiz.",
+   "metaTitle": "Avto-detailing markaziga nega sayt kerak?",
+   "metaDescription": "Detailing markazi sayti: kuzov sinfi bo'yicha narxlar, xizmatlar farqi, «oldin — keyin» ishlar, ko'rikka yozilish. Landing 4 mln so'mdan, 1–2 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avto-detailing markazi biznesiga nega veb-sayt kerak?",
-   "lead": "Avto-detailing markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avto detailing Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avto-detailing markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avto-detailing markaziga nega sayt kerak",
+   "lead": "Yangi mashina olgan odam bo'yoqni himoyalash uchun detailing markazini izlaydi va studiyalarni bir necha hafta solishtiradi. Gap katta summa haqida ketadi, shuning uchun u narxni, materialni va ishlaringizni oldindan ko'rmoqchi bo'ladi. Ko'p detailing saytlari esa unga chiroyli video ko'rsatadi-yu, birorta savoliga javob bermaydi. Avval shu xatolarni, keyin to'g'ri tuzilgan sahifani ko'ramiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Avto-detailing markaziga sayt qimmat xizmatni tanlayotgan mijozga u so'ramasidan oldin javob berish uchun kerak: polirovka, keramik qoplama va himoya plyonkasi nimasi bilan farq qiladi, uning mashinasi uchun bu qancha turadi, ish necha kun davom etadi va natija qanday bo'ladi. Buning uchun [detailing markazi uchun landing sahifa](/uz/xizmatlar/lending-saytlar) yetadi: xizmatlar tavsifi, kuzov sinfi bo'yicha narx jadvali, «oldin — keyin» ishlar va mashina modeli so'raladigan ariza shakli bitta sahifada turadi. Innosoft Systems'da landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Yangi ishlarni o'zingiz qo'shadigan, boshqaruv paneli va animatsiyalari bor variant 12 mln so'mdan turadi. Har bir xizmat qidiruvda alohida sahifa bilan chiqishi kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'rinli."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi xato: sayt Instagram lentasining nusxasi"
     },
     {
      "k": "p",
-     "text": "Avto-detailing markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Eng ko'p uchraydigan holat: to'liq ekranli video, yaltiroq kapot, «Premium detailing» degan yozuv va telefon raqami. Instagramda bu ishlaydi, chunki u yerda odam tomosha qiladi. Saytga esa u aniq savol bilan keladi va javob topolmasa, sahifani yopadi. Bundan tashqari, og'ir video sahifani mobil internetda sekinlashtiradi. Sayt Instagramni takrorlamasligi, u bermaydigan narsani berishi kerak: narx jadvali, xizmatlar izohi va ariza shakli."
     },
     {
      "k": "h2",
-     "text": "Xizmatga onlayn yozilish — mijoz uchun qulaylik"
+     "text": "Ikkinchi xato: narx yashirilgan yoki hamma mashinaga bitta"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi xizmatga onlayn yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "«Narxni bilish uchun direktga yozing» degan yozuv mijozni narxi ko'rsatilgan studiyaga yuboradi. Buning aksi ham xato: saytda bitta raqam turibdi, mijoz esa krossoverda kelib, boshqa summani eshitadi. Detailingda narx kuzov o'lchami va bo'yoq holatiga bog'liq, shuning uchun jadvalni kuzov sinfi bo'yicha tuzing: sedan, krossover, yo'ltanlamas va miniven. Har bir xizmat uchun «...dan boshlab» narxini yozing va izoh qo'shing: aniq narx ko'rikdan keyin aytiladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"avto detailing Toshkent\" bo'yicha topilish"
+     "text": "Uchinchi xato: polirovka, keramika va plyonka farqi tushuntirilmagan"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"avto detailing Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Usta tilida yozilgan «keramika 9H, ikki qatlam» degan qator mijozga hech narsa anglatmaydi. U oddiy narsani bilmoqchi: qaysi xizmat nimadan himoya qiladi. Har bir xizmat haqida ikki-uch jumla yozing. Polirovka (jilolash) mayda tirnalishlarni ketkazib, yaltiroqlikni qaytaradi, lekin himoya qilmaydi. Keramik qoplama yaltiroqlikni saqlaydi va mashinani yuvishni osonlashtiradi, ammo tosh zarbasidan asramaydi. Himoya plyonkasi esa aynan tosh zarbasi va tirnalishdan saqlaydi. Salonni kimyoviy tozalash (ximchistka) uchun nima tozalanishini va mashina sizda necha soat turishini yozing."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "To'rtinchi xato: «oldin — keyin» suratlari tafsilotsiz"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Xizmatga onlayn yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Yaltirab turgan mashinaning surati har bir studiyada bor. Mijozni tafsilot ishontiradi: qaysi model, qanday holatda kelgan, nima qilingan, qaysi material ishlatilgan va ish necha kun davom etgan. Har bir ishni shunday qisqa hikoya qilib bering va suratlarni bir xil yorug'likda oling. O'z mashinasiga o'xshash modelni topgan mijoz sizga tayyor savol bilan yozadi: «menikini ham shunday qilsa bo'ladimi?»"
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avto-detailing markazi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, xizmatga onlayn yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avto-detailing markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "To'g'ri tuzilgan detailing landingi: bloklar ketma-ketligi"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Birinchi ekran",
+       "d": "Nima qilasiz, qaysi tumanda joylashgansiz va «Narxni hisoblash» tugmasi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Xizmatlar",
+       "d": "Har biriga qisqa izoh: nimadan himoya qiladi va necha kun davom etadi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Narx jadvali",
+       "d": "Kuzov sinfi va xizmat bo'yicha, «...dan boshlab» narxlari bilan."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Ishlar",
+       "d": "Model, bajarilgan ish va muddat ko'rsatilgan «oldin — keyin» suratlar."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Kafolat va parvarish",
+       "d": "Qoplamadan keyin mashinani qanday yuvish kerakligi va kafolat nimalarni o'z ichiga olishi."
+      },
+      {
+       "t": "Ariza va manzil",
+       "d": "Ariza shakli, xarita, ish vaqti va boksning surati."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Ariza shakli: mashina modeli, kuzov surati va ko'rik vaqti"
+    },
+    {
+     "k": "p",
+     "text": "«Telefoningizni qoldiring» degan shakl yetmaydi: menejer baribir hammasini qaytadan so'raydi. Shakl mashina modeli va yilini, kerakli xizmatni so'rasin va kuzov suratini biriktirishga imkon bersin. Ariza menejerga [arizalar uchun Telegram bot](/uz/xizmatlar/telegram-botlar) orqali yetib boradi; mijoz shu botning o'zida ko'rik vaqtini tanlaydi va bir kun oldin eslatma oladi. Mijozlar va mashinalar ko'payganda CRM kerak bo'ladi: u keramikadan keyingi parvarish muddatini eslatib turadi. Onlayn to'lov bu yerda ikkinchi darajali, chunki aniq summa faqat ko'rikdan keyin ma'lum bo'ladi. Savat va yetkazib berish kerak emas."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Eslatma",
+     "text": "Narx kalkulyatori taxminiy summani ko'rsatsin va buni ochiq yozsin. Aniq narxni usta bo'yoq holatini ko'rgandan keyingina aytadi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, xizmatga onlayn yozilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga xizmatga onlayn yozilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Mijoz detailing markazini qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+     "text": "Detailing bo'yicha qaror bir kunda qabul qilinmaydi. Odam avval Instagram va Telegramda ishlarni ko'radi, mashina egalari guruhlarida maslahat so'raydi, keyin qidiruvda narxlarni solishtiradi: «keramika qoplama narxi Toshkent», «salon ximchistka narxi», «kapotga himoya plyonkasi». Rus tilida yozadiganlar ham ko'p, shuning uchun sahifa ikki tilda bo'lsin. Manzilni u Google Maps, Yandex Maps yoki 2GIS orqali topadi va sharhlarni ham o'sha yerda o'qiydi. Instagram qiziqtiradi, xarita ishonch beradi, sayt esa narx va ariza bilan mijozni qarorga keltiradi."
     },
     {
      "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+     "text": "Detailing sayti narxi va muddati"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
+     "text": "Bir-ikkita asosiy xizmati bor studiyaga landing yetadi: 4 mln so'mdan, 1–2 hafta. Har hafta yangi ish qo'shmoqchi bo'lsangiz, boshqaruv panelli variantni (12 mln so'mdan) tanlang, aks holda galereya tez eskiradi. Polirovka, keramika, plyonka va ximchistka qidiruvda alohida-alohida chiqishi kerak bo'lsa, har bir xizmatga o'z sahifasi beriladigan korporativ sayt (8 mln so'mdan, 2–3 hafta) to'g'riroq. Telegram bot kelishuv asosida baholanadi. Barcha variantlar [narxlar bo'limida](/uz/narxlar) keltirilgan; Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Ko'rik va usta bilan suhbat: sayt detailingda nimaning o'rnini bosmaydi"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt qimmat xizmatni o'zi sotmaydi: mijoz baribir ko'rikka keladi, boksni ko'radi va usta bilan gaplashadi. Sayt uni shu uchrashuvga tayyor holda olib keladi, xolos. U Instagramning o'rnini ham bosmaydi: ishlaringizni videoda ko'rsatish uchun o'sha yer qulayroq. Studiyani endi ochgan bo'lsangiz va ko'rsatadigan o'z ishlaringiz hali kam bo'lsa, avval ularni to'plang. Galereyasi bo'sh sayt mijozni ishontirmaydi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avto-detailing markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, xizmatga onlayn yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Detailing markazi uchun sayt qancha turadi?",
+       "a": "Xizmatlar, narx jadvali, ishlar va ariza shakli bor landing Innosoft Systems'da 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Ishlarni o'zingiz qo'shadigan boshqaruv panelli variant 12 mln so'mdan turadi. Har bir xizmatga alohida sahifa kerak bo'lsa, korporativ sayt 8 mln so'mdan boshlanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avto detailing Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Saytga narx yozsam, raqobatchilar ko'radi-ku?",
+       "a": "Ko'radi, lekin mijoz ham ko'radi, sayt esa mijoz uchun qilinadi. Narxi yo'q sahifadan odam narxi bor sahifaga o'tib ketadi. Kuzov sinfi bo'yicha «...dan boshlab» narxlari sizni hech narsaga majburlamaydi: aniq summa ko'rikdan keyin aytilishini yozib qo'ying. Shunda sizga byudjeti to'g'ri keladigan mijozlar yozadi."
       },
       {
-       "q": "Saytda xizmatga onlayn yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, xizmatga onlayn yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Instagramimiz bor, landing nimaga kerak?",
+       "a": "Instagram ishlaringizni ko'rsatadi, lekin «keramika qoplama narxi» deb qidirgan odamga chiqmaydi va narx jadvalini bir joyda bermaydi. Landing aynan shu ishni bajaradi: qidiruv yoki reklamadan kelgan odamga narx, xizmatlar izohi va ariza shaklini beradi. Instagram profilidagi havola ham shu sahifaga olib boradi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Sayt uchun nechta bajarilgan ish kerak?",
+       "a": "Soni emas, tafsiloti muhim. Har bir asosiy xizmat bo'yicha bir nechta ish yetadi, lekin har birida model, bajarilgan ish, material va muddat yozilgan bo'lsin. Suratlarni bir xil yorug'likda va bir xil burchakdan oling. Yangi ishlarni muntazam qo'shib borish uchun boshqaruv panelli variant qulay."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Mavzuga oid xizmatlar",
+     "items": [
+      {
+       "label": "Landing sahifalar",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avto-detailing markazi uchun sayt",
-    "Avto-detailing markazi sayt yasash",
-    "Avto-detailing markazi veb-sayt",
-    "avto detailing Toshkent",
-    "Avto-detailing markazi SEO"
+    "detailing markazi uchun sayt",
+    "avto detailing sayti narxi",
+    "detailing uchun landing sahifa",
+    "detailing studiya sayt yaratish",
+    "avto detailing sayt Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт детейлинг-центру? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт детейлинг-центру? Доверие клиентов, онлайн-запись на услугу, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт детейлинг-центру? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт детейлинг-центру? Доверие клиентов, онлайн-запись на услугу, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем детейлинг-центру сайт?",
+   "excerpt": "Сайты детейлинг-центров не приносят заявок из-за одних и тех же ошибок: цена скрыта, услуги не объяснены. Сначала разбираем эти ошибки, потом — правильную структуру страницы.",
+   "metaTitle": "Зачем детейлинг-центру сайт",
+   "metaDescription": "Сайт детейлинг-центра: цены по классу кузова, разница между услугами, работы «до и после», запись на осмотр. Лендинг — от 4 млн сум, 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт детейлинг-центру? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Детейлинг-центр» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «детейлинг Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт детейлинг-центру и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем детейлинг-центру сайт",
+   "lead": "Человек купил новую машину и ищет, где защитить лак. Он сравнивает студии несколько недель: сумма крупная, поэтому цену, материалы и работы он хочет увидеть заранее. А многие сайты детейлинг-центров показывают ему красивое видео и не отвечают ни на один вопрос. Сначала разберём эти ошибки, потом — страницу, которая собрана правильно.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен детейлинг-центру, чтобы отвечать клиенту, который выбирает дорогую услугу, ещё до того, как он спросил: чем отличаются полировка, керамическое покрытие и защитная плёнка, сколько это стоит для его машины, сколько дней займёт работа и каким будет результат. Для этого достаточно [лендинга для детейлинг-центра](/ru/uslugi/lending-sayty): описание услуг, таблица цен по классу кузова, работы «до и после» и форма заявки с моделью машины собраны на одной странице. В Innosoft Systems лендинг стоит от 4 млн сум и готов за 1–2 недели. Вариант с панелью управления и анимациями, где вы сами добавляете новые работы, — от 12 млн сум. Если каждая услуга должна показываться в поиске отдельной страницей, уместен корпоративный сайт от 8 млн сум."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Ошибка первая: сайт копирует ленту Instagram"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Детейлинг-центр» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Самый частый случай: видео на весь экран, блестящий капот, надпись «Премиум-детейлинг» и телефон. В Instagram это работает, потому что там человек просто смотрит. На сайт он приходит с конкретным вопросом и, не найдя ответа, закрывает вкладку. К тому же тяжёлое видео замедляет страницу на мобильном интернете. Сайт должен не повторять Instagram, а давать то, чего там нет: таблицу цен, объяснение услуг и форму заявки."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись на услугу — удобство для клиента"
+     "text": "Ошибка вторая: цена скрыта или одна на все машины"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись на услугу» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Фраза «цену уточняйте в директе» отправляет клиента в студию, где цена указана. Обратная ошибка — одна цифра на всех: клиент приезжает на кроссовере и слышит другую сумму. В детейлинге цена зависит от размера кузова и состояния лака, поэтому таблицу стройте по классам: седан, кроссовер, внедорожник и минивэн. Для каждой услуги укажите цену «от» и добавьте пояснение: точную стоимость называют после осмотра."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «детейлинг Ташкент»"
+     "text": "Ошибка третья: не объяснена разница между полировкой, керамикой и плёнкой"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «детейлинг Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Строка на языке мастера — «керамика 9H, два слоя» — клиенту ничего не говорит. Он хочет понять простую вещь: какая услуга от чего защищает. Напишите о каждой два-три предложения. Полировка убирает мелкие царапины и возвращает блеск, но не защищает. Керамическое покрытие сохраняет блеск и облегчает мойку, но от сколов не спасает. Защитная плёнка бережёт именно от сколов и царапин. Для химчистки салона укажите, что именно чистят и сколько часов машина пробудет у вас."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Ошибка четвёртая: фото «до и после» без подробностей"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись на услугу», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Фото блестящей машины есть у каждой студии. Убеждают подробности: какая модель, в каком состоянии приехала, что сделали, какой материал использовали и сколько дней заняла работа. Оформляйте каждую работу как короткую историю и снимайте при одинаковом свете. Клиент, который нашёл модель, похожую на свою, пишет вам уже с готовым вопросом: «а мою так можно?»"
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Детейлинг-центр», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись на услугу, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Правильный лендинг детейлинг-центра: порядок блоков"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Первый экран",
+       "d": "Что вы делаете, в каком районе находитесь, и кнопка «Рассчитать стоимость»."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Услуги",
+       "d": "Короткое объяснение к каждой: от чего защищает и сколько дней занимает."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Таблица цен",
+       "d": "По классу кузова и услуге, с ценами «от»."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Работы",
+       "d": "Фото «до и после» с моделью, составом работ и сроком."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Гарантия и уход",
+       "d": "Как мыть машину после покрытия и что покрывает гарантия."
+      },
+      {
+       "t": "Заявка и адрес",
+       "d": "Форма заявки, карта, часы работы и фото бокса."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Форма заявки: модель машины, фото кузова и время осмотра"
+    },
+    {
+     "k": "p",
+     "text": "Формы «оставьте телефон» мало: менеджер всё равно будет выяснять всё заново. Пусть форма спрашивает модель и год машины, нужную услугу и позволяет прикрепить фото кузова. Заявка приходит менеджеру через [Telegram-бот для заявок](/ru/uslugi/telegram-boty); в том же боте клиент выбирает время осмотра и за день получает напоминание. Когда клиентов и машин станет много, понадобится CRM: она напомнит о сроке ухода после керамики. Онлайн-оплата здесь вторична, потому что точная сумма известна только после осмотра. Корзина и доставка не нужны."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Калькулятор стоимости должен показывать ориентировочную сумму и прямо говорить об этом. Точную цену мастер называет только после того, как увидит состояние лака."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись на услугу или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись на услугу»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Где клиент ищет детейлинг-центр"
     },
     {
      "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+     "text": "Решение о детейлинге не принимают за один день. Сначала человек смотрит работы в Instagram и Telegram, спрашивает совета в чатах автовладельцев, потом сравнивает цены в поиске: «керамика на авто Ташкент цена», «полировка кузова Ташкент», «бронеплёнка на капот». Многие пишут и на узбекском, поэтому страница нужна на двух языках. Адрес он находит в Google Maps, Яндекс Картах или 2GIS и там же читает отзывы. Instagram вызывает интерес, карта добавляет доверия, а сайт помогает принять решение: на нём есть цена и форма заявки."
     },
     {
      "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
+     "text": "Сколько стоит сайт детейлинг-центра и какие сроки"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
+     "text": "Студии с одной-двумя основными услугами хватит лендинга: от 4 млн сум, 1–2 недели. Если вы хотите каждую неделю добавлять новые работы, берите вариант с панелью управления (от 12 млн сум), иначе галерея быстро устареет. Если полировка, керамика, плёнка и химчистка должны показываться в поиске по отдельности, правильнее корпоративный сайт со своей страницей для каждой услуги (от 8 млн сум, 2–3 недели). Telegram-бот оценивается по договорённости. Все варианты есть в [разделе с ценами](/ru/tseny); после бесплатной консультации Innosoft Systems в течение дня даёт конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Осмотр и разговор с мастером: чего сайт в детейлинге не заменит"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не продаёт дорогую услугу сам: клиент всё равно приедет на осмотр, посмотрит бокс и поговорит с мастером. Сайт лишь приводит его на эту встречу подготовленным. Instagram он тоже не заменит: показывать работы в видео по-прежнему удобнее там. Если студия только открылась и собственных работ пока мало, сначала накопите их. Сайт с пустой галереей клиента не убедит."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт детейлинг-центру?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись на услугу» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для детейлинг-центра?",
+       "a": "Лендинг с услугами, таблицей цен, работами и формой заявки в Innosoft Systems стоит от 4 млн сум и готов за 1–2 недели. Вариант с панелью управления, где вы сами добавляете работы, — от 12 млн сум. Если каждой услуге нужна отдельная страница, корпоративный сайт стоит от 8 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «детейлинг Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Если указать цены на сайте, их увидят конкуренты?",
+       "a": "Увидят, но их увидит и клиент, а сайт делается для него. Со страницы без цены человек уходит на страницу с ценой. Цены «от» по классу кузова ни к чему вас не обязывают: напишите, что точную сумму называют после осмотра. Тогда вам будут писать клиенты, которым подходит бюджет."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись на услугу»?",
-       "a": "Да, мы подключим «онлайн-запись на услугу» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "У нас есть Instagram — зачем лендинг?",
+       "a": "Instagram показывает работы, но не выходит по запросу «керамика на авто цена» и не даёт таблицу цен в одном месте. Лендинг делает именно это: человеку из поиска или рекламы он даёт цену, объяснение услуг и форму заявки. Ссылка в профиле Instagram тоже ведёт на эту страницу."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Сколько работ нужно для сайта?",
+       "a": "Важно не количество, а подробности. Достаточно нескольких работ по каждой основной услуге, но в каждой должны быть модель, состав работ, материал и срок. Снимайте при одинаковом свете и с одного ракурса. Чтобы регулярно добавлять новые работы, удобен вариант с панелью управления."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги по теме",
+     "items": [
+      {
+       "label": "Лендинги",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт детейлинг-центру",
-    "создание сайта детейлинг-центру",
-    "Детейлинг-центр сайт",
-    "детейлинг Ташкент",
-    "SEO детейлинг-центру"
+    "сайт для детейлинг-центра",
+    "лендинг для детейлинга",
+    "сайт детейлинг-студии цена",
+    "создание сайта для автодетейлинга",
+    "сайт для детейлинга Ташкент"
    ]
   },
   "en": {
-   "title": "Why does an auto detailing center need a website?",
-   "excerpt": "Why does an auto detailing center need a website? Customer trust, online service booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an auto detailing center need a website?",
-   "metaDescription": "Why does an auto detailing center need a website? Customer trust, online service booking, customers from Google and process automation — what a website gives…",
+   "title": "Why does an auto detailing centre need a website?",
+   "excerpt": "Detailing websites fail to bring in requests for the same reasons: hidden prices, unexplained services. We start with these mistakes, then show how the page should be built.",
+   "metaTitle": "Why an auto detailing centre needs a website",
+   "metaDescription": "A detailing centre website: prices by body class, services explained, before-and-after photos, inspection booking. Landing page from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an auto detailing center need a website?",
-   "lead": "Owners of an auto detailing center often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"auto detailing Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an auto detailing center and why it is essential today.",
+   "coverAlt": "Article cover: Why does an auto detailing centre need a website",
+   "lead": "Someone has bought a new car and wants to protect the paint. He compares studios for weeks: the sum is large, so he wants to see the price, the materials and your work first. Many detailing sites show him a beautiful video and answer none of his questions. First the mistakes, then a page built the right way.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "An auto detailing centre needs a website to answer a client choosing an expensive service before he asks: how polishing, ceramic coating and protective film differ, what it costs for his car, how many days the job takes and what the result looks like. [A landing page for a detailing centre](/en/services/landing-websites) is enough: service descriptions, a price table by body class, before-and-after photos and a request form asking for the car model, all on one page. At Innosoft Systems a landing page starts from 4 million UZS and is ready in 1–2 weeks. A version with an admin panel and animations, where you add new work yourself, starts from 12 million UZS. If each service must appear in search with its own page, a corporate site from 8 million UZS makes sense."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Mistake one: the site copies the Instagram feed"
     },
     {
      "k": "p",
-     "text": "Before choosing an auto detailing center, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "The most common case: a full-screen video, a gleaming bonnet, the words \"Premium detailing\" and a phone number. On Instagram this works: people come to watch. They come to a site with a specific question and close the tab when they find no answer. A heavy video also slows the page on mobile. The site should not repeat Instagram but give what it lacks: a price table, services explained and a request form."
     },
     {
      "k": "h2",
-     "text": "Online service booking — convenience for the client"
+     "text": "Mistake two: the price is hidden or the same for every car"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online service booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "\"Message us for the price\" sends the client to a studio that shows it. The opposite mistake: one figure for everyone, and a client arriving in a crossover is quoted a different price. In detailing the price depends on body size and paint condition, so build the table by class: sedan, crossover, SUV and minivan. Give a \"from\" price for each service and add a note: the exact cost follows inspection."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"auto detailing Tashkent\""
+     "text": "Mistake three: polishing, ceramic and film are not explained"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"auto detailing Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "A line in workshop language, \"ceramic 9H, two layers\", tells the client nothing. He wants one simple thing: which service protects against what. Give each two or three sentences. Polishing removes fine scratches and restores gloss but does not protect. Ceramic coating keeps the gloss and makes washing easier but does not stop stone chips. Protective film is what guards against chips and scratches. For interior cleaning, state what is cleaned and how long the car stays with you."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Mistake four: before-and-after photos without details"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online service booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "Every studio has a photo of a shiny car. Details persuade: which model, in what condition it arrived, what was done, which material was used and how many days it took. Present each job as a short story and shoot in the same light. A client who finds a model like his own writes with a question already in mind: \"can you do the same to mine?\""
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an auto detailing center that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online service booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "A detailing landing page built right: the order of blocks"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "First screen",
+       "d": "What you do, which district you are in, and a \"Calculate the price\" button."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Services",
+       "d": "For each: what it protects against and how long it takes."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Price table",
+       "d": "By body class and service, with \"from\" prices."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Work",
+       "d": "Before-and-after photos with the model, the job and the time taken."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Warranty and care",
+       "d": "How to wash the car after coating and what the warranty covers."
+      },
+      {
+       "t": "Request and address",
+       "d": "Request form, map, opening hours and a photo of the bay."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "The request form: car model, bodywork photo and inspection time"
+    },
+    {
+     "k": "p",
+     "text": "A \"leave your number\" form is not enough: the manager will ask everything again. Let the form ask for the car's model and year and the service, and accept a photo of the bodywork. The request reaches the manager through [a Telegram bot for requests](/en/services/telegram-bots); there the client also picks an inspection time and gets a reminder the day before. As clients and cars multiply you will need a CRM to remind you when care is due after a ceramic coating. Online payment is secondary, since the exact sum is known only after inspection. No cart or delivery is needed."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Note",
+     "text": "The price calculator should show an approximate sum and say so plainly. The exact price comes only after a specialist has seen the paint."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online service booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online service booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "Where clients look for a detailing centre"
     },
     {
      "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+     "text": "Nobody decides on detailing in a day. People first watch work on Instagram and Telegram and ask for advice in car owners' chat groups, then compare prices in search: \"keramika qoplama narxi Toshkent\" (ceramic coating price), \"polirovka kuzova Tashkent\" (body polishing). They type in Uzbek and Russian, so the page needs both languages. They find the address on Google Maps, Yandex Maps or 2GIS and read reviews there. Instagram sparks interest, the map builds trust, and the site settles the decision with a price and a request form."
     },
     {
      "k": "h2",
-     "text": "The technical side: what we choose and why"
+     "text": "What a detailing website costs and how long it takes"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
+     "text": "A studio with one or two core services needs only a landing page: from 4 million UZS, 1–2 weeks. To add new work every week, choose the admin-panel version (from 12 million UZS), otherwise the gallery goes stale. If polishing, ceramic, film and interior cleaning must each appear in search, a corporate site with a page per service (from 8 million UZS, 2–3 weeks) fits better. A Telegram bot is priced individually. All options are in [the pricing section](/en/pricing); Innosoft Systems gives a concrete offer within one day of a free consultation."
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Inspection and a talk with the specialist: what a site cannot replace"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site does not sell an expensive service by itself: the client will still come for an inspection, look at the bay and talk to the specialist. The site only brings him there prepared. Nor does it replace Instagram: video of your work still lives best there. If the studio has just opened and has little work to show, collect it first. A site with an empty gallery convinces nobody."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for an auto detailing center cost?",
-       "a": "The price depends on the number of pages, the \"online service booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a detailing centre cost?",
+       "a": "A landing page with services, a price table, finished work and a request form starts from 4 million UZS at Innosoft Systems and takes 1–2 weeks. With an admin panel for adding work yourself it starts from 12 million UZS. If each service needs its own page, a corporate site starts from 8 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"auto detailing Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "If we publish prices, won't competitors see them?",
+       "a": "They will, but so will the client, and the site is made for him. People leave a page without prices for one that has them. \"From\" prices by body class commit you to nothing: state that the exact sum follows inspection. Then those who write to you have a budget that fits."
       },
       {
-       "q": "Will the site have online service booking?",
-       "a": "Yes, we add online service booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "We have Instagram. Why a landing page?",
+       "a": "Instagram shows your work, but it does not appear for a search like \"ceramic coating price\" and holds no price table. A landing page does exactly that: it gives a visitor from search or advertising the price, the services explained and a request form. The Instagram profile link leads to the same page."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "How many finished jobs do we need for the site?",
+       "a": "Details matter more than numbers. A few jobs for each core service are enough, but each should state the model, the work done, the material and the time taken. Shoot in the same light and from one angle. To add new work regularly, the admin-panel version is convenient."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related services",
+     "items": [
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an auto detailing center",
-    "auto detailing center website",
-    "auto detailing Tashkent",
-    "auto detailing center SEO",
-    "auto detailing center online"
+    "auto detailing website",
+    "website for detailing centre",
+    "detailing landing page",
+    "car detailing website cost",
+    "detailing studio website Tashkent"
    ]
   }
  }

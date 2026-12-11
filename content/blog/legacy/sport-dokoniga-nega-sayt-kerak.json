@@ -6,7 +6,8 @@
   "en": "why-sports-store-needs-a-website"
  },
  "date": "2026-03-09",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,573 @@
  ],
  "content": {
   "uz": {
-   "title": "Sport tovarlari do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Sport tovarlari do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Sport tovarlari do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Sport tovarlari do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Sport tovarlari do'koniga nega veb-sayt kerak?",
+   "excerpt": "Sport tovarlari do'koni saytini to'rt haftada ishga tushirish rejasi: katalog, o'lchamlar jadvali, to'lov, yetkazib berish va har bir bosqichda sizdan nima kerakligi.",
+   "metaTitle": "Sport do'koniga nega sayt kerak: to'rt haftalik reja",
+   "metaDescription": "Sport tovarlari do'koni saytini bosqichma-bosqich ishga tushirish: katalog, o'lchamlar jadvali, Payme va Click, yetkazib berish. Narx 15 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Sport tovarlari do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Sport tovarlari do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"sport tovarlar\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Sport tovarlari do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Sport tovarlari do'koniga nega veb-sayt kerak",
+   "lead": "Sport do'koniga xaridor kamdan-kam hollarda shunchaki ko'rgani keladi. Ona o'g'lini dzyudoga yozdirgan va ertaga 130 santimetr bo'yga kimono kerak. Yigit uyiga yugurish yo'lakchasi olmoqchi va u liftga sig'ish-sig'masligini bilmoqchi. Ikkalasi ham avval telefonda qidiradi va o'lchami, narxi hamda omborda borligi ko'rinib turgan do'kondan sotib oladi. Quyida shunday saytni to'rt haftada ishga tushirish rejasi berilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Sport tovarlari do'koniga sayt xaridor do'konga kelmasdan turib uchta savolga javob olishi uchun kerak: kerakli o'lcham bormi, narxi qancha va qachon yetkazib beriladi. Buning uchun vizitka emas, [sport tovarlari uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar) kerak: sport turi va o'lcham bo'yicha filtrli katalog, o'lchamlar jadvali, savat, Payme, Click yoki Uzum orqali to'lov va yetkazib berish shartlari. Sayt «bolalar uchun kimono» yoki «yugurish yo'lakchasi narxi» kabi so'rovlar bo'yicha qidiruvda ko'rinadi va Instagram direktidagi «narxi qancha, o'lchami bormi» degan savollarni kamaytiradi. Innosoft Systems jamoasida internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada ishga tushadi, kengaytirilgan variant esa 30 mln so'mdan boshlanadi. Sayt ombordagi tartibsizlikni tuzatmaydi: qoldiq yangilanmasa, u yo'q tovarni sotadi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Boshlashdan oldin: sport do'koni nimani hal qilib olishi kerak"
+    },
+    {
+     "k": "p",
+     "text": "Saytga buyurtma berishdan oldin uchta savolga javob toping. Birinchisi: qaysi tovarlar onlayn sotiladi. Hammasini birdan chiqarish shart emas, eng ko'p so'raladigan guruhlardan boshlang, masalan, yakkakurash anjomlari, fitnes jihozlari va trenajyorlar. Ikkinchisi: buyurtmalarni kim qabul qiladi va necha daqiqada javob beradi. Uchinchisi: qoldiq qayerda yuritiladi — 1C dasturida, Excel jadvalida yoki daftarda. Shu uchta javob loyiha hajmini va narxini belgilaydi."
+    },
+    {
+     "k": "h2",
+     "text": "1-hafta: katalog tuzilmasi va o'lcham filtrlari"
+    },
+    {
+     "k": "p",
+     "text": "Katalogni yetkazib beruvchi bo'yicha emas, xaridor qidiradigan tartibda tuzing: avval sport turi (futbol, boks, suzish, fitnes), keyin tovar turi. Filtrlar sohaga xos bo'ladi: poyabzal o'lchami, kimono uchun bo'y, boks qo'lqopi uchun unsiya, gantel uchun vazn, yosh guruhi. Bu hafta sizdan tovarlar ro'yxati kerak: nomi, artikuli, narxi, o'lchamlari va qoldig'i bitta jadvalda. Ro'yxat qanchalik tartibli bo'lsa, katalog shunchalik tez to'ladi."
+    },
+    {
+     "k": "note",
+     "label": "Maslahat",
+     "text": "Tovarlar jadvalini saytdan oldin tartibga keltiring. Jadvalda uch xil nom bilan yozilgan bitta tovar katalogda ham uchta alohida tovar bo'lib chiqadi."
+    },
+    {
+     "k": "h2",
+     "text": "2-hafta: suratlar, tavsiflar va o'lchamlar jadvali"
+    },
+    {
+     "k": "p",
+     "text": "Har bir tovarga kamida ikki-uch surat kerak; rangi har xil bo'lsa, har bir rang alohida suratga olinadi. Tavsifda reklama so'zlari emas, xaridor so'raydigan raqamlar turadi: yugurish yo'lakchasi ko'taradigan eng katta vazn va yig'ilgan holatdagi o'lchami, velosiped ramasi qaysi bo'yga mos kelishi, to'pning o'lchami. Kiyim va poyabzal uchun o'lchamlar jadvalini va qanday o'lchash kerakligi haqida qisqa yo'riqnomani tayyorlang. Shunda o'lchami to'g'ri kelmay qaytariladigan buyurtmalar kamayadi."
+    },
+    {
+     "k": "h2",
+     "text": "3-hafta: to'lov, yetkazib berish va ombor qoldig'i"
+    },
+    {
+     "k": "p",
+     "text": "Bu haftada sayt do'koningizning kundalik ish tartibiga ulanadi. Sport do'koniga quyidagi integratsiyalar kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Payme, Click va Uzum",
+       "d": "Onlayn to'lov; yoniga tovarni qabul qilganda to'lash variantini ham qoldiring."
       },
       {
-       "t": "Katalog va onlayn buyurtma — mijoz uchun qulaylik"
+       "t": "Yetkazib berish shartlari",
+       "d": "Toshkent va viloyatlar uchun muddatlar; trenajyor kabi og'ir tovarlarni qavatga ko'tarish va yig'ib berish alohida yoziladi."
       },
       {
-       "t": "Google'da \"sport tovarlar\" bo'yicha topilish"
+       "t": "Ombor qoldig'i",
+       "d": "Tovar ko'p bo'lsa, qoldiq 1C dasturidan avtomatik olinadi; kam bo'lsa, admin panelda qo'lda yangilanadi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "[Buyurtmalar haqida xabar beradigan Telegram bot](/uz/xizmatlar/telegram-botlar) birinchi kundan foydali: sotuvchi kompyuter oldida o'tirmaydi, yangi buyurtma esa darhol guruhga tushadi. Yozilish taqvimi sport do'koniga kerak emas. Alohida CRM ham boshida ortiqcha, chunki buyurtmalar admin panelda ko'rinib turadi."
+    },
+    {
+     "k": "links",
+     "h": "Internet-do'kon uchun xizmatlar",
+     "items": [
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "4-hafta: sinov buyurtmasi va ishga tushirish"
     },
     {
      "k": "p",
-     "text": "Sport tovarlari do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Ishga tushirishdan oldin o'zingiz xaridor bo'lib ko'ring: telefonda tovarni toping, o'lchamni tanlang, to'lang va buyurtma sotuvchiga yetib borganini tekshiring. Qaytarish va almashtirish tartibini alohida sahifaga yozing: o'lchami to'g'ri kelmagan krossovka bilan nima qilinishini xaridor oldindan bilishi kerak. Sotuvchilarga admin panelda ishlashni o'rgating. Saytga Google Analytics va Yandex Metrika ulanadi, do'konning Google Maps va Yandex Maps kartochkalariga esa sayt manzili qo'shiladi."
     },
     {
      "k": "h2",
-     "text": "Katalog va onlayn buyurtma — mijoz uchun qulaylik"
+     "text": "Birinchi oy: sport do'koniga xaridor qayerdan keladi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog va onlayn buyurtma imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Xaridor aniq tovar nomi bilan qidiradi: «bolalar uchun kimono», «gantel sotib olish Toshkent», «yugurish yo'lakchasi narxi», «futbol butsasi 38 o'lcham». Rus tilida ham shunday yoziladi, shuning uchun katalog ikki tilda bo'ladi. Qidiruvdan tashrif darhol kelmaydi; sahifalarni yuqoriga chiqarish bilan [internet-do'kon uchun SEO xizmati](/uz/xizmatlar/seo-xizmatlar) shug'ullanadi. Birinchi buyurtmalarni odatda o'z kanallaringiz beradi, shuning uchun Instagram va Telegram postlariga tovar sahifasining havolasini qo'ying. Uzum Market va OLX orqali savdoni ham to'xtatmang: u yerda xaridor boshqa, saytda esa mijozlar bazasi o'zingizda qoladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"sport tovarlar\" bo'yicha topilish"
+     "text": "Sport tovarlari internet-do'koni qancha turadi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"sport tovarlar\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
+     "text": "Innosoft Systems jamoasida katalog, savat va Payme, Click, Uzum to'lovlari bo'lgan internet-do'kon 15 mln so'mdan boshlanadi, muddati 3–4 hafta. Kengaytirilgan variant 30 mln so'mdan boshlanadi: u tovarlar soni minglab bo'lganda, qoldiq 1C bilan sinxronlanganda yoki maktab va sport klublari uchun ulgurji bo'lim kerak bo'lganda o'zini oqlaydi. Faqat bitta mahsulot guruhini, masalan, buyurtma asosida trenajyorlarni sotsangiz, 4 mln so'mdan boshlanadigan landing bilan boshlasa bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Sport do'konlari saytidagi xatolar va sayt hal qilmaydigan narsa"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "O'lchamlar jadvali yo'q",
+       "d": "Xaridor 42-o'lcham har xil brendda qanday kelishini bilmaydi va buyurtma bermaydi."
+      },
+      {
+       "t": "Narx o'rniga «direktga yozing»",
+       "d": "Internet-do'konda narxi yozilmagan tovar sotilmaydi."
+      },
+      {
+       "t": "Tugagan tovar «mavjud» bo'lib turibdi",
+       "d": "Xaridor to'laydi, keyin sotuvchi uzr so'rab pulni qaytarishga majbur bo'ladi."
+      },
+      {
+       "t": "Og'ir tovarni yetkazish shartlari yozilmagan",
+       "d": "Trenajyor qavatga ko'tariladimi va yig'ib beriladimi, xaridor shuni bilmasa, savatni tashlab ketadi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Sayt qoldiqni o'zi hisoblamaydi va sotuvchi o'rniga javob bermaydi. Assortimentingiz ellikta tovardan iborat bo'lsa va bitta sotuvchi ishlasa, hozircha Instagram va Uzum Market yetishi mumkin. Internet-do'kon buyurtmalarni qo'lda yozib ulgurmay qolganingizda o'zini oqlaydi."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Sport tovarlari do'koni uchun sayt qancha turadi?",
+       "a": "Innosoft Systems jamoasida katalog, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada ishga tushadi. 1C bilan sinxronlash yoki ulgurji bo'lim kerak bo'lsa, 30 mln so'mdan boshlanadigan kengaytirilgan variant tanlanadi. Tovarlar soni va integratsiyalar bepul konsultatsiyada aniqlanadi, shundan keyin bir kun ichida aniq taklif beriladi."
+      },
+      {
+       "q": "Uzum Market orqali sotamiz, sport do'koniga o'z sayti nimaga kerak?",
+       "a": "Marketpleys tayyor xaridor oqimini beradi, lekin komissiya oladi, tovaringiz raqobatchilar yonida turadi va xaridor bilan aloqa sizda qolmaydi. O'z saytingizda narx, aksiya va mijozlar bazasini o'zingiz boshqarasiz. Ko'p do'konlar ikkalasini birga yuritadi: marketpleys yangi xaridor uchun, sayt doimiy mijoz va ulgurji buyurtmalar uchun."
+      },
+      {
+       "q": "Hamma tovarni suratga olish shartmi?",
+       "a": "Ha, lekin birdaniga emas. Eng ko'p sotiladigan guruhlardan boshlang va har bir tovarni oq fonda ikki-uch tomondan suratga oling. Ishlab chiqaruvchining tayyor suratlari aynan siz sotayotgan model va rangga mos kelsa, ulardan foydalansa bo'ladi. Suratsiz tovarni katalogda vaqtincha yashirib turgan ma'qul."
+      },
+      {
+       "q": "Saytda tovar qoldig'i qanday yangilanadi?",
+       "a": "Ikki yo'l bor. Tovar kam bo'lsa, sotuvchi admin panelda qoldiqni qo'lda o'zgartiradi, bu kuniga bir necha daqiqa oladi. Tovar ko'p bo'lsa va savdo ham do'konda, ham saytda ketsa, qoldiq 1C dasturidan avtomatik olinadi."
+      }
+     ]
     },
     {
      "k": "links",
-     "h": "Savollaringiz bormi?",
+     "h": "Savdo uchun yechimlar va narxlar",
      "items": [
       {
-       "label": "Bog'lanish",
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bepul konsultatsiyaga yozilish",
        "href": "/uz/aloqa"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog va onlayn buyurtma, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Sport tovarlari do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog va onlayn buyurtma, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Sport tovarlari do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog va onlayn buyurtma yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga katalog va onlayn buyurtma imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Sport tovarlari do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog va onlayn buyurtma va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
-      },
-      {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"sport tovarlar\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
-      },
-      {
-       "q": "Saytda katalog va onlayn buyurtma imkoniyati bo'ladimi?",
-       "a": "Ha, katalog va onlayn buyurtma imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
-      },
-      {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
     }
    ],
    "keywords": [
-    "Sport tovarlari do'koni uchun sayt",
-    "Sport tovarlari do'koni sayt yasash",
-    "Sport tovarlari do'koni veb-sayt",
-    "sport tovarlar",
-    "Sport tovarlari do'koni SEO"
+    "sport tovarlari do'koni uchun sayt",
+    "sport tovarlari internet-do'koni",
+    "internet-do'kon ochish narxi",
+    "sport do'koni sayti yaratish",
+    "onlayn do'kon buyurtma qilish Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину спорттоваров? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину спорттоваров? Доверие клиентов, каталог и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину спорттоваров? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину спорттоваров? Доверие клиентов, каталог и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем магазину спорттоваров сайт?",
+   "excerpt": "План запуска сайта для магазина спорттоваров за четыре недели: каталог, таблица размеров, оплата, доставка и что владельцу нужно подготовить на каждом этапе.",
+   "metaTitle": "Зачем сайт магазину спорттоваров: план запуска",
+   "metaDescription": "Как магазину спорттоваров запустить сайт по шагам: каталог, таблица размеров, Payme и Click, доставка. Интернет-магазин от 15 млн сум за 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину спорттоваров? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин спорттоваров» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «спортивный магазин» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину спорттоваров и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем магазину спорттоваров сайт",
+   "lead": "Покупатель редко приходит в спортивный магазин просто посмотреть. Мама записала сына на дзюдо, и завтра нужно кимоно на рост 130 сантиметров. Парень выбирает беговую дорожку для дома и хочет понять, войдёт ли она в лифт. Оба сначала ищут с телефона и покупают там, где видны размер, цена и наличие. Ниже — план, как запустить такой сайт за четыре недели.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен магазину спорттоваров, чтобы покупатель ещё до визита получил ответ на три вопроса: есть ли нужный размер, сколько стоит и когда привезут. Для этого нужна не визитка, а [интернет-магазин спортивных товаров](/ru/uslugi/internet-magazini): каталог с фильтрами по виду спорта и размеру, таблица размеров, корзина, оплата через Payme, Click или Uzum и условия доставки. Сайт показывается в поиске по запросам вроде «кимоно для детей» или «беговая дорожка цена» и сокращает число вопросов «сколько стоит, есть ли размер» в директе Instagram. В Innosoft Systems интернет-магазин стоит от 15 млн сум и запускается за 3–4 недели, расширенный вариант — от 30 млн сум. Беспорядок на складе сайт не исправит: если остатки не обновлять, он продаст товар, которого нет."
     },
     {
      "k": "h2",
-     "text": "План статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Каталог и онлайн-заказ — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «спортивный магазин»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "До старта: что магазину спорттоваров нужно решить заранее"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин спорттоваров» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Перед заказом сайта ответьте на три вопроса. Первый: какие товары пойдут в онлайн. Выкладывать всё сразу необязательно — начните с самых востребованных групп, например с экипировки для единоборств, фитнес-инвентаря и тренажёров. Второй: кто принимает заказы и за сколько минут отвечает. Третий: где ведётся учёт остатков — в 1С, в таблице Excel или в тетради. Эти три ответа определяют объём проекта и его цену."
     },
     {
      "k": "h2",
-     "text": "Каталог и онлайн-заказ — удобство для клиента"
+     "text": "Неделя 1: структура каталога и фильтры по размерам"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог и онлайн-заказ» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «спортивный магазин»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «спортивный магазин» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог и онлайн-заказ», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин спорттоваров», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог и онлайн-заказ, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Стройте каталог не по поставщикам, а так, как ищет покупатель: сначала вид спорта (футбол, бокс, плавание, фитнес), потом тип товара. Фильтры здесь свои: размер обуви, рост для кимоно, унции для боксёрских перчаток, вес для гантелей, возрастная группа. На этой неделе от вас нужен список товаров: название, артикул, цена, размеры и остаток в одной таблице. Чем аккуратнее список, тем быстрее наполняется каталог."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Приведите таблицу товаров в порядок до начала работы над сайтом. Если один товар записан под тремя названиями, в каталоге он тоже превратится в три разных товара."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Неделя 2: фотографии, описания и таблица размеров"
+    },
+    {
+     "k": "p",
+     "text": "Каждому товару нужно минимум два-три фото, а если цветов несколько — отдельные снимки для каждого. В описании должны стоять не рекламные слова, а цифры, о которых спрашивает покупатель: максимальный вес пользователя и размер беговой дорожки в сложенном виде, рост, на который рассчитана рама велосипеда, размер мяча. Для одежды и обуви подготовьте таблицу размеров и короткую инструкцию, как снять мерки. Тогда заказов, которые возвращают из-за неподошедшего размера, станет меньше."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 3: оплата, доставка и складские остатки"
+    },
+    {
+     "k": "p",
+     "text": "На этой неделе сайт подключается к повседневной работе магазина. Спортивному магазину нужны такие интеграции:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог и онлайн-заказ или автоматизация"
+       "t": "Payme, Click и Uzum",
+       "d": "Онлайн-оплата; рядом оставьте и вариант оплаты при получении."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Условия доставки",
+       "d": "Сроки по Ташкенту и областям; для тяжёлых товаров вроде тренажёров отдельно пишут про подъём на этаж и сборку."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «каталог и онлайн-заказ»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
+       "t": "Складские остатки",
+       "d": "Если товаров много, остатки подтягиваются из 1С автоматически; если мало, их обновляют вручную в админ-панели."
       }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
+     ]
     },
     {
      "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+     "text": "[Telegram-бот с уведомлениями о заказах](/ru/uslugi/telegram-boty) полезен с первого дня: продавец не сидит за компьютером, а новый заказ сразу попадает в группу. Календарь записи спортивному магазину не нужен. Отдельная CRM на старте тоже лишняя, потому что заказы видны в админ-панели."
     },
     {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
+     "k": "links",
+     "h": "Услуги для интернет-магазина",
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
       },
       {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
       },
       {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Неделя 4: тестовый заказ и запуск"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Перед запуском побудьте покупателем сами: найдите товар с телефона, выберите размер, оплатите и проверьте, что заказ дошёл до продавца. Порядок возврата и обмена вынесите на отдельную страницу: покупатель должен заранее знать, что делать с кроссовками, которые не подошли по размеру. Научите продавцов работать в админ-панели. К сайту подключают Google Analytics и Яндекс Метрику, а адрес сайта добавляют в карточки магазина в Google Maps и Яндекс Картах."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Первый месяц: откуда в магазин спорттоваров приходит покупатель"
+    },
+    {
+     "k": "p",
+     "text": "Покупатель ищет по названию конкретного товара: «кимоно для детей», «купить гантели Ташкент», «беговая дорожка цена», «футбольные бутсы 38 размер». То же самое пишут на узбекском, поэтому каталог делают на двух языках. Посетители из поиска приходят не сразу; поднимать страницы выше помогает [SEO-продвижение интернет-магазина](/ru/uslugi/seo-uslugi). Первые заказы обычно дают ваши собственные каналы, поэтому ставьте в постах Instagram и Telegram ссылку на страницу товара. Продажи через Uzum Market и OLX тоже не останавливайте: там другой покупатель, а на сайте клиентская база остаётся у вас."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит интернет-магазин спорттоваров"
+    },
+    {
+     "k": "p",
+     "text": "В Innosoft Systems интернет-магазин с каталогом, корзиной и оплатой через Payme, Click и Uzum стоит от 15 млн сум, срок — 3–4 недели. Расширенный вариант стоит от 30 млн сум: он оправдан, когда товаров тысячи, остатки синхронизируются с 1С или нужен оптовый раздел для школ и спортивных клубов. Если вы продаёте только одну группу товаров, например тренажёры под заказ, можно начать с лендинга от 4 млн сум."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки сайтов спортивных магазинов и то, чего сайт не решает"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Бесплатный первичный анализ и построчная смета"
+       "t": "Нет таблицы размеров",
+       "d": "Покупатель не знает, насколько 42-й размер различается у разных брендов, и не оформляет заказ."
       },
       {
-       "t": "Решение на современных, документированных технологиях"
+       "t": "«Напишите в директ» вместо цены",
+       "d": "Товар без цены в интернет-магазине не продаётся."
       },
       {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
+       "t": "Закончившийся товар висит как «в наличии»",
+       "d": "Покупатель платит, а потом продавцу приходится извиняться и возвращать деньги."
       },
       {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
+       "t": "Нет условий доставки тяжёлых товаров",
+       "d": "Если покупатель не знает, поднимут ли тренажёр на этаж и соберут ли его, он бросает корзину."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "k": "p",
+     "text": "Сайт сам не считает остатки и не отвечает покупателям вместо продавца. Если в ассортименте пятьдесят товаров и работает один продавец, пока может хватить Instagram и Uzum Market. Интернет-магазин оправдан, когда вы перестаёте успевать записывать заказы вручную."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину спорттоваров?",
-       "a": "Цена зависит от числа страниц, функции «каталог и онлайн-заказ» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для магазина спорттоваров?",
+       "a": "В Innosoft Systems интернет-магазин с каталогом, корзиной и онлайн-оплатой стоит от 15 млн сум и запускается за 3–4 недели. Если нужна синхронизация с 1С или оптовый раздел, расширенный вариант — от 30 млн сум. Число товаров и интеграции уточняют на бесплатной консультации, а точное предложение вы получите в течение дня после неё."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «спортивный магазин» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы продаём через Uzum Market, зачем спортивному магазину свой сайт?",
+       "a": "Маркетплейс даёт готовый поток покупателей, но берёт комиссию, ваш товар стоит рядом с конкурентами, а контакт с покупателем остаётся не у вас. На своём сайте вы сами управляете ценами, акциями и клиентской базой. Многие магазины ведут оба канала: маркетплейс — для новых покупателей, сайт — для постоянных клиентов и оптовых заказов."
       },
       {
-       "q": "Будет ли на сайте «каталог и онлайн-заказ»?",
-       "a": "Да, мы подключим «каталог и онлайн-заказ» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли фотографировать все товары?",
+       "a": "Да, но не все сразу. Начните с самых продаваемых групп и снимите каждый товар на белом фоне с двух-трёх сторон. Готовые фото производителя можно использовать, если они точно соответствуют модели и цвету, которые вы продаёте. Товар без фото лучше временно скрыть из каталога."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Как на сайте обновляются остатки товаров?",
+       "a": "Есть два способа. Если товаров немного, продавец меняет остаток вручную в админ-панели — это занимает несколько минут в день. Если товаров много и продажи идут и в магазине, и на сайте, остатки подтягиваются из 1С автоматически."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Решения для торговли и цены",
+     "items": [
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Записаться на бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину спорттоваров",
-    "создание сайта магазину спорттоваров",
-    "Магазин спорттоваров сайт",
-    "спортивный магазин",
-    "SEO магазину спорттоваров"
+    "сайт для магазина спорттоваров",
+    "интернет-магазин спортивных товаров",
+    "создать интернет-магазин цена Ташкент",
+    "сайт спортивного магазина",
+    "заказать интернет-магазин в Узбекистане"
    ]
   },
   "en": {
    "title": "Why does a sports store need a website?",
-   "excerpt": "Why does a sports store need a website? Customer trust, catalog and online orders, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a sports store need a website?",
-   "metaDescription": "Why does a sports store need a website? Customer trust, catalog and online orders, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A four-week plan for launching a sports store website: catalogue, size chart, payment, delivery, and what the owner has to prepare at each stage.",
+   "metaTitle": "Why a sports store needs a website: a four-week plan",
+   "metaDescription": "How a sports store launches a website step by step: catalogue, size chart, Payme and Click, delivery. An online store from 15 million UZS in 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a sports store need a website?",
-   "lead": "Owners of a sports store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"sports store\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a sports store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a sports store need a website",
+   "lead": "People rarely walk into a sports store just to look. A mother has signed her son up for judo and needs a judo uniform for a child 130 cm tall by tomorrow. A young man wants a home treadmill and has to know whether it fits in the lift. Both search on a phone first and buy where size, price and stock are visible. Here is a four-week plan for launching such a site.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A sports store needs a website so that a buyer gets three answers before visiting: whether the right size is in stock, what it costs and when it will be delivered. That takes not a business-card site but [an online store for sporting goods](/en/services/e-commerce): a catalogue with filters by sport and size, a size chart, a cart, payment through Payme, Click or Uzum, and delivery terms. The site appears in search for queries such as a children's judo uniform or treadmill prices, and it cuts the \"how much, do you have my size\" messages on Instagram. At Innosoft Systems an online store starts from 15 million UZS and launches in 3–4 weeks; the extended version starts from 30 million UZS. A site will not fix disorder in the stockroom: if stock levels are not updated, it sells goods you do not have."
     },
     {
      "k": "h2",
-     "text": "Article outline"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Catalog and online orders — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"sports store\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Before you start: what a sports store has to decide"
     },
     {
      "k": "p",
-     "text": "Before choosing a sports store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Answer three questions before ordering a site. First, which goods go online. Not everything at once: start with the groups in highest demand, for example martial arts gear, fitness equipment and exercise machines. Second, who takes orders and how fast they reply. Third, where stock is kept: in 1C, in an Excel sheet or in a notebook. These three answers define the size of the project and its price."
     },
     {
      "k": "h2",
-     "text": "Catalog and online orders — convenience for the client"
+     "text": "Week 1: catalogue structure and size filters"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog and online orders\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"sports store\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"sports store\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog and online orders, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a sports store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog and online orders, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "Build the catalogue the way a buyer searches, not by supplier: first the sport (football, boxing, swimming, fitness), then the type of product. The filters are specific to the trade: shoe size, height for a martial arts uniform, ounces for boxing gloves, weight for dumbbells, age group. This week your job is the product list: name, SKU, price, sizes and stock in one spreadsheet. The tidier the list, the faster the catalogue fills up."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "Put the product spreadsheet in order before work on the site begins. If one item is entered under three names, it becomes three separate products in the catalogue too."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Week 2: photos, descriptions and the size chart"
+    },
+    {
+     "k": "p",
+     "text": "Each product needs at least two or three photos, and separate ones for each colour. A description should carry not advertising copy but the numbers buyers ask about: a treadmill's maximum user weight and folded dimensions, the rider height a bicycle frame suits, the size of a ball. For clothing and footwear, prepare a size chart and a short guide on how to measure. Fewer orders then come back because the size was wrong."
+    },
+    {
+     "k": "h2",
+     "text": "Week 3: payment, delivery and stock levels"
+    },
+    {
+     "k": "p",
+     "text": "This week the site is connected to the store's daily routine. A sports store needs these integrations:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, catalog and online orders or automation"
+       "t": "Payme, Click and Uzum",
+       "d": "Online payment; keep payment on delivery as an option next to it."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Delivery terms",
+       "d": "Timing for Tashkent and the regions; for heavy goods such as exercise machines, state separately whether you carry them upstairs and assemble them."
       },
       {
-       "t": "Add catalog and online orders on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
+       "t": "Stock levels",
+       "d": "With many products, stock is pulled from 1C automatically; with few, it is updated by hand in the admin panel."
       }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
+     ]
     },
     {
      "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+     "text": "[A Telegram bot with order notifications](/en/services/telegram-bots) is useful from day one: a salesperson does not sit at a computer, and a new order lands in the group at once. A sports store does not need a booking calendar. A separate CRM is also unnecessary at the start, because orders are visible in the admin panel."
     },
     {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
+     "k": "links",
+     "h": "Services for an online store",
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
       },
       {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
       },
       {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "Week 4: a test order and the launch"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "Before the launch, act as a buyer yourself: find a product on a phone, choose a size, pay, and check that the order reached the salesperson. Put returns and exchanges on a separate page: a buyer should know in advance what happens with running shoes that do not fit. Teach the sales staff to use the admin panel. Google Analytics and Yandex Metrika are connected, and the site address goes into the store's listings on Google Maps and Yandex Maps."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "The first month: where a sports store's buyers come from"
+    },
+    {
+     "k": "p",
+     "text": "Buyers search by the name of a specific product: \"bolalar uchun kimono\" (Uzbek: martial arts uniform for children), \"kupit ganteli Tashkent\" (Russian: buy dumbbells in Tashkent), \"begovaya dorozhka tsena\" (Russian: treadmill price). The catalogue therefore comes in two languages. Visits from search do not arrive at once; moving pages higher is the job of [SEO for an online store](/en/services/seo-services). The first orders usually come from your own channels, so link Instagram and Telegram posts to the product page. Keep selling on Uzum Market and OLX too: the buyer there is different, while on your site the customer base stays with you."
+    },
+    {
+     "k": "h2",
+     "text": "What an online sports store costs"
+    },
+    {
+     "k": "p",
+     "text": "At Innosoft Systems an online store with a catalogue, a cart and payment through Payme, Click and Uzum starts from 15 million UZS and takes 3–4 weeks. The extended version starts from 30 million UZS: it is justified when you have thousands of products, stock is synchronised with 1C, or you need a wholesale section for schools and sports clubs. If you sell a single product group, for example exercise machines to order, you can begin with a landing page from 4 million UZS."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on sports store websites, and what a site will not solve"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A free initial analysis and a line-by-line estimate"
+       "t": "No size chart",
+       "d": "The buyer does not know how a size 42 runs in different brands and does not place the order."
       },
       {
-       "t": "A solution built on modern, well-documented technology"
+       "t": "\"Message us\" instead of a price",
+       "d": "A product with no price does not sell in an online store."
       },
       {
-       "t": "Payme, Click, CRM and other needed integrations"
+       "t": "Sold-out goods shown as \"in stock\"",
+       "d": "The buyer pays, and then the salesperson has to apologise and refund the money."
       },
       {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
+       "t": "No delivery terms for heavy goods",
+       "d": "A buyer who does not know whether the machine will be carried upstairs and assembled abandons the cart."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "k": "p",
+     "text": "A site does not count stock by itself or reply to buyers in place of a salesperson. If your range is fifty products and one person does the selling, Instagram and Uzum Market may be enough for now. An online store pays off when you can no longer keep up with writing orders down by hand."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a sports store cost?",
-       "a": "The price depends on the number of pages, the \"catalog and online orders\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems an online store with a catalogue, a cart and online payment starts from 15 million UZS and launches in 3–4 weeks. If you need synchronisation with 1C or a wholesale section, the extended version starts from 30 million UZS. The number of products and the integrations are clarified at a free consultation, and an exact quote follows within a day."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"sports store\" and isn't yours. A website gives full control and trust."
+       "q": "We sell on Uzum Market. Why would a sports store need its own site?",
+       "a": "A marketplace gives you a ready flow of buyers, but it takes a commission, your product sits next to competitors' products and the contact with the buyer is not yours. On your own site you control prices, promotions and the customer base. Many stores run both: the marketplace for new buyers, the site for regular customers and wholesale orders."
       },
       {
-       "q": "Will the site have catalog and online orders?",
-       "a": "Yes, we add catalog and online orders on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Do we have to photograph every product?",
+       "a": "Yes, but not all at once. Start with the best-selling groups and shoot each product on a white background from two or three sides. The manufacturer's photos are fine if they match the exact model and colour you sell. Hide a product with no photo from the catalogue for the time being."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "How are stock levels updated on the site?",
+       "a": "There are two ways. With few products, a salesperson changes the stock by hand in the admin panel, which takes a few minutes a day. With many products and sales both in the store and on the site, stock is pulled from 1C automatically."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Retail solutions and prices",
+     "items": [
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Book a free consultation",
+       "href": "/en/contact"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a sports store",
-    "sports store website",
-    "sports store",
-    "sports store SEO",
-    "sports store online"
+    "online sporting goods store Uzbekistan",
+    "online store development cost Tashkent",
+    "sports shop website",
+    "e-commerce website for sports equipment"
    ]
   }
  }

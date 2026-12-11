@@ -6,884 +6,680 @@
   "en": "why-tour-guide-needs-a-website"
  },
  "date": "2026-06-24",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Gid xizmati biznesiga nega veb-sayt kerak?",
-   "excerpt": "Gid xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, ekskursiya bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Gid xizmati biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Gid xizmati uchun veb-sayt nega zarur? Mijoz ishonchi, ekskursiya bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Gid xizmatiga nega sayt kerak?",
+   "excerpt": "Sayyoh gidni safardan bir necha hafta oldin qidiradi. Sayt unga marshrut, narx va bo'sh kunlarni ko'rsatadi, siz ekskursiyada bo'lganingizda ham so'rov qabul qiladi.",
+   "metaTitle": "Gidga sayt nega kerak: to'rt haftalik ishga tushirish rejasi",
+   "metaDescription": "Gid sayti sayyohga marshrut, narx va bo'sh kunlarni ko'rsatadi, so'rovni to'g'ridan-to'g'ri qabul qiladi. Haftama-hafta reja va narx: 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Gid xizmati biznesiga nega veb-sayt kerak?",
-   "lead": "Gid xizmati egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"Samarqand gid\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Gid xizmati biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Gid xizmatiga nega sayt kerak",
+   "lead": "Sayyoh Samarqandga uchishidan ikki-uch hafta oldin mehmonxonani band qiladi va o'sha oqshomdayoq gid qidira boshlaydi. Siz esa shu paytda Registonda guruh bilan yuribsiz va telefonga javob bera olmaysiz. Agregatorda profilingiz bor, lekin u yerda siz o'nlab gidlar orasidagi bir qatorsiz. Quyida gid sayti nima ish qilishi va uni to'rt haftada qanday ishga tushirish mumkinligi yozilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Gidga sayt agregator komissiyasisiz, to'g'ridan-to'g'ri buyurtma olish uchun kerak. Sayyoh safarni oldindan rejalashtiradi: Google orqali gid qidiradi, bir nechta variantni solishtiradi va kimning marshruti, narxi va bo'sh kunlari darhol ko'rinsa, o'shanga yozadi. Sayt aynan shu uch narsani ko'rsatadi va siz ekskursiyada bo'lgan paytda ham so'rovni qabul qiladi. Yakka gid yoki kichik jamoaga katta portal shart emas: [gid uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli. Unda har bir ekskursiya uchun sahifa, o'zingiz haqingizdagi ma'lumot, narxlar va sana tanlanadigan so'rov formasi bo'ladi. Innosoft Systems studiyasida bunday sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Materiallarni yig'ish va ishga tushirishni ham hisoblasangiz, qaror qilgan kundan sayt ishlay boshlaguncha taxminan to'rt hafta o'tadi."
     },
     {
      "k": "h2",
-     "text": "Maqola rejasi"
+     "text": "Sayyoh gidni qayerdan qidiradi va nimaga qarab tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Chet ellik mehmon ingliz tilida qidiradi: «private guide in Samarkand», «Bukhara walking tour». Rus tilida so'zlashuvchi sayyoh «gid v Samarkande» deb yozadi, mahalliy mijoz esa «Samarqandda gid xizmati» deb qidiradi. Natijalarda ko'pincha avval TripAdvisor, GetYourGuide, Viator va Tripster kabi agregatorlar, ularning yonida Google Maps va gidlarning shaxsiy saytlari chiqadi."
+    },
+    {
+     "k": "p",
+     "text": "Agregator mehmon olib keladi, lekin har bir buyurtmadan komissiya oladi va sayyoh bilan to'g'ridan-to'g'ri yozishishni odatda cheklaydi. Instagram suratlar uchun yaxshi, ammo «15-may kuni Buxoroda gid» degan so'rov bo'yicha sizni u yerdan hech kim topmaydi. Sayt ikkalasini bog'laydi: mehmon qayerdan kelmasin, sizga bevosita yozadi."
+    },
+    {
+     "k": "h2",
+     "text": "1-hafta: ekskursiyalarni aniq mahsulotga aylantiring"
+    },
+    {
+     "k": "p",
+     "text": "Ishni dizayndan emas, nimani sotayotganingizdan boshlang. «Samarqand bo'ylab ekskursiya» — hali mahsulot emas. «Registon, Bibixonim va Siyob bozori: 4 soatlik piyoda sayr» — mahsulot. Uch-beshta marshrut tanlang va har biri uchun to'rt narsani yozib chiqing."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Davomiyligi va boshlanish joyi",
+       "d": "Ekskursiya mehmonxonadan boshlanadimi yoki kelishilgan joydanmi."
       },
       {
-       "t": "Ekskursiya bron qilish — mijoz uchun qulaylik"
+       "t": "Narxga nima kiradi",
+       "d": "Kirish chiptalari, transport va tushlik narx ichidami yoki alohida to'lanadimi."
       },
       {
-       "t": "Google'da \"Samarqand gid\" bo'yicha topilish"
+       "t": "Guruh hajmi va til",
+       "d": "Narx kishi boshigami yoki butun guruhgami, marshrutni qaysi tillarda o'tkazasiz."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Jismoniy yuklama",
+       "d": "Qancha piyoda yuriladi, zinapoyalar bormi: yoshi katta mehmonlar aynan shuni so'raydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "2-hafta: fotosurat, sharh va hujjatlarni yig'ish"
     },
     {
      "k": "p",
-     "text": "Gid xizmati xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Gid xizmatida mehmon yodgorlikni emas, odamni tanlaydi. Registonning internetdan olingan surati foyda bermaydi: u har bir saytda bor. Sizga guruh bilan turganingiz va hikoya qilayotgan paytingiz tushgan kadrlar kerak. Sharhlarni o'zingiz yozmang: TripAdvisor yoki Google Maps profilingizdagi haqiqiy sharhlarga havola bering. Gid sertifikatingiz bo'lsa, suratini tayyorlang."
     },
     {
      "k": "h2",
-     "text": "Ekskursiya bron qilish — mijoz uchun qulaylik"
+     "text": "3-hafta: gid saytining sahifalari va integratsiyalari"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi ekskursiya bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"Samarqand gid\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"Samarqand gid\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Ekskursiya bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Gid xizmati uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, ekskursiya bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Gid xizmati biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Bu haftada dizayn va dasturlash ishlari bajariladi, siz esa matn va tarjimani tasdiqlaysiz. Vizitka sayt ixcham, lekin gid uchun unda to'rt bo'lim shart."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Har bir ekskursiya uchun alohida sahifa",
+       "d": "Qidiruv tizimi «Buxoro bo'ylab piyoda sayr» so'roviga aynan shunday sahifani ko'rsata oladi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "«Men haqimda» sahifasi",
+       "d": "Uni birinchi shaxs nomidan yozing: mehmon butun kunni kim bilan o'tkazishini ko'rishi kerak."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Guruh hajmiga qarab narxlar jadvali",
+       "d": "«Narxini so'rang» degan yozuv mehmonni keyingi gidga jo'natadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Sana tanlanadigan so'rov formasi",
+       "d": "Sana, kishilar soni, til va mehmonxona nomini bilsangiz, darhol aniq taklif berasiz."
       }
      ]
     },
     {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, ekskursiya bron qilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga ekskursiya bron qilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+     "k": "p",
+     "text": "Gid kun bo'yi marshrutda bo'ladi va qo'ng'iroqqa javob bera olmaydi. Shuning uchun forma yonida WhatsApp tugmasi turishi kerak: chet ellik sayyohlar odatda Telegramdan emas, WhatsApp va elektron pochtadan foydalanadi. Telegram esa o'zingizga kerak: [saytdagi so'rovlarni yetkazadigan Telegram bot](/uz/xizmatlar/telegram-botlar) har bir arizani telefoningizga yuboradi va siz tanaffusda javob yozasiz."
     },
     {
      "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+     "text": "Band kunlar taqvimi ham foydali: mehmon 14-may band ekanini ko'radi va boshqa sanani tanlaydi. Payme, Click va Uzum orqali to'lov mahalliy mijozlarga qulay, chet ellik mehmon esa bu ilovalardan foydalanmaydi. Savat, shaxsiy kabinet va CRM yakka gidga kerak emas. Sayt tili — siz ekskursiya o'tkazadigan til: odatda ingliz va rus tillari, mahalliy guruhlar uchun o'zbek tili."
     },
     {
      "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+     "text": "4-hafta: sayt ishga tushdi — birinchi so'rovlar qayerdan keladi"
     },
     {
      "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
+     "text": "Yangi sayt qidiruvda birinchi kundanoq ko'rinmaydi. Shu sababli dastlabki haftalarda mehmonni saytga o'zingiz olib kelasiz."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
+       "t": "Instagram va Telegram profilingizga sayt havolasini qo'ying",
+       "d": "Suratga qiziqqan odam marshrut va narxni darhol topadi."
       },
       {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
+       "t": "Google Maps va Yandex Xaritalarda profil oching",
+       "d": "Xizmat hududi va sayt manzilini kiriting; sharhlar ham shu yerda to'planadi."
       },
       {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
+       "t": "Hamkorlarga havola yoki QR-kod bering",
+       "d": "Mehmon uylari va haydovchilar sizni tavsiya qilganda bitta manzil beradi."
       },
       {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Har bir so'rovga shu kunning o'zida javob bering",
+       "d": "Sayyoh bir nechta gidga yozadi va odatda birinchi bo'lib aniq javob berganini tanlaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Gid sayti qancha turadi va qachon kattaroq sayt kerak"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Yakka gid uchun vizitka sayt 4 mln so'mdan boshlanadi, muddati — 1–2 hafta. Boshqa variantlar [sayt narxlari jadvalida](/uz/narxlar) bor. Bir nechta gid, o'nlab marshrut va transport xizmati bo'lgan jamoaga korporativ sayt to'g'ri keladi: 8 mln so'mdan, 2–3 hafta. Marshrut va narxlarni dasturchisiz, o'zingiz o'zgartirmoqchi bo'lsangiz, boshqaruv paneli bilan variant 18 mln so'mdan turadi."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Gidlar saytida ko'p uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+       "t": "Yodgorliklar haqida ensiklopedik matn",
+       "d": "Registon tarixini mehmon Vikipediyadan o'qiydi; sizdan u ekskursiya qanday o'tishini bilmoqchi."
       },
       {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+       "t": "Narx yo'q yoki «kelishiladi» deb yozilgan",
+       "d": "Sayyoh byudjetini oldindan hisoblaydi va narxi ko'rinmagan gidning yonidan ko'pincha o'tib ketadi."
       },
       {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+       "t": "Sayt faqat bitta tilda",
+       "d": "Ekskursiyani ingliz tilida o'tkazib, saytni faqat rus tilida yuritish mehmonni eshik ortida qoldirish bilan barobar."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "text": "Sayt gid uchun nimani hal qilmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt mavsumni o'zgartirmaydi: qishda sayyoh kam bo'lsa, so'rov ham kam bo'ladi. Qidiruvda ko'tarilish bir necha oy vaqt oladi va aniq o'rinni hech kim kafolatlay olmaydi. Taqvimingizni bitta turoperator to'liq to'ldirib tursa va bu sizga ma'qul bo'lsa, sayt bilan shoshilmasangiz ham bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Gidlar sayt haqida ko'p beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Gid xizmati biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, ekskursiya bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Agregatorda profilim bor. Yana sayt nimaga kerak?",
+       "a": "Agregator har bir buyurtmadan komissiya oladi va mijoz ma'lumotlari unda qoladi. Sayt orqali kelgan mehmon sizga to'g'ridan-to'g'ri yozadi. Ikkalasini birga yuritgan ma'qul: agregator yangi mehmon olib keladi, sayt esa sizni ismingiz bo'yicha qidirganlarni va takroriy mijozlarni qabul qiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"Samarqand gid\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Gid uchun sayt qancha turadi?",
+       "a": "Innosoft Systems studiyasida vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta gidi va ko'p marshruti bor jamoaga korporativ sayt to'g'ri keladi: 8 mln so'mdan, muddati 2–3 hafta. Yakuniy narx sahifalar va tillar soniga bog'liq, konsultatsiya bepul."
       },
       {
-       "q": "Saytda ekskursiya bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, ekskursiya bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Saytni mavsum o'rtasida ishga tushirsam, kech bo'lmaydimi?",
+       "a": "Kech emas, lekin eng yaxshi vaqt — mavsumdan ikki-uch oy oldin. Sayyoh safarni oldindan rejalashtiradi, qidiruv tizimi ham yangi sahifalarni darhol ko'rsatmaydi. Mavsum o'rtasida ochilgan sayt avval Instagram va hamkorlar orqali kelgan mehmonlarga xizmat qiladi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Men ekskursiyadaman. So'rovlarga kim javob beradi?",
+       "a": "So'rovni forma qabul qiladi: mehmon «So'rovingiz qabul qilindi, bugun kechgacha javob beraman» degan xabarni ko'radi, Telegram bot esa arizani sizga yuboradi. Tanaffusda sana va narxni tasdiqlab yozasiz, uchrashuv joyi va to'lov shartlarini esa mehmon saytdan o'zi o'qiydi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Gid sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Vizitka sayt",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmati",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Gid xizmati uchun sayt",
-    "Gid xizmati sayt yasash",
-    "Gid xizmati veb-sayt",
-    "Samarqand gid",
-    "Gid xizmati SEO"
+    "gid uchun sayt",
+    "gid xizmati sayti",
+    "ekskursiya sayti yaratish",
+    "gidga vizitka sayt narxi",
+    "Samarqandda gid xizmati"
    ]
   },
   "ru": {
-   "title": "Зачем сайт гиду? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт гиду? Доверие клиентов, бронь экскурсий, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт гиду? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт гиду? Доверие клиентов, бронь экскурсий, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем гиду свой сайт?",
+   "excerpt": "Турист ищет гида за несколько недель до поездки. Сайт показывает ему маршруты, цены и свободные даты и принимает заявку, пока вы ведёте экскурсию.",
+   "metaTitle": "Зачем гиду сайт: план запуска за четыре недели",
+   "metaDescription": "Сайт гида показывает туристу маршруты, цены и свободные даты и принимает заявки напрямую. План запуска по неделям, состав страниц и цена: от 4 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт гиду? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Услуги гида» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «гид Самарканд» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт гиду и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем гиду свой сайт",
+   "lead": "За две-три недели до вылета в Самарканд турист бронирует отель и в тот же вечер начинает искать гида. Вы в это время ведёте группу по Регистану и не можете ответить на звонок. Профиль на агрегаторе у вас есть, но там вы — одна строка среди десятков других гидов. Ниже — что делает сайт гида и как запустить его за четыре недели.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен гиду, чтобы получать заказы напрямую, без комиссии агрегатора. Турист планирует поездку заранее: ищет гида в Google, сравнивает несколько вариантов и пишет тому, у кого сразу видны маршрут, цена и свободные даты. Сайт показывает именно эти три вещи и принимает заявку, пока вы на экскурсии. Частному гиду или небольшой команде большой портал не нужен — достаточно [сайта-визитки для гида](/ru/uslugi/sayt-vizitka). На нём есть страница каждой экскурсии, рассказ о вас, цены и форма заявки с выбором даты. В Innosoft Systems такой сайт стоит от 4 млн сум и готов за 1–2 недели. Вместе со сбором материалов и запуском от решения до работающего сайта проходит около четырёх недель."
     },
     {
      "k": "h2",
-     "text": "План статьи"
+     "text": "Где турист ищет гида и как его выбирает"
+    },
+    {
+     "k": "p",
+     "text": "Иностранный гость ищет на английском: «private guide in Samarkand», «Bukhara walking tour». Русскоязычный турист набирает «гид в Самарканде», местный клиент — «Samarqandda gid xizmati». В выдаче первыми чаще всего идут агрегаторы: TripAdvisor, GetYourGuide, Viator, Tripster. Рядом с ними — Google Maps и личные сайты гидов."
+    },
+    {
+     "k": "p",
+     "text": "Агрегатор приводит гостей, но берёт комиссию с каждого заказа и обычно ограничивает прямую переписку с туристом. Instagram хорош для фотографий, но по запросу «гид в Бухаре на 15 мая» вас там никто не найдёт. Сайт связывает оба канала: откуда бы гость ни пришёл, он пишет вам напрямую."
+    },
+    {
+     "k": "h2",
+     "text": "Неделя 1: превратите экскурсии в понятный продукт"
+    },
+    {
+     "k": "p",
+     "text": "Начинайте не с дизайна, а с того, что вы продаёте. «Экскурсия по Самарканду» — ещё не продукт. «Регистан, Биби-Ханым и Сиабский базар: пешая прогулка на 4 часа» — продукт. Выберите три-пять маршрутов и для каждого запишите четыре вещи."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Длительность и место старта",
+       "d": "Экскурсия начинается от отеля гостя или от условленной точки."
       },
       {
-       "t": "Бронь экскурсий — удобство для клиента"
+       "t": "Что включено в стоимость",
+       "d": "Входные билеты, транспорт и обед включены или оплачиваются отдельно."
       },
       {
-       "t": "Поиск в Google по запросу «гид Самарканд»"
+       "t": "Размер группы и язык",
+       "d": "Цена за человека или за всю группу, на каких языках вы ведёте маршрут."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Физическая нагрузка",
+       "d": "Сколько идти пешком и есть ли лестницы: именно об этом спрашивают гости постарше."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Неделя 2: фотографии, отзывы и документы"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Услуги гида» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Заказывая экскурсию, гость выбирает не памятник, а человека. Снимок Регистана из интернета бесполезен: он есть на каждом сайте. Вам нужны кадры, где вы стоите с группой и рассказываете. Отзывы не пишите сами: дайте ссылку на настоящие отзывы на TripAdvisor или в вашем профиле Google Maps. Если есть сертификат гида, подготовьте его фото."
     },
     {
      "k": "h2",
-     "text": "Бронь экскурсий — удобство для клиента"
+     "text": "Неделя 3: страницы сайта гида и интеграции"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «бронь экскурсий» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «гид Самарканд»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «гид Самарканд» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Бронь экскурсий», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Услуги гида», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, бронь экскурсий, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "На этой неделе идут дизайн и разработка, а вы утверждаете тексты и перевод. Сайт-визитка компактный, но для гида в нём обязательны четыре раздела."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Отдельная страница для каждой экскурсии",
+       "d": "По запросу «пешая экскурсия по Бухаре» поисковик может показать именно такую страницу."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Страница «Обо мне»",
+       "d": "Пишите её от первого лица: гость должен видеть, с кем проведёт целый день."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Таблица цен по размеру группы",
+       "d": "Надпись «цену уточняйте» отправляет гостя к следующему гиду."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Форма заявки с выбором даты",
+       "d": "По дате, числу человек, языку и названию отеля вы сразу даёте точное предложение."
       }
      ]
     },
     {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, бронь экскурсий или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «бронь экскурсий»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
+     "k": "p",
+     "text": "Гид весь день на маршруте и не может ответить на звонок. Поэтому рядом с формой нужна кнопка WhatsApp: иностранные туристы обычно пользуются не Telegram, а WhatsApp и электронной почтой. Telegram нужен вам самим: [Telegram-бот для заявок с сайта](/ru/uslugi/telegram-boty) присылает каждую заявку на телефон, и вы отвечаете в перерыве."
     },
     {
      "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+     "text": "Полезен и календарь занятых дней: гость видит, что 14 мая занято, и выбирает другую дату. Оплата через Payme, Click и Uzum удобна местным клиентам, а иностранный гость этими приложениями не пользуется. Корзина, личный кабинет и CRM частному гиду не нужны. Язык сайта — тот, на котором вы ведёте экскурсии: обычно английский и русский, для местных групп — узбекский."
     },
     {
      "k": "h2",
-     "text": "Что мы используем в 2026 году"
+     "text": "Неделя 4: сайт запущен — откуда придут первые заявки"
     },
     {
      "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
+     "text": "Новый сайт не появляется в поиске в первый же день. Поэтому в первые недели вы приводите гостей на сайт сами."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+       "t": "Поставьте ссылку на сайт в профилях Instagram и Telegram",
+       "d": "Человек, которого зацепила фотография, сразу найдёт маршрут и цену."
       },
       {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+       "t": "Заведите профиль в Google Maps и на Яндекс Картах",
+       "d": "Укажите зону работы и адрес сайта; здесь же будут копиться отзывы."
       },
       {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
+       "t": "Дайте партнёрам ссылку или QR-код",
+       "d": "Гостевым домам и водителям проще рекомендовать вас, когда есть один адрес."
       },
       {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Отвечайте на каждую заявку в тот же день",
+       "d": "Турист пишет нескольким гидам и обычно выбирает того, кто первым дал точный ответ."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Сколько стоит сайт гида и когда нужен сайт побольше"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Для частного гида сайт-визитка стоит от 4 млн сум, срок — 1–2 недели. Остальные варианты есть в [таблице цен на сайты](/ru/tseny). Команде из нескольких гидов с десятками маршрутов и собственным транспортом подойдёт корпоративный сайт: от 8 млн сум, 2–3 недели. Если хотите менять маршруты и цены сами, без программиста, версия с панелью управления стоит от 18 млн сум."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Типичные ошибки на сайтах гидов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Бесплатный первичный анализ и построчная смета"
+       "t": "Энциклопедический текст о памятниках",
+       "d": "Историю Регистана гость прочитает в Википедии; от вас он хочет узнать, как пройдёт экскурсия."
       },
       {
-       "t": "Решение на современных, документированных технологиях"
+       "t": "Цены нет или написано «по договорённости»",
+       "d": "Турист считает бюджет заранее и чаще всего проходит мимо гида, у которого цена не указана."
       },
       {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
+       "t": "Сайт только на одном языке",
+       "d": "Водить экскурсии на английском, а сайт вести только на русском — значит оставить гостя за дверью."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "text": "Чего сайт для гида не решит"
+    },
+    {
+     "k": "p",
+     "text": "Сайт не меняет сезон: если зимой туристов мало, заявок тоже мало. Продвижение в поиске занимает несколько месяцев, и конкретное место в выдаче никто гарантировать не может. Если ваш календарь полностью заполняет один туроператор и вас это устраивает, с сайтом можно не спешить."
+    },
+    {
+     "k": "h2",
+     "text": "Вопросы, которые гиды задают о сайте"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт гиду?",
-       "a": "Цена зависит от числа страниц, функции «бронь экскурсий» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "У меня есть профиль на агрегаторе. Зачем ещё сайт?",
+       "a": "Агрегатор берёт комиссию с каждого заказа, и данные клиента остаются у него. Гость, пришедший через сайт, пишет вам напрямую. Лучше вести оба канала: агрегатор приводит новых гостей, а сайт принимает тех, кто ищет вас по имени, и повторных клиентов."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «гид Самарканд» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для гида?",
+       "a": "В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Команде из нескольких гидов с большим числом маршрутов подойдёт корпоративный сайт: от 8 млн сум, срок 2–3 недели. Итоговая цена зависит от числа страниц и языков; консультация бесплатная."
       },
       {
-       "q": "Будет ли на сайте «бронь экскурсий»?",
-       "a": "Да, мы подключим «бронь экскурсий» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Не поздно ли запускать сайт в разгар сезона?",
+       "a": "Не поздно, но лучшее время — за два-три месяца до сезона. Турист планирует поездку заранее, а поисковик не показывает новые страницы сразу. Сайт, запущенный в середине сезона, сначала работает на гостей из Instagram и от партнёров."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Я на экскурсии. Кто ответит на заявки?",
+       "a": "Заявку принимает форма: гость видит сообщение «Заявка получена, отвечу сегодня до вечера», а Telegram-бот пересылает её вам. В перерыве вы подтверждаете дату и цену, а место встречи и условия оплаты гость читает на сайте сам."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта гида",
+     "items": [
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт гиду",
-    "создание сайта гиду",
-    "Услуги гида сайт",
-    "гид Самарканд",
-    "SEO гиду"
+    "сайт для гида",
+    "зачем гиду сайт",
+    "сайт экскурсовода",
+    "сайт-визитка для гида цена",
+    "создать сайт экскурсий"
    ]
   },
   "en": {
    "title": "Why does a tour guide need a website?",
-   "excerpt": "Why does a tour guide need a website? Customer trust, tour booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a tour guide need a website?",
-   "metaDescription": "Why does a tour guide need a website? Customer trust, tour booking, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "Travellers look for a guide weeks before the trip. A website shows them your routes, prices and free dates and takes the request while you are out on a tour.",
+   "metaTitle": "Why a tour guide needs a website: a 4-week launch plan",
+   "metaDescription": "A guide's website shows travellers routes, prices and free dates and takes requests directly. A week-by-week launch plan, pages and cost: from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a tour guide need a website?",
-   "lead": "Owners of a tour guide often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"Samarkand tour guide\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a tour guide and why it is essential today.",
+   "coverAlt": "Article cover: Why does a tour guide need a website",
+   "lead": "A traveller books a hotel in Samarkand two or three weeks before the flight and starts looking for a guide that same evening. At that moment you are leading a group through the Registan and cannot pick up the phone. On an aggregator you are one line among dozens. Here is what your own website does and how to launch it in four weeks.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A tour guide needs a website to take bookings directly, without an aggregator's commission. Travellers plan ahead: they search Google for a guide, compare a few options and write to the one whose route, price and free dates are visible at once. A website shows these three things and accepts the request while you are out on a tour. A private guide or a small team does not need a large portal; [a business-card website for a guide](/en/services/business-card-websites) is enough: a page for each tour, a page about you, prices and a request form with a date picker. At Innosoft Systems such a site starts from 4 million UZS and takes 1–2 weeks to build. Counting the time to gather materials and launch, allow about four weeks from the decision to a working site."
     },
     {
      "k": "h2",
-     "text": "Article outline"
+     "text": "Where travellers look for a guide and how they choose"
+    },
+    {
+     "k": "p",
+     "text": "A foreign visitor searches in English: \"private guide in Samarkand\", \"Bukhara walking tour\". Russian speakers type \"gid v Samarkande\" (a guide in Samarkand), and locals search in Uzbek: \"Samarqandda gid xizmati\". The top results are usually aggregators such as TripAdvisor, GetYourGuide, Viator and Tripster, followed by Google Maps and guides' own sites."
+    },
+    {
+     "k": "p",
+     "text": "An aggregator brings guests, but it takes a commission on every booking and usually limits direct contact with the traveller. Instagram is good for photos, yet nobody finds you there with a query like \"guide in Bukhara on 15 May\". A website ties the two together: wherever guests come from, they write to you directly."
+    },
+    {
+     "k": "h2",
+     "text": "Week 1: turn your tours into a clear product"
+    },
+    {
+     "k": "p",
+     "text": "Start with what you sell, not with design. \"A tour of Samarkand\" is not yet a product. \"Registan, Bibi-Khanym and Siab Bazaar: a four-hour walking tour\" is. Pick three to five routes and write down four things for each."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Duration and starting point",
+       "d": "From the guest's hotel or from an agreed meeting place."
       },
       {
-       "t": "Tour booking — convenience for the client"
+       "t": "What is included",
+       "d": "Entrance tickets, transport and lunch: included or paid separately."
       },
       {
-       "t": "Being found on Google for \"Samarkand tour guide\""
+       "t": "Group size and language",
+       "d": "Price per person or per group, and the languages you lead the tour in."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Physical effort",
+       "d": "How much walking and how many stairs: older guests ask about exactly this."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Week 2: photos, reviews and documents"
     },
     {
      "k": "p",
-     "text": "Before choosing a tour guide, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "A guest who books a tour chooses a person, not a monument. A stock photo of the Registan is useless: every site has it. You need shots of you with a group, telling a story. Do not write reviews yourself: link to your real ones on TripAdvisor or your Google Maps profile. If you hold a guide certificate, prepare a photo of it."
     },
     {
      "k": "h2",
-     "text": "Tour booking — convenience for the client"
+     "text": "Week 3: the pages of a guide's website and its integrations"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"tour booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"Samarkand tour guide\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"Samarkand tour guide\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Tour booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a tour guide that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, tour booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "This week is for design and development; you approve the texts and the translation. A business-card site is compact, but a guide's site needs four sections."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "A separate page for each tour",
+       "d": "This is exactly the page a search engine can show for \"Bukhara walking tour\"."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "An \"About me\" page",
+       "d": "Write it in the first person: guests should see who they will spend the whole day with."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "A price table by group size",
+       "d": "\"Price on request\" sends the guest to the next guide."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "A request form with a date picker",
+       "d": "With the date, group size, language and hotel name you can send an exact offer at once."
       }
      ]
     },
     {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, tour booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add tour booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
+     "k": "p",
+     "text": "A guide is on a route all day and cannot answer calls. So put a WhatsApp button next to the form: foreign travellers usually use WhatsApp and email, not Telegram. Telegram is for you: [a Telegram bot for website requests](/en/services/telegram-bots) sends every request to your phone, and you reply during a break."
     },
     {
      "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+     "text": "A calendar of busy days helps too: a guest sees that 14 May is taken and picks another date. Payme, Click and Uzum suit local customers, while foreign guests do not use these apps. A solo guide needs no cart, customer account or CRM. The site speaks the languages you guide in: usually English and Russian, plus Uzbek for local groups."
     },
     {
      "k": "h2",
-     "text": "What we use in 2026"
+     "text": "Week 4: the site is live — where the first requests come from"
     },
     {
      "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
+     "text": "A new site does not appear in search on day one, so in the first weeks you bring guests to it yourself."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+       "t": "Put the site link in your Instagram and Telegram profiles",
+       "d": "Someone who liked a photo finds the route and the price at once."
       },
       {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+       "t": "Create a profile on Google Maps and Yandex Maps",
+       "d": "Add your service area and site address; reviews will also build up here."
       },
       {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
+       "t": "Give partners a link or a QR code",
+       "d": "Guest houses and drivers recommend you more readily with one address to share."
       },
       {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Answer every request the same day",
+       "d": "A traveller writes to several guides and usually picks the first precise answer."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "How much a guide's website costs and when a bigger site is justified"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "For a private guide a business-card site starts from 4 million UZS and takes 1–2 weeks. The other options are in the [website price table](/en/pricing). A team of several guides with dozens of routes and its own transport needs a corporate site: from 8 million UZS, 2–3 weeks. To change routes and prices yourself, without a developer, choose the version with an admin panel, from 18 million UZS."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "Typical mistakes on tour guides' websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A free initial analysis and a line-by-line estimate"
+       "t": "Encyclopaedia text about monuments",
+       "d": "Guests can read the Registan's history on Wikipedia; from you they want to know how the tour will go."
       },
       {
-       "t": "A solution built on modern, well-documented technology"
+       "t": "No price, or \"by arrangement\"",
+       "d": "Travellers budget in advance and usually pass over a guide who shows no price."
       },
       {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
+       "t": "A site in one language only",
+       "d": "Leading tours in English while the site is only in Russian leaves the guest outside the door."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Frequently asked questions"
+     "text": "What a website will not fix for a guide"
+    },
+    {
+     "k": "p",
+     "text": "A site does not change the season: if there are few tourists in winter, there are few requests. Moving up in search takes several months, and nobody can guarantee a particular position. If one tour operator fills your whole calendar and that suits you, there is no rush."
+    },
+    {
+     "k": "h2",
+     "text": "Questions guides ask about a website"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a tour guide cost?",
-       "a": "The price depends on the number of pages, the \"tour booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "I already have an aggregator profile. Why a website as well?",
+       "a": "An aggregator takes a commission on every booking and keeps the customer's details. A guest who comes through your site writes to you directly. Run both channels: the aggregator brings new guests, and the site receives returning clients and people who search for you by name."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"Samarkand tour guide\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a website for a guide cost?",
+       "a": "At Innosoft Systems a business-card site starts from 4 million UZS and is ready in 1–2 weeks. A team of several guides with many routes needs a corporate site: from 8 million UZS, 2–3 weeks. The final price depends on the number of pages and languages, and the consultation is free."
       },
       {
-       "q": "Will the site have tour booking?",
-       "a": "Yes, we add tour booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Is it too late to launch in the middle of the season?",
+       "a": "No, but the best time is two or three months before the season. Travellers plan ahead, and a search engine does not show new pages straight away. A site launched mid-season first serves guests who come from Instagram and from partners."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "I am out on a tour. Who answers the requests?",
+       "a": "The form takes the request: the guest sees a message such as \"Request received, I will reply by this evening\", and a Telegram bot forwards it to you. During a break you confirm the date and price, while guests read about the meeting point and payment terms on the site."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a guide's website",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a tour guide",
-    "tour guide website",
-    "Samarkand tour guide",
-    "tour guide SEO",
-    "tour guide online"
+    "tour guide website Uzbekistan",
+    "private guide website cost",
+    "how tourists find a guide in Samarkand",
+    "tour guide booking request form"
    ]
   }
  }

@@ -6,799 +6,584 @@
   "en": "why-travel-agency-needs-a-website"
  },
  "date": "2026-03-27",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "korporativ-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Sayohat agentligi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Sayohat agentligi uchun veb-sayt nega zarur? Mijoz ishonchi, turlar katalogi va bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Sayohat agentligi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Sayohat agentligi uchun veb-sayt nega zarur? Mijoz ishonchi, turlar katalogi va bron, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Sayohat agentligiga nega veb-sayt kerak?",
+   "excerpt": "Turagentlik saytlari ko'pincha eskirgan «qaynoq turlar» va tarkibi yozilmagan narxlar tufayli ariza keltirmaydi. Xatolar, to'g'ri tuzilma, integratsiyalar va narx haqida.",
+   "metaTitle": "Sayohat agentligiga nega sayt kerak: xatolar va narx",
+   "metaDescription": "Sayohat agentligi sayti nega ariza keltirmaydi va uni qanday tuzish kerak: yo'nalish sahifalari, tur kartochkasi, ariza formasi. Narx 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Sayohat agentligi biznesiga nega veb-sayt kerak?",
-   "lead": "Sayohat agentligi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"turlar Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Sayohat agentligi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Sayohat agentligiga nega veb-sayt kerak",
+   "lead": "Mijoz Antaliyaga tur so'rab bir vaqtda uch-to'rtta agentlikka yozadi va birinchi bo'lib aniq narx aytganidan sotib oladi. Menejeringiz esa bu paytda Instagram direktida o'ninchi marta «necha kishi, qaysi sanaga» deb so'rayapti. Sayt bu javoblarni mijozdan oldindan olib bera oladi — agar to'g'ri qurilgan bo'lsa. Ko'p turagentlik saytlari esa bir xil xatolar tufayli bitta ham ariza keltirmaydi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Sayohat agentligiga sayt uchta ish uchun kerak: qidiruvdan «Dubayga tur narxi» deb kelgan odamni ushlab qolish, undan sayohat sanasi, kishilar soni va byudjetni menejer so'ramasdan oldin olish hamda agentlik haqiqatan mavjud ekanini ko'rsatish. Ko'pchilik agentliklarga onlayn do'kon emas, [sayohat agentligi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir yo'nalishga alohida sahifa, tur kartochkalari, batafsil ariza formasi va ofis ma'lumotlari. Tur narxi har kuni o'zgargani uchun admin panel kerak: menejer «qaynoq turlar»ni o'zi yangilab turadi. Innosoft Systems jamoasida korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi, admin panelli variant esa 18 mln so'mdan boshlanadi. Sayt menejerning o'rnini bosmaydi: paket turni odamlar baribir suhbatdan keyin sotib oladi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Turagentlik saytlari nega ariza keltirmaydi: beshta odatiy xato"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Eskirgan «qaynoq turlar»",
+       "d": "O'tgan oyning narxi va sanasi turgan sahifadan qo'ng'iroq qilgan mijoz boshqa summani eshitadi va ishonmay qo'yadi."
+      },
+      {
+       "t": "Tarkibi yozilmagan narx",
+       "d": "Parvoz, transfer, ovqatlanish, sug'urta va viza narxga kirish-kirmasligi yozilmasa, mijoz sizni arzonroq ko'ringan e'lon bilan solishtiradi."
+      },
+      {
+       "t": "Faqat ism va telefon so'raydigan forma",
+       "d": "Menejer baribir hammasini qaytadan so'raydi, mijoz esa bu orada boshqa agentlikdan javob oladi."
+      },
+      {
+       "t": "Hamma mamlakat bitta sahifada",
+       "d": "«Misrga tur» deb qidirgan odamga ko'rsatadigan alohida sahifangiz yo'q."
+      },
+      {
+       "t": "Agentlikning o'zi haqida hech narsa yo'q",
+       "d": "Fotobankdagi plyajlar bor, ofis manzili, jamoa va hujjatlar yo'q; bunday saytga oldindan to'lov qilishga hech kim rozi bo'lmaydi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Mijoz turni qanday qidiradi va agentlikni nimaga qarab tanlaydi"
     },
     {
      "k": "p",
-     "text": "Sayohat agentligi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Ta'til rejalashtirayotgan oila avval Instagram va Telegram kanallarda narxlarga qaraydi, keyin qidiruvga yozadi: «Antaliyaga tur narxi», «Dubayga tur Toshkentdan», «Misrga qaynoq turlar». Rus tilida ham xuddi shunday so'raladi. Bir nechta agentlikka bir xil xabar yuboriladi; kim tez va aniq javob bersa, suhbat o'sha bilan davom etadi. To'lovdan oldin mijoz ofisni Google Maps, Yandex Maps yoki 2GIS orqali tekshiradi va sharhlarni o'qiydi. O'zbekiston bo'ylab tur izlayotgan chet ellik sayyoh esa Google qidiruvida ingliz tilida yozadi."
+    },
+    {
+     "k": "h2",
+     "text": "Yo'nalish sahifasi: Turkiya, Misr, BAA — har biriga alohida"
+    },
+    {
+     "k": "p",
+     "text": "Har bir mamlakat yoki kurort uchun bitta sahifa oching. Unda mijoz so'ramasdan oldin bilmoqchi bo'lgan narsalar turadi: mavsum qachon, Toshkentdan to'g'ridan-to'g'ri reys bormi, viza kerakmi, bolali oilaga qaysi hudud qulay, narxlar taxminan qanchadan boshlanadi. Sahifaning pastida shu yo'nalishdagi dolzarb turlar va ariza tugmasi turadi. Qidiruvda aynan shunday sahifalar ko'rinadi; ularni yuqoriroqqa chiqarish alohida ish bo'lib, u bilan [SEO xizmati](/uz/xizmatlar/seo-xizmatlar) shug'ullanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Tur kartochkasi: narx yonida nimalar yozilishi shart"
+    },
+    {
+     "k": "p",
+     "text": "Tur kartochkasida menejeringiz eng ko'p takrorlaydigan javob yozib qo'yiladi. Unda uchish shahri va sanasi, kechalar soni, mehmonxona nomi va yulduzlari, ovqatlanish turi, narx necha kishi uchun hisoblangani va unga nimalar kirishi ko'rsatiladi. Narxni so'mda ko'rsating; tur narxi valyuta kursiga bog'liq bo'lsa, u qaysi sana uchun hisoblanganini yozing. Har bir kartochkada narx qaysi sanada tekshirilgani yozilsin: mijoz ma'lumot yangi ekanini ko'radi, menejer esa eskirganini darhol payqaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Qaynoq turni Telegram kanalga joylagan menejer uni saytga ham qo'shsin. Admin panelda bu bir daqiqalik ish, aks holda sayt ikki haftada eskiradi."
     },
     {
      "k": "h2",
-     "text": "Turlar katalogi va bron — mijoz uchun qulaylik"
+     "text": "Ariza formasi menejerning vaqtini qanday tejaydi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi turlar katalogi va bron imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Yaxshi forma mijozdan suhbatning birinchi besh daqiqasida so'raladigan narsalarni oladi: qayerga, qaysi sanalarda, necha kecha, nechta katta va nechta bola (yoshi bilan), taxminiy byudjet. Ariza [Telegram bot orqali menejerlar guruhiga](/uz/xizmatlar/telegram-botlar) tushadi va unga kim birinchi javob bergani ko'rinib turadi. Menejer mijozga salomlashish bilan emas, tayyor ikki-uch variant bilan yozadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"turlar Toshkent\" bo'yicha topilish"
+     "text": "To'lov, CRM va tur qidiruvi: turagentlikka qaysi integratsiya kerak"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Payme, Click yoki Uzum orqali oldindan to'lov",
+       "d": "Menejer turni tasdiqlagach, mijozga to'lov havolasi yuboriladi va ofisga kelish shart bo'lmaydi."
+      },
+      {
+       "t": "CRM",
+       "d": "Uch va undan ortiq menejer ishlaganda kerak bo'ladi: kim qaysi mijoz bilan gaplashgani va qaysi ariza javobsiz qolgani ko'rinadi."
+      },
+      {
+       "t": "Turoperatorning qidiruv moduli",
+       "d": "Hamkor turoperatoringiz bunday modul bersa, mijoz narxlarni saytning o'zida ko'radi; bermasa, qo'lda yangilanadigan kartochkalar yetadi."
+      },
+      {
+       "t": "Xarita va messenjer tugmalari",
+       "d": "Ofis nuqtasi va bir bosishda Telegram orqali yozish imkoni."
+      }
+     ]
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"turlar Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
+     "text": "Savat ortiqcha: narxi har kuni o'zgaradigan paket turni savatga solib sotib bo'lmaydi. Ombor hisobi va 1C ham bu yerda kerak emas."
     },
     {
      "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
+     "h": "Turagentlik sayti uchun xizmatlar",
      "items": [
       {
-       "label": "Bepul konsultatsiya olish",
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "CRM tizimlar",
+       "href": "/uz/xizmatlar/crm-tizimlar"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Sayohat agentligi sayti qancha turadi"
+    },
+    {
+     "k": "p",
+     "text": "Turagentlik uchun korporativ saytni Innosoft Systems 8 mln so'mdan boshlab, 2–3 haftada tayyorlaydi. Turlarni har kuni yangilashingiz kerak bo'lgani uchun amalda 18 mln so'mdan boshlanadigan admin panelli variant ko'proq mos keladi. Bitta mavsumiy yo'nalishni reklama qilmoqchi bo'lsangiz, 4 mln so'mdan boshlanadigan landing yetadi, u 1–2 haftada chiqadi. Onlayn do'kon (15 mln so'mdan, 3–4 hafta) faqat narxi qat'iy mahsulot sotsangiz o'zini oqlaydi: sanasi va o'rinlar soni belgilangan guruh turlari, ekskursiyalar, chiptalar. Yakuniy narx yo'nalishlar soni, tillar va integratsiyalarga bog'liq."
+    },
+    {
+     "k": "h2",
+     "text": "Sayt sayohat agentligi uchun nimani qila olmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt arizani olib keladi, lekin unga javob bermaydi. Arizaga bir necha soatdan keyin javob beradigan agentlikda sayt ham, reklama ham pulni havoga sovuradi: mijoz bu vaqtda turni boshqa joydan olib bo'lgan bo'ladi. Shuning uchun saytdan oldin arizaga kim va qancha vaqt ichida javob berishini hal qiling. Faqat doimiy mijozlaringizga va ularning tanishlariga sotsangiz, yangi oqimga esa menejer yetmasa, hozircha ofis manzili va yo'nalishlar yozilgan sodda sayt bilan cheklaning."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Sayohat agentligi sayti qancha turadi?",
+       "a": "Turagentlik uchun korporativ sayt Innosoft Systems jamoasida 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Turlarni o'zingiz yangilaydigan admin panelli variant 18 mln so'mdan boshlanadi. Aniq narx yo'nalishlar soni, tillar va integratsiyalarga bog'liq; taklif bepul konsultatsiyadan keyin bir kun ichida beriladi."
+      },
+      {
+       "q": "Instagram va Telegram kanalimiz bor, turagentlikka sayt nimaga kerak?",
+       "a": "Kanal va Instagram sizni allaqachon kuzatayotganlarga bugungi narxni ko'rsatadi. «Misrga tur narxi» deb qidirgan yangi odam esa qidiruv natijalarida saytlarni ko'radi. Kanaldagi post bir kunda pastga tushib ketadi, saytdagi yo'nalish sahifasi esa yil bo'yi ariza yig'adi. Har bir postdan saytdagi tur kartochkasiga havola bering."
+      },
+      {
+       "q": "Saytda turni onlayn sotib olish imkoni bo'lishi kerakmi?",
+       "a": "Paket turlar uchun odatda yo'q: narx va o'rinlar turoperatorda har kuni o'zgaradi, mijoz esa baribir menejer bilan gaplashmoqchi bo'ladi. Amaliy yechim — ariza, menejer tasdig'i va Payme, Click yoki Uzum orqali to'lov havolasi. Sanasi va narxi qat'iy guruh turlari yoki ekskursiyalarni esa to'g'ridan-to'g'ri saytda sotsa bo'ladi."
+      },
+      {
+       "q": "Turagentlik sayti nechta tilda bo'lishi kerak?",
+       "a": "Chet elga tur sotsangiz, o'zbek va rus tillarida: mijozlar ikkala tilda ham qidiradi. Chet ellik sayyohlarga O'zbekiston bo'ylab tur sotsangiz, inglizcha versiya shart va u alohida matn bilan yoziladi. Xorijlik mehmonni viza, transfer va marshrut qiziqtiradi, Antaliya mehmonxonalari emas."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Narxlar va loyihalar",
+     "items": [
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bajarilgan loyihalar",
+       "href": "/uz/loyihalar"
+      },
+      {
+       "label": "Bepul konsultatsiyaga yozilish",
        "href": "/uz/aloqa"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Turlar katalogi va bron, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Sayohat agentligi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, turlar katalogi va bron, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Sayohat agentligi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, turlar katalogi va bron yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga turlar katalogi va bron imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Sayohat agentligi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, turlar katalogi va bron va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
-      },
-      {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"turlar Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
-      },
-      {
-       "q": "Saytda turlar katalogi va bron imkoniyati bo'ladimi?",
-       "a": "Ha, turlar katalogi va bron imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
     }
    ],
    "keywords": [
-    "Sayohat agentligi uchun sayt",
-    "Sayohat agentligi sayt yasash",
-    "Sayohat agentligi veb-sayt",
-    "turlar Toshkent",
-    "Sayohat agentligi SEO"
+    "sayohat agentligi uchun sayt",
+    "turagentlik sayti narxi",
+    "turfirma uchun sayt yaratish",
+    "turistik sayt buyurtma qilish",
+    "turagentlik uchun Telegram bot"
    ]
   },
   "ru": {
-   "title": "Зачем сайт турагентству? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт турагентству? Доверие клиентов, каталог туров и бронь, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт турагентству? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт турагентству? Доверие клиентов, каталог туров и бронь, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем турагентству сайт?",
+   "excerpt": "Сайты турагентств часто не приносят заявок из-за устаревших горящих туров и цен без состава. Разбираем ошибки, правильную структуру, интеграции и стоимость.",
+   "metaTitle": "Зачем сайт турагентству: ошибки, структура и цена",
+   "metaDescription": "Почему сайт турагентства не приносит заявок и как его построить: страницы направлений, карточка тура, форма заявки. Цена от 8 млн сум, срок 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт турагентству? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Туристическое агентство» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «туры Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт турагентству и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем турагентству сайт",
+   "lead": "Клиент пишет про тур в Анталью сразу в три-четыре агентства и покупает у того, кто первым назвал точную цену. Ваш менеджер в это время в десятый раз спрашивает в директе Instagram: «Сколько человек и на какие даты?» Сайт может получить эти ответы от клиента заранее — если он построен правильно. Но многие сайты турагентств из-за одних и тех же ошибок не приносят ни одной заявки.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен турагентству для трёх задач: удержать человека, который пришёл из поиска с запросом «тур в Дубай цена», получить от него даты, число туристов и бюджет ещё до разговора с менеджером и показать, что агентство существует на самом деле. Большинству агентств подходит не интернет-магазин, а [корпоративный сайт турагентства](/ru/uslugi/korporativnye-sayty): отдельная страница на каждое направление, карточки туров, подробная форма заявки и данные об офисе. Цены на туры меняются каждый день, поэтому нужна админ-панель: менеджер сам обновляет горящие туры. В Innosoft Systems корпоративный сайт стоит от 8 млн сум и готов за 2–3 недели, вариант с админ-панелью — от 18 млн сум. Менеджера сайт не заменяет: пакетный тур всё равно покупают после разговора."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Почему сайты турагентств не приносят заявок: пять типичных ошибок"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Устаревшие горящие туры",
+       "d": "Клиент звонит со страницы, где висят цена и дата прошлого месяца, слышит другую сумму и перестаёт верить."
+      },
+      {
+       "t": "Цена без состава",
+       "d": "Если не написано, входят ли перелёт, трансфер, питание, страховка и виза, вас сравнивают с объявлением, которое выглядит дешевле."
+      },
+      {
+       "t": "Форма, где спрашивают только имя и телефон",
+       "d": "Менеджер всё равно выясняет всё заново, а клиент за это время получает ответ от другого агентства."
+      },
+      {
+       "t": "Все страны на одной странице",
+       "d": "Человеку, который ищет «тур в Египет», вам нечего показать: отдельной страницы нет."
+      },
+      {
+       "t": "Ничего о самом агентстве",
+       "d": "Пляжи из фотобанка есть, а адреса офиса, команды и документов нет; на таком сайте никто не согласится на предоплату."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Как клиент ищет тур и по каким признакам выбирает агентство"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Туристическое агентство» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Семья, которая планирует отпуск, сначала смотрит цены в Instagram и Telegram-каналах, потом пишет в поиске: «туры в Турцию из Ташкента», «тур в Дубай цена», «горящие туры в Египет». Те же запросы вводят и на узбекском. Одно и то же сообщение уходит в несколько агентств; разговор продолжают с тем, кто ответил быстро и точно. Перед оплатой клиент проверяет офис в Google Maps, Яндекс Картах или 2GIS и читает отзывы. А иностранный турист, который ищет тур по Узбекистану, пишет запрос в Google на английском."
+    },
+    {
+     "k": "h2",
+     "text": "Страница направления: Турция, Египет, ОАЭ — у каждого своя"
+    },
+    {
+     "k": "p",
+     "text": "Сделайте по странице на каждую страну или курорт. На ней есть всё, что клиент хочет узнать ещё до первого вопроса: когда сезон, есть ли прямой рейс из Ташкента, нужна ли виза, какой район удобен семье с детьми, от какой суммы начинаются цены. Ниже идут актуальные туры по этому направлению и кнопка заявки. В поиске показываются именно такие страницы; поднять их выше — отдельная работа, для неё нужно [SEO-продвижение сайта](/ru/uslugi/seo-uslugi)."
+    },
+    {
+     "k": "h2",
+     "text": "Карточка тура: что обязательно написать рядом с ценой"
+    },
+    {
+     "k": "p",
+     "text": "Карточка тура — это записанный ответ, который ваш менеджер повторяет чаще всего. В ней указывают город и дату вылета, число ночей, название и категорию отеля, тип питания, на сколько человек рассчитана цена и что в неё входит. Цену указывайте в сумах; если стоимость тура зависит от курса валюты, напишите, на какую дату она рассчитана. В каждой карточке должна стоять дата проверки цены: клиент видит, что информация свежая, а менеджер сразу замечает устаревшую."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Менеджер, который выложил горящий тур в Telegram-канал, пусть сразу добавит его и на сайт. В админ-панели это минута работы, иначе сайт устареет за две недели."
     },
     {
      "k": "h2",
-     "text": "Каталог туров и бронь — удобство для клиента"
+     "text": "Как форма заявки экономит время менеджера"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог туров и бронь» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Хорошая форма берёт у клиента то, о чём спрашивают в первые пять минут разговора: куда, на какие даты, на сколько ночей, сколько взрослых и детей (с возрастом), примерный бюджет. Заявка попадает [через Telegram-бота в группу менеджеров](/ru/uslugi/telegram-boty), и видно, кто ответил на неё первым. Менеджер начинает переписку не с приветствия, а с двух-трёх готовых вариантов."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «туры Ташкент»"
+     "text": "Оплата, CRM и поиск туров: какие интеграции нужны турагентству"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Предоплата через Payme, Click или Uzum",
+       "d": "Когда менеджер подтвердил тур, клиенту отправляют ссылку на оплату, и ехать в офис необязательно."
+      },
+      {
+       "t": "CRM",
+       "d": "Нужна, если менеджеров трое и больше: видно, кто с каким клиентом говорил и какая заявка осталась без ответа."
+      },
+      {
+       "t": "Модуль поиска туров от туроператора",
+       "d": "Если ваш туроператор даёт такой модуль, клиент видит цены прямо на сайте; если нет, хватит карточек, которые обновляют вручную."
+      },
+      {
+       "t": "Карта и кнопки мессенджеров",
+       "d": "Точка офиса и возможность написать в Telegram в одно нажатие."
+      }
+     ]
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «туры Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
+     "text": "Корзина лишняя: пакетный тур, цена которого меняется каждый день, через корзину не продать. Складской учёт и 1С здесь тоже не нужны."
     },
     {
      "k": "links",
-     "h": "Начнём ваш проект сегодня?",
+     "h": "Услуги для сайта турагентства",
      "items": [
       {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "CRM-системы",
+       "href": "/ru/uslugi/crm-sistemy"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Сколько стоит сайт турагентства"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог туров и бронь», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Для турагентства Innosoft Systems делает корпоративный сайт от 8 млн сум за 2–3 недели. Туры придётся обновлять каждый день, поэтому на практике лучше подходит вариант с админ-панелью от 18 млн сум. Если вы рекламируете одно сезонное направление, хватит лендинга от 4 млн сум; он будет готов за 1–2 недели. Интернет-магазин (от 15 млн сум, 3–4 недели) оправдан, только если вы продаёте продукт с твёрдой ценой: групповые туры с фиксированной датой и числом мест, экскурсии, билеты. Итоговая цена зависит от числа направлений, языков и интеграций."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Чего сайт не сделает за турагентство"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Туристическое агентство», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог туров и бронь, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог туров и бронь или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог туров и бронь»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт приводит заявку, но не отвечает на неё. В агентстве, где на заявку отвечают через несколько часов, и сайт, и реклама — деньги на ветер: клиент за это время уже купил тур в другом месте. Поэтому до запуска сайта решите, кто и за какое время отвечает на заявку. Если вы продаёте только постоянным клиентам и их знакомым, а на новый поток менеджеров не хватает, пока ограничьтесь простым сайтом с адресом офиса и списком направлений."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт турагентству?",
-       "a": "Цена зависит от числа страниц, функции «каталог туров и бронь» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для турагентства?",
+       "a": "Корпоративный сайт для турагентства в Innosoft Systems стоит от 8 млн сум и готов за 2–3 недели. Вариант с админ-панелью, где вы сами обновляете туры, — от 18 млн сум. Точная цена зависит от числа направлений, языков и интеграций; предложение вы получите в течение дня после бесплатной консультации."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «туры Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У нас есть Instagram и Telegram-канал, зачем турагентству сайт?",
+       "a": "Канал и Instagram показывают сегодняшнюю цену тем, кто на вас уже подписан. А новый человек, который ищет «тур в Египет цена», видит в результатах поиска сайты. Пост в канале за день уходит вниз, а страница направления на сайте собирает заявки весь год. Ставьте в каждом посте ссылку на карточку тура."
       },
       {
-       "q": "Будет ли на сайте «каталог туров и бронь»?",
-       "a": "Да, мы подключим «каталог туров и бронь» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужна ли на сайте онлайн-покупка тура?",
+       "a": "Для пакетных туров обычно нет: цены и места у туроператора меняются каждый день, а клиент всё равно хочет поговорить с менеджером. Рабочая схема — заявка, подтверждение менеджера и ссылка на оплату через Payme, Click или Uzum. А групповые туры и экскурсии с фиксированными датой и ценой можно продавать прямо на сайте."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "На скольких языках делать сайт турагентства?",
+       "a": "Если вы продаёте туры за границу — на узбекском и русском: клиенты ищут на обоих языках. Если продаёте иностранцам туры по Узбекистану, английская версия обязательна, и её пишут отдельным текстом. Иностранного гостя интересуют виза, трансфер и маршрут, а не отели Антальи."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "Цены и проекты",
+     "items": [
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Выполненные проекты",
+       "href": "/ru/proekty"
+      },
+      {
+       "label": "Записаться на бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт турагентству",
-    "создание сайта турагентству",
-    "Туристическое агентство сайт",
-    "туры Ташкент",
-    "SEO турагентству"
+    "сайт для турагентства",
+    "создание сайта турфирмы",
+    "сайт турагентства цена",
+    "заказать туристический сайт Ташкент",
+    "Telegram-бот для турагентства"
    ]
   },
   "en": {
    "title": "Why does a travel agency need a website?",
-   "excerpt": "Why does a travel agency need a website? Customer trust, tour catalog and booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a travel agency need a website?",
-   "metaDescription": "Why does a travel agency need a website? Customer trust, tour catalog and booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "Travel agency websites often bring no requests because of outdated last-minute deals and prices with no breakdown. The mistakes, the right structure, integrations and cost.",
+   "metaTitle": "Why a travel agency needs a website: mistakes and cost",
+   "metaDescription": "Why a travel agency website brings no requests and how to build it: destination pages, tour cards, a detailed request form. From 8 million UZS, 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a travel agency need a website?",
-   "lead": "Owners of a travel agency often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"travel agency Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a travel agency and why it is essential today.",
+   "coverAlt": "Article cover: Why does a travel agency need a website",
+   "lead": "A client asks three or four agencies about a tour to Antalya at once and buys from the first to name an exact price. Meanwhile your manager is asking in Instagram messages, for the tenth time today, how many people and which dates. A properly built website collects those answers in advance. Yet many travel agency sites bring no requests at all, for the same few reasons.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A travel agency needs a website for three jobs: to keep the person who arrived from a search for a tour to Dubai, to get their dates, number of travellers and budget before a manager has to ask, and to show that the agency really exists. Most agencies need not an online store but [a corporate website for a travel agency](/en/services/corporate-websites): a page for each destination, tour cards, a detailed request form and office details. Tour prices change daily, so an admin panel matters: the manager updates last-minute deals without a developer. At Innosoft Systems a corporate site starts from 8 million UZS and takes 2–3 weeks, or from 18 million UZS with an admin panel. A site does not replace the manager: people still buy a package tour after a conversation."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Why travel agency websites bring no requests: five typical mistakes"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Outdated last-minute deals",
+       "d": "A client calls from a page showing last month's price and date, hears a different amount and stops trusting you."
+      },
+      {
+       "t": "A price with no breakdown",
+       "d": "If the page does not say whether the flight, transfer, meals, insurance and visa are included, you are compared with an ad that merely looks cheaper."
+      },
+      {
+       "t": "A form that asks only for a name and phone",
+       "d": "The manager asks everything again anyway, and meanwhile the client gets an answer from another agency."
+      },
+      {
+       "t": "Every country on one page",
+       "d": "You have no separate page to show someone searching for a tour to Egypt."
+      },
+      {
+       "t": "Nothing about the agency itself",
+       "d": "Stock beaches, but no office address, team or documents; nobody agrees to a prepayment on a site like that."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "How a client looks for a tour and what decides the choice of agency"
     },
     {
      "k": "p",
-     "text": "Before choosing a travel agency, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "A family planning a holiday first looks at prices on Instagram and in Telegram channels, then types a search: \"Antaliyaga tur narxi\" (Uzbek: price of a tour to Antalya), \"tur v Dubai tsena\" (Russian: Dubai tour price), \"goryashchie tury v Egipet\" (Russian: last-minute tours to Egypt). The same message goes to several agencies, and the conversation continues with whoever answers fast and precisely. Before paying, the client checks the office on Google Maps, Yandex Maps or 2GIS and reads the reviews. A foreign traveller looking for a tour of Uzbekistan searches Google in English."
+    },
+    {
+     "k": "h2",
+     "text": "Destination pages: Turkey, Egypt and the UAE each get their own"
+    },
+    {
+     "k": "p",
+     "text": "Create one page per country or resort. It holds what a client wants to know before asking: when the season is, whether there is a direct flight from Tashkent, whether a visa is needed, which area suits a family with children, where prices roughly start. Below come the current tours for that destination and a request button. These are the pages that show up in search; moving them higher is a separate job, done through [SEO for the site](/en/services/seo-services)."
+    },
+    {
+     "k": "h2",
+     "text": "The tour card: what must appear next to the price"
+    },
+    {
+     "k": "p",
+     "text": "A tour card puts in writing the answer your manager repeats most often. It states the departure city and date, the number of nights, the hotel name and category, the meal plan, how many people the price covers and what it includes. Show the price in UZS; if the cost of the tour depends on the exchange rate, state the date on which it was calculated. Each card should show the date the price was last checked: the client sees the information is fresh, and the manager spots an outdated card at once."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "A manager who posts a last-minute deal in the Telegram channel should add it to the site right away. In the admin panel that takes a minute; otherwise the site is out of date within two weeks."
     },
     {
      "k": "h2",
-     "text": "Tour catalog and booking — convenience for the client"
+     "text": "How the request form saves your manager's time"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"tour catalog and booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "A good form collects what is asked in the first five minutes of a conversation: where, which dates, how many nights, how many adults and children (with ages), an approximate budget. The request arrives [in the managers' group through a Telegram bot](/en/services/telegram-bots), and everyone sees who answered first. The manager writes to the client not with a greeting but with two or three ready options."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"travel agency Tashkent\""
+     "text": "Payment, CRM and tour search: which integrations a travel agency needs"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Prepayment through Payme, Click or Uzum",
+       "d": "Once the manager confirms the tour, the client receives a payment link and does not have to come to the office."
+      },
+      {
+       "t": "CRM",
+       "d": "Needed with three or more managers: it shows who spoke to which client and which request was left unanswered."
+      },
+      {
+       "t": "The tour operator's search module",
+       "d": "If your tour operator provides one, clients see prices on the site itself; if not, cards updated by hand are enough."
+      },
+      {
+       "t": "Map and messenger buttons",
+       "d": "The office pin and a one-tap way to write to you on Telegram."
+      }
+     ]
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"travel agency Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
+     "text": "A cart is unnecessary: a package tour whose price changes every day cannot be sold through a cart. Stock control and 1C are not needed here either."
     },
     {
      "k": "links",
-     "h": "Shall we start your project today?",
+     "h": "Services for a travel agency site",
      "items": [
       {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "CRM development",
+       "href": "/en/services/crm-development"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "What a travel agency website costs"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Tour catalog and booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "For a travel agency, Innosoft Systems builds a corporate site from 8 million UZS in 2–3 weeks. Because tours need updating every day, the version with an admin panel, from 18 million UZS, is usually the better fit. To advertise one seasonal destination, a landing page from 4 million UZS is enough, ready in 1–2 weeks. An online store (from 15 million UZS, 3–4 weeks) is justified only for products with a fixed price: group tours with set dates and seats, excursions, tickets. The final price depends on the number of destinations, languages and integrations."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "What a website will not do for a travel agency"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a travel agency that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, tour catalog and booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, tour catalog and booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add tour catalog and booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A site brings the request but does not answer it. In an agency that replies several hours later, both the site and the advertising waste money: by then the client has bought the tour elsewhere. So decide who answers requests, and how fast, before the launch. If you sell only to regular clients and their acquaintances and have no manager for new requests, a simple site with the office address and destinations is enough for now."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a travel agency cost?",
-       "a": "The price depends on the number of pages, the \"tour catalog and booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "At Innosoft Systems a corporate site starts from 8 million UZS and takes 2–3 weeks. A version with an admin panel, where you update tours yourself, starts from 18 million UZS. The exact price depends on the number of destinations, languages and integrations; a proposal comes within a day of a free consultation."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"travel agency Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We have Instagram and a Telegram channel. Why would a travel agency need a site?",
+       "a": "The channel and Instagram show today's price to people who already follow you. A new person searching for the price of a tour to Egypt sees websites in the results. A channel post sinks within a day, while a destination page collects requests all year. Link each post to its tour card."
       },
       {
-       "q": "Will the site have tour catalog and booking?",
-       "a": "Yes, we add tour catalog and booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should clients be able to buy a tour online on the site?",
+       "a": "For package tours, usually not: the tour operator's prices and seats change daily, and the client wants to talk to a manager anyway. What works is a request, the manager's confirmation and a payment link through Payme, Click or Uzum. Group tours and excursions with a fixed date and price can be sold directly on the site."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "How many languages should a travel agency website have?",
+       "a": "If you sell tours abroad, Uzbek and Russian: clients search in both. If you sell tours of Uzbekistan to foreigners, an English version is a must, and it is written as a separate text. A foreign guest cares about the visa, the transfer and the route, not about hotels in Antalya."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Prices and projects",
+     "items": [
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Completed projects",
+       "href": "/en/projects"
+      },
+      {
+       "label": "Book a free consultation",
+       "href": "/en/contact"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a travel agency",
-    "travel agency website",
-    "travel agency Tashkent",
-    "travel agency SEO",
-    "travel agency online"
+    "travel agency website cost Uzbekistan",
+    "tour operator website development Tashkent",
+    "travel agency website structure",
+    "Telegram bot for a travel agency"
    ]
   }
  }

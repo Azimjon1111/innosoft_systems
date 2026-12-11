@@ -6,880 +6,584 @@
   "en": "why-tire-service-needs-a-website"
  },
  "date": "2026-02-02",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Shinomontaj biznesiga nega veb-sayt kerak?",
-   "excerpt": "Shinomontaj uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Shinomontaj biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Shinomontaj uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima…",
+   "title": "Shinomontajga nega veb-sayt kerak?",
+   "excerpt": "Shinomontajni xaritadan topishadi, Instagram orqali ko'rishadi, OLX saytida shina izlashadi. Har bir kanal nima bera olishi va o'z saytingiz qaysi bo'shliqni to'ldirishi haqida.",
+   "metaTitle": "Shinomontajga nega sayt kerak: xarita, Instagram va sayt",
+   "metaDescription": "Shinomontaj uchun xaritalar, Instagram, OLX va o'z saytini solishtiramiz: radius bo'yicha narx jadvali, mavsumga yozilish. Vizitka sayt 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Shinomontaj biznesiga nega veb-sayt kerak?",
-   "lead": "Shinomontaj egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"shinomontaj Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Shinomontaj biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Shinomontajga nega veb-sayt kerak",
+   "lead": "Shinomontajga ikki xil odam keladi. Birining yo'lda g'ildiragi teshilib qolgan va u xaritadan eng yaqin ochiq joyni izlayapti. Ikkinchisi mavsum almashishini kutib, shinalarini qayerda va qachon almashtirishni oldindan rejalashtiryapti. Birinchisiga xaritadagi nuqta yetadi. Ikkinchisi esa R17 uchun narxni, navbat bor-yo'qligini va shinalarni saqlashga qoldirish mumkinligini bilmoqchi. Bu savollarga xarita ham, Instagram ham to'liq javob bermaydi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Shinomontajga sayt xarita va Instagram bera olmaydigan uchta narsa uchun kerak: g'ildirak radiusi bo'yicha aniq narx jadvali, mavsumiy almashtirishga oldindan yozilish va «balansirovka narxi» yoki «shinomontaj 24 soat» kabi so'rovlar bo'yicha qidiruvda ko'rinish. Bitta nuqtada ishlaydigan ustaxonaga katta sayt shart emas, [shinomontaj uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetadi: xizmatlar va narxlar, ish vaqti, mo'ljalli manzil, bosilganda o'zi teriladigan telefon raqami va yozilish tugmasi. Innosoft Systems jamoasida vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial, shina saqlash yoki ko'chma xizmat bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'zini oqlaydi. Sayt xaritadagi kartochka, Instagram va Telegram o'rnini bosmaydi, ular bilan birga ishlaydi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Haydovchi shinomontajni qanday qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Talab ikki xil. Shoshilinch holatda haydovchi telefonda Google Maps, Yandex Maps yoki 2GIS ilovasini ochib, «vulkanizatsiya yaqin atrofda» yoki «shinomontaj 24 soat» deb yozadi; unga masofa, ish vaqti va telefon kerak, xolos. Rejali holatda, ya'ni mavsum almashganda, yangi shina olganda yoki disk egilganda, odam qidiruvga «balansirovka narxi», «disk to'g'rilash Toshkent», «ko'chma shinomontaj» deb yozadi va bir nechta joyni narx bo'yicha solishtiradi. Bu so'rovlar rus tilida ham yoziladi. Birinchi holatda xarita, ikkinchisida sayt hal qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Xaritalar: Google Maps, Yandex Maps va 2GIS nima beradi"
+    },
+    {
+     "k": "p",
+     "text": "Xaritadagi kartochka shinomontaj uchun birinchi raqamli kanal: yo'lda qolgan haydovchi aynan shu yerdan keladi. Kartochkada ish vaqti, telefon, kirish joyining surati va sharhlar turadi. Lekin har bir radius uchun to'liq narx jadvalini, run-flat yoki past profilli shinalar bilan ishlash shartlarini va shina saqlash tartibini kartochkada tartibli ko'rsatish qiyin. Kartochkadagi sayt maydoni bo'sh tursa, batafsil bilmoqchi bo'lgan mijoz qo'shni ustaxonaning saytiga o'tadi."
+    },
+    {
+     "k": "note",
+     "label": "Maslahat",
+     "text": "Avval xaritalardagi kartochkalarni to'ldiring, keyin saytga o'ting. Saytdagi telefon, manzil va ish vaqti kartochkadagi bilan aynan bir xil bo'lsin."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram va Telegram: doimiy mijoz uchun yaxshi, yo'lda qolgan haydovchi uchun emas"
+    },
+    {
+     "k": "p",
+     "text": "Instagram ishingizni ko'rsatadi: egilgan diskning to'g'rilashdan oldingi va keyingi holati, yoni kesilgan shinaning ta'miri. Telegram kanal doimiy mijozlarga mavsum boshlanganini va navbat holatini xabar qiladi. Ammo g'ildiragi teshilgan odam Instagramni ochmaydi, yangi mijoz esa narxni postlar orasidan qidirib o'tirmaydi. Bu kanallar tanish mijozni ushlab turadi, yangisini kam olib keladi."
+    },
+    {
+     "k": "h2",
+     "text": "OLX va e'lonlar: shina sotishda ishlaydi, xizmatda sust"
+    },
+    {
+     "k": "p",
+     "text": "Ishlatilgan shina va disk sotsangiz, OLX kuchli kanal: xaridor o'sha yerda o'lcham bo'yicha qidiradi. Kamchiligi shuki, e'lon tez pastga tushadi, yonida o'nlab raqobatchi turadi va xaridor faqat narxga qaraydi. Ustaxonangizning jihozlari, kafolati va ish sifati e'londa ko'rinmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "O'z saytingiz: radius bo'yicha narx jadvali va mavsumga yozilish"
+    },
+    {
+     "k": "p",
+     "text": "Sayt boshqa kanallar qoldirgan bo'shliqni to'ldiradi. Shinomontajning vizitka saytida quyidagilar bo'lishi kerak:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Narx jadvali",
+       "d": "R13 dan R20 gacha har bir radius uchun yechish-qo'yish, balansirovka va teshik ta'miri narxi; yo'ltanlamas va past profilli shinalar uchun alohida qator."
       },
       {
-       "t": "Onlayn navbat — mijoz uchun qulaylik"
+       "t": "Ish vaqti va manzil",
+       "d": "Tun-u kun ishlaysizmi yoki yo'qmi, aniq yozing; manzil yoniga mo'ljal va kirish joyining suratini qo'ying."
       },
       {
-       "t": "Google'da \"shinomontaj Toshkent\" bo'yicha topilish"
+       "t": "Vaqtga yozilish",
+       "d": "Mavsum paytida mijoz navbatda turmaslik uchun vaqtni oldindan tanlaydi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Shina saqlash va ko'chma xizmat",
+       "d": "Shinalarni qancha muddatga va qanday sharoitda qabul qilasiz, qaysi tumanlarga chiqasiz."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Shinomontaj saytiga qaysi integratsiyalar kerak"
     },
     {
      "k": "p",
-     "text": "Shinomontaj xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Onlayn navbat — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbat imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"shinomontaj Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"shinomontaj Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
+     "text": "Eng foydalisi — yozilish taqvimi va [yozilishni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar): mijoz vaqtni tanlaydi, usta xabar oladi, bot esa bir kun oldin eslatadi va saqlashdagi shinalarni olib ketish payti kelganini bildiradi. Xaritadagi nuqta va yo'l ko'rsatish tugmasi shart. Onlayn to'lov deyarli kerak emas, chunki mijoz ish bitgach joyida to'laydi; Payme yoki Click faqat shina saqlash yoki ko'chma xizmat uchun oldindan to'lov olsangiz ulanadi. CRM bitta nuqta uchun ortiqcha. Ombor qoldig'ini 1C bilan sinxronlash faqat shina va disk sotsangiz kerak bo'ladi."
     },
     {
      "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
+     "h": "Shinomontaj uchun xizmatlar",
      "items": [
       {
-       "label": "Bepul konsultatsiya olish",
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Shinomontaj sayti qancha turadi va qachon tayyor bo'ladi"
+    },
+    {
+     "k": "p",
+     "text": "Bitta nuqta uchun vizitka sayt yetadi: Innosoft Systems uni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi. Bir nechta filial, shina saqlash ombori va ko'chma brigada bo'lsa, har biriga alohida sahifa kerak. Bu 8 mln so'mdan boshlanadigan korporativ sayt, muddati 2–3 hafta. Shina va disk ham sotsangiz, katalog, savat va onlayn to'lovli internet-do'kon 15 mln so'mdan boshlanadi. Barcha variantlar [narxlar sahifasida](/uz/narxlar) keltirilgan."
+    },
+    {
+     "k": "h2",
+     "text": "Shinomontaj saytlaridagi odatiy xatolar"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Radius ko'rsatilmagan «narxi kelishiladi»",
+       "d": "Mijoz R16 uchun summani ko'rmasa, qo'ng'iroq qilmaydi va jadvali bor ustaxonaga boradi."
+      },
+      {
+       "t": "Bosilmaydigan telefon raqami",
+       "d": "Yo'l chetida turgan odam raqamni ko'chirib terib o'tirmaydi; u bir bosishda terilishi kerak."
+      },
+      {
+       "t": "Xarita va saytda har xil ish vaqti",
+       "d": "Saytda «24 soat», kartochkada «21:00 gacha» deb yozilgan bo'lsa, haydovchi yopiq eshik oldiga keladi va salbiy sharh qoldiradi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Qachon shinomontajga sayt shart emas"
+    },
+    {
+     "k": "p",
+     "text": "Katta yo'l bo'yidagi bitta boksda faqat o'tkinchi mashinalar hisobiga ishlasangiz, to'liq to'ldirilgan xarita kartochkasi yetadi: suratlar, ish vaqti, telefon va sharhlarga javoblar. Sayt boshqa tumandan mijoz olib kelmaydi, chunki shinomontaj yaqinligiga qarab tanlanadi. Sayt mavsumiy navbatni soatlarga taqsimlamoqchi, shina saqlash yoki ko'chma xizmatni sotmoqchi, korxonalar avtoparkiga xizmat ko'rsatmoqchi bo'lganingizda kerak bo'ladi."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Shinomontaj uchun sayt qancha turadi?",
+       "a": "Innosoft Systems jamoasida bitta nuqtali shinomontaj uchun vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta filial yoki shina saqlash xizmati bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt mos keladi. Konsultatsiya bepul, undan keyin bir kun ichida aniq taklif olasiz."
+      },
+      {
+       "q": "Xaritada kartochkamiz bor, shinomontajga sayt nima qo'shadi?",
+       "a": "Kartochka yaqin atrofdagi shoshilinch mijozni olib keladi. Sayt esa oldindan rejalashtiradigan mijoz uchun: u radius bo'yicha narx jadvalini ko'radi, vaqtga yoziladi va shina saqlash shartlarini o'qiydi. Bundan tashqari, sayt manzili kartochkaga qo'shiladi va uni to'liqroq qiladi."
+      },
+      {
+       "q": "Narxlarni saytga yozsak, raqobatchilar ko'rib olmaydimi?",
+       "a": "Raqobatchi narxingizni bitta qo'ng'iroq bilan ham bilib oladi. Narx yashirilganda esa mijoz yo'qotiladi: u R17 uchun summani ko'rmasa, jadvali ochiq turgan ustaxonani tanlaydi. Boshlang'ich narxlarni yozing va qaysi hollarda qo'shimcha haq olinishini ayting, masalan, past profilli yoki run-flat shinalar uchun."
+      },
+      {
+       "q": "Mavsumiy navbatni sayt orqali boshqarsa bo'ladimi?",
+       "a": "Ha, yozilish taqvimi orqali. Mijoz bo'sh vaqtni tanlaydi, usta Telegram orqali xabar oladi, bot esa bir kun oldin eslatadi. Bu navbatni butunlay yo'qotmaydi, chunki yozilmasdan keladiganlar ham bo'ladi. Lekin eng tig'iz kunlarda oqim soatlarga taqsimlanadi va yozilgan mijoz uzoq kutib qolmaydi."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Kattaroq sayt kerak bo'lsa",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bepul konsultatsiyaga yozilish",
        "href": "/uz/aloqa"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbat, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Shinomontaj uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbat, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Shinomontaj biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbat yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn navbat imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Shinomontaj biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbat va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
-      },
-      {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"shinomontaj Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
-      },
-      {
-       "q": "Saytda onlayn navbat imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbat imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
     }
    ],
    "keywords": [
-    "Shinomontaj uchun sayt",
-    "Shinomontaj sayt yasash",
-    "Shinomontaj veb-sayt",
-    "shinomontaj Toshkent",
-    "Shinomontaj SEO"
+    "shinomontaj uchun sayt",
+    "vulkanizatsiya uchun sayt yaratish",
+    "shinomontaj sayti narxi",
+    "avtoservis uchun vizitka sayt",
+    "shinomontajga onlayn yozilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт шиномонтажу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт шиномонтажу? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт шиномонтажу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт шиномонтажу? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем шиномонтажу сайт?",
+   "excerpt": "Шиномонтаж находят на карте, смотрят в Instagram, а шины ищут на OLX. Сравниваем, что даёт каждый канал и какой пробел закрывает собственный сайт.",
+   "metaTitle": "Зачем сайт шиномонтажу: карты, Instagram и свой сайт",
+   "metaDescription": "Сравниваем карты, Instagram, OLX и собственный сайт для шиномонтажа: таблица цен по радиусу, запись на сезон. Сайт-визитка от 4 млн сум за 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт шиномонтажу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Шиномонтаж» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «шиномонтаж Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт шиномонтажу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем шиномонтажу сайт",
+   "lead": "В шиномонтаж приезжают два разных человека. Один пробил колесо на дороге и ищет на карте ближайшую открытую точку. Другой ждёт смены сезона и заранее решает, где и когда переобуться. Первому хватит точки на карте. Второй хочет знать цену для R17, есть ли очередь и можно ли оставить шины на хранение. На эти вопросы ни карта, ни Instagram полностью не отвечают.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен шиномонтажу ради трёх вещей, которых не дают карта и Instagram: точной таблицы цен по радиусу колеса, предварительной записи на сезонную переобувку и показов в поиске по запросам вроде «балансировка колёс цена» или «шиномонтаж круглосуточно». Мастерской с одной точкой большой сайт не нужен — хватит [сайта-визитки для шиномонтажа](/ru/uslugi/sayt-vizitka): услуги и цены, режим работы, адрес с ориентиром, телефон, который набирается по нажатию, и кнопка записи. В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Если у вас несколько филиалов, хранение шин или выездная бригада, оправдан корпоративный сайт от 8 млн сум. Сайт не заменяет карточку на карте, Instagram и Telegram, а работает вместе с ними."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как водитель ищет шиномонтаж"
+    },
+    {
+     "k": "p",
+     "text": "Спрос бывает двух видов. В срочной ситуации водитель открывает в телефоне Google Maps, Яндекс Карты или 2GIS и пишет «вулканизация рядом» или «шиномонтаж круглосуточно»; ему нужны только расстояние, режим работы и телефон. В плановой ситуации — сменился сезон, куплены новые шины, погнут диск — человек вводит в поиске «балансировка колёс цена», «правка дисков Ташкент», «выездной шиномонтаж» и сравнивает несколько мест по цене. Те же запросы пишут и на узбекском. В первом случае решает карта, во втором — сайт."
+    },
+    {
+     "k": "h2",
+     "text": "Карты: что дают Google Maps, Яндекс Карты и 2GIS"
+    },
+    {
+     "k": "p",
+     "text": "Карточка на карте — канал номер один для шиномонтажа: именно оттуда приезжает водитель, который встал на дороге. В карточке есть режим работы, телефон, фото въезда и отзывы. Но полную таблицу цен по каждому радиусу, условия работы с шинами run-flat и низкопрофильной резиной, порядок хранения шин в карточке аккуратно не показать. Если поле с сайтом в карточке пустое, клиент, который хочет подробностей, уходит на сайт соседней мастерской."
+    },
+    {
+     "k": "note",
+     "label": "Совет",
+     "text": "Сначала заполните карточки на картах, потом беритесь за сайт. Телефон, адрес и режим работы на сайте должны точно совпадать с карточкой."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram и Telegram: хороши для постоянного клиента, но не для водителя на обочине"
+    },
+    {
+     "k": "p",
+     "text": "Instagram показывает вашу работу: погнутый диск до и после правки, ремонт бокового пореза. Telegram-канал сообщает постоянным клиентам, что сезон начался и какая сейчас очередь. Но человек с пробитым колесом не открывает Instagram, а новый клиент не будет искать цену среди постов. Эти каналы удерживают знакомого клиента, а нового приводят редко."
+    },
+    {
+     "k": "h2",
+     "text": "OLX и объявления: работают для продажи шин, слабо — для услуг"
+    },
+    {
+     "k": "p",
+     "text": "Если вы продаёте б/у шины и диски, OLX — сильный канал: покупатель ищет там по размеру. Минус в том, что объявление быстро уходит вниз, рядом стоят десятки конкурентов, а покупатель смотрит только на цену. Оборудования, гарантии и качества работы вашей мастерской в объявлении не видно."
+    },
+    {
+     "k": "h2",
+     "text": "Свой сайт: таблица цен по радиусу и запись на сезон"
+    },
+    {
+     "k": "p",
+     "text": "Сайт закрывает пробел, который оставляют остальные каналы. На сайте-визитке шиномонтажа должно быть следующее:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Таблица цен",
+       "d": "Снятие и установка, балансировка и ремонт прокола для каждого радиуса от R13 до R20; отдельная строка для внедорожников и низкопрофильных шин."
       },
       {
-       "t": "Онлайн-запись — удобство для клиента"
+       "t": "Режим работы и адрес",
+       "d": "Чётко напишите, работаете ли вы круглосуточно; рядом с адресом дайте ориентир и фото въезда."
       },
       {
-       "t": "Поиск в Google по запросу «шиномонтаж Ташкент»"
+       "t": "Запись на время",
+       "d": "В сезон клиент заранее выбирает время, чтобы не стоять в очереди."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Хранение шин и выезд",
+       "d": "На какой срок и на каких условиях вы принимаете шины, в какие районы выезжаете."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Какие интеграции нужны сайту шиномонтажа"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Шиномонтаж» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
-    },
-    {
-     "k": "h2",
-     "text": "Онлайн-запись — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «шиномонтаж Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «шиномонтаж Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
+     "text": "Полезнее всего календарь записи и [Telegram-бот для записи клиентов](/ru/uslugi/telegram-boty): клиент выбирает время, мастер получает сообщение, а бот напоминает за день и сообщает, что пора забрать шины с хранения. Точка на карте и кнопка маршрута обязательны. Онлайн-оплата почти не нужна, потому что клиент платит на месте после работы; Payme или Click подключают, только если вы берёте предоплату за хранение или выезд. CRM для одной точки лишняя. Складские остатки из 1С нужны, только если вы продаёте шины и диски."
     },
     {
      "k": "links",
-     "h": "Начнём ваш проект сегодня?",
+     "h": "Услуги для шиномонтажа",
      "items": [
       {
-       "label": "Получить бесплатную консультацию",
+       "label": "Сайты-визитки",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт шиномонтажа и когда он будет готов"
+    },
+    {
+     "k": "p",
+     "text": "Для одной точки достаточно сайта-визитки: в Innosoft Systems он стоит от 4 млн сум и готов за 1–2 недели. Если у вас несколько филиалов, склад хранения шин и выездная бригада, каждому нужна своя страница. Это корпоративный сайт от 8 млн сум, срок — 2–3 недели. Если вы ещё и продаёте шины и диски, интернет-магазин с каталогом, корзиной и онлайн-оплатой стоит от 15 млн сум. Все варианты собраны [на странице цен](/ru/tseny)."
+    },
+    {
+     "k": "h2",
+     "text": "Типичные ошибки сайтов шиномонтажа"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "«Цена договорная» без радиуса",
+       "d": "Если клиент не видит сумму для R16, он не звонит, а едет туда, где есть таблица."
+      },
+      {
+       "t": "Телефон, на который нельзя нажать",
+       "d": "Человек на обочине не станет переписывать номер; номер должен набираться в одно касание."
+      },
+      {
+       "t": "Разный режим работы на карте и на сайте",
+       "d": "Если на сайте написано «24 часа», а в карточке — «до 21:00», водитель приезжает к закрытым воротам и оставляет плохой отзыв."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Когда шиномонтажу сайт не обязателен"
+    },
+    {
+     "k": "p",
+     "text": "Если у вас один бокс у большой дороги и вы работаете только с проезжающими машинами, хватит полностью заполненной карточки на карте: фото, режим работы, телефон и ответы на отзывы. Клиента из другого района сайт не приведёт, потому что шиномонтаж выбирают по близости. Сайт понадобится, когда вы захотите распределить сезонную очередь по часам, продавать хранение шин или выезд, обслуживать автопарки компаний."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Сколько стоит сайт для шиномонтажа?",
+       "a": "В Innosoft Systems сайт-визитка для шиномонтажа с одной точкой стоит от 4 млн сум и готов за 1–2 недели. Если у вас несколько филиалов или услуга хранения шин, подойдёт корпоративный сайт от 8 млн сум. Консультация бесплатная, после неё в течение дня вы получите точное предложение."
+      },
+      {
+       "q": "У нас есть карточка на карте, что добавит шиномонтажу сайт?",
+       "a": "Карточка приводит срочного клиента, который находится рядом. Сайт нужен клиенту, который планирует заранее: он смотрит таблицу цен по радиусу, записывается на время и читает условия хранения шин. Кроме того, адрес сайта добавляется в карточку и делает её полнее."
+      },
+      {
+       "q": "Если написать цены на сайте, их же увидят конкуренты?",
+       "a": "Конкурент узнает вашу цену и одним звонком. А вот из-за скрытой цены вы теряете клиента: если он не видит сумму для R17, он выбирает мастерскую, где таблица открыта. Напишите стартовые цены и укажите, в каких случаях берётся доплата, например за низкопрофильные шины или run-flat."
+      },
+      {
+       "q": "Можно ли управлять сезонной очередью через сайт?",
+       "a": "Да, через календарь записи. Клиент выбирает свободное время, мастер получает сообщение в Telegram, а бот напоминает за день. Полностью очередь не исчезнет, потому что кто-то приедет без записи. Но в самые загруженные дни поток распределяется по часам, и записанный клиент не ждёт долго."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Если нужен сайт побольше",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Записаться на бесплатную консультацию",
        "href": "/ru/kontakty"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Шиномонтаж», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Сколько стоит сайт шиномонтажу?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
-      },
-      {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «шиномонтаж Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
-      },
-      {
-       "q": "Будет ли на сайте «онлайн-запись»?",
-       "a": "Да, мы подключим «онлайн-запись» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
     }
    ],
    "keywords": [
-    "сайт шиномонтажу",
-    "создание сайта шиномонтажу",
-    "Шиномонтаж сайт",
-    "шиномонтаж Ташкент",
-    "SEO шиномонтажу"
+    "сайт для шиномонтажа",
+    "создание сайта шиномонтажа",
+    "сайт-визитка для автосервиса",
+    "сайт для вулканизации Ташкент",
+    "онлайн-запись на шиномонтаж"
    ]
   },
   "en": {
-   "title": "Why does a tire service need a website?",
-   "excerpt": "Why does a tire service need a website? Customer trust, online booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a tire service need a website?",
-   "metaDescription": "Why does a tire service need a website? Customer trust, online booking, customers from Google and process automation — what a website gives your business.",
+   "title": "Why does a tyre service need a website?",
+   "excerpt": "Drivers find a tyre shop on the map, follow it on Instagram and search for tyres on OLX. Here is what each channel can do and which gap your own website fills.",
+   "metaTitle": "Why a tyre service needs a website: maps, Instagram, site",
+   "metaDescription": "Maps, Instagram, OLX and your own site compared for a tyre shop: a price table by wheel size, booking for the season. A business-card site from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a tire service need a website?",
-   "lead": "Owners of a tire service often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"tire service Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a tire service and why it is essential today.",
+   "coverAlt": "Article cover: Why does a tyre service need a website",
+   "lead": "Two different people come to a tyre shop. One has a flat and is searching the map for the nearest open place. The other is planning a seasonal tyre change. The first needs only a pin on the map. The second wants the price for R17, the queue and the storage terms, and neither the map nor Instagram fully answers that.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A tyre service needs a website for three things that a map and Instagram do not give: an exact price table by wheel size, advance booking for the seasonal tyre change, and visibility in search for queries such as wheel balancing prices or a 24-hour tyre shop. A workshop with one location does not need a large site; [a business-card website for a tyre shop](/en/services/business-card-websites) is enough: services and prices, opening hours, the address with a landmark, a phone number that dials when tapped and a booking button. At Innosoft Systems a business-card site starts from 4 million UZS and takes 1–2 weeks. With several branches, tyre storage or a mobile crew, a corporate site from 8 million UZS is justified. A site does not replace the map listing, Instagram or Telegram; it works alongside them."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online booking — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"tire service Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How a driver looks for a tyre shop"
     },
     {
      "k": "p",
-     "text": "Before choosing a tire service, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "Demand comes in two kinds. In an emergency the driver opens Google Maps, Yandex Maps or 2GIS and types \"vulkanizatsiya yaqin atrofda\" (Uzbek: tyre repair nearby) or \"shinomontazh kruglosutochno\" (Russian: 24-hour tyre service); only distance, opening hours and a phone number matter. For a planned visit (a new season, new tyres, a bent rim) people search for \"balansirovka narxi\" (Uzbek: balancing price) or \"vyezdnoy shinomontazh\" (Russian: mobile tyre service) and compare several places on price. The map decides the first case, the site the second."
+    },
+    {
+     "k": "h2",
+     "text": "Maps: what Google Maps, Yandex Maps and 2GIS give you"
+    },
+    {
+     "k": "p",
+     "text": "A map listing is the number one channel for a tyre shop: the driver stuck on the road comes from there. The listing holds opening hours, a phone number, a photo of the entrance and reviews. But a full price table for every wheel size, the terms for run-flat and low-profile tyres and the tyre storage rules are hard to present neatly in a listing. If the website field in the listing is empty, a customer who wants details goes to the neighbouring workshop's site."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Fill in the map listings first, then move on to the site. The phone number, address and opening hours on the site must match the listing exactly."
     },
     {
      "k": "h2",
-     "text": "Online booking — convenience for the client"
+     "text": "Instagram and Telegram: good for regulars, not for a driver on the roadside"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Instagram shows your work: a bent rim before and after straightening, a repaired sidewall cut. A Telegram channel tells regular customers that the season has started and how long the queue is. But a person with a flat does not open Instagram, and a new customer will not hunt for a price among posts. These channels keep a customer you already have and rarely bring a new one."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"tire service Tashkent\""
+     "text": "OLX and classifieds: they work for selling tyres, less so for services"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"tire service Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
+     "text": "If you sell used tyres and rims, OLX is a strong channel: buyers search there by size. The drawback is that an ad sinks quickly, dozens of competitors appear next to it and the buyer looks only at the price. Your equipment, warranty and quality of work do not show in an ad."
+    },
+    {
+     "k": "h2",
+     "text": "Your own site: a price table by wheel size and booking for the season"
+    },
+    {
+     "k": "p",
+     "text": "A site closes the gap the other channels leave. A tyre shop's business-card site should contain:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Price table",
+       "d": "Fitting, balancing and puncture repair for every size from R13 to R20, with a separate row for SUVs and low-profile tyres."
+      },
+      {
+       "t": "Opening hours and address",
+       "d": "State clearly whether you work around the clock; add a landmark and a photo of the entrance next to the address."
+      },
+      {
+       "t": "Booking a time",
+       "d": "In season the customer picks a slot in advance to avoid the queue."
+      },
+      {
+       "t": "Tyre storage and mobile service",
+       "d": "For how long and in what conditions you store tyres, and which districts you drive out to."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Which integrations a tyre shop website needs"
+    },
+    {
+     "k": "p",
+     "text": "The most useful are a booking calendar and [a Telegram bot that takes bookings](/en/services/telegram-bots): the customer picks a time, the technician gets a message, and the bot sends a reminder a day before and says when stored tyres are due for pickup. A map pin and a directions button are a must. Online payment is hardly needed, because customers pay on the spot; Payme or Click is connected only if you take prepayment for storage or a mobile visit. A CRM is excessive for one location, and stock levels from 1C matter only if you sell tyres and rims."
     },
     {
      "k": "links",
-     "h": "Shall we start your project today?",
+     "h": "Services for a tyre shop",
      "items": [
       {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "What a tyre shop website costs and how long it takes"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "For one location a business-card site is enough: Innosoft Systems builds it from 4 million UZS in 1–2 weeks. With several branches, a tyre storage warehouse and a mobile crew, each needs its own page. That is a corporate site from 8 million UZS, ready in 2–3 weeks. If you also sell tyres and rims, an online store with a catalogue, a cart and online payment starts from 15 million UZS. All options are listed on [the pricing page](/en/pricing)."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a tire service that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Typical mistakes on tyre shop websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "\"Price negotiable\" with no wheel size",
+       "d": "A customer who cannot see the amount for R16 does not call; they drive to the shop that has a table."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "A phone number that cannot be tapped",
+       "d": "A person on the roadside will not retype a number; it has to dial in one tap."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Different hours on the map and on the site",
+       "d": "If the site says \"24 hours\" and the listing says \"until 21:00\", the driver arrives at a closed gate and leaves a bad review."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "When a tyre shop can do without a site"
     },
     {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "If you work from a single bay on a main road and live off passing cars, a fully completed map listing is enough: photos, opening hours, a phone number and replies to reviews. A site will not bring customers from another district, because a tyre shop is chosen by distance. A site becomes useful when you want to spread the seasonal queue across the day, sell tyre storage or a mobile service, or serve company fleets."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a tire service cost?",
-       "a": "The price depends on the number of pages, the \"online booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a tyre shop cost?",
+       "a": "At Innosoft Systems a business-card site for a tyre shop with one location starts from 4 million UZS and takes 1–2 weeks. With several branches or a tyre storage service, a corporate site from 8 million UZS fits better. The consultation is free, and an exact quote follows within a day."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"tire service Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We already have a map listing. What does a site add for a tyre shop?",
+       "a": "The listing brings the urgent customer who is nearby. The site serves the customer who plans ahead: they look at the price table by wheel size, book a time and read the tyre storage terms. The site address also goes into the listing and makes it more complete."
       },
       {
-       "q": "Will the site have online booking?",
-       "a": "Yes, we add online booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "If we publish prices, will competitors not see them?",
+       "a": "A competitor can learn your price with one phone call anyway. A hidden price, however, loses the customer: if they cannot see the amount for R17, they pick the workshop that publishes its price table. Publish starting prices and say when a surcharge applies, for example for low-profile or run-flat tyres."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Can the seasonal queue be managed through the site?",
+       "a": "Yes, with a booking calendar. The customer picks a free slot, the technician gets a message on Telegram, and the bot sends a reminder a day before. Walk-ins will still come, so the queue does not vanish, but on the busiest days the flow is spread across the hours and a booked customer does not wait long."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "If you need a larger site",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Book a free consultation",
+       "href": "/en/contact"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a tire service",
-    "tire service website",
-    "tire service Tashkent",
-    "tire service SEO",
-    "tire service online"
+    "website for a tyre shop",
+    "tyre service website cost Uzbekistan",
+    "business-card website for an auto service",
+    "online booking for tyre fitting",
+    "tyre shop website Tashkent"
    ]
   }
  }

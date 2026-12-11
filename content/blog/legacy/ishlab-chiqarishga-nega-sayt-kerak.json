@@ -6,872 +6,476 @@
   "en": "why-manufacturing-company-needs-a-website"
  },
  "date": "2026-04-22",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 6,
  "cover": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "korporativ-saytlar",
   "internet-dukonlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Ishlab chiqarish korxonasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Ishlab chiqarish korxonasi uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va B2B so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Ishlab chiqarish korxonasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Ishlab chiqarish korxonasi uchun veb-sayt nega zarur? Mijoz ishonchi, mahsulot katalogi va B2B so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Ishlab chiqarish korxonasiga nega sayt kerak?",
+   "excerpt": "Ulgurji xaridor ishlab chiqaruvchini qidiradi, lekin ko'pincha vositachini topadi. Zavod sayti katalog, texnik tavsif va narx so'rovi orqali uni to'g'ridan-to'g'ri sizga olib keladi.",
+   "metaTitle": "Ishlab chiqarish korxonasiga sayt nega kerak?",
+   "metaDescription": "Zavod sayti ulgurji xaridorga katalog, texnik tavsif va sertifikatlarni ko'rsatadi, narx so'rovini savdo bo'limiga yetkazadi. Narxi 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Ishlab chiqarish korxonasi biznesiga nega veb-sayt kerak?",
-   "lead": "Ishlab chiqarish korxonasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"ishlab chiqaruvchi\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Ishlab chiqarish korxonasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Ishlab chiqarish korxonasiga nega sayt kerak",
+   "lead": "Sex ishlayapti, mahsulot sifatli, lekin buyurtmalar ikki-uchta doimiy diler orqali keladi. Yangi xaridor sizni qidirib, vositachining e'loniga duch keladi va tovaringizni uning ustamasi bilan oladi. Savdo bo'limi esa kun bo'yi Telegramda bir xil prays-varaqni jo'natadi. Quyida zavod pulni aynan qayerda yo'qotishi, sayt har bir nuqtada nimani o'zgartirishi va buni o'z raqamlaringiz bilan qanday hisoblash mumkinligi ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Ishlab chiqarish korxonasiga sayt ulgurji xaridor, diler va ta'minot bo'limi xodimi uni vositachisiz topishi va tekshirishi uchun kerak. B2B xaridor qo'ng'iroq qilishdan oldin mahsulotning texnik tavsifini, minimal partiyani, sertifikatlarni ko'rishni va ishlab chiqarish haqiqatan borligiga ishonch hosil qilishni xohlaydi. Sayt bularni katalog ko'rinishida beradi va narx so'rovini to'g'ridan-to'g'ri savdo bo'limiga yetkazadi. Zavodga mahsulot katalogi, ishlab chiqarish va hujjatlar sahifalari bo'lgan [ishlab chiqaruvchi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems uni 8 mln so'mdan boshlab, 2–3 haftada tayyorlaydi; katalogni o'zingiz yangilaydigan boshqaruv paneli bilan variant 18 mln so'mdan turadi. Dilerlar saytning o'zida buyurtma berishi kerak bo'lsa, 15 mln so'mdan boshlanadigan internet-do'kon kerak."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Xaridor zavodni emas, vositachini topsa, ustama kimga qoladi"
+    },
+    {
+     "k": "p",
+     "text": "Ta'minot bo'limi xodimi «polietilen paket ishlab chiqaruvchi», «g'isht zavodi narxi» yoki rus tilida «kirpichniy zavod Tashkent» deb qidiradi. Qidiruvda zavodning o'zi bo'lmasa, uning o'rnini ulgurji sotuvchilar saytlari, OLX e'lonlari va Telegram kanallari egallaydi. Xaridor tovaringizni baribir oladi, lekin vositachidan va uning ustamasi bilan: bu pul zanjirda qoladi, mahsulotingiz esa bozorda qimmatroq ko'rinadi. Hisoblab ko'ring: vositachilar orqali sotiladigan oylik hajmni ularning o'rtacha ustamasiga ko'paytiring. Shu summaning bir qismini to'g'ridan-to'g'ri shartnomalar bilan qaytarish mumkin; qolgani — dilerning mehnati uchun halol haq."
+    },
+    {
+     "k": "h2",
+     "text": "Bo'sh turgan quvvat: qo'shimcha buyurtma qancha olib keladi"
+    },
+    {
+     "k": "p",
+     "text": "Bir smenada ishlaydigan uskuna yoki haftada ikki kun to'xtab turadigan liniya — zavodning eng qimmat xarajati: ijara, amortizatsiya va ish haqi baribir to'lanadi. Sayt nima berishi mumkinligini o'z raqamlaringiz bilan baholang: bir oyda bo'sh qolayotgan quvvatni mahsulot birligida oling va bir birlikdan qoladigan foydaga ko'paytiring. Chiqqan son — qo'shimcha buyurtmalar bera oladigan foydaning yuqori chegarasi. Uni sayt narxi bilan solishtiring va xarajat qoplanishi uchun nechta yangi xaridor kerakligini ko'ring."
+    },
+    {
+     "k": "h2",
+     "text": "Narx so'rovlari: savdo bo'limining vaqti qayerga ketadi"
+    },
+    {
+     "k": "p",
+     "text": "Menejerlar har kuni bir xil savollarga javob beradi: o'lcham, qadoq, minimal partiya, yetkazib berish. Prays-varaq PDF yoki Excel fayl bo'lib Telegram orqali ketadi va bir haftada eskiradi. Saytdagi katalogda har bir mahsulot kartasida texnik tavsif, standart, qadoq va minimal buyurtma yoziladi, yonida «Narx so'rash» formasi turadi. Hisob oddiy: bir kundagi bir xil so'rovlar sonini bitta javobga ketadigan daqiqalarga ko'paytiring. Menejer shuncha vaqtni bitimga tayyor xaridorlarga ajrata oladi."
+    },
+    {
+     "k": "h2",
+     "text": "Tender va yirik xaridor: zavodni sayt orqali tekshirishadi"
+    },
+    {
+     "k": "p",
+     "text": "Qurilish kompaniyasi, savdo tarmog'i yoki xorijiy importyor shartnomadan oldin yetkazib beruvchini tekshiradi: bu haqiqiy ishlab chiqaruvchimi yoki qayta sotuvchimi. Ular sex va ombor suratlarini, uskunalar ro'yxatini, sertifikatlarni, rekvizitlarni va xaritadagi manzilni izlaydi. Bularning hammasi bitta sahifada tursa, siz ro'yxatda qolasiz; bo'lmasa, rad etilish sababini sizga hech kim aytmaydi. Eksportni rejalashtirsangiz, rus va ingliz tillaridagi sahifalar kerak; Innosoft Systems saytlarni uch tilda tayyorlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Zavod saytiga qaysi integratsiya kerak, qaysi biri ortiqcha"
+    },
+    {
+     "k": "p",
+     "text": "Standart mahsulot ombordan sotilsa, katalogdagi qoldiq va narxni 1C yoki ombor hisobidan olgan ma'qul: ma'lumot qo'lda yangilanmaydi va eskirmaydi. [Narx so'rovlarini yetkazadigan Telegram bot](/uz/xizmatlar/telegram-botlar) har bir arizani savdo bo'limi guruhiga tashlaydi va u pochta qutisida yo'qolib ketmaydi. Menejerlar ko'payib, arizalar nazoratdan chiqa boshlaganda CRM kerak bo'ladi — u 25 mln so'mdan boshlanadi."
+    },
+    {
+     "k": "p",
+     "text": "Onlayn to'lov esa ko'pchilik zavodlarga kerak emas: korxonalar shartnoma va hisob-faktura asosida, pul o'tkazish yo'li bilan to'laydi. Payme, Click yoki Uzum chakana xaridorga ham sotsangizgina o'zini oqlaydi. Chakana savdo siz uchun asosiy bo'lmasa, dilerlar ro'yxati bilan «Qayerdan sotib olish mumkin» sahifasini oching: savdo bo'limiga donalab sotib olish haqidagi qo'ng'iroqlar kamayadi."
+    },
+    {
+     "k": "h2",
+     "text": "Zavod sayti qancha turadi: katalogdan dilerlar kabinetigacha"
+    },
+    {
+     "k": "p",
+     "text": "Katalog, ishlab chiqarish va hujjatlar sahifalari hamda so'rov formasi bo'lgan korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Mahsulot turi ko'p bo'lib, narx va tavsif tez-tez o'zgarsa, boshqaruv paneli bilan variant kerak: 18 mln so'mdan. Dilerlar shaxsiy kabinetda ulgurji narxda buyurtma berishi kerak bo'lsa, bu endi internet-do'kon: 15 mln so'mdan, kengaytirilgan varianti 30 mln so'mdan. Ombor, ishlab chiqarish va savdoni bitta tizimga bog'laydigan ERP narxi kelishuv asosida belgilanadi. Barcha variantlar [narxlar jadvalida](/uz/narxlar) bor."
+    },
+    {
+     "k": "h2",
+     "text": "Zavod saytlarida xaridorni to'xtatadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Katalog o'rniga korxona tarixi",
+       "d": "Direktor murojaati va korxona tashkil topgan yil xaridorga mahsulot o'lchamini aytib bermaydi."
       },
       {
-       "t": "Mahsulot katalogi va B2B so'rov — mijoz uchun qulaylik"
+       "t": "Skanerlangan PDF katalog",
+       "d": "Qidiruv tizimi uni o'qiy olmaydi, telefonda ochish qiyin, undagi narxlar esa allaqachon eskirgan."
       },
       {
-       "t": "Google'da \"ishlab chiqaruvchi\" bo'yicha topilish"
+       "t": "Minimal partiya va yuklab jo'natish shartlari yo'q",
+       "d": "Xaridor bitta palleta olish mumkinmi yoki faqat to'la mashinami, shuni bilmasa, so'rov yubormaydi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Aloqa bo'limida faqat qabulxona raqami",
+       "d": "Xaridorga kotiba orqali ulanish emas, savdo bo'limining to'g'ridan-to'g'ri telefoni va Telegrami kerak."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Qaysi holda zavod sayt bilan shoshilmasa ham bo'ladi"
     },
     {
      "k": "p",
-     "text": "Ishlab chiqarish korxonasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "text": "Sayt narx, sifat va yetkazib berish muddatini to'g'rilamaydi: xaridor namunani ko'radi va taklifingizni boshqalar bilan solishtiradi. U ko'rgazmalar va shaxsiy muzokaralarning o'rnini ham bosmaydi, faqat ulardan keyin sizni tekshirayotgan odamga javob beradi. Butun hajmingizni bir-ikki xaridor yillik shartnoma bilan olib tursa va kengayish rejangiz bo'lmasa, to'liq katalog bilan shoshilmang: rekvizit va sertifikatlar qo'yilgan ixcham sayt yetarli."
     },
     {
      "k": "h2",
-     "text": "Mahsulot katalogi va B2B so'rov — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi mahsulot katalogi va B2B so'rov imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"ishlab chiqaruvchi\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"ishlab chiqaruvchi\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Mahsulot katalogi va B2B so'rov, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Ishlab chiqarish korxonasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, mahsulot katalogi va B2B so'rov, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Ishlab chiqarish korxonasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, mahsulot katalogi va B2B so'rov yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga mahsulot katalogi va B2B so'rov imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Zavod rahbarlari sayt haqida nimani so'raydi"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Ishlab chiqarish korxonasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, mahsulot katalogi va B2B so'rov va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Biz faqat ulgurji sotamiz. Sayt baribir kerakmi?",
+       "a": "Ha, chunki ulgurji xaridor ham ishni qidiruvdan boshlaydi. Ta'minot bo'limi xodimi bir nechta ishlab chiqaruvchini topadi, katalog va shartlarni solishtiradi, shundan keyingina qo'ng'iroq qiladi. Saytingiz bo'lmasa, u mahsulotingizni vositachining sahifasida ko'radi yoki umuman ko'rmaydi. Chakana xaridorlarga esa dilerlar ro'yxatini bersangiz kifoya."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"ishlab chiqaruvchi\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Ishlab chiqarish korxonasi uchun sayt qancha turadi?",
+       "a": "Katalogli korporativ sayt 8 mln so'mdan boshlanadi, Innosoft Systems uni 2–3 haftada tayyorlaydi. Katalogni o'zingiz yuritadigan boshqaruv paneli bilan variant 18 mln so'mdan turadi. Dilerlar onlayn buyurtma beradigan internet-do'kon 15 mln so'mdan boshlanadi. Yakuniy narx mahsulotlar soni, tillar va integratsiyalarga bog'liq."
       },
       {
-       "q": "Saytda mahsulot katalogi va B2B so'rov imkoniyati bo'ladimi?",
-       "a": "Ha, mahsulot katalogi va B2B so'rov imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Narxlarni saytda ochiq ko'rsatish shartmi?",
+       "a": "Shart emas. Ulgurji narx hajm va to'lov shartiga bog'liq bo'lsa, har bir mahsulot yonida «Narx so'rash» tugmasini qoldiring, lekin texnik tavsif, qadoq va minimal partiyani ochiq yozing. Xaridor mahsulot o'ziga mos kelishini saytdan bilib oladi va narxni aniq hajm bilan so'raydi, menejer esa darhol hisoblab beradi."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Saytni 1C bilan bog'lash kerakmi?",
+       "a": "Mahsulot ombordan sotilsa va qoldiq tez o'zgarsa — ha: saytdagi narx va mavjudlik hisob tizimidan avtomatik olinadi. Buyurtma asosida ishlab chiqarsangiz va assortiment kam o'zgarsa, boshqaruv paneli orqali qo'lda yangilash yetarli. Integratsiya hajmi loyihaga qarab baholanadi, shuning uchun uni konsultatsiyada alohida muhokama qiling."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+     "k": "links",
+     "h": "Zavod sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ sayt",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Internet-do'kon",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Ishlab chiqarish sohasi uchun yechimlar",
+       "href": "/uz/sohalar/ishlab-chiqarish"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Ishlab chiqarish korxonasi uchun sayt",
-    "Ishlab chiqarish korxonasi sayt yasash",
-    "Ishlab chiqarish korxonasi veb-sayt",
-    "ishlab chiqaruvchi",
-    "Ishlab chiqarish korxonasi SEO"
+    "ishlab chiqarish korxonasi uchun sayt",
+    "zavod sayti",
+    "ishlab chiqaruvchi katalog sayti",
+    "zavodga sayt narxi",
+    "ulgurji xaridor uchun sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт производственной компании? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт производственной компании? Доверие клиентов, каталог продукции и B2B-заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт производственной компании? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт производственной компании? Доверие клиентов, каталог продукции и B2B-заявка, клиенты из Google и автоматизация процессов — что сайт даёт…",
+   "title": "Зачем производственной компании сайт?",
+   "excerpt": "Оптовый покупатель ищет производителя, но часто находит посредника. Сайт завода с каталогом, характеристиками и запросом цены приводит его прямо к вам.",
+   "metaTitle": "Зачем сайт производственной компании?",
+   "metaDescription": "Сайт завода показывает оптовику каталог, характеристики и сертификаты и передаёт запрос цены в отдел продаж. Расчёт на ваших цифрах и цена: от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт производственной компании? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Производственная компания» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «производитель Узбекистан» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт производственной компании и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем производственной компании сайт",
+   "lead": "Цех работает, продукция качественная, но заказы идут через двух-трёх постоянных дилеров. Новый покупатель ищет вас, натыкается на объявление посредника и берёт ваш товар с его наценкой. Отдел продаж тем временем весь день рассылает в Telegram один и тот же прайс. Ниже — где именно завод теряет деньги и что сайт меняет в каждой точке, с расчётом на ваших цифрах.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен производственной компании, чтобы оптовый покупатель, дилер и снабженец находили и проверяли её без посредников. Перед звонком B2B-покупатель хочет увидеть технические характеристики продукции, минимальную партию, сертификаты и убедиться, что производство действительно существует. Сайт даёт всё это в виде каталога и передаёт запрос цены прямо в отдел продаж. Заводу подходит [корпоративный сайт для производителя](/ru/uslugi/korporativnye-sayty) с каталогом продукции и страницами о производстве и документах. Innosoft Systems делает его от 8 млн сум за 2–3 недели; версия с панелью управления, в которой вы сами обновляете каталог, стоит от 18 млн сум. Если дилеры должны оформлять заказы прямо на сайте, понадобится интернет-магазин — от 15 млн сум."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Покупатель нашёл не завод, а посредника: кому достаётся наценка"
+    },
+    {
+     "k": "p",
+     "text": "Снабженец набирает «производитель полиэтиленовых пакетов Ташкент», «кирпичный завод цены» или на узбекском «plastik idish ishlab chiqaruvchi». Если самого завода в поиске нет, его место занимают сайты оптовиков, объявления на OLX и Telegram-каналы. Покупатель всё равно берёт ваш товар, но у посредника и с его наценкой: эти деньги остаются в цепочке, а ваша продукция выглядит на рынке дороже. Посчитайте: месячный объём, который уходит через посредников, умножьте на их среднюю наценку. Часть этой суммы можно вернуть прямыми договорами; остальное — честная плата дилеру за его работу."
+    },
+    {
+     "k": "h2",
+     "text": "Простаивающая мощность: сколько принесёт дополнительный заказ"
+    },
+    {
+     "k": "p",
+     "text": "Оборудование, которое работает в одну смену, или линия, которая стоит два дня в неделю, — самая дорогая статья расходов завода: аренда, амортизация и зарплата идут всё равно. Оцените возможный вклад сайта на своих цифрах: возьмите мощность, которая простаивает за месяц, в единицах продукции и умножьте на прибыль с единицы. Это потолок того, что могут дать дополнительные заказы. Сравните его с ценой сайта и посмотрите, сколько новых покупателей нужно, чтобы расходы окупились."
+    },
+    {
+     "k": "h2",
+     "text": "Запросы цен: на что уходит время отдела продаж"
+    },
+    {
+     "k": "p",
+     "text": "Менеджеры каждый день отвечают на одни и те же вопросы: размер, упаковка, минимальная партия, доставка. Прайс уходит в Telegram в виде PDF или Excel и через неделю устаревает. В каталоге на сайте у каждой позиции есть карточка с характеристиками, стандартом, упаковкой и минимальным заказом, а рядом — форма «Запросить цену». Расчёт простой: число однотипных запросов в день умножьте на минуты, которые уходят на один ответ. Столько времени менеджер сможет отдать покупателям, готовым к сделке."
+    },
+    {
+     "k": "h2",
+     "text": "Тендер и крупный покупатель: завод проверяют по сайту"
+    },
+    {
+     "k": "p",
+     "text": "Строительная компания, торговая сеть или зарубежный импортёр перед договором проверяют поставщика: это настоящий производитель или перепродавец. Они ищут фотографии цеха и склада, перечень оборудования, сертификаты, реквизиты и адрес на карте. Если всё это собрано на одной странице, вы остаётесь в списке; если нет, о причине отказа вам никто не скажет. Планируете экспорт — нужны страницы на русском и английском; Innosoft Systems делает сайты на трёх языках."
+    },
+    {
+     "k": "h2",
+     "text": "Какие интеграции нужны сайту завода, а какие лишние"
+    },
+    {
+     "k": "p",
+     "text": "Если стандартная продукция продаётся со склада, остатки и цены в каталоге лучше получать из 1С или складского учёта: данные не обновляют вручную, и они не устаревают. [Telegram-бот для запросов цены](/ru/uslugi/telegram-boty) отправляет каждую заявку в группу отдела продаж, и она не теряется в почтовом ящике. Когда менеджеров становится больше и заявки выходят из-под контроля, нужна CRM — от 25 млн сум."
+    },
+    {
+     "k": "p",
+     "text": "А вот онлайн-оплата большинству заводов не нужна: компании платят по договору и счёту-фактуре, перечислением. Payme, Click или Uzum оправданы, только если вы продаёте и в розницу. Если розница для вас не главное, сделайте страницу «Где купить» со списком дилеров: звонков в отдел продаж с вопросом о покупке поштучно станет меньше."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт завода: от каталога до кабинета дилера"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт с каталогом, страницами о производстве и документах и формой запроса стоит от 8 млн сум и делается за 2–3 недели. Если позиций много, а цены и характеристики часто меняются, нужна версия с панелью управления — от 18 млн сум. Если дилеры должны заказывать по оптовым ценам в личном кабинете, это уже интернет-магазин: от 15 млн сум, расширенная версия — от 30 млн сум. ERP, которая связывает склад, производство и продажи в одну систему, оценивается по договорённости. Все варианты есть в [таблице цен](/ru/tseny)."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки на сайтах заводов, которые останавливают покупателя"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "История предприятия вместо каталога",
+       "d": "Обращение директора и год основания не скажут покупателю, какого размера изделие."
       },
       {
-       "t": "Каталог продукции и B2B-заявка — удобство для клиента"
+       "t": "Каталог в виде отсканированного PDF",
+       "d": "Поисковик его не читает, на телефоне он открывается с трудом, а цены в нём давно устарели."
       },
       {
-       "t": "Поиск в Google по запросу «производитель Узбекистан»"
+       "t": "Нет минимальной партии и условий отгрузки",
+       "d": "Снабженец не отправит запрос, если не понимает, можно ли взять одну паллету или только полную машину."
       },
       {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "В контактах только номер приёмной",
+       "d": "Покупателю нужен прямой телефон и Telegram отдела продаж, а не соединение через секретаря."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Когда заводу можно не спешить с сайтом"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Производственная компания» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "text": "Сайт не исправит цену, качество и сроки поставки: покупатель посмотрит образец и сравнит ваше предложение с другими. Выставки и личные переговоры он тоже не заменит — он отвечает человеку, который проверяет вас после них. Если весь объём по годовым договорам забирают один-два покупателя и расширяться вы не планируете, с полным каталогом можно не спешить: хватит компактного сайта с реквизитами и сертификатами."
     },
     {
      "k": "h2",
-     "text": "Каталог продукции и B2B-заявка — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог продукции и B2B-заявка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «производитель Узбекистан»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «производитель Узбекистан» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог продукции и B2B-заявка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Производственная компания», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог продукции и B2B-заявка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог продукции и B2B-заявка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог продукции и B2B-заявка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "О чём спрашивают руководители производства"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт производственной компании?",
-       "a": "Цена зависит от числа страниц, функции «каталог продукции и B2B-заявка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Мы продаём только оптом. Сайт всё равно нужен?",
+       "a": "Да, потому что оптовый покупатель тоже начинает с поиска. Снабженец находит несколько производителей, сравнивает каталоги и условия и только потом звонит. Если сайта нет, он увидит вашу продукцию на странице посредника или не увидит вовсе. Розничным покупателям достаточно дать список дилеров."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «производитель Узбекистан» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для производственной компании?",
+       "a": "Корпоративный сайт с каталогом стоит от 8 млн сум, Innosoft Systems делает его за 2–3 недели. Версия с панелью управления, где вы сами ведёте каталог, стоит от 18 млн сум. Интернет-магазин, в котором дилеры оформляют заказы онлайн, — от 15 млн сум. Итоговая цена зависит от числа позиций, языков и интеграций."
       },
       {
-       "q": "Будет ли на сайте «каталог продукции и B2B-заявка»?",
-       "a": "Да, мы подключим «каталог продукции и B2B-заявка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли показывать цены на сайте?",
+       "a": "Не обязательно. Если оптовая цена зависит от объёма и условий оплаты, оставьте у каждой позиции кнопку «Запросить цену», но характеристики, упаковку и минимальную партию напишите открыто. Покупатель поймёт по сайту, подходит ли ему продукция, и запросит цену на конкретный объём, а менеджер сразу её посчитает."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Нужно ли связывать сайт с 1С?",
+       "a": "Если продукция продаётся со склада и остатки быстро меняются — да: цены и наличие на сайте подтягиваются из учётной системы автоматически. Если вы производите под заказ и ассортимент меняется редко, хватит ручного обновления через панель управления. Объём интеграции оценивается по проекту, поэтому обсудите его на консультации отдельно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Услуги для сайта завода",
+     "items": [
+      {
+       "label": "Корпоративный сайт",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Интернет-магазин",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Решения для производства",
+       "href": "/ru/otrasli/proizvodstvo"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт производственной компании",
-    "создание сайта производственной компании",
-    "Производственная компания сайт",
-    "производитель Узбекистан",
-    "SEO производственной компании"
+    "сайт для производственной компании",
+    "сайт завода",
+    "сайт-каталог производителя",
+    "сайт для производства цена",
+    "сайт для оптовых продаж"
    ]
   },
   "en": {
    "title": "Why does a manufacturing company need a website?",
-   "excerpt": "Why does a manufacturing company need a website? Customer trust, product catalog and B2B request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a manufacturing company need a website?",
-   "metaDescription": "Why does a manufacturing company need a website? Customer trust, product catalog and B2B request, customers from Google and process automation — what a website…",
+   "excerpt": "A wholesale buyer looks for a manufacturer but often finds a middleman. A plant's website with a catalogue, specifications and a price request brings that buyer straight to you.",
+   "metaTitle": "Why a manufacturing company needs a website",
+   "metaDescription": "A plant's website shows wholesale buyers a catalogue, specs and certificates and sends price requests to sales. How to estimate the gain; from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a manufacturing company need a website?",
-   "lead": "Owners of a manufacturing company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"manufacturer Uzbekistan\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a manufacturing company and why it is essential today.",
+   "coverAlt": "Article cover: Why does a manufacturing company need a website",
+   "lead": "The shop floor is running and the product is good, but orders come through two or three regular dealers. A new buyer looking for you runs into a middleman's listing and pays his markup. Meanwhile the sales team spends the day sending the same price list over Telegram. Below: where a plant loses money, what a website changes at each point, and how to estimate it with your own numbers.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A manufacturing company needs a website so that wholesale buyers, dealers and procurement officers can find and check it without middlemen. Before calling, a B2B buyer wants to see technical specifications, the minimum order and certificates, and to be sure the plant really exists. A website presents this as a catalogue and passes price requests straight to the sales department. The right fit is [a corporate website for a manufacturer](/en/services/corporate-websites) with a product catalogue and pages about production and documents. Innosoft Systems builds it from 8 million UZS in 2–3 weeks; the version with an admin panel, where you update the catalogue yourself, starts from 18 million UZS. If dealers must place orders on the site itself, you need an online store, from 15 million UZS."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "The buyer found a middleman instead of the plant: who keeps the markup"
+    },
+    {
+     "k": "p",
+     "text": "A procurement officer types \"plastic packaging manufacturer Tashkent\", in Russian \"kirpichnyy zavod tseny\" (brick plant prices) or in Uzbek \"plastik idish ishlab chiqaruvchi\" (plastic container manufacturer). If the plant is not in the results, wholesalers' sites, OLX listings and Telegram channels take its place. The buyer still gets your goods, but from a middleman, with his markup: that money stays in the chain, and your product looks more expensive on the market. Do the sum: multiply the monthly volume that goes through middlemen by their average markup. Part of it can be won back with direct contracts; the rest is a fair fee for the dealer's work."
+    },
+    {
+     "k": "h2",
+     "text": "Idle capacity: what an additional order is worth"
+    },
+    {
+     "k": "p",
+     "text": "Equipment that runs one shift, or a line that stands still two days a week, is the plant's biggest cost: rent, depreciation and wages are paid anyway. Estimate a website's possible contribution with your own figures: take the capacity idle in a month, in units, and multiply it by the profit per unit. That is the ceiling of what extra orders can bring. Compare it with the cost of the site: how many new buyers would cover it?"
+    },
+    {
+     "k": "h2",
+     "text": "Price requests: where the sales team's time goes"
+    },
+    {
+     "k": "p",
+     "text": "Every day managers answer the same questions: size, packaging, minimum order, delivery. The price list goes out over Telegram as a PDF or Excel file and is out of date within a week. In a website catalogue each item has a card with specifications, standard, packaging and minimum order, plus a \"Request a price\" form. The sum is simple: identical requests per day multiplied by the minutes one answer takes. That is time a manager could give to buyers ready to place an order."
+    },
+    {
+     "k": "h2",
+     "text": "Tenders and large buyers: the plant is checked through its site"
+    },
+    {
+     "k": "p",
+     "text": "Before a contract, a construction company, a retail chain or a foreign importer checks the supplier: is this a real manufacturer or a reseller? They look for photos of the shop floor and warehouse, an equipment list, certificates, company details and an address on the map. If it all sits on one page, you stay on the list; if not, nobody tells you why you were dropped. For export you need pages in Russian and English; Innosoft Systems builds sites in three languages."
+    },
+    {
+     "k": "h2",
+     "text": "Which integrations a plant's site needs and which are unnecessary"
+    },
+    {
+     "k": "p",
+     "text": "If standard products are sold from stock, pull stock levels and prices into the catalogue from 1C or the warehouse system: the data is not updated by hand and does not go stale. [A Telegram bot for price requests](/en/services/telegram-bots) drops every request into the sales team's group, so it does not get lost in a mailbox. When there are more managers and requests slip out of control, a CRM is needed, from 25 million UZS."
+    },
+    {
+     "k": "p",
+     "text": "Online payment is unnecessary for most plants: companies pay by bank transfer under a contract, against an invoice. Payme, Click and Uzum make sense only if you also sell retail. If retail is not your main business, add a \"Where to buy\" page listing dealers, and the sales team will get fewer calls about buying a single item."
+    },
+    {
+     "k": "h2",
+     "text": "What a plant's website costs: from a catalogue to a dealer account"
+    },
+    {
+     "k": "p",
+     "text": "A corporate site with a catalogue, production and documents pages and a request form starts from 8 million UZS and takes 2–3 weeks. With many items and frequently changing prices or specifications, choose the version with an admin panel, from 18 million UZS. If dealers should order at wholesale prices through a dealer account, that is an online store: from 15 million UZS, or from 30 million UZS for the extended version. An ERP that links warehouse, production and sales into one system is priced individually. All options are in the [price table](/en/pricing)."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes on plant websites that stop a buyer"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Company history instead of a catalogue",
+       "d": "The director's message and the founding year do not tell a buyer the size of the product."
       },
       {
-       "t": "Product catalog and B2B request — convenience for the client"
+       "t": "A scanned PDF catalogue",
+       "d": "A search engine cannot read it, it is hard to open on a phone, and its prices are long out of date."
       },
       {
-       "t": "Being found on Google for \"manufacturer Uzbekistan\""
+       "t": "No minimum order or shipping terms",
+       "d": "A procurement officer will not send a request without knowing whether one pallet is possible or only a full truck."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Only the reception number in the contact details",
+       "d": "A buyer needs the sales department's direct phone and Telegram, not a transfer through a secretary."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "When a plant does not need to hurry with a website"
     },
     {
      "k": "p",
-     "text": "Before choosing a manufacturing company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "text": "A site will not fix price, quality or lead times: the buyer will look at a sample and compare your offer with others. Nor does it replace trade fairs and personal negotiations; it answers the person who checks you after them. If one or two buyers take your whole output under annual contracts and you do not plan to expand, a full catalogue can wait: a compact site with company details and certificates is enough."
     },
     {
      "k": "h2",
-     "text": "Product catalog and B2B request — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"product catalog and B2B request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"manufacturer Uzbekistan\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"manufacturer Uzbekistan\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Product catalog and B2B request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a manufacturing company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, product catalog and B2B request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, product catalog and B2B request or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add product catalog and B2B request on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "What plant managers ask about a website"
     },
     {
      "k": "faq",
      "items": [
       {
+       "q": "We sell wholesale only. Do we still need a website?",
+       "a": "Yes: a wholesale buyer also starts with a search. A procurement officer finds several manufacturers, compares catalogues and terms, and only then calls. Without a site, they will see your product on a middleman's page or not at all. For retail customers a list of dealers is enough."
+      },
+      {
        "q": "How much does a website for a manufacturing company cost?",
-       "a": "The price depends on the number of pages, the \"product catalog and B2B request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate site with a catalogue starts from 8 million UZS; Innosoft Systems builds it in 2–3 weeks. The version with an admin panel, where you manage the catalogue yourself, starts from 18 million UZS. An online store for dealer orders starts from 15 million UZS. The final price depends on the number of items, languages and integrations."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"manufacturer Uzbekistan\" and isn't yours. A website gives full control and trust."
+       "q": "Do we have to show prices on the site?",
+       "a": "No. If the wholesale price depends on volume and payment terms, keep a \"Request a price\" button next to each item, but state specifications, packaging and the minimum order openly. The buyer learns from the site whether the product fits and asks for a price for a specific volume, and the manager quotes it at once."
       },
       {
-       "q": "Will the site have product catalog and B2B request?",
-       "a": "Yes, we add product catalog and B2B request on the website or in a Telegram bot — the customer uses whichever way is convenient."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Should the site be connected to 1C?",
+       "a": "If products are sold from stock and stock levels change quickly, yes: prices and availability on the site are pulled from the accounting system automatically. If you produce to order and the range rarely changes, manual updates through the admin panel are enough. The scope is estimated per project, so discuss it at the consultation."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Services for a plant's website",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Solutions for manufacturing",
+       "href": "/en/industries/manufacturing"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for a manufacturing company",
-    "manufacturing company website",
-    "manufacturer Uzbekistan",
-    "manufacturing company SEO",
-    "manufacturing company online"
+    "factory website Uzbekistan",
+    "manufacturer product catalogue website",
+    "B2B website for a plant cost",
+    "website for wholesale buyers"
    ]
   }
  }

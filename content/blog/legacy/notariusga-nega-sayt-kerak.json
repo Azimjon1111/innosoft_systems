@@ -6,803 +6,566 @@
   "en": "why-notary-office-needs-a-website"
  },
  "date": "2026-01-01",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Notarius idorasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Notarius idorasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va xizmatlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Notarius idorasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Notarius idorasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va xizmatlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Notarius idorasiga nega veb-sayt kerak?",
+   "excerpt": "Notarius mijozi ikki narsani qidiradi: eng yaqin idorani va kerakli hujjatlar ro'yxatini. Notarius sayti qaysi bo'limlardan iborat bo'lishini va qancha turishini ko'rib chiqamiz.",
+   "metaTitle": "Notarius idorasiga nega sayt kerak? Bo'limlar va narx",
+   "metaDescription": "Notarius saytida qaysi bo'limlar bo'lishi kerak: manzil va ish vaqti, hujjatlar ro'yxati, navbatga yozilish. Vizitka sayt narxi — 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Notarius idorasi biznesiga nega veb-sayt kerak?",
-   "lead": "Notarius idorasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"notarius Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Notarius idorasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Notarius idorasiga nega veb-sayt kerak",
+   "lead": "Notariusga odam reja bilan emas, zarurat bilan keladi: mashina sotilyapti, ishonchnoma kerak, farzand chet elga ketyapti. U shoshadi va ikki savolga javob izlaydi: eng yaqin idora qayerda va u hozir ochiqmi, o'zi bilan qanday hujjatlarni olib borishi kerak. Javob topilmasa, u qo'ng'iroq qiladi yoki keladi-yu, yetishmagan qog'oz uchun qaytib ketadi. Quyida notarius saytining har bir bo'limi shu ikki savolga qanday javob berishini ko'rsatamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Notarius idorasiga sayt uch vazifa uchun kerak: xaritadan yoki qidiruvdan kelgan odamga manzil va ish vaqtini aniq ko'rsatish, har bir notarial harakat uchun kerakli hujjatlar ro'yxatini oldindan berish va navbatga yozilish imkonini yaratish. Shunda mijoz bir marta va to'liq hujjatlar bilan keladi, yordamchingiz esa kun bo'yi telefonda bir xil ro'yxatni aytib o'tirmaydi. Bitta idoraga [notariuslar uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) yetarli: bosh sahifa, harakatlar va hujjatlar, yo'l xaritasi, yozilish formasi. Narxi 4 mln so'mdan, muddati — 1–2 hafta. Bir nechta notarius ishlaydigan yoki har bir harakatga alohida sahifa va uch til kerak bo'lgan idoraga korporativ sayt to'g'ri keladi: 8 mln so'mdan, 2–3 hafta. Saytdagi ma'lumotlar notarial faoliyatga qo'yiladigan amaldagi talablarga mos bo'lishi kerak."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Notarius mijozi idorani qanday qidiradi?"
     },
     {
      "k": "p",
-     "text": "Notarius idorasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "So'rovlar ikki xil bo'ladi. Birinchisi — joy bo'yicha: «notarius yaqin atrofda», «Chilonzor notarius», «yakshanba kuni ishlaydigan notarius». Bunday so'rovlarga asosan xaritalar javob beradi: Google Maps, Yandex Maps, 2GIS. Ikkinchisi — masala bo'yicha: «ishonchnoma uchun qanday hujjatlar kerak», «mashina oldi-sotdisi notariusda». Bu yerda odam matn o'qiydi va tushunarli javob bergan idorani eslab qoladi. Instagram va Telegram notarius uchun ikkinchi darajali: bu xizmatni lentaga qarab tanlashmaydi. Xaritadagi kartochka va sayt birga ishlaydi — kartochka topadi, sayt savolga javob beradi."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbat va xizmatlar — mijoz uchun qulaylik"
+     "text": "Bosh sahifa: manzil, mo'ljal, ish vaqti va qo'ng'iroq tugmasi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbat va xizmatlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Saytni ko'pincha telefonda, yo'l-yo'lakay ochishadi. Birinchi ekranda to'rt narsa ko'rinib turishi kerak: manzil, bugungi ish vaqti, bir bosishda teriladigan telefon raqami va xaritada yo'nalishni ochadigan tugma. Manzil yoniga mo'ljal yozing: qaysi bino, qaysi kirish eshigi, nechanchi qavat, to'xtash joyi bor-yo'qligi. Idora ko'p qavatli uyning hovli tomonida yoki ikkinchi qavatda joylashgan bo'lsa, odam eshikni topa olmay aylanib yuradi. Tushlik tanaffusini, shanba va bayram kunlaridagi ish tartibini ham shu yerda ko'rsating."
     },
     {
      "k": "h2",
-     "text": "Google'da \"notarius Toshkent\" bo'yicha topilish"
+     "text": "Notarial harakatlar bo'limi: har biriga hujjatlar ro'yxati"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"notarius Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbat va xizmatlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Notarius idorasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbat va xizmatlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Notarius idorasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Bu biznesga real nima beradi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Bu — saytning eng foydali qismi. Har bir harakat uchun qisqa tavsif va olib kelinadigan hujjatlar ro'yxatini bering. Ro'yxatni notariusning o'zi tuzadi va amaldagi tartibga muvofiq yangilab boradi. Ro'yxat ostiga «vaziyatingiz boshqacha bo'lsa, qo'ng'iroq qiling» degan satr qo'shing: har bir holat alohida va yakuniy talablarni notarius aytadi. Odatda quyidagi harakatlar alohida ko'rsatiladi:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Ishonchnomalar",
+       "d": "Transport vositasi, ko'chmas mulk yoki boshqa ishlar bo'yicha: kim kelishi va nimalarni olib kelishi kerak."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Oldi-sotdi va hadya shartnomalari",
+       "d": "Taraflardan kimlar qatnashishi va mulkka oid qaysi hujjatlar so'ralishi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Meros ishlari",
+       "d": "Murojaat qilish tartibi va birinchi qabulga nimalarni olib kelish kerakligi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+       "t": "Nusxa va tarjimalarni tasdiqlash",
+       "d": "Asl nusxa kerakmi, idorada tarjimon bormi, bu qancha vaqt oladi."
       },
       {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Rozilik va arizalar",
+       "d": "Masalan, farzandning chet elga chiqishiga rozilik: kimlar hozir bo'lishi kerak."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Qabulga yozilish va notariusning joyga chiqib xizmat ko'rsatishi"
+    },
+    {
+     "k": "p",
+     "text": "Notariusdagi navbatni oldindan bilib bo'lmaydi: bitta murakkab shartnoma bir soat vaqt olishi mumkin. Saytdagi yozilish formasi mijozga aniq vaqtni band qilish imkonini beradi: u harakat turini, kun va soatni tanlaydi hamda telefon raqamini qoldiradi. Ariza yordamchiga [qabulga yozilish uchun Telegram bot](/uz/xizmatlar/telegram-botlar) orqali darhol yetib boradi, bot esa tashrifdan oldin mijozga vaqtni va hujjatlar ro'yxatini eslatadi. Idorangiz uyga, shifoxonaga yoki tashkilotga chiqib xizmat ko'rsatsa, buni alohida bo'limda yozing: qaysi hollarda, qaysi hududda va chiqishga qanday buyurtma beriladi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Diqqat",
+     "text": "Notarial faoliyat tartibga solinadi, jumladan, idora haqidagi ma'lumotni e'lon qilish ham. Ishga tushirishdan oldin sayt matnlarini, ayniqsa to'lov va va'dalarga oid joylarini, amaldagi talablarga muvofiqligi bo'yicha tekshirib chiqing."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Savol-javob va notarius haqidagi bo'lim"
+    },
+    {
+     "k": "p",
+     "text": "Savol-javob bo'limi telefonda eng ko'p beriladigan savollarga javob beradi: taraflarning hammasi kelishi shartmi, harakat qancha vaqt oladi, o'zbek tilini bilmaydigan odamga tarjimon kerakmi, to'lov qanday qabul qilinadi. Javoblar umumiy bo'ladi va huquqiy maslahat o'rnini bosmaydi — buni ochiq yozib qo'ying. «Notarius haqida» bo'limida familiya va ism, faoliyat yuritish huquqini tasdiqlovchi ma'lumotlar hamda qaysi tillarda qabul qilishingiz ko'rsatiladi. Chet el fuqarolari bilan ishlasangiz, rus va ingliz tillaridagi versiyalar ularga idorani topishda yordam beradi; Innosoft Systems saytlarni uch tilda tayyorlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Notarius saytiga nima kerak emas?"
+    },
+    {
+     "k": "p",
+     "text": "Notarius sayti ixcham bo'lishi kerak, unga ortiqcha funksiyalar qo'shmang. Savat va internet-do'kon kerak emas: notarial harakat tovar emas, uni masofadan «sotib olib» bo'lmaydi. Onlayn to'lov ham odatda shart emas, chunki to'lov harakat amalga oshirilayotganda idoraning o'zida qabul qilinadi. Bitta idoraga CRM ortiqcha — yozilishlar jadvali va bot yetadi. Xarita, bir bosishda teriladigan raqam, yozilish formasi va Telegram bot esa haqiqatan ishlaydigan to'plamdir."
+    },
+    {
+     "k": "h2",
+     "text": "Notarius saytida mijozni ovora qiladigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbat va xizmatlar yoki avtomatlashtirish"
+       "t": "Eskirgan hujjatlar ro'yxati",
+       "d": "Mijoz saytga qarab tayyorlanadi va baribir quruq qaytadi — bu ro'yxat umuman bo'lmaganidan ham yomon."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Bayram oldidan yangilanmagan ish vaqti",
+       "d": "Yopiq eshik oldida turib qolgan odam keyingi safar boshqa idoraga boradi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn navbat va xizmatlar imkoniyatini ulang"
+       "t": "Mo'ljalsiz manzil",
+       "d": "Ko'cha nomi va uy raqami kamlik qiladi: kirish eshigi va qavat yozilmasa, qo'ng'iroqlar to'xtamaydi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Qonun tilida yozilgan matn",
+       "d": "«Ishonchnoma uchun nima kerak» degan savolga odam oddiy so'zlar bilan javob kutadi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Biz 2026-yilda nimalardan foydalanamiz"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Rasm ko'rinishidagi telefon raqami",
+       "d": "Uni bir bosishda terib ham, nusxalab ham bo'lmaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Bu ishda kim yordam beradi?"
+     "text": "Notarius idorasi sayti qancha turadi?"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Bitta notarius ishlaydigan idoraga vizitka sayt yetadi: 4 mln so'mdan, 1–2 hafta. Unga yuqorida sanalgan barcha bo'limlar sig'adi. Idorada bir nechta notarius ishlasa, qidiruv uchun har bir harakatga alohida sahifa kerak bo'lsa yoki sayt uch tilda yuritilsa, [ko'p sahifali korporativ sayt](/uz/xizmatlar/korporativ-saytlar) to'g'ri keladi: 8 mln so'mdan, 2–3 hafta. Hujjatlar ro'yxati va ish vaqtini dasturchisiz o'zingiz o'zgartirishingiz uchun boshqaruv panelli variant bor: 18 mln so'mdan. Telegram bot narxi kelishuv asosida belgilanadi. Bepul maslahatdan so'ng Innosoft Systems bir kun ichida idorangizga mos taklifni yuboradi."
     },
     {
      "k": "h2",
-     "text": "Biz bilan ishlashning amaliy foydasi"
+     "text": "Qachon notariusga xaritadagi kartochkaning o'zi yetadi?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Tez-tez so'raladigan savollar"
+     "k": "p",
+     "text": "Idorangiz gavjum joyda bo'lib, navbat kun bo'yi uzilmasa, sayt sizga yangi mijoz olib kelishi shart emas. Bunday holda shoshilmang va xaritadagi kartochkani to'g'ri to'ldirishdan boshlang. Ixcham sayt shunda ham foydali: u hujjatlar haqidagi qo'ng'iroqlarni va chala hujjat bilan kelganlar sonini kamaytiradi. Sayt nimani qilmasligini ham bilib qo'ying: u huquqiy maslahat bermaydi va hujjatlarni masofadan tasdiqlamaydi — har bir holatni notarius shaxsan ko'rib chiqadi. Navbatni ham yo'q qilmaydi, faqat uni oldindan bilish imkonini beradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Notarius idorasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbat va xizmatlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Notarius idorasiga vizitka sayt yetadimi?",
+       "a": "Ko'p hollarda yetadi. Vizitka saytga mo'ljalli manzil, ish vaqti, notarial harakatlar va hujjatlar ro'yxati, yozilish formasi hamda savol-javob sig'adi. U 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Bir nechta notarius, uch til yoki har bir harakatga alohida sahifa kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ saytni tanlang."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"notarius Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Saytda xizmatlar narxini ko'rsatish mumkinmi?",
+       "a": "Notarial harakatlar uchun to'lov masalasida amaldagi talablarga tayaning va uni saytda qanday shaklda ko'rsatish mumkinligini tekshirib oling. Ehtiyotkor yo'l — aniq summa o'rniga to'lov nimalarga bog'liqligini yozish va uni tashrifdan oldin telefon orqali aniqlash mumkinligini ko'rsatish."
       },
       {
-       "q": "Saytda onlayn navbat va xizmatlar imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbat va xizmatlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Mijoz sayt orqali qabulga yozila oladimi?",
+       "a": "Ha. Formada u harakat turini, qulay kun va soatni tanlaydi hamda telefon raqamini qoldiradi. Ariza yordamchingizga Telegram orqali keladi va u vaqtni tasdiqlaydi. Bot tashrifdan oldin mijozga vaqtni va kerakli hujjatlarni eslatishi mumkin. Botning narxi vazifaga bog'liq va kelishuv asosida belgilanadi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Xaritada kartochkamiz bor. Sayt nima qo'shadi?",
+       "a": "Kartochka manzil va ish vaqtini ko'rsatadi, lekin har bir notarial harakat uchun hujjatlar ro'yxatini unga sig'dirib bo'lmaydi. Odam esa aynan shuni qidiradi. Sayt shu ro'yxatni beradi, «ishonchnoma uchun hujjatlar» kabi so'rovlar bo'yicha qidiruvda ko'rinishi mumkin va kartochkadagi «Sayt» tugmasini to'ldiradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Notarius sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Notarius idorasi uchun sayt",
-    "Notarius idorasi sayt yasash",
-    "Notarius idorasi veb-sayt",
-    "notarius Toshkent",
-    "Notarius idorasi SEO"
+    "notarius sayti",
+    "notarius idorasi uchun sayt",
+    "notarius ish vaqti",
+    "ishonchnoma uchun hujjatlar",
+    "notarius sayti narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт нотариальной конторе? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт нотариальной конторе? Доверие клиентов, онлайн-запись и услуги, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт нотариальной конторе? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт нотариальной конторе? Доверие клиентов, онлайн-запись и услуги, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем нотариальной конторе нужен сайт?",
+   "excerpt": "Клиент нотариуса ищет две вещи: ближайшую контору и список документов. Разбираем по разделам, из чего состоит сайт нотариальной конторы и сколько он стоит.",
+   "metaTitle": "Зачем сайт нотариальной конторе: разделы и цена",
+   "metaDescription": "Какие разделы нужны на сайте нотариуса: адрес и часы работы, списки документов, запись на приём. Стоимость сайта-визитки — от 4 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт нотариальной конторе? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Нотариальная контора» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «нотариус Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт нотариальной конторе и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем нотариальной конторе нужен сайт",
+   "lead": "К нотариусу приходят не по плану, а по необходимости: продаётся машина, нужна доверенность, ребёнок уезжает за границу. Человек спешит и ищет ответ на два вопроса: где ближайшая контора и открыта ли она сейчас, какие документы взять с собой. Если ответа нет, он звонит — или приезжает и уходит за недостающей бумагой. Ниже показываем, как каждый раздел сайта нотариуса отвечает на эти два вопроса.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен нотариальной конторе для трёх задач: точно показать адрес и часы работы человеку, который пришёл с карты или из поиска, заранее дать список документов для каждого нотариального действия и дать возможность записаться на приём. Тогда клиент приходит один раз и с полным комплектом, а ваш помощник не диктует весь день по телефону один и тот же список. Одной конторе достаточно [сайта-визитки для нотариуса](/ru/uslugi/sayt-vizitka): главная страница, действия и документы, схема проезда, форма записи. Стоимость — от 4 млн сум, срок — 1–2 недели. Конторе, где работают несколько нотариусов или где нужны отдельная страница для каждого действия и три языка, подойдёт корпоративный сайт: от 8 млн сум, 2–3 недели. Информация на сайте должна соответствовать действующим требованиям к нотариальной деятельности."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как клиент ищет нотариальную контору?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Нотариальная контора» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Запросы бывают двух видов. Первый — по месту: «нотариус рядом», «нотариус Чиланзар», «нотариус работает в воскресенье». На такие запросы отвечают в основном карты: Google Maps, Яндекс Карты, 2GIS. Второй — по делу: «какие документы нужны для доверенности», «купля-продажа машины у нотариуса». Здесь человек читает текст и запоминает контору, которая ответила понятно. Instagram и Telegram для нотариуса второстепенны: эту услугу не выбирают по ленте. Карточка на карте и сайт работают вместе — карточка помогает найти контору, сайт отвечает на вопрос."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись и услуги — удобство для клиента"
+     "text": "Главная страница: адрес, ориентир, часы работы и кнопка звонка"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись и услуги» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Сайт чаще всего открывают с телефона, по дороге. На первом экране должны быть видны четыре вещи: адрес, часы работы на сегодня, телефон, который набирается одним нажатием, и кнопка, открывающая маршрут на карте. Рядом с адресом напишите ориентир: какое здание, какой вход, какой этаж, есть ли парковка. Если контора находится во дворе многоэтажного дома или на втором этаже, человек кружит вокруг и не может найти дверь. Здесь же укажите обеденный перерыв и режим работы в субботу и в праздничные дни."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «нотариус Ташкент»"
+     "text": "Раздел нотариальных действий: к каждому — список документов"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «нотариус Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись и услуги», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Нотариальная контора», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись и услуги, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Что это реально даёт бизнесу"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Это самая полезная часть сайта. Для каждого действия дайте короткое описание и список документов, которые нужно принести. Список составляет сам нотариус и обновляет его в соответствии с действующим порядком. Под списком добавьте строку «если у вас другая ситуация — позвоните»: каждый случай индивидуален, и окончательные требования называет нотариус. Обычно отдельно показывают такие действия:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Доверенности",
+       "d": "На транспортное средство, недвижимость или ведение других дел: кто должен прийти и что принести."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Договоры купли-продажи и дарения",
+       "d": "Кто из сторон участвует и какие документы на имущество запрашиваются."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Наследственные дела",
+       "d": "Порядок обращения и что принести на первый приём."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+       "t": "Заверение копий и переводов",
+       "d": "Нужен ли оригинал, есть ли в конторе переводчик, сколько времени это занимает."
       },
       {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Согласия и заявления",
+       "d": "Например, согласие на выезд ребёнка за границу: кто должен присутствовать."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Запись на приём и выезд нотариуса"
+    },
+    {
+     "k": "p",
+     "text": "Очередь у нотариуса непредсказуема: один сложный договор может занять целый час. Форма записи на сайте позволяет клиенту занять точное время: он выбирает вид действия, день и час и оставляет номер телефона. Заявка сразу приходит помощнику через [Telegram-бота для записи на приём](/ru/uslugi/telegram-boty), а бот перед визитом напоминает клиенту время и список документов. Если ваша контора выезжает на дом, в больницу или в организацию, напишите об этом в отдельном разделе: в каких случаях, в каком районе и как заказать выезд."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Внимание",
+     "text": "Нотариальная деятельность регулируется, в том числе и то, как публикуется информация о конторе. Перед запуском проверьте тексты сайта на соответствие действующим требованиям, особенно всё, что касается оплаты и обещаний."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Вопросы и ответы и раздел о нотариусе"
+    },
+    {
+     "k": "p",
+     "text": "Раздел с вопросами и ответами закрывает то, о чём чаще всего спрашивают по телефону: должны ли прийти все стороны, сколько времени занимает действие, нужен ли переводчик человеку, который не владеет узбекским, как принимается оплата. Ответы даются общие и не заменяют юридическую консультацию — напишите об этом прямо. В разделе «О нотариусе» указывают фамилию и имя, сведения, подтверждающие право вести деятельность, и языки, на которых вы принимаете. Если вы работаете с иностранными гражданами, версии на русском и английском помогут им найти контору; Innosoft Systems делает сайты на трёх языках."
+    },
+    {
+     "k": "h2",
+     "text": "Что сайту нотариуса не нужно?"
+    },
+    {
+     "k": "p",
+     "text": "Сайт нотариуса должен быть компактным: не добавляйте в него лишние функции. Корзина и интернет-магазин не нужны: нотариальное действие не товар, его нельзя «купить» дистанционно. Онлайн-оплата обычно тоже не обязательна, потому что оплату принимают в самой конторе, когда совершается действие. CRM для одной конторы избыточна — хватит расписания записей и бота. А вот карта, номер, который набирается одним нажатием, форма записи и Telegram-бот — набор, который действительно работает."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки сайта нотариуса, из-за которых клиент приходит зря"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись и услуги или автоматизация"
+       "t": "Устаревший список документов",
+       "d": "Клиент готовится по сайту и всё равно уходит ни с чем — это хуже, чем отсутствие списка."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Часы работы не обновлены к праздникам",
+       "d": "Человек, постоявший у закрытой двери, в следующий раз пойдёт в другую контору."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись и услуги»"
+       "t": "Адрес без ориентира",
+       "d": "Улицы и номера дома мало: если не указаны вход и этаж, звонки не прекратятся."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Текст, написанный языком закона",
+       "d": "На вопрос «что нужно для доверенности» человек ждёт ответа простыми словами."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Как правильно спланировать бюджет?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Что мы используем в 2026 году"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Телефон в виде картинки",
+       "d": "Такой номер нельзя ни набрать одним нажатием, ни скопировать."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Кто поможет в этом деле?"
+     "text": "Сколько стоит сайт нотариальной конторы?"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Конторе с одним нотариусом достаточно сайта-визитки: от 4 млн сум, 1–2 недели. В него помещаются все перечисленные выше разделы. Если в конторе работают несколько нотариусов, если для поиска нужна отдельная страница под каждое действие или сайт ведётся на трёх языках, подойдёт [многостраничный корпоративный сайт](/ru/uslugi/korporativnye-sayty): от 8 млн сум, 2–3 недели. Чтобы самим, без разработчика, менять списки документов и часы работы, есть вариант с панелью управления: от 18 млн сум. Стоимость Telegram-бота определяется по договорённости. После бесплатной консультации Innosoft Systems в течение дня присылает предложение под вашу контору."
     },
     {
      "k": "h2",
-     "text": "Практическая польза работы с нами"
+     "text": "Когда нотариусу хватит одной карточки на картах?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Часто задаваемые вопросы"
+     "k": "p",
+     "text": "Если ваша контора стоит в людном месте и очередь не прерывается весь день, приводить новых клиентов сайту не обязательно. В этом случае не спешите и начните с правильно заполненной карточки на картах. Компактный сайт полезен и тогда: он сокращает звонки о документах и число людей, пришедших с неполным комплектом. Помните и о том, чего сайт не делает: он не даёт юридических консультаций и не заверяет документы дистанционно — каждый случай нотариус рассматривает лично. Очередь он тоже не убирает, а лишь делает её предсказуемой."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт нотариальной конторе?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись и услуги» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Хватит ли нотариальной конторе сайта-визитки?",
+       "a": "В большинстве случаев да. В визитку помещаются адрес с ориентиром, часы работы, нотариальные действия со списками документов, форма записи и ответы на вопросы. Цена начинается от 4 млн сум, работа занимает 1–2 недели. Если в конторе несколько нотариусов, нужны три языка или отдельная страница под каждое действие, выбирайте корпоративный сайт от 8 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «нотариус Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Можно ли указывать на сайте стоимость услуг?",
+       "a": "В вопросе оплаты нотариальных действий опирайтесь на действующие требования и проверьте, в каком виде её можно показывать на сайте. Осторожный вариант — вместо точной суммы написать, от чего зависит оплата, и указать, что её можно уточнить по телефону до визита."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись и услуги»?",
-       "a": "Да, мы подключим «онлайн-запись и услуги» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Сможет ли клиент записаться на приём через сайт?",
+       "a": "Да. В форме он выбирает вид действия, удобный день и час и оставляет номер телефона. Заявка приходит вашему помощнику в Telegram, и он подтверждает время. Бот может перед визитом напомнить клиенту время и нужные документы. Стоимость бота зависит от задачи и определяется по договорённости."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "У нас есть карточка на картах. Что добавит сайт?",
+       "a": "Карточка показывает адрес и часы работы, но список документов для каждого нотариального действия в неё не поместить. А человек ищет именно его. Сайт даёт этот список, может показываться в поиске по запросам вроде «документы для доверенности» и заполняет кнопку «Сайт» в карточке."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Заключение"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта нотариуса",
+     "items": [
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт нотариальной конторе",
-    "создание сайта нотариальной конторе",
-    "Нотариальная контора сайт",
-    "нотариус Ташкент",
-    "SEO нотариальной конторе"
+    "сайт нотариуса",
+    "сайт для нотариальной конторы",
+    "нотариус рядом часы работы",
+    "какие документы нужны для доверенности",
+    "сколько стоит сайт нотариуса"
    ]
   },
   "en": {
    "title": "Why does a notary office need a website?",
-   "excerpt": "Why does a notary office need a website? Customer trust, online booking and services, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a notary office need a website?",
-   "metaDescription": "Why does a notary office need a website? Customer trust, online booking and services, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A notary's client looks for two things: the nearest office and the list of documents. We go through a notary website section by section and say what it costs.",
+   "metaTitle": "Why does a notary office need a website? Pages and cost",
+   "metaDescription": "Which sections a notary website needs: address and opening hours, document lists, appointment booking. A business-card site costs from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a notary office need a website?",
-   "lead": "Owners of a notary office often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"notary Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a notary office and why it is essential today.",
+   "coverAlt": "Article cover: Why does a notary office need a website",
+   "lead": "People come to a notary not by plan but out of necessity: a car is being sold, a power of attorney is needed, a child is travelling abroad. They are in a hurry and want two answers: where the nearest office is and whether it is open, and which documents to bring. With no answer, they call — or arrive and leave again for a missing paper. Below we show how each section of a notary website answers those two questions.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A notary office needs a website for three tasks: to show the address and opening hours precisely to someone arriving from a map or a search, to give the list of documents for each notarial act in advance, and to let people book an appointment. Then the client comes once with a complete set, and your assistant does not spend the day dictating the same list over the phone. For a single office, [a business-card website for a notary](/en/services/business-card-websites) is enough: a home page, acts and documents, directions, a booking form. It costs from 4 million UZS and takes 1–2 weeks. An office with several notaries, or one that needs a separate page for each act and three languages, is better served by a corporate site: from 8 million UZS, 2–3 weeks. The information on the site must comply with the current requirements for notarial activity."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How does a client look for a notary office?"
     },
     {
      "k": "p",
-     "text": "Before choosing a notary office, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "Searches are of two kinds. The first is by place: \"notarius yaqin atrofda\" (notary nearby), \"notarius Chilanzar\", \"notarius rabotaet v voskresenye\" (notary open on Sunday). These are answered mainly by maps: Google Maps, Yandex Maps, 2GIS. The second is by subject: \"kakie dokumenty nuzhny dlya doverennosti\" (which documents a power of attorney requires), \"car sale contract at a notary\". Here the person reads a text and remembers the office that answered clearly. Instagram and Telegram are secondary for a notary: nobody chooses this service from a feed. A map listing and a website work together — the listing gets you found, the site answers."
     },
     {
      "k": "h2",
-     "text": "Online booking and services — convenience for the client"
+     "text": "Home page: address, landmark, opening hours and a call button"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online booking and services\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The site is most often opened on a phone, on the way. Four things should be visible on the first screen: the address, today's opening hours, a phone number that dials with one tap, and a button that opens directions on a map. Next to the address, add a landmark: which building, which entrance, which floor, whether there is parking. If the office is in the courtyard of an apartment block or on the second floor, people circle around unable to find the door. State the lunch break and the Saturday and public-holiday hours here as well."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"notary Tashkent\""
+     "text": "Notarial acts section: a document list for each"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"notary Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking and services, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a notary office that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking and services, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "What this really gives your business"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "This is the most useful part of the site. For each act, give a short description and the list of documents to bring. The notary draws up the list and keeps it up to date in line with the current procedure. Under the list add the line \"if your situation is different, call us\": every case is individual, and the notary states the final requirements. These acts are usually shown separately:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Powers of attorney",
+       "d": "For a vehicle, real estate or other matters: who must come and what to bring."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Sale and gift contracts",
+       "d": "Which of the parties take part and which documents for the property are requested."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Inheritance matters",
+       "d": "How to apply and what to bring to the first appointment."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+       "t": "Certifying copies and translations",
+       "d": "Whether the original is needed, whether the office has a translator, how long it takes."
       },
       {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Consents and statements",
+       "d": "For example, consent for a child to travel abroad: who must be present."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Appointment booking and visits by the notary"
+    },
+    {
+     "k": "p",
+     "text": "A queue at a notary is unpredictable: one complex contract can take a whole hour. A booking form on the site lets the client reserve an exact time: they choose the type of act, the day and hour, and leave a phone number. The request reaches the assistant at once through [a Telegram bot for appointments](/en/services/telegram-bots), and before the visit the bot reminds the client of the time and the document list. If your office makes visits to a home, a hospital or an organisation, say so in a separate section: in which cases, in which area and how to request a visit."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Note",
+     "text": "Notarial activity is regulated, including how information about an office is published. Before launch, check the site texts against the current requirements, especially anything about fees and promises."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Questions and answers and the section about the notary"
+    },
+    {
+     "k": "p",
+     "text": "The questions-and-answers section covers what people ask most often by phone: whether all parties must come, how long an act takes, whether someone who does not speak Uzbek needs a translator, how payment is accepted. The answers are general and do not replace legal advice — say so plainly. The \"About the notary\" section gives the full name, the details confirming the right to practise, and the languages in which you see clients. If you work with foreign citizens, Russian and English versions help them find the office; Innosoft Systems builds sites in three languages."
+    },
+    {
+     "k": "h2",
+     "text": "What does a notary website not need?"
+    },
+    {
+     "k": "p",
+     "text": "A notary website should be compact; do not add unnecessary functions. A cart and an online shop are not needed: a notarial act is not a product and cannot be \"bought\" remotely. Online payment is usually unnecessary too, because payment is taken at the office when the act is performed. A CRM is excessive for a single office — a booking schedule and a bot are enough. A map, a tap-to-call number, a booking form and a Telegram bot, on the other hand, are a set that really works."
+    },
+    {
+     "k": "h2",
+     "text": "Notary website mistakes that send a client on a wasted trip"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online booking and services or automation"
+       "t": "An outdated document list",
+       "d": "The client prepares according to the site and still leaves empty-handed, which is worse than having no list at all."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Opening hours not updated for holidays",
+       "d": "A person who has stood at a closed door will go to another office next time."
       },
       {
-       "t": "Add online booking and services on the website or in a Telegram bot"
+       "t": "An address without a landmark",
+       "d": "Street and house number are not enough: unless the entrance and floor are given, the calls will not stop."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Text written in the language of the law",
+       "d": "To the question \"what do I need for a power of attorney\" a person expects an answer in plain words."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How to plan the budget properly?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What we use in 2026"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "A phone number shown as an image",
+       "d": "It can neither be dialled with one tap nor copied."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Who can help with this?"
+     "text": "How much does a notary office website cost?"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "For an office with one notary, a business-card site is enough: from 4 million UZS, 1–2 weeks. It holds all the sections listed above. If several notaries work in the office, if search requires a separate page for each act, or if the site runs in three languages, [a multi-page corporate website](/en/services/corporate-websites) fits better: from 8 million UZS, 2–3 weeks. To change document lists and opening hours yourself, without a developer, there is a version with an admin panel: from 18 million UZS. A Telegram bot is priced individually. After a free consultation, Innosoft Systems sends an offer tailored to your office within one day."
     },
     {
      "k": "h2",
-     "text": "The practical value of working with us"
+     "text": "When is a map listing alone enough for a notary?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Frequently asked questions"
+     "k": "p",
+     "text": "If your office is in a busy place and the queue does not let up all day, the site does not have to bring you new clients. In that case take your time and start with a properly completed map listing. A compact site is useful even then: it reduces calls about documents and the number of people arriving with an incomplete set. Keep in mind what a site does not do: it does not give legal advice or certify documents remotely — the notary examines each case in person. Nor does it remove the queue; it only makes it predictable."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a notary office cost?",
-       "a": "The price depends on the number of pages, the \"online booking and services\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Is a business-card site enough for a notary office?",
+       "a": "In most cases, yes. A business-card site holds the address with a landmark, opening hours, notarial acts with document lists, a booking form and answers to questions. The price starts from 4 million UZS, and the work takes 1–2 weeks. If you need several notaries, three languages or a separate page for each act, choose a corporate site from 8 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"notary Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "May the cost of services be shown on the site?",
+       "a": "On payment for notarial acts, rely on the current requirements and check in what form it may be shown on a site. The cautious option is to explain what the payment depends on instead of giving an exact amount, and to say that it can be confirmed by phone before the visit."
       },
       {
-       "q": "Will the site have online booking and services?",
-       "a": "Yes, we add online booking and services on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can a client book an appointment through the site?",
+       "a": "Yes. In the form they choose the type of act, a convenient day and hour, and leave a phone number. The request comes to your assistant on Telegram, and the assistant confirms the time. Before the visit, a bot can remind the client of the time and the documents needed. The bot is priced individually, depending on the task."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "We have a map listing. What does a site add?",
+       "a": "A listing shows the address and opening hours, but it cannot hold the list of documents for each notarial act. And that is exactly what people look for. A site provides this list, can appear in search for queries such as \"documents for a power of attorney\", and fills the \"Website\" button in the listing."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Conclusion"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a notary website",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a notary office",
     "notary office website",
-    "notary Tashkent",
-    "notary office SEO",
-    "notary office online"
+    "website for a notary",
+    "notary near me opening hours",
+    "documents for a power of attorney",
+    "notary website cost Uzbekistan"
    ]
   }
  }

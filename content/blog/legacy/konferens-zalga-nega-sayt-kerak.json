@@ -6,884 +6,500 @@
   "en": "why-conference-hall-rental-needs-a-website"
  },
  "date": "2026-02-23",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 6,
  "cover": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "lending-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Konferens-zal ijarasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Konferens-zal ijarasi uchun veb-sayt nega zarur? Mijoz ishonchi, zal bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Konferens-zal ijarasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Konferens-zal ijarasi uchun veb-sayt nega zarur? Mijoz ishonchi, zal bron qilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Konferens-zal ijarasiga nega sayt kerak?",
+   "excerpt": "Tashkilotchi zalni sig'imi, soatlik narxi, jihozlari va manziliga qarab tanlaydi. Ko'p zallarning saytida aynan shu ma'lumot yo'q. Tipik xatolar va to'g'ri tuzilgan sahifa haqida.",
+   "metaTitle": "Konferens-zal ijarasiga sayt nega kerak: xatolar va yechim",
+   "metaDescription": "Konferens-zal sayti tashkilotchiga sig'im, soatlik narx, jihozlar va bo'sh sanalarni ko'rsatishi kerak. To'rt tipik xato, to'g'ri sahifa va narx: 4 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Konferens-zal ijarasi biznesiga nega veb-sayt kerak?",
-   "lead": "Konferens-zal ijarasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"konferens zal ijara\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Konferens-zal ijarasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Konferens-zal ijarasiga nega sayt kerak",
+   "lead": "Trener kelasi shanbaga o'ttiz kishilik zal qidirmoqda. U bir oqshomda beshta variantni ochadi va har birida bir xil narsani izlaydi: stollar bilan necha kishi sig'adi, bir soati qancha, proyektor bormi, metro yaqinmi. Uchta saytda bu javoblar yo'q, to'rtinchisida narx «so'rov bo'yicha». U beshinchisiga yozadi. Quyida zal saytlaridagi shu xatolar va ularning o'rnida nima bo'lishi kerakligi ko'rsatilgan.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Konferens-zal ijarasiga sayt tashkilotchi zalni qo'ng'iroq qilmasdan baholay olishi uchun kerak: sig'im, soatlik narx, jihozlar, manzil va bo'sh sanalar bir joyda ko'rinib turishi lozim. Zal izlayotgan odam — HR-menejer, trener yoki tadbir agentligi — odatda bir nechta variantni xaritada va qidiruvda solishtiradi va ma'lumoti to'liq bo'lganiga so'rov yuboradi. Bitta-ikkita zal uchun ko'p sahifali sayt shart emas: [konferens-zal uchun landing sahifa](/uz/xizmatlar/lending-saytlar) yetarli. Bunday landing Innosoft Systems kompaniyasida 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi; narx va suratlarni o'zingiz yangilaydigan boshqaruv panelli va animatsiyali variant 12 mln so'mdan turadi. Zallar ko'p bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt kerak. Sayt zalning joylashuvini o'zgartirmaydi, lekin uni topish va boshqalar bilan solishtirish uchun kerakli hamma narsani beradi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Birinchi xato: zal sig'imi bitta raqam bilan yozilgan"
+    },
+    {
+     "k": "p",
+     "text": "«Zal 60 kishiga mo'ljallangan» degan yozuv tashkilotchiga yetarli ma'lumot bermaydi. Masalan, teatr usulida, faqat stullar bilan oltmish kishi sig'adigan zalga stollar qo'yilsa, o'ttiztacha, «P» shaklidagi joylashuvda esa yigirmatacha joy qoladi. Trening o'tkazadigan odam aynan stolli variantni so'raydi. Sig'imni jadval qilib bering: teatr, sinf, «P» shakli, davra stoli — har biri uchun o'rinlar soni, yoniga zal maydoni va shift balandligi."
+    },
+    {
+     "k": "h2",
+     "text": "Ikkinchi xato: narx o'rnida «so'rov bo'yicha» degan yozuv"
+    },
+    {
+     "k": "p",
+     "text": "Tashkilotchi bir oqshomda bir nechta zalni solishtiradi va narxi yozilmaganini ko'pincha ro'yxatdan o'chiradi: ertasi kuni qo'ng'iroq qilib o'tirishga vaqti yo'q. Soatlik va kunlik narxni, eng qisqa ijara vaqtini, dam olish kunlari va kechki soatlardagi farqni ochiq yozing. Narxga nima kirishini ham ko'rsating: proyektor, ovoz tizimi, suv, tadbir oldidan tayyorgarlik va keyin yig'ishtirish vaqti. Hisobni mijozning o'zi qila olsin: soatlar soni soatlik narxga ko'paytiriladi, ustiga qo'shimcha xizmatlar qo'shiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Uchinchi xato: «barcha sharoit bor» degan jumla va bo'sh zal surati"
+    },
+    {
+     "k": "p",
+     "text": "Tadbir o'tkazadigan odamni umumiy so'zlar emas, tafsilotlar qiziqtiradi. Noutbuk proyektorga qanday ulanadi, ekran oxirgi qatordan ko'rinadimi, nechta mikrofon bor, Wi-Fi o'ttizta noutbukni ko'taradimi, stollar yonida rozetka yetarlimi, konditsioner shovqin qilmaydimi. Suratlar ham shu savollarga javob bersin: zalni turli joylashuvda, ma'ruzachi joyidan va oxirgi qatordan suratga oling, kirish, foye va kofe-breyk joyini ko'rsating. O'lchamlari yozilgan zal rejasi tashkilotchiga o'nta chiroyli kadrdan ko'proq narsa beradi."
+    },
+    {
+     "k": "h2",
+     "text": "To'rtinchi xato: zal mehmonxona yoki biznes-markaz sayti ichida yo'qolgan"
+    },
+    {
+     "k": "p",
+     "text": "Zal ko'pincha mehmonxona, biznes-markaz yoki o'quv markazining qo'shimcha xizmati bo'ladi va saytda «Xizmatlar» menyusidagi bitta satrni egallaydi. Odamlar esa uni alohida qidiradi: «konferens zal ijarasi Toshkent», «seminar uchun zal», rus tilida «zal dlya treninga na 30 chelovek». Shu so'rovlarga mos alohida sahifa bo'lmasa, qidiruv tizimi ko'rsatadigan sahifa bo'lmaydi. Ikkinchi kanal — xaritalar: Google Maps, Yandex Xaritalar va 2GIS xaritalarida zalni alohida nuqta qilib belgilang, ish vaqti, suratlar va sayt havolasini qo'shing."
+    },
+    {
+     "k": "h2",
+     "text": "To'g'ri tuzilgan konferens-zal sahifasi nimalardan iborat"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Sig'im jadvali va zal rejasi",
+       "d": "Har bir joylashuv uchun o'rinlar soni, maydon va o'lchamlar."
       },
       {
-       "t": "Zal bron qilish — mijoz uchun qulaylik"
+       "t": "Narx va unga kiradigan xizmatlar",
+       "d": "Soatlik va kunlik narx, eng qisqa ijara vaqti, qo'shimcha xizmatlar ro'yxati."
       },
       {
-       "t": "Google'da \"konferens zal ijara\" bo'yicha topilish"
+       "t": "Jihozlar ro'yxati",
+       "d": "Proyektor, ekran, ovoz tizimi, mikrofonlar, flipchart, Wi-Fi — soni va turi bilan."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Qanday yetib kelish",
+       "d": "Xarita, kirish eshigi, qavat, avtoturargoh va eng yaqin metro bekati yoki mo'ljal."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Kofe-breyk va qo'shimcha xizmatlar",
+       "d": "Uni o'zingiz tashkil qilasizmi yoki mijoz o'z keteringini olib kelishi mumkinmi."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "So'rov formasi",
+       "d": "Sana, boshlanish va tugash vaqti, kishilar soni, joylashuv turi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Band kunlar taqvimi, xarita va Telegram bot: zal saytiga nima ulanadi"
     },
     {
      "k": "p",
-     "text": "Konferens-zal ijarasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Zal bron qilish — mijoz uchun qulaylik"
+     "text": "Eng ko'p beriladigan savol — «falon sana bo'shmi?». Band kun va soatlar ko'rinib turadigan taqvim bunday qo'ng'iroqlarni kamaytirishga yordam beradi. [Bron so'rovlarini yetkazadigan Telegram bot](/uz/xizmatlar/telegram-botlar) arizani darhol ma'murga yuboradi, u esa sanani tasdiqlaydi. Xarita va marshrut tugmasi shart: ishtirokchilar manzilni aynan shu sahifadan oladi."
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi zal bron qilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Onlayn to'lov xususiy trenerlar va kichik guruhlarga qulay: Payme, Click yoki Uzum orqali olingan oldindan to'lov sanani band qiladi. Kompaniyalar odatda shartnoma va hisob-faktura bo'yicha to'laydi, shuning uchun rekvizitlar ham ko'rinib tursin. Savat zalga kerak emas. CRM esa zallar bir nechta bo'lib, arizalar bilan bir nechta ma'mur ishlagandagina o'zini oqlaydi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"konferens zal ijara\" bo'yicha topilish"
+     "text": "Bitta zalga landing, bir nechta zalga sayt: narxlar"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"konferens zal ijara\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Bitta-ikkita zal uchun landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Narx, surat va band kunlarni o'zingiz yangilamoqchi bo'lsangiz, boshqaruv panelli va animatsiyali variant kerak: 12 mln so'mdan. Zallar bir nechta yoki ular turli manzillarda bo'lsa, har bir zalga alohida sahifa ajratilgan korporativ sayt to'g'ri keladi: u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Darhol tasdiqlanadigan to'liq onlayn bron — alohida veb-ilova, uning narxi kelishuv asosida belgilanadi. Batafsil ma'lumot [narxlar bo'limida](/uz/narxlar)."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Sayt zalning qaysi kamchiligini yopa olmaydi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Zal bron qilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Sayt zalning o'zini o'zgartirmaydi. Avtoturargoh bo'lmasa, konditsioner yozda zalni sovuta olmasa yoki devor ortidan shovqin eshitilsa, mijoz bir marta keladi va qaytmaydi; bunday kamchilikni yashirgandan ko'ra halol yozgan ma'qul. Zalingiz doimiy mijozlar yoki o'z tadbirlaringiz bilan bir necha oy oldinga band bo'lsa, landing bilan shoshilmasangiz ham bo'ladi: xaritalardagi to'liq to'ldirilgan profil yetarli."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Konferens-zal ijarasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, zal bron qilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Konferens-zal ijarasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, zal bron qilish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga zal bron qilish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Zal egalari tez-tez beradigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Konferens-zal ijarasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, zal bron qilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Zalimiz mehmonxona ichida. Alohida sayt kerakmi?",
+       "a": "Alohida domen shart emas, alohida sahifa esa shart. Zal ijarasi va mehmonxona xonasi — boshqa-boshqa mijoz va boshqa-boshqa so'rov: biri «seminar uchun zal» deb qidiradi, ikkinchisi «mehmonxona» deb. Sig'im, narx, jihozlar va so'rov formasi bo'lgan mustaqil landingga mehmonxona saytidan ham, xaritadagi profildan ham havola beriladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"konferens zal ijara\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Konferens-zal uchun sayt qancha turadi?",
+       "a": "Innosoft Systems landingni 4 mln so'mdan boshlab, 1–2 haftada tayyorlaydi. Boshqaruv panelli va animatsiyali variant 12 mln so'mdan turadi. Bir nechta zal uchun korporativ sayt 8 mln so'mdan boshlanadi, muddati 2–3 hafta. Yakuniy narx zallar soni, tillar va taqvim kabi funksiyalarga bog'liq."
       },
       {
-       "q": "Saytda zal bron qilish imkoniyati bo'ladimi?",
-       "a": "Ha, zal bron qilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Band kunlar taqvimini kim yuritadi?",
+       "a": "Ma'muringiz. U boshqaruv panelida band sana va soatlarni belgilaydi va ular saytda darhol ko'rinadi. Bu ish kuniga bir necha daqiqa vaqt oladi, lekin taqvim eskirib qolsa, foydasidan zarari ko'p bo'ladi: mijoz bo'sh deb ko'rgan sanasiga rad javobini oladi. Shuning uchun bitta mas'ul xodimni tayinlang."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Onlayn bron va to'lov kerakmi yoki so'rov formasi yetadimi?",
+       "a": "Ko'pchilik zallarga so'rov formasi va taqvim yetadi: ma'mur sanani tasdiqlaydi va shartlarni kelishadi. Payme, Click yoki Uzum orqali oldindan to'lov xususiy mijozlar ko'p bo'lganda foydali. To'liq avtomatik bron — alohida veb-ilova; zal soatbay, kuniga bir necha marta ijaraga berilsa, uni o'ylab ko'rsangiz bo'ladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Zal sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Landing sahifa",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmati",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Konferens-zal ijarasi uchun sayt",
-    "Konferens-zal ijarasi sayt yasash",
-    "Konferens-zal ijarasi veb-sayt",
-    "konferens zal ijara",
-    "Konferens-zal ijarasi SEO"
+    "konferens-zal uchun sayt",
+    "konferens zal ijarasi Toshkent",
+    "seminar uchun zal",
+    "zal ijarasi sayti narxi",
+    "trening uchun zal ijarasi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт сервису аренды конференц-зала? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт сервису аренды конференц-зала? Доверие клиентов, бронь зала, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт сервису аренды конференц-зала?",
-   "metaDescription": "Зачем нужен сайт сервису аренды конференц-зала? Доверие клиентов, бронь зала, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем нужен сайт для аренды конференц-зала?",
+   "excerpt": "Организатор выбирает зал по вместимости, цене за час, оборудованию и адресу. На сайтах многих залов именно этого нет. Типичные ошибки и правильно собранная страница.",
+   "metaTitle": "Сайт для аренды конференц-зала: ошибки и решение",
+   "metaDescription": "Сайт конференц-зала должен показывать вместимость, цену за час, оборудование и свободные даты. Четыре типичные ошибки, верная страница и цена: от 4 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт сервису аренды конференц-зала? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Аренда конференц-зала» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «аренда конференц-зала» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт сервису аренды конференц-зала и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем нужен сайт для аренды конференц-зала",
+   "lead": "Тренер ищет зал на тридцать человек на следующую субботу. За вечер он открывает пять вариантов и в каждом ищет одно и то же: сколько человек помещается со столами, сколько стоит час, есть ли проектор, близко ли метро. На трёх сайтах этих ответов нет, на четвёртом цена «по запросу». Он пишет в пятый. Ниже — эти ошибки на сайтах залов и то, что должно быть на их месте.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен конференц-залу, чтобы организатор мог оценить его без звонка: вместимость, цена за час, оборудование, адрес и свободные даты должны быть видны в одном месте. Человек, который ищет зал, — HR-менеджер, тренер или ивент-агентство — обычно сравнивает несколько вариантов на карте и в поиске и отправляет заявку туда, где информация полная. Для одного-двух залов многостраничный сайт не нужен: достаточно [лендинга для конференц-зала](/ru/uslugi/lending-sayty). В Innosoft Systems такой лендинг стоит от 4 млн сум и готов за 1–2 недели; версия с анимацией и панелью управления, где вы сами обновляете цены и фотографии, — от 12 млн сум. Если залов много, нужен корпоративный сайт от 8 млн сум. Расположение зала сайт не изменит, но даст всё, чтобы зал нашли и смогли сравнить с другими."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Первая ошибка: вместимость указана одним числом"
+    },
+    {
+     "k": "p",
+     "text": "Фраза «зал на 60 человек» организатору ничего не говорит. Например, зал, где при рассадке «театр», только со стульями, помещается шестьдесят человек, со столами вместит около тридцати, а при рассадке буквой «П» — около двадцати. Тот, кто проводит тренинг, спрашивает именно про вариант со столами. Дайте вместимость таблицей: театр, класс, буква «П», круглый стол — число мест для каждого варианта, а рядом площадь зала и высоту потолка."
+    },
+    {
+     "k": "h2",
+     "text": "Вторая ошибка: вместо цены написано «по запросу»"
+    },
+    {
+     "k": "p",
+     "text": "Организатор сравнивает несколько залов за один вечер и тот, где цены нет, чаще всего вычёркивает: звонить на следующий день ему некогда. Напишите открыто цену за час и за день, минимальное время аренды, разницу для выходных и вечерних часов. Укажите и то, что входит в цену: проектор, звук, вода, время на подготовку до мероприятия и на уборку после. Пусть клиент посчитает сам: число часов умножается на цену часа, сверху добавляются дополнительные услуги."
+    },
+    {
+     "k": "h2",
+     "text": "Третья ошибка: фраза «есть все условия» и фото пустого зала"
+    },
+    {
+     "k": "p",
+     "text": "Того, кто проводит мероприятие, интересуют не общие слова, а детали. Как подключить ноутбук к проектору, виден ли экран с последнего ряда, сколько микрофонов, выдержит ли Wi-Fi тридцать ноутбуков, хватает ли розеток у столов, не шумит ли кондиционер. Фотографии должны отвечать на те же вопросы: снимите зал в разных рассадках, с места спикера и с последнего ряда, покажите вход, фойе и зону кофе-брейка. План зала с размерами даёт организатору больше, чем десять красивых кадров."
+    },
+    {
+     "k": "h2",
+     "text": "Четвёртая ошибка: зал потерялся внутри сайта отеля или бизнес-центра"
+    },
+    {
+     "k": "p",
+     "text": "Зал часто бывает дополнительной услугой отеля, бизнес-центра или учебного центра и на сайте занимает одну строку в меню «Услуги». А ищут его отдельно: «аренда конференц-зала Ташкент», «зал для тренинга на 30 человек», на узбекском — «seminar uchun zal». Если отдельной страницы под эти запросы нет, поисковику нечего показать. Второй канал — карты: отметьте зал отдельной точкой в Google Maps, на Яндекс Картах и в 2GIS, добавьте часы работы, фотографии и ссылку на сайт."
+    },
+    {
+     "k": "h2",
+     "text": "Из чего состоит правильно собранная страница конференц-зала"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Таблица вместимости и план зала",
+       "d": "Число мест для каждой рассадки, площадь и размеры."
       },
       {
-       "t": "Бронь зала — удобство для клиента"
+       "t": "Цена и то, что в неё входит",
+       "d": "Цена за час и за день, минимальное время аренды, список дополнительных услуг."
       },
       {
-       "t": "Поиск в Google по запросу «аренда конференц-зала»"
+       "t": "Список оборудования",
+       "d": "Проектор, экран, звук, микрофоны, флипчарт, Wi-Fi — с количеством и типом."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Как добраться",
+       "d": "Карта, вход, этаж, парковка и ближайшая станция метро или ориентир."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Кофе-брейк и дополнительные услуги",
+       "d": "Организуете ли вы его сами или клиент может привезти свой кейтеринг."
       },
       {
-       "t": "С чего начать?"
+       "t": "Форма заявки",
+       "d": "Дата, время начала и окончания, число человек, тип рассадки."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Календарь занятости, карта и Telegram-бот: что подключать к сайту зала"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Аренда конференц-зала» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Бронь зала — удобство для клиента"
+     "text": "Самый частый вопрос — «свободна ли такая-то дата?». Календарь, где видны занятые дни и часы, помогает сократить число таких звонков. [Telegram-бот для заявок на бронирование](/ru/uslugi/telegram-boty) сразу отправляет заявку администратору, и он подтверждает дату. Карта и кнопка маршрута обязательны: участники берут адрес именно с этой страницы."
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «бронь зала» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Онлайн-оплата удобна частным тренерам и небольшим группам: предоплата через Payme, Click или Uzum закрепляет дату. Компании обычно платят по договору и счёту-фактуре, поэтому реквизиты тоже должны быть на виду. Корзина залу не нужна. А CRM оправдана, только когда залов несколько и с заявками работают несколько администраторов."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «аренда конференц-зала»"
+     "text": "Лендинг для одного зала, сайт для нескольких: цены"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «аренда конференц-зала» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Лендинг для одного-двух залов стоит от 4 млн сум и готов за 1–2 недели. Если хотите сами обновлять цены, фотографии и занятые дни, нужна версия с анимацией и панелью управления — от 12 млн сум. Если залов несколько или они находятся по разным адресам, подойдёт корпоративный сайт с отдельной страницей для каждого зала: он стоит от 8 млн сум и делается за 2–3 недели. Полноценное онлайн-бронирование с мгновенным подтверждением — отдельное веб-приложение, его стоимость определяется по договорённости. Подробности — в [разделе с ценами](/ru/tseny)."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Какие недостатки зала сайт не закроет"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Бронь зала», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Сам зал сайт не изменит. Если нет парковки, кондиционер летом не справляется или из-за стены слышен шум, клиент придёт один раз и не вернётся; такой недостаток лучше честно указать, чем прятать. Если зал на месяцы вперёд занят постоянными клиентами или вашими собственными мероприятиями, с лендингом можно не спешить: хватит полностью заполненного профиля на картах."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Аренда конференц-зала», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, бронь зала, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, бронь зала или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «бронь зала»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Частые вопросы владельцев залов"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт сервису аренды конференц-зала?",
-       "a": "Цена зависит от числа страниц, функции «бронь зала» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Наш зал находится в отеле. Нужен ли отдельный сайт?",
+       "a": "Отдельный домен не обязателен, а отдельная страница нужна. Аренда зала и номер в отеле — это разные клиенты и разные запросы: один ищет «зал для семинара», другой — «отель». На самостоятельный лендинг с вместимостью, ценами, оборудованием и формой заявки ведут ссылки и с сайта отеля, и из профиля на карте."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «аренда конференц-зала» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Сколько стоит сайт для конференц-зала?",
+       "a": "Innosoft Systems делает лендинг от 4 млн сум за 1–2 недели. Версия с анимацией и панелью управления стоит от 12 млн сум. Корпоративный сайт для нескольких залов — от 8 млн сум, срок 2–3 недели. Итоговая цена зависит от числа залов, языков и таких функций, как календарь."
       },
       {
-       "q": "Будет ли на сайте «бронь зала»?",
-       "a": "Да, мы подключим «бронь зала» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Кто ведёт календарь занятости?",
+       "a": "Ваш администратор. В панели управления он отмечает занятые даты и часы, и они сразу видны на сайте. Это занимает несколько минут в день, но устаревший календарь вредит больше, чем помогает: клиент получает отказ на дату, которую видел свободной. Поэтому назначьте одного ответственного сотрудника."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Нужны онлайн-бронирование и оплата или хватит формы заявки?",
+       "a": "Большинству залов хватает формы и календаря: администратор подтверждает дату и согласовывает условия. Предоплата через Payme, Click или Uzum полезна, когда много частных клиентов. Полностью автоматическое бронирование — отдельное веб-приложение; о нём стоит подумать, если зал сдаётся по часам, несколько раз в день."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта зала",
+     "items": [
+      {
+       "label": "Лендинг",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт сервису аренды конференц-зала",
-    "создание сайта сервису аренды конференц-зала",
-    "Аренда конференц-зала сайт",
-    "аренда конференц-зала",
-    "SEO сервису аренды конференц-зала"
+    "сайт для аренды конференц-зала",
+    "аренда конференц-зала Ташкент",
+    "зал для тренинга",
+    "лендинг для конференц-зала цена",
+    "зал для семинара"
    ]
   },
   "en": {
-   "title": "Why does a conference hall rental need a website?",
-   "excerpt": "Why does a conference hall rental need a website? Customer trust, hall booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a conference hall rental need a website?",
-   "metaDescription": "Why does a conference hall rental need a website? Customer trust, hall booking, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a conference hall for rent need a website?",
+   "excerpt": "Organisers choose a hall by capacity, hourly price, equipment and address. Many halls' websites lack exactly this. Typical mistakes and what a well-built page contains.",
+   "metaTitle": "Why a conference hall for rent needs a website",
+   "metaDescription": "A conference hall website should show capacity, hourly price, equipment and free dates. Four typical mistakes, the right page and cost: from 4 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a conference hall rental need a website?",
-   "lead": "Owners of a conference hall rental often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"conference hall Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a conference hall rental and why it is essential today.",
+   "coverAlt": "Article cover: Why does a conference hall for rent need a website",
+   "lead": "A trainer is looking for a hall for thirty people for next Saturday. In one evening he opens five options and looks for the same things in each: how many people fit with tables, the price per hour, whether there is a projector, whether the metro is close. Three sites have no answers; the fourth says \"price on request\". He writes to the fifth. Below are these mistakes and what should replace them.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A conference hall for rent needs a website so that an organiser can assess it without calling: capacity, hourly price, equipment, address and free dates should be visible in one place. The person looking for a hall, be it an HR manager, a trainer or an event agency, usually compares several options on a map and in search and sends a request where the information is complete. One or two halls do not need a multi-page site: [a landing page for a conference hall](/en/services/landing-websites) is enough. At Innosoft Systems such a landing page starts from 4 million UZS and takes 1–2 weeks; the version with animations and an admin panel, where you update prices and photos yourself, starts from 12 million UZS. With many halls you need a corporate site from 8 million UZS. A site will not change the hall's location, but it gives people everything needed to find the hall and compare it with others."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "Mistake one: capacity given as a single number"
+    },
+    {
+     "k": "p",
+     "text": "\"A hall for 60 people\" tells an organiser nothing. For example, a hall that seats sixty in theatre style, with chairs only, holds about thirty with tables and about twenty in a U-shape. Someone running a training session asks about the layout with tables. Give capacity as a table: theatre, classroom, U-shape, round table, with seats for each, plus the floor area and ceiling height."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake two: \"price on request\" instead of a price"
+    },
+    {
+     "k": "p",
+     "text": "An organiser compares several halls in one evening and usually crosses off the one with no price: there is no time to call the next day. State the price per hour and per day, the minimum rental time and the difference for weekends and evenings. Say what the price includes: projector, sound, water, set-up time before the event and clearing time after it. Let customers do the sum themselves: the number of hours multiplied by the hourly price, plus extra services."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake three: \"all facilities available\" and a photo of an empty hall"
+    },
+    {
+     "k": "p",
+     "text": "An event organiser cares about details, not generalities. How does a laptop connect to the projector, is the screen visible from the back row, how many microphones are there, will the Wi-Fi cope with thirty laptops, are there enough sockets at the tables, is the air conditioner noisy? Photos should answer the same questions: shoot the hall in different layouts, from the speaker's position and from the back row, and show the entrance, the foyer and the coffee-break area. A floor plan with dimensions gives an organiser more than ten pretty shots."
+    },
+    {
+     "k": "h2",
+     "text": "Mistake four: the hall is lost inside a hotel's or business centre's site"
+    },
+    {
+     "k": "p",
+     "text": "A hall is often a side service of a hotel, a business centre or a training centre and gets one line in the \"Services\" menu. Yet people search for it separately: \"conference hall rental Tashkent\", in Russian \"zal dlya treninga na 30 chelovek\" (a hall for a training session for 30 people), in Uzbek \"seminar uchun zal\" (a hall for a seminar). Without a separate page for these queries a search engine has nothing to show. The second channel is maps: mark the hall as a separate point on Google Maps, Yandex Maps and 2GIS, and add opening hours, photos and a link to the site."
+    },
+    {
+     "k": "h2",
+     "text": "What a well-built conference hall page consists of"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Capacity table and floor plan",
+       "d": "Seats for each layout, floor area and dimensions."
       },
       {
-       "t": "Hall booking — convenience for the client"
+       "t": "Price and what it includes",
+       "d": "Price per hour and per day, minimum rental time, list of extra services."
       },
       {
-       "t": "Being found on Google for \"conference hall Tashkent\""
+       "t": "Equipment list",
+       "d": "Projector, screen, sound, microphones, flipchart, Wi-Fi, with quantity and type."
       },
       {
-       "t": "Process automation"
+       "t": "How to get there",
+       "d": "Map, entrance, floor, parking and the nearest metro station or landmark."
       },
       {
-       "t": "An edge over competitors"
+       "t": "Coffee breaks and extras",
+       "d": "Whether you arrange them yourself or the customer may bring their own caterer."
       },
       {
-       "t": "Where to start?"
+       "t": "Request form",
+       "d": "Date, start and end time, number of people, layout."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Availability calendar, map and Telegram bot: what to connect to a hall's site"
     },
     {
      "k": "p",
-     "text": "Before choosing a conference hall rental, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Hall booking — convenience for the client"
+     "text": "The most frequent question is \"is such-and-such a date free?\". A calendar showing busy days and hours helps reduce such calls. [A Telegram bot for booking requests](/en/services/telegram-bots) sends the request to the administrator at once, and they confirm the date. A map and a directions button are a must: participants take the address from this page."
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"hall booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Online payment suits private trainers and small groups: a deposit through Payme, Click or Uzum secures the date. Companies usually pay under a contract, against an invoice, so company details should be visible too. A hall does not need a cart. A CRM pays off only when there are several halls and several administrators handling requests."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"conference hall Tashkent\""
+     "text": "A landing page for one hall, a site for several: prices"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"conference hall Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "A landing page for one or two halls starts from 4 million UZS and is ready in 1–2 weeks. To update prices, photos and busy days yourself, choose the version with animations and an admin panel, from 12 million UZS. With several halls or addresses, a corporate site with a separate page for each hall fits: it starts from 8 million UZS and takes 2–3 weeks. Full online booking with instant confirmation is a separate web application, priced individually. Details are in the [pricing section](/en/pricing)."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Which shortcomings of the hall a website cannot make up for"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Hall booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "A site does not change the hall itself. If there is no parking, the air conditioning cannot cope in summer or noise comes through the wall, a customer comes once and does not return; it is better to state such a drawback than to hide it. If the hall is booked months ahead by regular customers or your own events, a landing page can wait: a fully completed map profile is enough."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a conference hall rental that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, hall booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, hall booking or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add hall booking on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "Frequent questions from hall owners"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a conference hall rental cost?",
-       "a": "The price depends on the number of pages, the \"hall booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Our hall is inside a hotel. Do we need a separate site?",
+       "a": "A separate domain is optional, but a separate page is a must. Hall rental and a hotel room mean different customers and different queries: one searches for \"a hall for a seminar\", the other for \"hotel\". A standalone landing page with capacity, prices, equipment and a request form is linked from both the hotel's site and the map profile."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"conference hall Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "How much does a website for a conference hall cost?",
+       "a": "Innosoft Systems builds a landing page from 4 million UZS in 1–2 weeks. The version with animations and an admin panel starts from 12 million UZS. A corporate site for several halls starts from 8 million UZS and takes 2–3 weeks. The final price depends on the number of halls, languages and functions such as a calendar."
       },
       {
-       "q": "Will the site have hall booking?",
-       "a": "Yes, we add hall booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Who keeps the availability calendar up to date?",
+       "a": "Your administrator. In the admin panel they mark busy dates and hours, and these show on the site at once. It takes a few minutes a day, but an outdated calendar does more harm than good: a customer is refused a date they saw as free. So make one employee responsible for it."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Do we need online booking and payment, or is a request form enough?",
+       "a": "For most halls a form and a calendar are enough: the administrator confirms the date and agrees the terms. A deposit through Payme, Click or Uzum is useful when there are many private customers. Fully automatic booking is a separate web application; consider it if the hall is rented by the hour, several times a day."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a hall's website",
+     "items": [
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a conference hall rental",
-    "conference hall rental website",
-    "conference hall Tashkent",
-    "conference hall rental SEO",
-    "conference hall rental online"
+    "website for conference hall rental",
+    "conference hall rental Tashkent",
+    "hall for a training or seminar",
+    "conference hall landing page cost",
+    "meeting room booking website"
    ]
   }
  }

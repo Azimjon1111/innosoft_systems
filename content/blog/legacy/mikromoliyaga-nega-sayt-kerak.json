@@ -6,7 +6,8 @@
   "en": "why-microfinance-company-needs-a-website"
  },
  "date": "2026-02-20",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,534 @@
  ],
  "content": {
   "uz": {
-   "title": "Mikromoliya tashkiloti biznesiga nega veb-sayt kerak?",
-   "excerpt": "Mikromoliya tashkiloti uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn ariza va kalkulyator, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Mikromoliya tashkiloti biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Mikromoliya tashkiloti uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn ariza va kalkulyator, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Mikromoliya tashkilotiga nega veb-sayt kerak?",
+   "excerpt": "Mikromoliya tashkiloti pulni operator vaqtida, chala arizalarda va kechikkan to'lovlarda yo'qotadi. Sayt shu nuqtalarda nimani o'zgartirishini va qancha turishini ko'rsatamiz.",
+   "metaTitle": "Mikromoliya tashkilotiga nega sayt kerak? Hisob-kitob",
+   "metaDescription": "Mikromoliya tashkiloti qayerda pul yo'qotadi va sayt nimani o'zgartiradi: kalkulyator, onlayn ariza, to'lov eslatmalari. Narxi 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Mikromoliya tashkiloti biznesiga nega veb-sayt kerak?",
-   "lead": "Mikromoliya tashkiloti egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"onlayn kredit\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Mikromoliya tashkiloti biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Mikromoliya tashkilotiga nega veb-sayt kerak",
+   "lead": "Mikromoliya tashkilotining daromadi — berilgan va o'z vaqtida qaytarilgan qarz. Unga yetguncha pul bir necha joyda yo'qoladi: operator shartlarni kuniga o'nlab marta takrorlaydi, mijoz filialga hujjatsiz keladi, to'lov kuni unutiladi. Bu yo'qotishlarning hech biri kredit siyosatiga bog'liq emas — hammasi ma'lumotni yetkazish masalasi. Quyida sayt har bir nuqtada nimani o'zgartirishini va buni o'z raqamlaringiz bilan qanday hisoblashni ko'rsatamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Mikromoliya tashkilotiga sayt qarz shartlarini ochiq ko'rsatish, mijozga oylik to'lovni kalkulyatorda o'zi hisoblash imkonini berish va arizalarni kerakli ma'lumotlar bilan onlayn qabul qilish uchun kerak. Qarz izlayotgan odam bir nechta tashkilotni solishtiradi va shartlari tushunarli yozilganiga murojaat qiladi, operatoringiz esa bir xil savollarga javob berish o'rniga tayyor arizalar bilan ishlaydi. Mahsulotlar, kalkulyator, hujjatlar ro'yxati va filiallar alohida sahifalarni talab qiladi, shuning uchun bu yerga [mikromoliya tashkiloti uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: 8 mln so'mdan, 2–3 hafta. Shartlar o'zgarganda sahifalarni o'zingiz yangilashingiz uchun boshqaruv panelli variant kerak: 18 mln so'mdan. Shaxsiy kabinet va qarz hisobi tizimi bilan bog'lash alohida loyiha bo'lib, narxi kelishuv asosida belgilanadi. Saytdagi ma'lumotlar ushbu faoliyatga qo'yiladigan amaldagi talablarga mos bo'lishi shart."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn ariza va kalkulyator — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"onlayn kredit\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Qarz oluvchi mikromoliya tashkilotini qanday qidiradi?"
     },
     {
      "k": "p",
-     "text": "Mikromoliya tashkiloti xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Mikroqarz odatda shoshilinch kerak bo'ladi: tovar olish, ta'mirlash yoki kutilmagan xarajatni qoplash uchun. Odam telefonidan qidiradi: «onlayn mikroqarz», «mikroqarz olish uchun hujjatlar», «avtomobil garovi evaziga qarz», «mikroqarz kalkulyatori». Keyin xaritadan eng yaqin filialni ko'radi: Google Maps, Yandex Maps, 2GIS. Telegram kanal va Instagramdagi reklama tashkilot nomini eslatib turadi, lekin shartlarni solishtirish uchun odam baribir saytni qidiradi. Bir oqshomda u ikki-uchta tashkilotni ko'rib chiqadi va ertalab oylik to'lovi oldindan ma'lum bo'lganiga boradi."
     },
     {
      "k": "h2",
-     "text": "Onlayn ariza va kalkulyator — mijoz uchun qulaylik"
+     "text": "Birinchi yo'qotish: operator kun bo'yi bir xil savolga javob beradi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn ariza va kalkulyator imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "«Qancha berasizlar?», «oyiga qancha to'layman?», «qanday hujjatlar kerak?» — qo'ng'iroq va xabarlarning katta qismi shu savollardan iborat. Har biriga operator bir necha daqiqa sarflaydi, so'raganlarning esa hammasi ham ariza bermaydi. Saytdagi kalkulyator bu ishni o'z zimmasiga oladi: mijoz summa va muddatni tanlaydi hamda oylik to'lovni va qaytariladigan umumiy summani ko'radi. Eng muhimi — kalkulyator shartnomadagi hisob bilan bir xil natija berishi kerak. Shunda operatorga shartlarni allaqachon bilgan va ularga rozi bo'lgan odam murojaat qiladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"onlayn kredit\" bo'yicha topilish"
+     "text": "Ikkinchi yo'qotish: hujjati to'liq bo'lmagan mijoz filialdan qaytib ketadi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"onlayn kredit\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Mijoz filialga keladi, lekin bitta hujjati yetishmaydi. U qaytib ketadi va ko'pincha ikkinchi marta kelmaydi — yo'l-yo'lakay boshqa tashkilotga kiradi. Sayt bu yo'qotishni ikki usulda kamaytiradi. Birinchisi — har bir mahsulot sahifasidagi aniq hujjatlar ro'yxati: kimlar uchun, qaysi hollarda, asl nusxami yoki ko'chirmami. Ikkinchisi — onlayn ariza: mijoz asosiy ma'lumotlarni oldindan yuboradi, mutaxassis ularni ko'rib chiqadi va filialga faqat dastlabki javob olgan odamni taklif qiladi. Ariza mas'ul xodimga Telegram bot yoki CRM orqali yetib boradi."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Uchinchi yo'qotish: to'lov kuni unutiladi"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn ariza va kalkulyator, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
+     "text": "Kechikishlarning bir qismi odamning to'lay olmasligidan emas, unutganidan yoki filialga borishga vaqt topa olmaganidan kelib chiqadi. Bu yerda ikki vosita ishlaydi. [To'lov eslatmalari uchun Telegram bot](/uz/xizmatlar/telegram-botlar) mijozga to'lov sanasi va summasini oldindan yozib yuboradi. Saytdagi «Qarzni qanday to'lash mumkin» sahifasi esa Payme, Click yoki Uzum orqali to'lash yo'lini ko'rsatadi. Mijoz qoldiq va jadvalni o'zi ko'radigan shaxsiy kabinet — keyingi bosqich: u qarz hisobi tizimingiz bilan bog'lanadi, bu haqda [moliya tashkilotlari uchun yechimlar](/uz/sohalar/moliya) sahifasida yozilgan. Savat, yetkazib berish va band qilish taqvimi esa bunday saytga kerak emas."
     },
     {
      "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
+     "text": "To'rtinchi yo'qotish: mijoz tashkilotga ishonmaydi"
     },
     {
      "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Mikromoliya tashkiloti uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn ariza va kalkulyator, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Mikromoliya tashkiloti biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Gap pul haqida ketganda odam ehtiyotkor bo'ladi: internetda firibgarlar ko'p va u sizni ulardan ajrata olishi kerak. Shuning uchun saytda tashkilotning to'liq nomi, faoliyat yuritish huquqini tasdiqlovchi hujjatlar, rekvizitlar, filiallarning manzili va ish vaqti, murojaat va shikoyatlar uchun aloqa ma'lumotlari ko'rsatiladi. Shartlar mayda harflar bilan emas, asosiy matnda yoziladi. Ochiq yozilgan shart «menga boshqacha aytishgan edi» qabilidagi nizolarni ham kamaytiradi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Diqqat",
+     "text": "Mikromoliya faoliyati tartibga solinadi. Saytda nimani va qanday shaklda e'lon qilish kerakligini amaldagi talablar belgilaydi. Ishga tushirishdan oldin matnlar va kalkulyatorni yuristingiz bilan birga tekshirib chiqing."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Yo'qotishlarni o'z raqamlaringiz bilan qanday hisoblaysiz?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn ariza va kalkulyator yoki avtomatlashtirish"
+       "t": "Operator vaqti",
+       "d": "O'tgan oydagi shartlar haqidagi qo'ng'iroq va xabarlarni sanang, natijani suhbatning o'rtacha davomiyligiga va operatorning bir daqiqalik ish haqiga ko'paytiring."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Qaytib ketgan mijozlar",
+       "d": "Hujjatlar to'liq bo'lmagani uchun rasmiylashtirilmagan arizalar sonini bitta qarzdan olinadigan o'rtacha daromadingizga ko'paytiring."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn ariza va kalkulyator imkoniyatini ulang"
+       "t": "Unutilgan to'lovlar",
+       "d": "Bir necha kunga kechikkan to'lovlarni va ularning har biri bo'yicha xodimlar qo'ng'iroqlarga sarflagan vaqtni hisoblang."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Taqqoslash",
+       "d": "Uch raqamni qo'shing va sayt narxi bilan solishtiring: ishlab chiqish haqi asosan bir marta to'lanadi, bu yo'qotishlar esa har oy takrorlanadi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Sayt mikromoliya tashkilotining qaysi yo'qotishlarini bartaraf eta olmaydi?"
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Sayt qarz berish haqida qaror qabul qilmaydi va qarz oluvchini baholamaydi — bu mutaxassislaringiz va ichki qoidalaringizning ishi. U portfel sifatini ham yaxshilamaydi: to'lashga puli yo'q mijozga eslatma yordam bermaydi. Agar tashkilotingizda bitta filial bo'lib, mijozlar asosan shu mahalladan va yaqin bozordan kelsa, katta loyihadan boshlamang. Shartlar, kalkulyator va manzil yozilgan ixcham sayt yetadi, onlayn ariza va kabinetni esa filiallar ko'payganda qo'shasiz."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Mikromoliya tashkiloti sayti qancha turadi?"
+    },
+    {
+     "k": "p",
+     "text": "Mahsulot sahifalari, kalkulyator, onlayn ariza formasi va filiallar xaritasi bo'lgan korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Stavka yoki shartlar o'zgarganda matnni o'sha kunning o'zida yangilash kerak, shuning uchun bu sohada boshqaruv panelli variant deyarli har doim o'zini oqlaydi: 18 mln so'mdan. Arizalarni bosqichma-bosqich yuritadigan CRM tizimi 25 mln so'mdan boshlanadi va 1,5–3 oyda ishlab chiqiladi. Shaxsiy kabinet, mobil ilova va Telegram bot narxi kelishuv asosida belgilanadi. Mahsulotlar soni va kalkulyatorga qo'yiladigan talablar bepul maslahatda aniqlanadi, shundan so'ng Innosoft Systems bir kun ichida taklif beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Mikromoliya saytida mijozni yo'qotadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+       "t": "Shartnomadagidan boshqacha hisoblaydigan kalkulyator",
+       "d": "Mijoz saytda bir summani, filialda boshqasini ko'rsa, o'zini aldangan deb hisoblaydi."
       },
       {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+       "t": "Shartlar o'zgargan, saytda esa eskisi turibdi",
+       "d": "Avvalgi stavka yozilgan sahifa nizo va shikoyatlar manbaiga aylanadi."
       },
       {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
+       "t": "Yigirma maydonli ariza formasi",
+       "d": "Birinchi qadamda ism, telefon, summa va muddat yetadi; qolganini mutaxassis keyinroq so'raydi."
       },
       {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
+       "t": "Telefonda o'qib bo'lmaydigan skanerlangan hujjatlar",
+       "d": "Shartlar oddiy matn bilan yozilishi kerak, PDF esa qo'shimcha sifatida beriladi."
       },
       {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+       "t": "Faqat rus tilidagi sayt",
+       "d": "Odam qarz shartlarini o'zi yaxshi tushunadigan tilda o'qishi kerak, shuning uchun o'zbekcha versiya shart."
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Mikromoliya tashkiloti biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn ariza va kalkulyator va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Mikromoliya tashkiloti saytida kalkulyator bo'lishi shartmi?",
+       "a": "Kalkulyator — eng kerakli funksiyalardan biri: odam summa va muddatni tanlab, oylik to'lovni ko'radi. U majburiy emas, lekin usiz bu hisobni operatorlaringiz telefonda qo'lda bajaradi. Asosiysi, kalkulyator shartnomadagi hisob bilan bir xil natija berishi va shartlar o'zgarganda darhol yangilanishi kerak."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"onlayn kredit\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Kalkulyatorli sayt qanchaga tushadi?",
+       "a": "Mahsulotlar, kalkulyator, ariza formasi va filiallar sahifasi bo'lgan korporativ sayt 8 mln so'mdan boshlanadi, muddati — 2–3 hafta. Shartlarni o'zingiz tahrirlaydigan boshqaruv paneli bilan — 18 mln so'mdan. Shaxsiy kabinet va hisob tizimi bilan bog'lash alohida baholanadi, narxi kelishuv asosida belgilanadi."
       },
       {
-       "q": "Saytda onlayn ariza va kalkulyator imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn ariza va kalkulyator imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Onlayn ariza orqali qarzni to'liq masofadan rasmiylashtirish mumkinmi?",
+       "a": "Sayt arizani va dastlabki ma'lumotlarni qabul qiladi hamda javobni mijozga tezroq yetkazadi. Shartnomani masofadan tuzish mumkinmi va buning uchun nimalar talab qilinishini esa amaldagi qoidalar belgilaydi — buni yuristingizdan aniqlab oling. Texnik qismni Innosoft Systems sizning ish tartibingizga moslab quradi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Mijozlar qarzni sayt orqali to'lay oladimi?",
+       "a": "Ha. Eng sodda yo'l — saytda Payme, Click yoki Uzum orqali to'lash bo'yicha tushunarli yo'riqnoma va havolalar. Qoldiq va to'lov jadvali ko'rinadigan shaxsiy kabinet esa hisob tizimingiz bilan bog'lanishni talab qiladi, shuning uchun u alohida loyiha sifatida ishlab chiqiladi va narxi kelishuv asosida belgilanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Mikromoliya sayti uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "CRM tizimlar",
+       "href": "/uz/xizmatlar/crm-tizimlar"
+      },
+      {
+       "label": "Veb-ilovalar",
+       "href": "/uz/xizmatlar/veb-ilovalar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Mikromoliya tashkiloti uchun sayt",
-    "Mikromoliya tashkiloti sayt yasash",
-    "Mikromoliya tashkiloti veb-sayt",
-    "onlayn kredit",
-    "Mikromoliya tashkiloti SEO"
+    "mikromoliya tashkiloti sayti",
+    "mikroqarz kalkulyatori",
+    "onlayn mikroqarz arizasi",
+    "mikromoliya sayti narxi",
+    "mikroqarz olish uchun hujjatlar"
    ]
   },
   "ru": {
-   "title": "Зачем сайт микрофинансовой организации? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт микрофинансовой организации? Доверие клиентов, онлайн-заявка и калькулятор, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт микрофинансовой организации? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт микрофинансовой организации? Доверие клиентов, онлайн-заявка и калькулятор, клиенты из Google и автоматизация процессов — что сайт даёт вашему…",
+   "title": "Зачем микрофинансовой организации нужен сайт?",
+   "excerpt": "Микрофинансовая организация теряет деньги на времени операторов, неполных заявках и просрочках. Показываем, что в каждой из этих точек меняет сайт и сколько он стоит.",
+   "metaTitle": "Зачем сайт микрофинансовой организации: считаем",
+   "metaDescription": "Где микрофинансовая организация теряет деньги и что меняет сайт: калькулятор, онлайн-заявка, напоминания о платеже. Стоимость — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт микрофинансовой организации? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Микрофинансовая организация» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «онлайн кредит» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт микрофинансовой организации и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем микрофинансовой организации нужен сайт",
+   "lead": "Доход микрофинансовой организации — это выданный и вовремя возвращённый заём. Но по дороге к нему деньги теряются в нескольких местах: оператор десятки раз в день повторяет условия, клиент приходит в отделение без документов, о дне платежа забывают. Ни одна из этих потерь не связана с кредитной политикой — всё дело в том, как до клиента доходит информация. Ниже показываем, что в каждой точке меняет сайт и как посчитать это на своих цифрах.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен микрофинансовой организации, чтобы открыто показать условия займов, дать клиенту самому посчитать ежемесячный платёж в калькуляторе и принимать заявки онлайн сразу с нужными данными. Человек, которому нужен заём, сравнивает несколько организаций и обращается туда, где условия написаны понятно, а ваш оператор вместо ответов на одинаковые вопросы работает с готовыми заявками. Продуктам, калькулятору, спискам документов и отделениям нужны отдельные страницы, поэтому здесь подходит [корпоративный сайт микрофинансовой организации](/ru/uslugi/korporativnye-sayty): от 8 млн сум, 2–3 недели. Чтобы при изменении условий вы сами обновляли страницы, нужен вариант с панелью управления: от 18 млн сум. Личный кабинет и связка с системой учёта займов — отдельный проект, его стоимость определяется по договорённости. Информация на сайте должна соответствовать действующим требованиям к этой деятельности."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-заявка и калькулятор — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «онлайн кредит»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как заёмщик ищет микрофинансовую организацию?"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Микрофинансовая организация» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Микрозаём обычно нужен срочно: закупить товар, сделать ремонт, закрыть непредвиденный расход. Человек ищет с телефона: «микрозайм онлайн», «какие документы нужны для микрозайма», «займ под залог авто», «калькулятор микрозайма». Потом смотрит на карте ближайшее отделение: Google Maps, Яндекс Карты, 2GIS. Telegram-канал и реклама в Instagram напоминают название организации, но чтобы сравнить условия, человек всё равно ищет сайт. За вечер он просматривает две-три организации и утром идёт туда, где ежемесячный платёж известен заранее."
     },
     {
      "k": "h2",
-     "text": "Онлайн-заявка и калькулятор — удобство для клиента"
+     "text": "Первая потеря: оператор весь день отвечает на один и тот же вопрос"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-заявка и калькулятор» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "«Сколько даёте?», «сколько платить в месяц?», «какие нужны документы?» — из этих вопросов состоит большая часть звонков и сообщений. На каждый оператор тратит несколько минут, а заявку подают далеко не все спросившие. Калькулятор на сайте берёт эту работу на себя: клиент выбирает сумму и срок и видит ежемесячный платёж и общую сумму к возврату. Главное — калькулятор должен считать так же, как это прописано в договоре. Тогда к оператору обращается человек, который уже знает условия и согласен с ними."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «онлайн кредит»"
+     "text": "Вторая потеря: клиент без полного пакета документов уходит из отделения"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «онлайн кредит» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Клиент приходит в отделение, но одного документа не хватает. Он уходит и часто во второй раз не возвращается — по дороге заходит в другую организацию. Сайт сокращает эту потерю двумя способами. Первый — точный список документов на странице каждого продукта: для кого, в каких случаях, оригинал или копия. Второй — онлайн-заявка: клиент заранее отправляет основные данные, специалист их просматривает и приглашает в отделение только того, кто получил предварительный ответ. Заявка попадает к ответственному сотруднику через Telegram-бота или CRM."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Третья потеря: о дне платежа забывают"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-заявка и калькулятор», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Часть просрочек возникает не оттого, что человеку нечем платить, а оттого, что он забыл или не нашёл времени дойти до отделения. Здесь работают два инструмента. [Telegram-бот с напоминаниями о платеже](/ru/uslugi/telegram-boty) заранее пишет клиенту дату и сумму. А страница «Как погасить заём» на сайте показывает, как заплатить через Payme, Click или Uzum. Личный кабинет, где клиент сам видит остаток и график, — следующий этап: его связывают с вашей системой учёта займов, об этом рассказано на странице «[Решения для финансовых организаций](/ru/otrasli/finansy)». А корзина, доставка и календарь записи такому сайту не нужны."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Четвёртая потеря: клиент не доверяет организации"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Микрофинансовая организация», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-заявка и калькулятор, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Когда речь идёт о деньгах, человек осторожен: в интернете много мошенников, и он должен суметь отличить вас от них. Поэтому на сайте указывают полное название организации, документы, подтверждающие право вести деятельность, реквизиты, адреса и часы работы отделений, контакты для обращений и жалоб. Условия пишут не мелким шрифтом, а в основном тексте. Открыто написанное условие сокращает и число споров в духе «мне говорили по-другому»."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Внимание",
+     "text": "Микрофинансовая деятельность регулируется. Что именно и в каком виде нужно публиковать на сайте, определяют действующие требования. Перед запуском проверьте тексты и калькулятор вместе с вашим юристом."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Как посчитать потери на своих цифрах?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-заявка и калькулятор или автоматизация"
+       "t": "Время операторов",
+       "d": "Посчитайте за прошлый месяц звонки и сообщения с вопросами об условиях, умножьте на среднюю длительность разговора и на стоимость минуты работы оператора."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Ушедшие клиенты",
+       "d": "Число заявок, которые не оформили из-за неполного пакета документов, умножьте на ваш средний доход с одного займа."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-заявка и калькулятор»"
+       "t": "Забытые платежи",
+       "d": "Посчитайте платежи, просроченные на несколько дней, и время, которое сотрудники потратили на звонки по каждому."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Сравнение",
+       "d": "Сложите три цифры и сравните с ценой сайта: разработка оплачивается в основном один раз, а эти потери повторяются каждый месяц."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Какие потери микрофинансовой организации сайт не устранит?"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «цифровизация бизнеса», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Сайт не принимает решение о выдаче займа и не оценивает заёмщика — это работа ваших специалистов и внутренних правил. Он не улучшит и качество портфеля: клиенту, которому нечем платить, напоминание не поможет. Если у организации одно отделение, а клиенты приходят в основном из этой же махалли и с ближайшего рынка, не начинайте с большого проекта. Хватит компактного сайта с условиями, калькулятором и адресом, а онлайн-заявку и кабинет вы добавите, когда отделений станет больше."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Сколько стоит сайт микрофинансовой организации?"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт со страницами продуктов, калькулятором, формой онлайн-заявки и картой отделений стоит от 8 млн сум и готов через 2–3 недели. Когда меняется ставка или условия, текст нужно обновить в тот же день, поэтому в этой сфере вариант с панелью управления оправдан почти всегда: от 18 млн сум. CRM-система, которая ведёт заявки по этапам, стоит от 25 млн сум и разрабатывается 1,5–3 месяца. Стоимость личного кабинета, мобильного приложения и Telegram-бота определяется по договорённости. Число продуктов и требования к калькулятору уточняются на бесплатной консультации, после чего Innosoft Systems в течение дня даёт предложение."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки, из-за которых сайт микрофинансовой организации теряет клиентов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Бесплатный первичный анализ и построчная смета"
+       "t": "Калькулятор считает не так, как договор",
+       "d": "Если клиент видит на сайте одну сумму, а в отделении другую, он считает, что его обманули."
       },
       {
-       "t": "Решение на современных, документированных технологиях"
+       "t": "Условия изменились, а на сайте остались старые",
+       "d": "Страница с прежней ставкой становится источником споров и жалоб."
       },
       {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
+       "t": "Форма заявки на двадцать полей",
+       "d": "На первом шаге достаточно имени, телефона, суммы и срока; остальное специалист спросит позже."
       },
       {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
+       "t": "Сканы документов, которые не прочитать с телефона",
+       "d": "Условия должны быть написаны обычным текстом, а PDF даётся как дополнение."
       },
       {
-       "t": "Гарантия по договору и постоянная связь"
+       "t": "Сайт только на русском",
+       "d": "Условия займа человек должен читать на языке, который хорошо понимает, поэтому узбекская версия обязательна."
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт микрофинансовой организации?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-заявка и калькулятор» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Обязателен ли калькулятор на сайте микрофинансовой организации?",
+       "a": "Калькулятор — одна из самых нужных функций: человек выбирает сумму и срок и видит ежемесячный платёж. Он не обязателен, но без него этот расчёт вручную по телефону делают ваши операторы. Главное, чтобы калькулятор считал так же, как договор, и обновлялся сразу, когда меняются условия."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «онлайн кредит» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Во сколько обойдётся сайт с калькулятором?",
+       "a": "Корпоративный сайт с продуктами, калькулятором, формой заявки и страницей отделений стоит от 8 млн сум, срок — 2–3 недели. С панелью управления, где вы сами редактируете условия, — от 18 млн сум. Личный кабинет и связка с системой учёта оцениваются отдельно, их стоимость определяется по договорённости."
       },
       {
-       "q": "Будет ли на сайте «онлайн-заявка и калькулятор»?",
-       "a": "Да, мы подключим «онлайн-заявка и калькулятор» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли полностью оформить заём дистанционно через онлайн-заявку?",
+       "a": "Сайт может принять заявку и первичные данные и быстрее донести ответ до клиента. А можно ли заключать договор дистанционно и что для этого требуется, определяют действующие правила — уточните это у вашего юриста. Техническую часть Innosoft Systems строит под ваш порядок работы."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Смогут ли клиенты погашать заём через сайт?",
+       "a": "Да. Самый простой путь — понятная инструкция и ссылки для оплаты через Payme, Click или Uzum на сайте. Личный кабинет, где видны остаток и график платежей, требует связки с вашей системой учёта, поэтому его разрабатывают как отдельный проект, а стоимость определяют по договорённости."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для сайта микрофинансовой организации",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "CRM-системы",
+       "href": "/ru/uslugi/crm-sistemy"
+      },
+      {
+       "label": "Веб-приложения",
+       "href": "/ru/uslugi/veb-prilojeniya"
+      }
+     ]
     }
    ],
    "keywords": [
     "сайт микрофинансовой организации",
-    "создание сайта микрофинансовой организации",
-    "Микрофинансовая организация сайт",
-    "онлайн кредит",
-    "SEO микрофинансовой организации"
+    "калькулятор микрозайма",
+    "онлайн-заявка на микрозайм",
+    "сколько стоит сайт МФО",
+    "документы для микрозайма"
    ]
   },
   "en": {
    "title": "Why does a microfinance company need a website?",
-   "excerpt": "Why does a microfinance company need a website? Customer trust, online application and calculator, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a microfinance company need a website?",
-   "metaDescription": "Why does a microfinance company need a website? Customer trust, online application and calculator, customers from Google and process automation — what a…",
+   "excerpt": "A microfinance company loses money on operator time, incomplete applications and late payments. We show what a website changes at each of these points and what it costs.",
+   "metaTitle": "Why a microfinance company needs a website: the numbers",
+   "metaDescription": "Where a microfinance company loses money and what a website changes: a loan calculator, online applications, payment reminders. From 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a microfinance company need a website?",
-   "lead": "Owners of a microfinance company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"online loan Uzbekistan\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a microfinance company and why it is essential today.",
+   "coverAlt": "Article cover: Why does a microfinance company need a website",
+   "lead": "A microfinance company earns from a loan that is issued and repaid on time. On the way there, money leaks in several places: an operator repeats the terms all day, a client arrives at the branch without documents, a payment date is forgotten. None of these losses has to do with credit policy — they are all about getting information across. Below: what a website changes at each point, and how to estimate it with your own numbers.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A microfinance company needs a website to state its loan terms openly, let the client work out the monthly payment with a calculator, and take applications online with the necessary data already in them. A person who needs a loan compares several companies and turns to the one whose terms are written clearly, while your operator works with completed applications instead of answering identical questions. Products, the calculator, document lists and branches each need a page of their own, so the right format is [a corporate website for a microfinance company](/en/services/corporate-websites): from 8 million UZS, 2–3 weeks. To update pages yourself when terms change, you need the version with an admin panel: from 18 million UZS. A client account and a link to your loan accounting system are a separate project, priced individually. The information on the site must comply with the current regulatory requirements for microfinance."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online application and calculator — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"online loan Uzbekistan\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How does a borrower look for a microfinance company?"
     },
     {
      "k": "p",
-     "text": "Before choosing a microfinance company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "A microloan is usually needed urgently: to buy stock, to pay for repairs, to cover an unexpected expense. The person searches from a phone: \"onlayn mikroqarz\" (online microloan), \"kakie dokumenty nuzhny dlya mikrozayma\" (which documents a microloan requires), \"zaym pod zalog avto\" (a loan secured by a car), \"mikroqarz kalkulyatori\" (microloan calculator). Then they check the nearest branch on a map: Google Maps, Yandex Maps, 2GIS. A Telegram channel and Instagram ads keep the company's name in people's minds, but to compare terms a person still looks for a website. In one evening they go through two or three companies, and in the morning they go to the one where the monthly payment is known in advance."
     },
     {
      "k": "h2",
-     "text": "Online application and calculator — convenience for the client"
+     "text": "The first loss: an operator answers the same question all day"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online application and calculator\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "\"How much can I get?\", \"How much will I pay a month?\", \"Which documents do I need?\" — most calls and messages consist of these questions. Each takes an operator several minutes, and far from everyone who asks goes on to apply. A calculator on the site takes over this work: the client chooses an amount and a term and sees the monthly payment and the total to be repaid. The key point is that the calculator must give the same result as the calculation in the contract. Then the person who contacts the operator already knows the terms and accepts them."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"online loan Uzbekistan\""
+     "text": "The second loss: a client without the full set of documents leaves the branch"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"online loan Uzbekistan\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "A client comes to the branch, but one document is missing. They leave and often do not come back a second time — on the way they walk into another company's branch. A website reduces this loss in two ways. The first is a precise list of documents on each product page: for whom, in which cases, original or copy. The second is an online application: the client sends the basic data in advance, a specialist reviews it and invites to the branch only those who have received a preliminary answer. The application reaches the employee responsible through a Telegram bot or a CRM."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "The third loss: the payment date is forgotten"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online application and calculator, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
+     "text": "Some late payments happen not because a person cannot pay, but because they forgot or had no time to get to the branch. Two tools work here. [A Telegram bot with payment reminders](/en/services/telegram-bots) writes to the client in advance with the date and the amount. And a \"How to repay your loan\" page on the site shows how to pay through Payme, Click or Uzum. A client account where the client sees the balance and the schedule is the next stage: it is linked to your loan accounting system, as described on the page about [solutions for financial organisations](/en/industries/finance). A cart, delivery and a booking calendar are not needed on such a site."
     },
     {
      "k": "h2",
-     "text": "An edge over competitors"
+     "text": "The fourth loss: the client does not trust the company"
     },
     {
      "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a microfinance company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online application and calculator, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "When money is involved, people are cautious: there are many fraudsters online, and a client must be able to tell you apart from them. So the site shows the company's full name, the documents confirming its right to operate, company details, branch addresses and opening hours, and contact details for enquiries and complaints. Terms are written in the main text, not in small print. A term stated openly also reduces disputes of the \"I was told something different\" kind."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Note",
+     "text": "Microfinance is a regulated activity. What must be published on the site, and in what form, is defined by the current requirements. Before launch, check the texts and the calculator together with your lawyer."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "How do you estimate the losses with your own numbers?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online application and calculator or automation"
+       "t": "Operator time",
+       "d": "Count last month's calls and messages asking about terms, then multiply by the average length of a conversation and by the cost of one minute of an operator's work."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Clients who left",
+       "d": "Multiply the number of applications not completed because of missing documents by your average income from one loan."
       },
       {
-       "t": "Add online application and calculator on the website or in a Telegram bot"
+       "t": "Forgotten payments",
+       "d": "Count the payments that were a few days late and the time staff spent on calls about each of them."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Comparison",
+       "d": "Add up the three figures and compare them with the price of the site: development is mostly a one-off cost, while these losses recur every month."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Which losses will a website not fix for a microfinance company?"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for business digitalization, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "A website does not decide whether to issue a loan and does not assess the borrower — that is the job of your specialists and internal rules. Nor will it improve portfolio quality: a reminder does not help a client who has nothing to pay with. If the company has a single branch and clients come mainly from the same neighbourhood and the nearby market, do not start with a large project. A compact site with the terms, a calculator and the address is enough; add the online application and the account when there are more branches."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "How much does a microfinance company website cost?"
+    },
+    {
+     "k": "p",
+     "text": "A corporate site with product pages, a calculator, an online application form and a map of branches starts from 8 million UZS and is ready in 2–3 weeks. When a rate or the terms change, the text has to be updated the same day, so in this field the version with an admin panel is almost always justified: from 18 million UZS. A CRM system that takes applications through their stages starts from 25 million UZS and takes 1.5–3 months to develop. A client account, a mobile app and a Telegram bot are priced individually. The number of products and the calculator requirements are clarified at a free consultation, after which Innosoft Systems makes an offer within one day."
+    },
+    {
+     "k": "h2",
+     "text": "Mistakes that cost a microfinance website its clients"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A free initial analysis and a line-by-line estimate"
+       "t": "A calculator that calculates differently from the contract",
+       "d": "If a client sees one amount on the site and another at the branch, they conclude they have been deceived."
       },
       {
-       "t": "A solution built on modern, well-documented technology"
+       "t": "Terms have changed, but the site shows the old ones",
+       "d": "A page with the previous rate becomes a source of disputes and complaints."
       },
       {
-       "t": "Payme, Click, CRM and other needed integrations"
+       "t": "A twenty-field application form",
+       "d": "At the first step, name, phone, amount and term are enough; the specialist will ask for the rest later."
       },
       {
-       "t": "Delivery with GA4 and Search Console configured"
+       "t": "Scanned documents that cannot be read on a phone",
+       "d": "Terms should be written as plain text, with the PDF offered as a supplement."
       },
       {
-       "t": "A contract guarantee and constant communication"
+       "t": "A site in Russian only",
+       "d": "People should read loan terms in a language they understand well, so an Uzbek version is a must."
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a microfinance company cost?",
-       "a": "The price depends on the number of pages, the \"online application and calculator\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "Is a calculator a must on a microfinance company website?",
+       "a": "The calculator is one of the most useful functions: a person chooses an amount and a term and sees the monthly payment. It is not mandatory, but without it your operators do this calculation by hand over the phone. What matters is that the calculator calculates the same way as the contract and is updated as soon as the terms change."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"online loan Uzbekistan\" and isn't yours. A website gives full control and trust."
+       "q": "What does a site with a calculator cost?",
+       "a": "A corporate site with products, a calculator, an application form and a branches page starts from 8 million UZS and takes 2–3 weeks. With an admin panel where you edit the terms yourself, it starts from 18 million UZS. A client account and a link to the accounting system are estimated separately and priced individually."
       },
       {
-       "q": "Will the site have online application and calculator?",
-       "a": "Yes, we add online application and calculator on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can a loan be arranged fully remotely through an online application?",
+       "a": "The site can accept an application with the initial data and get the answer to the client faster. Whether a contract may be concluded remotely, and what that requires, is defined by the current rules — clarify this with your lawyer. Innosoft Systems builds the technical side to fit your working procedure."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Will clients be able to repay a loan through the site?",
+       "a": "Yes. The simplest way is clear instructions with links for paying through Payme, Click or Uzum. A client account showing the balance and the repayment schedule requires a link to your accounting system, so it is developed as a separate project and priced individually."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a microfinance website",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "CRM development",
+       "href": "/en/services/crm-development"
+      },
+      {
+       "label": "Web applications",
+       "href": "/en/services/web-applications"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a microfinance company",
     "microfinance company website",
-    "online loan Uzbekistan",
-    "microfinance company SEO",
-    "microfinance company online"
+    "microloan calculator",
+    "online microloan application",
+    "microfinance website cost",
+    "documents for a microloan Uzbekistan"
    ]
   }
  }

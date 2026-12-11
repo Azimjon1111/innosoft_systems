@@ -6,7 +6,8 @@
   "en": "why-auto-parts-store-needs-a-website"
  },
  "date": "2026-04-01",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,594 @@
  ],
  "content": {
   "uz": {
-   "title": "Avto ehtiyot qismlar do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avto ehtiyot qismlar do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avto ehtiyot qismlar do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avto ehtiyot qismlar do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog va onlayn buyurtma, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Avto ehtiyot qismlar do'koniga nega sayt kerak?",
+   "excerpt": "Haydovchi qismni mashina modeli va artikul bo'yicha qidiradi, «bormi, qancha?» deb so'raydi. Sayt shu yo'lning har bir qadamida nima qilishini ko'rsatamiz.",
+   "metaTitle": "Avto ehtiyot qismlar do'koniga nega sayt kerak?",
+   "metaDescription": "Ehtiyot qismlar do'koni sayti: model va artikul bo'yicha qidiruv, ombor qoldig'i, onlayn to'lov. Onlayn do'kon 15 mln so'mdan, 3–4 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avto ehtiyot qismlar do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Avto ehtiyot qismlar do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avto ehtiyot qismlar\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avto ehtiyot qismlar do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avto ehtiyot qismlar do'koniga nega sayt kerak",
+   "lead": "Cobalt haydovchisi ustaxonada turibdi: usta old tormoz kolodkalarini almashtirish kerakligini aytdi. Haydovchi telefonini olib, qidiruvga qism nomi va mashina modelini yozadi. U uchta savolga javob izlaydi: qism mashinamga tushadimi, hozir bormi va qancha turadi. Saytingiz javob bermasa, u javob bergan do'konga qo'ng'iroq qiladi. Quyida shu mijozning yo'lini qadam-baqadam ko'ramiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Avto ehtiyot qismlar do'koniga sayt mijozning uchta savoliga sotuvchisiz javob berish uchun kerak: qism mashinaga mos keladimi, omborda bormi va narxi qancha. Bunday do'konga [ehtiyot qismlar uchun onlayn do'kon](/uz/xizmatlar/internet-dukonlar) mos keladi: marka, model va yil bo'yicha katalog, qism raqami (artikul) bo'yicha qidiruv, original va analog belgisi, ombor qoldig'i, savat hamda Payme, Click yoki Uzum orqali to'lov. Sayt «bormi, qancha?» degan qo'ng'iroqlarni kamaytiradi va buyurtmani do'kon yopiq paytda ham qabul qiladi. Innosoft Systems'da onlayn do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. 1C bilan qoldiq almashinuvi va ulgurji xaridorlar kabineti qo'shilgan kengaytirilgan variant 30 mln so'mdan turadi. Assortiment tor bo'lsa, narxlar ro'yxati va so'rov shakli bor vizitka saytdan boshlash mumkin: u 4 mln so'mdan turadi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Birinchi qadam: usta qism nomini aytdi, haydovchi qidiruvga yozdi"
+    },
+    {
+     "k": "p",
+     "text": "Ehtiyot qismni hech kim shunchaki qidirmaydi: mashina buzilgan yoki navbatdagi xizmat vaqti kelgan. Shuning uchun so'rovlar aniq bo'ladi: «Cobalt tormoz kolodkasi narxi», «Gentra old amortizator», «Nexia 3 moy filtri», ba'zan esa qutidagi qism raqamining o'zi. Haydovchi Google va Yandex qidiruvidan tashqari Telegram kanallari, OLX va Instagramni ham ko'radi. U yerda e'lon bir kunda pastga tushib ketadi, saytda esa har bir qismning doimiy sahifasi bor va qidirgan odam to'g'ri o'sha sahifaga tushadi."
+    },
+    {
+     "k": "h2",
+     "text": "«Mashinamga tushadimi?» — model, yil va qism raqami bo'yicha tanlash"
+    },
+    {
+     "k": "p",
+     "text": "Bu savdodagi eng qimmat xato — mos kelmagan qism. Bir xil nomdagi kolodka mashinaning yili yoki dvigateliga qarab farq qiladi, shuning uchun katalog mijozni to'g'ri qismga uch yo'l bilan olib borishi kerak."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Mashina bo'yicha",
+       "d": "Mijoz marka, model va yilni tanlaydi, sayt faqat mos qismlarni ko'rsatadi."
       },
       {
-       "t": "Katalog va onlayn buyurtma — mijoz uchun qulaylik"
+       "t": "Qism raqami bo'yicha",
+       "d": "Usta artikulni yozadi; qidiruv uni bo'shliqsiz yoki chiziqchasiz yozilganda ham topadi."
       },
       {
-       "t": "Google'da \"avto ehtiyot qismlar\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "VIN-kod bo'yicha",
+       "d": "Mijoz texpasportdagi VIN-kodni yoki eski qism suratini yuboradi, menejer mos qismni narxi bilan taklif qiladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Original yoki analog: farqni qism kartochkasi tushuntiradi"
     },
     {
      "k": "p",
-     "text": "Avto ehtiyot qismlar do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Haydovchi doim ikki narx orasida tanlaydi: original qism va arzonroq analog. Peshtaxta oldida buni sotuvchi tushuntiradi, saytda esa kartochka tushuntirishi kerak: ishlab chiqaruvchi brendi, «original» yoki «analog» belgisi, kafolat sharti va o'z omboringizda olingan surat. Originalning yonida mos analoglar ko'rinsa, mijoz «qimmat ekan» deb chiqib ketmaydi, byudjetiga to'g'ri kelganini tanlaydi."
     },
     {
      "k": "h2",
-     "text": "Katalog va onlayn buyurtma — mijoz uchun qulaylik"
+     "text": "«Hozir bormi?» — saytdagi qoldiq ombor bilan bir xil bo'lishi kerak"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog va onlayn buyurtma imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avto ehtiyot qismlar\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avto ehtiyot qismlar\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog va onlayn buyurtma, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avto ehtiyot qismlar do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog va onlayn buyurtma, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avto ehtiyot qismlar do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Sotuvchining kuni «bormi, qancha?» degan qo'ng'iroq va xabarlarga javob berish bilan o'tadi. Har bir qism yonida «bor», «buyurtma asosida» yoki «tugagan» holati va aniq narx tursa, bu savollarning ko'pi qo'ng'iroqsiz hal bo'ladi. Hisobni 1C yoki boshqa ombor dasturida yuritsangiz, sayt qoldiq va narxni o'sha yerdan avtomatik oladi. Daftar bilan bu ishlamaydi: bir necha yuz nomni har kuni qo'lda yangilab bo'lmaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Maslahat",
+     "text": "Saytni buyurtma qilishdan oldin ombor hisobini tartibga keltiring. «Bor» deb ko'rsatilgan qism omborda bo'lmay chiqsa, mijoz saytga ikkinchi marta ishonmaydi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Buyurtma va to'lov: mashina ko'targichda kutib turibdi"
+    },
+    {
+     "k": "p",
+     "text": "Qism topilgach, mijozga tezlik kerak. Savatda u do'kondan o'zi olib ketishni yoki kuryer orqali ustaxonaga yetkazishni tanlaydi; viloyatga jo'natish sharti alohida yoziladi. To'lov Payme, Click yoki Uzum orqali qabul qilinadi, bu ayniqsa buyurtma asosida keltiriladigan qismlar uchun oldindan to'lov olishda qulay. Har bir yangi buyurtma haqida menejerga [buyurtmalar uchun Telegram bot](/uz/xizmatlar/telegram-botlar) darhol xabar beradi. Alohida CRM tizimi kichik do'konga dastlab shart emas: buyurtmalar sayt boshqaruv panelida ko'rinadi."
+    },
+    {
+     "k": "h2",
+     "text": "Xariddan keyin: qaytarish sharti, takroriy buyurtma va ustalar"
+    },
+    {
+     "k": "p",
+     "text": "«Mos kelmasa nima bo'ladi?» — mijoz buni to'lovdan oldin bilishni xohlaydi. Qaytarish va almashtirish shartini alohida sahifada sodda tilda yozing. Moy, filtr va kolodka qayta-qayta olinadi, shuning uchun buyurtmalar tarixi va «yana buyurtma berish» tugmasi doimiy mijozga qulay. Ustaxonalar uchun ulgurji narxli kabinet ochish mumkin: usta artikul bo'yicha o'zi qidiradi va menejerni kutmasdan buyurtma beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Ehtiyot qismlar do'koni sayti qancha turadi va qachon tayyor bo'ladi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog va onlayn buyurtma yoki avtomatlashtirish"
+       "t": "Onlayn do'kon — 15 mln so'mdan, 3–4 hafta",
+       "d": "Katalog, mashina va artikul bo'yicha qidiruv, savat, onlayn to'lov."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Kengaytirilgan onlayn do'kon — 30 mln so'mdan",
+       "d": "1C bilan qoldiq va narx almashinuvi, analoglar bog'lanishi, ulgurji kabinet."
       },
       {
-       "t": "Saytga yoki Telegram botga katalog va onlayn buyurtma imkoniyatini ulang"
+       "t": "Vizitka sayt — 4 mln so'mdan, 1–2 hafta",
+       "d": "Tor assortiment uchun: narxlar ro'yxati, manzil va VIN bo'yicha so'rov shakli."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
+       "t": "Telegram bot — kelishuv asosida",
+       "d": "Buyurtma xabarlari hamda surat va VIN bo'yicha so'rovlar uchun."
       }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     ]
     },
     {
      "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+     "text": "Yakuniy narx ish hajmiga bog'liq: Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi, boshqa sayt turlari esa [narxlar sahifasida](/uz/narxlar) keltirilgan. Muddatga eng ko'p ta'sir qiladigani — katalog ma'lumoti. Qismlar ro'yxati, artikullar va suratlar tayyor bo'lsa, ish tez boradi."
     },
     {
      "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
+     "text": "Ehtiyot qismlar saytlarida ko'p uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
+       "t": "Mashinaga bog'lanmagan katalog",
+       "d": "Yuzta «kolodka» bor, lekin qaysi biri qaysi modelga tushishi yozilmagan."
       },
       {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
+       "t": "«Narxi kelishiladi» yozuvi",
+       "d": "Mijoz narxi ko'rsatilgan do'konga o'tib ketadi."
       },
       {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
+       "t": "Eskirgan qoldiq",
+       "d": "Saytda «bor», omborda yo'q — ishonch aynan shu yerda yo'qoladi."
       },
       {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Bir tilli qidiruv",
+       "d": "O'zbekcha nomni topadi, ruscha yozilgan nomni yoki artikulni topmaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Sayt ehtiyot qismlar do'konida nimani hal qilmaydi"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt tajribali sotuvchining o'rnini bosmaydi: murakkab nosozlikda mijoz baribir maslahat so'raydi. Kerakli qism sizda bo'lmasa, eng yaxshi katalog ham uni sotib bera olmaydi. Agar savdongizning asosiy qismini bozordagi do'koningizga har kuni keladigan doimiy ustalar bersa va assortiment bir necha o'n nomdan iborat bo'lsa, to'liq onlayn do'kon bilan shoshilmasa ham bo'ladi. Bunday holda vizitka sayt va Telegram kanal yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avto ehtiyot qismlar do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog va onlayn buyurtma va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Ehtiyot qismlar do'koni uchun sayt qancha turadi?",
+       "a": "Katalog, savat va onlayn to'lov imkoniyati bor onlayn do'kon Innosoft Systems'da 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. 1C bilan qoldiq almashinuvi va ulgurji kabinet qo'shilgan kengaytirilgan variant 30 mln so'mdan turadi. Tor assortiment uchun vizitka sayt 4 mln so'mdan. Aniq narx ish hajmi kelishilgach aytiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avto ehtiyot qismlar\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Minglab nomdagi qismni saytga kim kiritadi?",
+       "a": "Qo'lda kiritish shart emas. Qismlar ro'yxati hisob dasturingizdan yoki Excel jadvalidan yuklanadi: nomi, artikuli, brendi, narxi va qoldig'i. Mashinalarga moslik jadvali ham shu tarzda bog'lanadi. Sizdan tartibli ro'yxat va asosiy tovarlarning suratlari kerak bo'ladi. Keyingi yangilanishlar avtomatik yoki boshqaruv paneli orqali kiritiladi."
       },
       {
-       "q": "Saytda katalog va onlayn buyurtma imkoniyati bo'ladimi?",
-       "a": "Ha, katalog va onlayn buyurtma imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Telegram kanal va OLX bo'lsa, sayt nimaga kerak?",
+       "a": "Telegram va OLXdagi e'lonlar tez pastga tushib ketadi, ularda mashina modeli yoki artikul bo'yicha qidirib bo'lmaydi. Sayt har bir qismga doimiy sahifa beradi va bu sahifa Google hamda Yandex qidiruvida ko'rinishi mumkin. Kanalni yopish kerak emas: unda yangi kelgan tovarni e'lon qilasiz, havola esa saytdagi qism sahifasiga olib boradi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Saytni 1C bilan bog'lash shartmi?",
+       "a": "Shart emas, lekin assortiment bir necha yuz nomdan oshsa, juda foydali. Bog'lanmagan saytda narx va qoldiqni qo'lda yangilaysiz, xatolar ko'payadi. Bog'langan sayt ma'lumotni hisob dasturidan o'zi oladi. Bu ish kengaytirilgan onlayn do'kon tarkibiga kiradi, 1C bazangiz esa tartibli yuritilgan bo'lishi kerak."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Onlayn do'kon ishlab chiqish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avto ehtiyot qismlar do'koni uchun sayt",
-    "Avto ehtiyot qismlar do'koni sayt yasash",
-    "Avto ehtiyot qismlar do'koni veb-sayt",
-    "avto ehtiyot qismlar",
-    "Avto ehtiyot qismlar do'koni SEO"
+    "avto ehtiyot qismlar do'koni uchun sayt",
+    "ehtiyot qismlar onlayn do'koni",
+    "avtozapchast sayt yaratish narxi",
+    "ehtiyot qismlar katalogi mashina modeli bo'yicha",
+    "avto ehtiyot qismlar internet do'kon Toshkent"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину автозапчастей? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину автозапчастей? Доверие клиентов, каталог и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину автозапчастей? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину автозапчастей? Доверие клиентов, каталог и онлайн-заказ, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем магазину автозапчастей сайт?",
+   "excerpt": "Водитель ищет деталь по модели машины и артикулу и спрашивает: «Есть? Сколько?» Разбираем, что делает сайт на каждом шаге этого пути — от поиска до оплаты.",
+   "metaTitle": "Зачем магазину автозапчастей сайт",
+   "metaDescription": "Сайт магазина автозапчастей: подбор по модели и артикулу, остатки склада, онлайн-оплата. Интернет-магазин — от 15 млн сум, срок 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину автозапчастей? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин автозапчастей» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «автозапчасти Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину автозапчастей и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем магазину автозапчастей сайт",
+   "lead": "Водитель Cobalt стоит в автосервисе: мастер сказал, что пора менять передние тормозные колодки. Он достаёт телефон и вбивает в поиск название детали и модель машины. Ему нужны три ответа: подойдёт ли деталь, есть ли она сейчас и сколько стоит. Если ваш сайт не отвечает, он звонит в магазин, который ответил. Ниже — путь этого покупателя шаг за шагом.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен магазину автозапчастей, чтобы отвечать на три главных вопроса покупателя без продавца: подойдёт ли деталь к машине, есть ли она на складе и сколько стоит. Такому магазину подходит [интернет-магазин автозапчастей](/ru/uslugi/internet-magazini): каталог по марке, модели и году, поиск по номеру детали (артикулу), пометки «оригинал» и «аналог», остатки склада, корзина и оплата через Payme, Click или Uzum. Сайт сокращает число звонков «Есть? Сколько?» и принимает заказы, когда магазин закрыт. В Innosoft Systems интернет-магазин стоит от 15 млн сум и готов за 3–4 недели. Расширенный вариант с обменом остатками с 1С и кабинетом для оптовых покупателей — от 30 млн сум. Если ассортимент узкий, можно начать с сайта-визитки от 4 млн сум с прайс-листом и формой запроса."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Первый шаг: мастер назвал деталь, водитель открыл поиск"
+    },
+    {
+     "k": "p",
+     "text": "Запчасть не ищут просто так: машина сломалась или подошло время обслуживания. Поэтому запросы точные: «тормозные колодки Кобальт цена», «передний амортизатор Джентра», «масляный фильтр Нексия 3», а иногда — сам номер с коробки. Кроме Google и Яндекса, водитель смотрит Telegram-каналы, OLX и Instagram. Там объявление за день уходит вниз, а на сайте у каждой детали есть постоянная страница, и человек из поиска попадает прямо на неё."
+    },
+    {
+     "k": "h2",
+     "text": "«Подойдёт к моей машине?» — подбор по модели, году и номеру детали"
+    },
+    {
+     "k": "p",
+     "text": "Самая дорогая ошибка в этой торговле — деталь, которая не подошла. Колодки с одним названием различаются по году выпуска и двигателю, поэтому каталог должен вести покупателя к нужной детали тремя путями."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "По автомобилю",
+       "d": "Покупатель выбирает марку, модель и год — сайт показывает только подходящие детали."
       },
       {
-       "t": "Каталог и онлайн-заказ — удобство для клиента"
+       "t": "По номеру детали",
+       "d": "Мастер вводит артикул; поиск находит его, даже если он набран без пробелов и дефисов."
       },
       {
-       "t": "Поиск в Google по запросу «автозапчасти Ташкент»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "По VIN-коду",
+       "d": "Покупатель присылает VIN из техпаспорта или фото старой детали, а менеджер предлагает подходящую деталь с ценой."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Оригинал или аналог: разницу объясняет карточка детали"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин автозапчастей» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Водитель всегда выбирает между двумя ценами: оригинал и аналог подешевле. У прилавка это объясняет продавец, на сайте — карточка: бренд производителя, пометка «оригинал» или «аналог», условия гарантии и фото, снятое на вашем складе. Когда рядом с оригиналом видны подходящие аналоги, покупатель не уходит со словами «дорого», а выбирает вариант по бюджету."
     },
     {
      "k": "h2",
-     "text": "Каталог и онлайн-заказ — удобство для клиента"
+     "text": "«Есть сейчас?» — остатки на сайте должны совпадать со складом"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог и онлайн-заказ» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «автозапчасти Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «автозапчасти Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог и онлайн-заказ», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин автозапчастей», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог и онлайн-заказ, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "День продавца уходит на звонки и сообщения «Есть? Сколько?». Если рядом с каждой деталью стоит статус «в наличии», «под заказ» или «нет в наличии» и точная цена, большинство этих вопросов решается без звонка. Когда учёт ведётся в 1С или другой складской программе, сайт берёт остатки и цены оттуда автоматически. С тетрадью так не получится: несколько сотен позиций каждый день вручную не обновить."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Совет",
+     "text": "Наведите порядок в складском учёте до заказа сайта. Если деталь со статусом «в наличии» не нашлась на складе, второй раз покупатель сайту не поверит."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Заказ и оплата: машина ждёт на подъёмнике"
+    },
+    {
+     "k": "p",
+     "text": "Когда деталь найдена, покупателю нужна скорость. В корзине он выбирает самовывоз из магазина или доставку курьером в автосервис; условия отправки в регионы прописываются отдельно. Оплата принимается через Payme, Click или Uzum — это особенно удобно для предоплаты за детали под заказ. О каждом новом заказе менеджеру сразу сообщает [Telegram-бот для заказов](/ru/uslugi/telegram-boty). Отдельная CRM небольшому магазину на старте не нужна: заказы видны в панели управления сайтом."
+    },
+    {
+     "k": "h2",
+     "text": "После покупки: возврат, повторный заказ и мастера"
+    },
+    {
+     "k": "p",
+     "text": "«А если не подойдёт?» — покупатель хочет знать это до оплаты. Опишите условия возврата и обмена простым языком на отдельной странице. Масло, фильтры и колодки покупают снова и снова, поэтому постоянному клиенту удобны история заказов и кнопка «повторить заказ». Для автосервисов можно открыть кабинет с оптовыми ценами: мастер сам ищет по артикулу и оформляет заказ, не дожидаясь менеджера."
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт магазина автозапчастей и когда он будет готов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог и онлайн-заказ или автоматизация"
+       "t": "Интернет-магазин — от 15 млн сум, 3–4 недели",
+       "d": "Каталог, поиск по автомобилю и артикулу, корзина, онлайн-оплата."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Расширенный интернет-магазин — от 30 млн сум",
+       "d": "Обмен остатками и ценами с 1С, связка аналогов, оптовый кабинет."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «каталог и онлайн-заказ»"
+       "t": "Сайт-визитка — от 4 млн сум, 1–2 недели",
+       "d": "Для узкого ассортимента: прайс-лист, адрес и форма запроса по VIN."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
+       "t": "Telegram-бот — по договорённости",
+       "d": "Для уведомлений о заказах и запросов по фото и VIN."
       }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     ]
     },
     {
      "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+     "text": "Итоговая цена зависит от объёма работ: после бесплатной консультации Innosoft Systems в течение дня даёт конкретное предложение, а остальные типы сайтов собраны на [странице с ценами](/ru/tseny). На срок сильнее всего влияют данные каталога. Если список деталей, артикулы и фото готовы, работа идёт быстро."
     },
     {
      "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
+     "text": "Типичные ошибки сайтов автозапчастей"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+       "t": "Каталог без привязки к автомобилю",
+       "d": "Сто позиций «колодки», но не сказано, какая подходит к какой модели."
       },
       {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+       "t": "Надпись «цену уточняйте»",
+       "d": "Покупатель уходит в магазин, где цена указана."
       },
       {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
+       "t": "Устаревшие остатки",
+       "d": "На сайте «в наличии», на складе пусто — именно здесь теряется доверие."
       },
       {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Поиск на одном языке",
+       "d": "Находит русское название, но не находит узбекское и не понимает артикул."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Чего сайт не решит в магазине автозапчастей"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не заменит опытного продавца: при сложной неисправности покупатель всё равно попросит совета. Если нужной детали у вас нет, её не продаст и лучший каталог. Если основную выручку дают постоянные мастера, которые каждый день заходят в ваш магазин на рынке, а ассортимент — несколько десятков позиций, с полноценным интернет-магазином можно не спешить. В таком случае хватит сайта-визитки и Telegram-канала."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину автозапчастей?",
-       "a": "Цена зависит от числа страниц, функции «каталог и онлайн-заказ» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для магазина автозапчастей?",
+       "a": "Интернет-магазин с каталогом, корзиной и онлайн-оплатой в Innosoft Systems стоит от 15 млн сум и делается за 3–4 недели. Расширенный вариант с обменом остатками с 1С и оптовым кабинетом — от 30 млн сум. Для узкого ассортимента подойдёт сайт-визитка от 4 млн сум. Точную цену называют после согласования объёма работ."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «автозапчасти Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Кто будет заносить на сайт тысячи позиций?",
+       "a": "Вручную вносить не нужно. Список деталей загружается из учётной программы или таблицы Excel: название, артикул, бренд, цена и остаток. Таблица применимости к автомобилям подключается так же. От вас нужны упорядоченный список и фотографии основных товаров. Дальше данные обновляются автоматически или через панель управления."
       },
       {
-       "q": "Будет ли на сайте «каталог и онлайн-заказ»?",
-       "a": "Да, мы подключим «каталог и онлайн-заказ» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Есть Telegram-канал и OLX — зачем ещё сайт?",
+       "a": "Объявления в Telegram и на OLX быстро уходят вниз, и в них нельзя искать по модели машины или артикулу. Сайт даёт каждой детали постоянную страницу, которая может показываться в Google и Яндексе. Канал закрывать не нужно: в нём вы сообщаете о новых поступлениях, а ссылка ведёт на страницу детали на сайте."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Обязательно ли связывать сайт с 1С?",
+       "a": "Не обязательно, но при ассортименте больше нескольких сотен позиций это очень полезно. Без связки цены и остатки придётся обновлять вручную, и ошибок станет больше. Со связкой сайт сам берёт данные из учётной программы. Эта работа входит в расширенный интернет-магазин, а база 1С должна вестись аккуратно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину автозапчастей",
-    "создание сайта магазину автозапчастей",
-    "Магазин автозапчастей сайт",
-    "автозапчасти Ташкент",
-    "SEO магазину автозапчастей"
+    "сайт для магазина автозапчастей",
+    "интернет-магазин автозапчастей под ключ",
+    "создание сайта автозапчастей Ташкент",
+    "каталог автозапчастей с подбором по авто",
+    "сколько стоит сайт автозапчастей"
    ]
   },
   "en": {
    "title": "Why does an auto parts store need a website?",
-   "excerpt": "Why does an auto parts store need a website? Customer trust, catalog and online orders, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an auto parts store need a website?",
-   "metaDescription": "Why does an auto parts store need a website? Customer trust, catalog and online orders, customers from Google and process automation — what a website gives…",
+   "excerpt": "A driver searches for a part by car model and part number, then asks: is it in stock, how much? Here is what a website does at each step of that path.",
+   "metaTitle": "Why an auto parts store needs a website",
+   "metaDescription": "A website for an auto parts store: search by car model and part number, live stock, online payment. Online store from 15 million UZS, 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does an auto parts store need a website?",
-   "lead": "Owners of an auto parts store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"auto parts Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an auto parts store and why it is essential today.",
+   "coverAlt": "Article cover: Why does an auto parts store need a website",
+   "lead": "A Cobalt driver is at the repair shop: the mechanic says the front brake pads need replacing. He types the part name and car model into search on his phone. He needs three answers: will it fit, is it in stock, how much. If your site stays silent, he calls the store that answered. Below we follow this customer step by step.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "An auto parts store needs a website to answer the buyer's three main questions without a salesperson: does the part fit, is it in stock, and what does it cost. The right format is [an online store for car parts](/en/services/e-commerce): a catalogue by make, model and year, search by part number, \"original\" and \"aftermarket\" labels, stock status, a cart, and payment through Payme, Click or Uzum. The site reduces \"do you have it, how much?\" calls and takes orders while the shop is closed. At Innosoft Systems an online store starts from 15 million UZS and takes 3–4 weeks. An extended version with 1C stock sync and wholesale accounts starts from 30 million UZS. With a narrow range, start with a business-card site from 4 million UZS: a price list and a request form."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "Step one: the mechanic names the part, the driver opens a search engine"
+    },
+    {
+     "k": "p",
+     "text": "Nobody browses for car parts: the car has broken down or a service is due. So queries are precise: \"Cobalt tormoz kolodkasi narxi\" (Cobalt brake pads price), \"zapchasti na Gentra Tashkent\" (Gentra parts, Tashkent), or just the number from the box. Besides Google and Yandex, drivers check Telegram channels, OLX and Instagram. A post there sinks within a day; on a site every part has a permanent page that a searcher lands on directly."
+    },
+    {
+     "k": "h2",
+     "text": "\"Will it fit my car?\" — search by model, year and part number"
+    },
+    {
+     "k": "p",
+     "text": "The costliest mistake in this trade is a part that does not fit. Pads with the same name differ by year and engine, so the catalogue should lead the buyer to the right part in three ways."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "By car",
+       "d": "The buyer picks make, model and year; the site shows only parts that fit."
       },
       {
-       "t": "Catalog and online orders — convenience for the client"
+       "t": "By part number",
+       "d": "A mechanic types the number; search finds it even without spaces or dashes."
       },
       {
-       "t": "Being found on Google for \"auto parts Tashkent\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "By VIN",
+       "d": "The buyer sends the VIN from the registration certificate or a photo of the old part; a manager replies with a matching part and its price."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Original or aftermarket: the product card explains the difference"
     },
     {
      "k": "p",
-     "text": "Before choosing an auto parts store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "A driver always chooses between two prices: the original part and a cheaper aftermarket one. At the counter a salesperson explains the difference; on the site the product card has to do it: brand, an \"original\" or \"aftermarket\" label, warranty terms and a photo from your own warehouse. With matching alternatives next to the original, the buyer does not leave over the price — he picks what fits his budget."
     },
     {
      "k": "h2",
-     "text": "Catalog and online orders — convenience for the client"
+     "text": "\"Is it in stock now?\" — the site must match the warehouse"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog and online orders\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"auto parts Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"auto parts Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog and online orders, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an auto parts store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog and online orders, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "A salesperson's day is spent answering \"do you have it, how much?\". If every part shows \"in stock\", \"on order\" or \"sold out\" with an exact price, most of those questions need no call. If you keep records in 1C or another inventory program, the site pulls stock and prices from it automatically. A notebook will not do: nobody updates several hundred items by hand daily."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Tip",
+     "text": "Put your stock records in order before commissioning the site. If an \"in stock\" part is not on the shelf, the buyer will not trust the site again."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Order and payment: the car is waiting on the lift"
+    },
+    {
+     "k": "p",
+     "text": "Once the part is found, the buyer wants speed. In the cart he chooses pickup or courier delivery to the repair shop; shipping terms for the regions are stated separately. Payment goes through Payme, Click or Uzum, which is handy for prepaying for parts ordered in. [A Telegram bot for orders](/en/services/telegram-bots) notifies the manager at once. A small store needs no separate CRM at first: orders are visible in the site's admin panel."
+    },
+    {
+     "k": "h2",
+     "text": "After the sale: returns, repeat orders and mechanics"
+    },
+    {
+     "k": "p",
+     "text": "\"What if it doesn't fit?\" — the buyer wants to know before paying. Put return and exchange terms on a separate page in plain language. Oil, filters and pads are bought again and again, so order history and a \"reorder\" button suit regulars. Repair shops can get an account with wholesale prices: the mechanic searches by part number and orders without waiting for a manager."
+    },
+    {
+     "k": "h2",
+     "text": "What an auto parts website costs and how long it takes"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, catalog and online orders or automation"
+       "t": "Online store — from 15 million UZS, 3–4 weeks",
+       "d": "Catalogue, search by car and part number, cart, online payment."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Extended online store — from 30 million UZS",
+       "d": "Stock and price sync with 1C, linked alternatives, wholesale accounts."
       },
       {
-       "t": "Add catalog and online orders on the website or in a Telegram bot"
+       "t": "Business-card site — from 4 million UZS, 1–2 weeks",
+       "d": "For a narrow range: price list, address, VIN request form."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
+       "t": "Telegram bot — priced individually",
+       "d": "For order notifications and requests by photo or VIN."
       }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     ]
     },
     {
      "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+     "text": "The final price depends on scope: after a free consultation Innosoft Systems gives a concrete offer within one day; other site types are listed on [the pricing page](/en/pricing). Catalogue data affects the timeline most: with the parts list, part numbers and photos ready, the work moves fast."
     },
     {
      "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
+     "text": "Common mistakes on auto parts websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+       "t": "A catalogue not tied to cars",
+       "d": "A hundred \"brake pads\" and no word on which fits which model."
       },
       {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+       "t": "\"Price on request\"",
+       "d": "The buyer moves to a store that shows the price."
       },
       {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
+       "t": "Outdated stock",
+       "d": "\"In stock\" on the site, an empty shelf in the warehouse: trust is lost here."
       },
       {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Single-language search",
+       "d": "It finds the Russian name but not the Uzbek one, and ignores part numbers."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "What a website will not solve for a parts store"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site does not replace an experienced salesperson: with a tricky fault the buyer will still ask for advice. If you do not stock the part, the best catalogue will not sell it. If most revenue comes from regular mechanics who visit your market stall daily and the range is a few dozen items, a full online store can wait. A business-card site and a Telegram channel will do."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for an auto parts store cost?",
-       "a": "The price depends on the number of pages, the \"catalog and online orders\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "An online store with a catalogue, cart and online payment starts from 15 million UZS at Innosoft Systems and takes 3–4 weeks. An extended version with 1C stock sync and wholesale accounts starts from 30 million UZS. For a narrow range, a business-card site from 4 million UZS is enough."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"auto parts Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Who will enter thousands of items into the site?",
+       "a": "Nobody types them in. The parts list is imported from your accounting program or an Excel sheet: name, part number, brand, price and stock; the vehicle fitment table is connected the same way. You provide a tidy list and photos of the main products."
       },
       {
-       "q": "Will the site have catalog and online orders?",
-       "a": "Yes, we add catalog and online orders on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "We have a Telegram channel and OLX ads. Why add a site?",
+       "a": "Posts on Telegram and OLX sink quickly, and nobody can search them by car model or part number. A site gives every part a permanent page that can appear in Google and Yandex. Keep the channel for announcing new arrivals, and link each post to the part's page on the site."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Do we have to connect the site to 1C?",
+       "a": "No, but beyond a few hundred items it helps a lot. Without the link you update prices and stock by hand, and errors multiply. With it, the site takes the data from your accounting program. This work belongs to the extended online store, and your 1C database must be in good order."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for an auto parts store",
-    "auto parts store website",
-    "auto parts Tashkent",
-    "auto parts store SEO",
-    "auto parts store online"
+    "website for auto parts store",
+    "auto parts online store Uzbekistan",
+    "car parts website development Tashkent",
+    "auto parts catalogue by car model",
+    "auto parts store website cost"
    ]
   }
  }

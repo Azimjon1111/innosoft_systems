@@ -3,6 +3,7 @@ import type { Locale } from "@/i18n/routing";
 /** Maqola ichidagi blok turlari */
 export type BlogBlock =
   | { k: "h2"; text: string }
+  // `p` matnida `[matn](/ichki-yo'l)` ko'rinishidagi kontekstli ichki havola bo'lishi mumkin
   | { k: "p"; text: string }
   | { k: "list"; ordered?: boolean; items: { t: string; d?: string }[] }
   | { k: "img"; src: string; alt: string; caption?: string }
@@ -43,6 +44,8 @@ export interface BlogPost {
   services?: string[];
   /** ISO sana — barcha tillarda bir xil */
   date: string;
+  /** Matn jiddiy qayta yozilgan sana (ISO) — dateModified va sitemap lastmod uchun */
+  updated?: string;
   readingMinutes: number;
   /** Lokal yo'l (/assets/...) yoki to'liq tashqi URL */
   cover: string;

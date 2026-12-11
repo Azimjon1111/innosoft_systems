@@ -59,4 +59,19 @@ export function getRelatedPosts(post: BlogPost, limit = 4): BlogPost[] {
   return [...sameTopic, ...rest].slice(0, limit);
 }
 
+/**
+ * Xizmat sahifasida ko'rsatiladigan maqolalar: avval shu xizmat asosiy (birinchi)
+ * bo'lganlari, keyin uni shunchaki tilga olganlari; har guruhda eng yangi tahrir oldinda.
+ * Xizmat sahifasi ↔ maqolalar o'zaro bog'lanishi (klaster) shu orqali yopiladi.
+ */
+export function getPostsForService(serviceKey: string, limit = 6): BlogPost[] {
+  const fresh = (p: BlogPost) => p.updated ?? p.date;
+  const byFresh = (a: BlogPost, b: BlogPost) => fresh(b).localeCompare(fresh(a));
+  const primary = BLOG_POSTS.filter((p) => p.services?.[0] === serviceKey).sort(byFresh);
+  const mentions = BLOG_POSTS.filter(
+    (p) => p.services?.includes(serviceKey) && p.services[0] !== serviceKey
+  ).sort(byFresh);
+  return [...primary, ...mentions].slice(0, limit);
+}
+
 export type { BlogPost, BlogBlock } from "./types";

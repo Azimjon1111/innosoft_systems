@@ -6,7 +6,8 @@
   "en": "why-vet-clinic-needs-a-website"
  },
  "date": "2026-06-12",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,793 +17,492 @@
  ],
  "content": {
   "uz": {
-   "title": "Veterinariya klinikasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Veterinariya klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va shifokor maslahati, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Veterinariya klinikasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Veterinariya klinikasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbat va shifokor maslahati, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Veterinariya klinikasiga nega veb-sayt kerak?",
+   "excerpt": "Veterinariya klinikalari saytlarida takrorlanadigan to'rt xato va to'g'ri tuzilma: shoshilinch aloqa, narxlar, qabul qilinadigan hayvonlar, emlash eslatmasi. Narxi va muddati bilan.",
+   "metaTitle": "Veterinariya klinikasiga nega sayt kerak: xatolar, narx",
+   "metaDescription": "Veterinariya klinikasi saytidagi tipik xatolar va to'g'ri tuzilma: shoshilinch aloqa, narxlar, shifokorlar, emlash eslatmasi. Korporativ sayt 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Veterinariya klinikasi biznesiga nega veb-sayt kerak?",
-   "lead": "Veterinariya klinikasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"veterinar Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Veterinariya klinikasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Veterinariya klinikasiga nega veb-sayt kerak",
+   "lead": "Kechasi soat o'n birda mushuk zaharlanib qoldi. Egasi telefonda «kechasi ishlaydigan veterinar» deb yozadi va birinchi chiqqan saytni ochadi. Saytda chiroyli surat va «biz hayvonlarni sevamiz» degan yozuv bor, ish vaqti esa yo'q, telefon raqami sahifaning eng pastida. U ortga qaytib, keyingi klinikaga qo'ng'iroq qiladi. Veterinariya klinikalarining saytlari ko'pincha aynan shunday joylarda yutqazadi, shuning uchun xatolardan boshlaymiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Veterinariya klinikasiga sayt hayvon egasi tashrifdan oldin beradigan savollarga oldindan javob berish uchun kerak: hozir ochiqmisiz, mening hayvonimni qabul qilasizmi, emlash yoki sterilizatsiya qancha turadi, qaysi shifokor ko'radi va qanday yozilaman. Shoshilinch holatda sayt telefon va manzilni darhol ko'rsatadi, rejali tashrif uchun onlayn yozilishni qabul qiladi, emlash muddati kelganda esa egasiga eslatadi. Ko'pchilik klinikalarga [veterinariya klinikasi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: Innosoft Systems studiyasida bunday sayt 8 mln so'mdan boshlanadi, tayyorlash muddati 2–3 hafta. Narxlar va shifokorlar jadvalini o'zingiz yangilaydigan admin panelli varianti 18 mln so'mdan boshlanadi. Sayt tashxis qo'ymaydi va shifokor o'rnini bosmaydi, u hayvon egasini klinika eshigigacha olib keladi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Birinchi xato: shoshilinch holatda telefon va ish vaqti topilmaydi"
     },
     {
      "k": "p",
-     "text": "Veterinariya klinikasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Veterinarni ko'pincha vahima ichida qidirishadi. Bunday odam matn o'qimaydi, u uchta narsani izlaydi: hozir ochiqmi, qayerda joylashgan va qanday qo'ng'iroq qilaman. Ko'p saytlarda esa birinchi ekranni katta surat egallagan, telefon raqami pastda yoki «Aloqa» sahifasida yashiringan. To'g'ri yechim oddiy: har bir sahifaning tepasida bosilganda qo'ng'iroq qiladigan raqam, ish vaqti va «hozir ochiq» belgisi turadi. Tunda ishlamasangiz, buni ham ochiq yozing: odam vaqtini behuda yo'qotmaydi."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbat va shifokor maslahati — mijoz uchun qulaylik"
+     "text": "Ikkinchi xato: emlash va sterilizatsiya narxi ham «ko'rikdan keyin»"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbat va shifokor maslahati imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Davolash narxini hayvonni ko'rmasdan aytib bo'lmaydi, bu to'g'ri. Lekin emlash, sterilizatsiya, UZI, tirnoq olish yoki birlamchi ko'rikning narxi oldindan ma'lum. Hayvon egasi aynan shularni solishtiradi va narx yozilmagan klinikani o'tkazib yuboradi. Rejali xizmatlar uchun aniq narxni yoki «...dan boshlab» narxini ko'rsating, u hayvon vazniga qarab o'zgarsa, shuni ham yozing. Operatsiya va murakkab davolash uchun narx nimalarga bog'liqligini tushuntiring va birlamchi ko'rikka yozilishni taklif qiling."
     },
     {
      "k": "h2",
-     "text": "Google'da \"veterinar Toshkent\" bo'yicha topilish"
+     "text": "Uchinchi xato: klinika qaysi hayvonlarni qabul qilishi yozilmagan"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"veterinar Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "To'tiqush, quyon yoki toshbaqa egasi klinikalarga birma-bir qo'ng'iroq qilib, bitta savolni beradi: «Sizlar qushlarni ko'rasizlarmi?» Ko'p klinikalar faqat it va mushuk bilan ishlaydi, lekin saytda bu haqda bir so'z ham yo'q. Qabul qilinadigan hayvon turlarini bosh sahifaning o'zida sanab o'ting. Ekzotik hayvonlar yoki qishloq xo'jaligi hayvonlari bo'yicha mutaxassisingiz bo'lsa, unga alohida sahifa oching: bunday so'rovlar kam, lekin ularga javob beradigan klinikalar undan ham kam."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "To'rtinchi xato: shifokorlar o'rniga internetdan olingan kuchukcha surati"
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbat va shifokor maslahati, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Veterinariya klinikasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbat va shifokor maslahati, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Veterinariya klinikasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Egasi uchun uy hayvoni oila a'zosi, shuning uchun u hayvonini kimga ishonib topshirayotganini bilishni xohlaydi. Internetdan olingan chiroyli kuchukcha suratlari bu savolga javob bermaydi. Har bir shifokorning haqiqiy suratini, yo'nalishini (jarroh, terapevt, UZI mutaxassisi) va qabul kunlarini ko'rsating. Ko'rik xonasi, operatsiya xonasi va statsionarning haqiqiy suratlari esa har qanday shiordan kuchliroq ishlaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Veterinariya — tartibga solinadigan faoliyat. Saytdagi xizmatlar ro'yxati va va'dalar ushbu faoliyat uchun amaldagi talablarga mos bo'lishi kerak, buni o'zingiz tekshirib oling. Saytda masofadan tashxis qo'ymang va dori dozalarini e'lon qilmang."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Hayvon egalari veterinarni qanday qidiradi?"
+    },
+    {
+     "k": "p",
+     "text": "Shoshilinch holatda odam xaritani ochadi: Google Maps, Yandex Maps yoki 2GIS eng yaqin va hozir ochiq klinikani ko'rsatadi. Shuning uchun xaritadagi profilda telefon va ish vaqti saytdagi bilan bir xil bo'lishi shart. Rejali tashrif oldidan esa qidiruvga yozishadi: «veterinar Toshkent 24 soat», «mushukni sterilizatsiya qilish narxi», «itni qayerda emlatish mumkin». Bunday so'rovlarga har bir xizmatning alohida sahifasi javob beradi. Instagram va hayvon egalarining Telegram guruhlari tavsiya uchun muhim: u yerda klinikani maqtashadi yoki tanqid qilishadi, lekin qabulga baribir telefon yoki sayt orqali yozilishadi."
+    },
+    {
+     "k": "h2",
+     "text": "Veterinariya klinikasi saytida nimalar bo'lishi kerak?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbat va shifokor maslahati yoki avtomatlashtirish"
+       "t": "Shoshilinch aloqa bloki",
+       "d": "Telefon, ish vaqti, manzil va «yo'l ko'rsatish» tugmasi har bir sahifaning tepasida turadi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Xizmatlar va narxlar",
+       "d": "Emlash, sterilizatsiya, UZI, rentgen, tahlillar, jarrohlik va statsionar alohida, narxi bilan yoziladi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn navbat va shifokor maslahati imkoniyatini ulang"
+       "t": "Shifokorlar",
+       "d": "Surat, yo'nalish va qabul kunlari."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
+       "t": "Qabulga yozilish",
+       "d": "Shaklda hayvon turi, yoshi va murojaat sababi so'raladi, shunda administrator aniqlashtirish uchun qayta qo'ng'iroq qilmaydi."
       },
       {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
+       "t": "Uyga chaqirish",
+       "d": "Qaysi tumanlarga chiqishingiz va uyda qaysi xizmatlarni ko'rsatishingiz."
       },
       {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Manzil",
+       "d": "Mo'ljal, avtoturargoh va kirish joyi: odam qo'lida hayvon solingan sumka bilan keladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Emlash eslatmasi va boshqa integratsiyalar: qaysi biri kerak?"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+     "text": "Klinika uchun eng foydali integratsiya — [emlashni eslatadigan Telegram bot](/uz/xizmatlar/telegram-botlar). Emlash va parazitlarga qarshi ishlov muntazam takrorlanadi, egalar esa muddatni unutib qo'yadi; bot vaqtida eslatadi va qabulga yozilishni taklif qiladi. U yangi arizalarni administratorga ham yetkazadi. Xarita va qo'ng'iroq tugmasi shart. Onlayn to'lov kamdan-kam kerak bo'ladi, chunki yakuniy summa ko'rikdan keyin ma'lum bo'ladi. Savat faqat ozuqa va veterinariya dorixonasi tovarlarini onlayn sotsangiz kerak. CRM tizimi esa bir necha filiali bor klinikalar uchun."
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
+     "text": "Veterinariya klinikasi sayti qancha turadi?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
+     "k": "p",
+     "text": "Bir necha shifokori va keng xizmatlar ro'yxati bor klinikaga korporativ sayt kerak: 8 mln so'mdan, 2–3 hafta. Narxlar va shifokorlar jadvalini o'zingiz o'zgartirmoqchi bo'lsangiz, admin panelli variant to'g'ri keladi: 18 mln so'mdan. Yolg'iz o'zi, uyga chiqib ishlaydigan veterinarga vizitka sayt yetadi: 4 mln so'mdan, 1–2 hafta. Ozuqa va dorixona tovarlarini onlayn sotish esa alohida internet-do'kon: 15 mln so'mdan, 3–4 hafta. Eslatma botining narxi vazifalariga qarab, kelishuv asosida belgilanadi. [To'liq narxlar jadvali](/uz/narxlar) saytimizda bor; klinikangiz uchun aniq taklifni Innosoft Systems bepul maslahatdan so'ng bir kun ichida tayyorlaydi."
     },
     {
      "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt veterinariya klinikasi uchun nimani qila olmaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Shoshilinch holatda odam baribir xaritadan eng yaqin klinikani tanlaydi, shuning uchun sayt xaritadagi profil va undagi sharhlar o'rnini bosmaydi. Sayt navbatni qisqartirmaydi va shifokorning ishini yengillashtirmaydi. Agar siz yolg'iz o'zingiz, uyga chiqib ishlaydigan veterinar bo'lsangiz va kuningiz tavsiyalar hisobiga to'liq band bo'lsa, sayt bilan shoshilmasa ham bo'ladi: xaritadagi to'liq to'ldirilgan profil yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Veterinariya klinikasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbat va shifokor maslahati va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Veterinariya klinikasi uchun sayt qancha turadi?",
+       "a": "Klinika uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Narxlar va shifokorlar jadvalini o'zingiz yangilaydigan admin panelli variant 18 mln so'mdan boshlanadi. Yolg'iz ishlaydigan veterinar uchun vizitka sayt esa 4 mln so'mdan, 1–2 haftada tayyorlanadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"veterinar Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Narxlarni yozish shartmi? Ular hayvonga qarab o'zgaradi-ku.",
+       "a": "Rejali xizmatlar narxini yozish kerak: emlash, sterilizatsiya, UZI va birlamchi ko'rik narxi oldindan ma'lum. Vaznga qarab o'zgaradigan xizmatlar uchun «...dan boshlab» narxini ko'rsating. Davolash va operatsiya uchun esa narx nimalarga bog'liqligini tushuntirib, ko'rikka taklif qilish yetarli."
       },
       {
-       "q": "Saytda onlayn navbat va shifokor maslahati imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbat va shifokor maslahati imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Onlayn yozilish kerakmi yoki telefon yetarlimi?",
+       "a": "Shoshilinch holatlar uchun telefon asosiy yo'l bo'lib qoladi. Emlash, profilaktik ko'rik va sterilizatsiya kabi rejali tashriflarga esa odamlar kechqurun, klinika yopiq paytda yoziladi. Hayvon turi va murojaat sababi so'raladigan qisqa shakl administratorga ertalab tayyor ro'yxat beradi."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Saytda kasalliklar haqida maqola yozsak bo'ladimi?",
+       "a": "Parvarish, emlash jadvali va operatsiyaga tayyorgarlik haqidagi umumiy maqolalar foydali va qidiruvdan odam olib keladi. Ularni klinika shifokori yozishi yoki tekshirishi kerak. Belgilarga qarab tashxis qo'ymang va dori tavsiya qilmang: har bir maqola oxirida ko'rikka yozilishni taklif qiling."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Veterinariya klinikasi uchun sayt",
-    "Veterinariya klinikasi sayt yasash",
-    "Veterinariya klinikasi veb-sayt",
-    "veterinar Toshkent",
-    "Veterinariya klinikasi SEO"
+    "veterinariya klinikasi uchun sayt",
+    "vetklinika sayti yaratish",
+    "veterinar uchun sayt narxi",
+    "veterinariya klinikasiga onlayn yozilish",
+    "vetklinika uchun Telegram bot"
    ]
   },
   "ru": {
-   "title": "Зачем сайт ветклинике? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт ветклинике? Доверие клиентов, онлайн-запись и консультация врача, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт ветклинике? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт ветклинике? Доверие клиентов, онлайн-запись и консультация врача, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем ветеринарной клинике сайт?",
+   "excerpt": "Четыре ошибки, которые повторяются на сайтах ветклиник, и правильная структура: экстренная связь, цены, каких животных принимают, напоминание о прививке. С ценой и сроками.",
+   "metaTitle": "Зачем ветклинике сайт: ошибки, структура, цена",
+   "metaDescription": "Типичные ошибки сайтов ветклиник и правильная структура: экстренная связь, цены, врачи, напоминание о прививке. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт ветклинике? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Ветеринарная клиника» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «ветеринар Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт ветклинике и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем ветеринарной клинике сайт",
+   "lead": "Одиннадцать вечера, кошка отравилась. Хозяин набирает в телефоне «ветеринар круглосуточно» и открывает первый сайт из выдачи. На сайте красивое фото и надпись «мы любим животных», но часов работы нет, а телефон спрятан в самом низу страницы. Он возвращается к результатам поиска и звонит в следующую клинику. Сайты ветклиник чаще всего проигрывают именно в таких местах, поэтому начнём с ошибок.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен ветеринарной клинике, чтобы заранее ответить на вопросы, которые хозяин животного задаёт до визита: открыты ли вы сейчас, принимаете ли моё животное, сколько стоит прививка или стерилизация, какой врач ведёт приём и как записаться. В экстренной ситуации сайт сразу показывает телефон и адрес, для планового визита принимает онлайн-запись, а когда подходит срок прививки, напоминает о ней хозяину. Большинству клиник подходит [корпоративный сайт для ветеринарной клиники](/ru/uslugi/korporativnye-sayty): в Innosoft Systems такой сайт стоит от 8 млн сум, срок — 2–3 недели. Версия с админ-панелью, где вы сами обновляете цены и расписание врачей, — от 18 млн сум. Сайт не ставит диагноз и не заменяет врача — он доводит хозяина до дверей клиники."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Первая ошибка: в экстренной ситуации не найти телефон и часы работы"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Ветеринарная клиника» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Ветеринара часто ищут в панике. Такой человек не читает текст — он ищет три вещи: открыто ли сейчас, где это и как позвонить. А на многих сайтах первый экран занят большим фото, телефон же стоит внизу или спрятан на странице «Контакты». Правильное решение простое: вверху каждой страницы — номер, который набирается по нажатию, часы работы и отметка «сейчас открыто». Если ночью вы не работаете, так и напишите: человек не потеряет время зря."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись и консультация врача — удобство для клиента"
+     "text": "Вторая ошибка: даже прививка и стерилизация — «цена после осмотра»"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись и консультация врача» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Стоимость лечения без осмотра не назвать, это правда. Но цена прививки, стерилизации, УЗИ, стрижки когтей или первичного приёма известна заранее. Именно их хозяин сравнивает, а клинику без цен пропускает. Для плановых услуг укажите точную цену или цену «от», а если она зависит от веса животного, напишите и это. Для операций и сложного лечения объясните, от чего зависит стоимость, и предложите записаться на первичный приём."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «ветеринар Ташкент»"
+     "text": "Третья ошибка: не написано, каких животных принимает клиника"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «ветеринар Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Хозяин попугая, кролика или черепахи обзванивает клиники с одним и тем же вопросом: «А птиц вы смотрите?» Многие клиники работают только с собаками и кошками, но на сайте об этом ни слова. Перечислите виды животных, которых принимаете, прямо на главной странице. Если у вас есть специалист по экзотическим или сельскохозяйственным животным, сделайте для него отдельную страницу: таких запросов немного, но клиник, которые на них отвечают, ещё меньше."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Четвёртая ошибка: вместо врачей — щенок из фотобанка"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись и консультация врача», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Ветеринарная клиника», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись и консультация врача, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Для хозяина питомец — член семьи, и он хочет знать, кому его доверяет. Красивые щенки из фотобанка на этот вопрос не отвечают. Покажите настоящее фото каждого врача, его направление (хирург, терапевт, специалист УЗИ) и дни приёма. А настоящие снимки смотрового кабинета, операционной и стационара работают сильнее любого слогана."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Ветеринария — регулируемая деятельность. Перечень услуг и обещания на сайте должны соответствовать действующим требованиям к ней — проверьте это сами. Не ставьте на сайте диагнозы заочно и не публикуйте дозировки препаратов."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Как хозяева животных ищут ветеринара?"
+    },
+    {
+     "k": "p",
+     "text": "В экстренном случае человек открывает карту: Google Maps, Яндекс Карты или 2GIS показывают ближайшую клинику, которая сейчас открыта. Поэтому в профиле на картах должны быть те же телефон и часы работы, что и на сайте. Перед плановым визитом пишут в поиск: «ветклиника круглосуточно Ташкент», «стерилизация кошки цена», «где сделать прививку собаке». На такие запросы отвечает отдельная страница каждой услуги. Instagram и Telegram-группы владельцев животных важны для рекомендаций: там клинику хвалят или ругают, но записываются всё равно по телефону или через сайт."
+    },
+    {
+     "k": "h2",
+     "text": "Что должно быть на сайте ветеринарной клиники?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись и консультация врача или автоматизация"
+       "t": "Блок экстренной связи",
+       "d": "Телефон, часы работы, адрес и кнопка «проложить маршрут» вверху каждой страницы."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Услуги и цены",
+       "d": "Прививки, стерилизация, УЗИ, рентген, анализы, хирургия и стационар — отдельно и с ценами."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись и консультация врача»"
+       "t": "Врачи",
+       "d": "Фото, направление и дни приёма."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
+       "t": "Запись на приём",
+       "d": "Форма спрашивает вид животного, возраст и причину обращения, и администратору не приходится перезванивать с уточнениями."
       },
       {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
+       "t": "Вызов на дом",
+       "d": "В какие районы вы выезжаете и какие услуги оказываете на дому."
       },
       {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Адрес",
+       "d": "Ориентир, парковка и вход: человек приедет с переноской в руках."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Напоминание о прививке и другие интеграции: что из этого нужно?"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+     "text": "Самая полезная интеграция для клиники — [Telegram-бот с напоминанием о прививках](/ru/uslugi/telegram-boty). Вакцинация и обработка от паразитов повторяются регулярно, а хозяева забывают о сроках; бот напоминает вовремя и предлагает записаться. Он же передаёт новые заявки администратору. Карта и кнопка звонка обязательны. Онлайн-оплата нужна редко: итоговая сумма становится известна после осмотра. Корзина понадобится, только если вы продаёте онлайн корма и товары ветаптеки. А CRM-система — для клиник с несколькими филиалами."
     },
     {
      "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
+     "text": "Сколько стоит сайт ветеринарной клиники?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
+     "k": "p",
+     "text": "Клинике с несколькими врачами и широким перечнем услуг нужен корпоративный сайт: от 8 млн сум, 2–3 недели. Если вы хотите сами менять цены и расписание врачей, подойдёт версия с админ-панелью — от 18 млн сум. Ветеринару, который работает один и на выезде, хватит сайта-визитки: от 4 млн сум, 1–2 недели. Продажа кормов и товаров ветаптеки онлайн — это уже отдельный интернет-магазин: от 15 млн сум, 3–4 недели. Цена бота с напоминаниями зависит от его задач и определяется по договорённости. [Полная таблица цен](/ru/tseny) есть на нашем сайте; конкретное предложение для вашей клиники Innosoft Systems готовит за один день после бесплатной консультации."
     },
     {
      "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Чего сайт для ветеринарной клиники не сделает?"
+    },
+    {
+     "k": "p",
+     "text": "В экстренной ситуации человек всё равно выберет ближайшую клинику на карте, поэтому сайт не заменит профиль на картах и отзывы в нём. Сайт не сократит очередь и не облегчит работу врача. Если вы ветеринар, который работает один и на выезде, а ваш день полностью расписан благодаря рекомендациям, с сайтом можно не спешить: хватит заполненного профиля на картах."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт ветклинике?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись и консультация врача» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для ветеринарной клиники?",
+       "a": "Корпоративный сайт для клиники стоит от 8 млн сум и готов за 2–3 недели. Версия с админ-панелью, где вы сами обновляете цены и расписание врачей, — от 18 млн сум. Сайт-визитка для ветеринара, который работает один, — от 4 млн сум, срок 1–2 недели."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «ветеринар Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Обязательно ли писать цены? Они ведь зависят от животного.",
+       "a": "Цены на плановые услуги писать нужно: стоимость прививки, стерилизации, УЗИ и первичного приёма известна заранее. Для услуг, которые зависят от веса, укажите цену «от». Для лечения и операций достаточно объяснить, от чего зависит стоимость, и пригласить на осмотр."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись и консультация врача»?",
-       "a": "Да, мы подключим «онлайн-запись и консультация врача» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужна ли онлайн-запись или хватит телефона?",
+       "a": "Для экстренных случаев телефон остаётся главным способом связи. А на плановые визиты — прививку, профилактический осмотр, стерилизацию — люди записываются вечером, когда клиника закрыта. Короткая форма с видом животного и причиной обращения утром даёт администратору готовый список."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Можно ли публиковать на сайте статьи о болезнях?",
+       "a": "Общие статьи об уходе, графике прививок и подготовке к операции полезны и приводят людей из поиска. Писать или проверять их должен врач клиники. Не ставьте диагноз по симптомам и не советуйте препараты. В конце каждой статьи предлагайте записаться на осмотр."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт ветклинике",
-    "создание сайта ветклинике",
-    "Ветеринарная клиника сайт",
-    "ветеринар Ташкент",
-    "SEO ветклинике"
+    "сайт для ветеринарной клиники",
+    "сайт ветклиники",
+    "создание сайта для ветклиники",
+    "сайт ветклиники цена",
+    "онлайн-запись в ветклинику"
    ]
   },
   "en": {
    "title": "Why does a vet clinic need a website?",
-   "excerpt": "Why does a vet clinic need a website? Customer trust, online booking and vet advice, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a vet clinic need a website?",
-   "metaDescription": "Why does a vet clinic need a website? Customer trust, online booking and vet advice, customers from Google and process automation — what a website gives your…",
+   "excerpt": "Four mistakes that vet clinic websites repeat, and the right structure: emergency contact, prices, which animals you treat, vaccination reminders. With cost and timeline.",
+   "metaTitle": "Why a vet clinic needs a website: mistakes and cost",
+   "metaDescription": "Typical mistakes on vet clinic websites and the right structure: emergency contact, prices, vets, vaccination reminders. Corporate site from 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a vet clinic need a website?",
-   "lead": "Owners of a vet clinic often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"vet near me\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a vet clinic and why it is essential today.",
+   "coverAlt": "Article cover: Why does a vet clinic need a website",
+   "lead": "Eleven at night, and the cat has been poisoned. The owner types \"24-hour vet\" into a phone and opens the first result. It has a lovely photo and the words \"we love animals\", but no opening hours, and the phone number is at the very bottom. The owner goes back and calls the next clinic. Vet clinic websites usually lose at exactly such points, so we start with the mistakes.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A vet clinic needs a website to answer in advance the questions a pet owner asks before a visit: are you open now, do you treat my kind of animal, what does a vaccination or neutering cost, which vet will see us and how do I book. In an emergency the site shows the phone number and address at once; for a planned visit it takes an online booking; and when a vaccination falls due, it reminds the owner. Most clinics are best served by [a corporate website for a vet clinic](/en/services/corporate-websites): at Innosoft Systems such a site starts from 8 million UZS, with a 2–3 week timeline. The version with an admin panel, where you update prices and the vets' schedule yourself, starts from 18 million UZS. A website does not diagnose or replace the vet; it brings the owner to the clinic door."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Mistake one: in an emergency the phone number and hours cannot be found"
     },
     {
      "k": "p",
-     "text": "Before choosing a vet clinic, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "People often look for a vet in a panic. Such a person does not read; they look for three things: is it open now, where is it, how do I call. Yet on many sites the first screen is a large photo, and the phone number is at the bottom or tucked away on the contact page. The fix is simple: at the top of every page put a tap-to-call number, the opening hours and an \"open now\" marker. If you are closed at night, say so plainly and save the person's time."
     },
     {
      "k": "h2",
-     "text": "Online booking and vet advice — convenience for the client"
+     "text": "Mistake two: even vaccination and neutering are \"priced after examination\""
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online booking and vet advice\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "You cannot quote for treatment without seeing the animal; that is true. But the price of a vaccination, neutering, an ultrasound scan, nail trimming or a first consultation is known in advance. These are what owners compare, and they skip a clinic that shows no prices. For planned services give an exact price or a \"from\" price, and say so if it depends on the animal's weight. For surgery and complex treatment, explain what the cost depends on and offer a first consultation."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"vet near me\""
+     "text": "Mistake three: the site does not say which animals the clinic treats"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"vet near me\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "The owner of a parrot, a rabbit or a tortoise phones clinic after clinic with the same question: \"Do you see birds?\" Many clinics work only with dogs and cats, yet the site says nothing about it. List the species you treat on the home page. If you have a specialist in exotic or farm animals, give that service its own page: such searches are few, but the clinics that answer them are fewer still."
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "Mistake four: a stock-photo puppy instead of your vets"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking and vet advice, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a vet clinic that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking and vet advice, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "To an owner a pet is a family member, and they want to know whom they are trusting with it. Pretty puppies from a photo bank do not answer that. Show a real photo of each vet, their field (surgeon, general practitioner, ultrasound specialist) and consulting days. Real pictures of the examination room, the operating room and the inpatient ward work harder than any slogan."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Veterinary care is a regulated activity. The services and promises on the site must comply with the current requirements for it, so check them yourself. Do not diagnose remotely on the site or publish drug dosages."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "How do pet owners look for a vet?"
+    },
+    {
+     "k": "p",
+     "text": "In an emergency a person opens a map: Google Maps, Yandex Maps or 2GIS shows the nearest clinic that is open now. So the map profile must carry the same phone number and hours as the site. Before a planned visit people type into search: \"vetklinika kruglosutochno Tashkent\" (24-hour vet clinic), \"mushukni sterilizatsiya qilish narxi\" (cat neutering price), \"gde sdelat privivku sobake\" (where to vaccinate a dog). A separate page for each service answers such queries. Instagram and pet owners' Telegram groups matter for recommendations: clinics are praised or criticised there, but booking still happens by phone or through the site."
+    },
+    {
+     "k": "h2",
+     "text": "What should a vet clinic website contain?"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online booking and vet advice or automation"
+       "t": "Emergency contact block",
+       "d": "Phone number, opening hours, address and a \"get directions\" button at the top of every page."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Services and prices",
+       "d": "Vaccination, neutering, ultrasound, X-ray, lab tests, surgery and inpatient care, listed separately with prices."
       },
       {
-       "t": "Add online booking and vet advice on the website or in a Telegram bot"
+       "t": "Vets",
+       "d": "Photo, field and consulting days."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
+       "t": "Appointment booking",
+       "d": "The form asks for the species, age and reason for the visit, so the administrator does not have to call back for details."
       },
       {
-       "t": "Connect requests, payments and the customer base to a CRM"
+       "t": "Home visits",
+       "d": "Which districts you cover and which services you provide at home."
       },
       {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Address",
+       "d": "A landmark, parking and the entrance: the person will arrive carrying a pet carrier."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "Vaccination reminders and other integrations: which do you need?"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+     "text": "The most useful integration for a clinic is [a Telegram bot for vaccination reminders](/en/services/telegram-bots). Vaccinations and parasite treatments recur regularly and owners forget the dates; the bot reminds them in time and offers a booking. It also passes new requests to the administrator. A map and a call button are essential. Online payment is rarely needed, because the final amount is known only after the examination. A cart makes sense only if you sell pet food and veterinary pharmacy goods online. A CRM system is for clinics with several branches."
     },
     {
      "k": "h2",
-     "text": "What you get with Innosoft Systems"
+     "text": "How much does a vet clinic website cost?"
     },
     {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
+     "k": "p",
+     "text": "A clinic with several vets and a wide range of services needs a corporate website: from 8 million UZS, 2–3 weeks. To change prices and the vets' schedule yourself, choose the version with an admin panel, from 18 million UZS. A vet who works alone on home visits can manage with a business-card site: from 4 million UZS, 1–2 weeks. Selling pet food and pharmacy goods online calls for a separate online store: from 15 million UZS, 3–4 weeks. A reminder bot is priced individually, depending on what it has to do. [The full price table](/en/pricing) is on our site; Innosoft Systems prepares a concrete proposal for your clinic within a day of a free consultation."
     },
     {
      "k": "h2",
-     "text": "Common questions"
+     "text": "What a website will not do for a vet clinic"
+    },
+    {
+     "k": "p",
+     "text": "In an emergency a person will still pick the nearest clinic on the map, so the site does not replace your map profile and the reviews on it. It will not shorten the queue or lighten the vet's work. If you are a vet working alone on home visits and your day is fully booked through recommendations, the website can wait: a complete map profile is enough."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a vet clinic cost?",
-       "a": "The price depends on the number of pages, the \"online booking and vet advice\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate website for a clinic starts from 8 million UZS and is ready in 2–3 weeks; with an admin panel for updating prices and the vets' schedule, from 18 million UZS. A business-card site for a vet working alone starts from 4 million UZS and takes 1–2 weeks."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"vet near me\" and isn't yours. A website gives full control and trust."
+       "q": "Do we have to publish prices? They depend on the animal.",
+       "a": "Publish prices for planned services: the cost of a vaccination, neutering, an ultrasound scan and a first consultation is known in advance. For services that depend on weight, give a \"from\" price. For treatment and surgery it is enough to explain what the cost depends on and invite the owner for an examination."
       },
       {
-       "q": "Will the site have online booking and vet advice?",
-       "a": "Yes, we add online booking and vet advice on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Do we need online booking, or is the phone enough?",
+       "a": "For emergencies the phone remains the main channel. But for planned visits such as vaccination, a check-up or neutering, people book in the evening, when the clinic is closed. A short form asking for the species and the reason for the visit gives the administrator a ready list in the morning."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Can we publish articles about diseases on the site?",
+       "a": "General articles on care, the vaccination schedule and preparing for surgery are useful and bring visitors from search. They should be written or checked by one of the clinic's vets. Do not diagnose from symptoms or recommend drugs; end each article with an invitation to book an examination."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a vet clinic",
     "vet clinic website",
-    "vet near me",
-    "vet clinic SEO",
-    "vet clinic online"
+    "veterinary clinic website Uzbekistan",
+    "website for a veterinarian",
+    "vet clinic website cost",
+    "online booking for vet clinic"
    ]
   }
  }

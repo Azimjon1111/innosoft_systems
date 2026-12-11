@@ -6,7 +6,8 @@
   "en": "why-car-rental-needs-a-website"
  },
  "date": "2026-05-14",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,789 +17,606 @@
  ],
  "content": {
   "uz": {
-   "title": "Avtomobil ijarasi (prokat) biznesiga nega veb-sayt kerak?",
-   "excerpt": "Avtomobil ijarasi (prokat) uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn bron va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Avtomobil ijarasi (prokat) biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Avtomobil ijarasi (prokat) uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn bron va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Avtomobil ijarasi (prokat) biznesiga nega sayt kerak?",
+   "excerpt": "Prokat pulni bo'sh turgan mashinalarda, bir xil savollarda va mijoz kelmagan bronlarda yo'qotadi. Sayt bu yo'qotishlarni qanday kamaytirishini va buni o'z raqamlaringiz bilan hisoblashni ko'rsatamiz.",
+   "metaTitle": "Avtomobil prokatiga nega sayt kerak?",
+   "metaDescription": "Avto prokat uchun sayt: avtopark va kunlik narxlar, garov va shartlar, bron shakli, oldindan to'lov. Korporativ sayt 8 mln so'mdan, 2–3 haftada.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Avtomobil ijarasi (prokat) biznesiga nega veb-sayt kerak?",
-   "lead": "Avtomobil ijarasi (prokat) egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"avto ijara Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Avtomobil ijarasi (prokat) biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Avtomobil ijarasi (prokat) biznesiga nega sayt kerak",
+   "lead": "Prokat mashinasi maydonchada turgan kuni pul keltirmaydi, xarajatlari esa to'xtamaydi. Shu orada menejeringiz ertadan kechgacha bir xil savollarga javob yozadi: kunlik narx qancha, garov bormi, shahardan chiqsa bo'ladimi. Maqolada prokat pulni qayerda yo'qotishini va sayt har bir nuqtada nimani o'zgartirishini ko'rsatamiz. Har bir bo'limda o'z raqamlaringizni qo'yib hisoblaydigan formula bor.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Avtomobil prokatiga sayt uchta narsa uchun kerak: bo'sh turgan mashinalarni band qilish, bir xil savollarga menejersiz javob berish va bronni oldindan to'lov bilan mustahkamlash. Prokatga [avtopark sahifalari bor korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir mashinaning kartochkasi, muddatga qarab kunlik narx, garov va kilometr limiti, hujjatlar ro'yxati, sanalar tanlanadigan bron shakli hamda o'zbek, rus va ingliz tillaridagi versiyalar. Innosoft Systems'da bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Mashina va narxlarni o'zingiz o'zgartiradigan boshqaruv panelli variant 18 mln so'mdan turadi. Avtoparkda uch-to'rtta mashina bo'lsa, 4 mln so'mdan boshlanadigan landing yetadi. Bandlik real vaqtda ko'rinadigan taqvimli onlayn bron esa veb-ilova hisoblanadi va kelishuv asosida baholanadi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Bo'sh turgan mashina: prokatning eng katta yo'qotishi"
     },
     {
      "k": "p",
-     "text": "Avtomobil ijarasi (prokat) xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Hisobni o'zingiz qiling: mashinalar soni × har biri oyda bo'sh turgan kunlar × kunlik narx. Chiqqan son — shu oyda olinmagan tushum. Dam olish kunlari va to'y mavsumida mashinalar o'zi band bo'ladi, bo'shliq odatda ish kunlariga to'g'ri keladi. Bu kunlarni qidiruvdan kelgan mijoz to'ldiradi: mashinasi ta'mirda turgan haydovchi, xizmat safariga kelgan mehmon, viloyatga bir kunga boradigan oila. U sizni tanimaydi, Instagramingizga obuna emas. U «avto prokat Toshkent» yoki «mashina ijarasi kunlik narxi» deb yozadi va birinchi chiqqan saytlardagi narxlarni solishtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Menejer vaqti: narx, garov va kilometr limiti haqidagi yuzinchi savol"
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi hisob: kuniga keladigan so'rovlar soni × har biriga ketadigan daqiqalar. So'rovlarning ko'pi bir xil, javoblari esa o'zgarmaydi. Sayt bu javoblarni har bir mashina sahifasida va shartlar sahifasida oldindan beradi, menejerga esa bron qilishga tayyor mijoz yozadi."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Narx",
+       "d": "1–3 kun, hafta va oy uchun kunlik narx alohida ko'rsatiladi."
+      },
+      {
+       "t": "Garov",
+       "d": "U qanday belgilanadi va qachon qaytariladi."
+      },
+      {
+       "t": "Kilometr limiti",
+       "d": "Kunlik limit va undan oshganda nima bo'lishi."
+      },
+      {
+       "t": "Hujjatlar",
+       "d": "Pasport, haydovchilik guvohnomasi, yosh va staj talabi."
+      },
+      {
+       "t": "Hudud",
+       "d": "Shahar yoki viloyatdan tashqariga chiqish mumkinmi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bron qilib kelmagan mijoz: oldindan to'lov nimani o'zgartiradi"
+    },
+    {
+     "k": "p",
+     "text": "Telefonda «ertaga olaman» degan mijoz kelmasa, mashina o'sha kuni boshqa ijarachisiz qoladi. Hisobi: oyiga mijoz kelmagan bronlar soni × band qilingan kunlar × kunlik narx. Saytdagi bron shakli sanalarni, mashinani va olib ketish joyini so'raydi, Payme, Click yoki Uzum orqali olingan oldindan to'lov esa bronni mustahkamlaydi. Har bir yangi ariza haqida menejerga [Telegram bot orqali xabar](/uz/xizmatlar/telegram-botlar) keladi, u bandlikni tekshirib, bronni tasdiqlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Vositachi orqali kelgan bron va to'g'ridan-to'g'ri bron farqi"
+    },
+    {
+     "k": "p",
+     "text": "Mijozni OLX e'loni ham, Instagram reklamasi ham, agregator ham olib keladi, lekin har biri uchun to'laysiz: e'lonni ko'tarish, reklama byudjeti yoki bron haqi. Hisobi: vositachi orqali kelgan bronlar soni × bitta bron uchun to'lanadigan haq. Sayt bu kanallarni bekor qilmaydi. U Google va Yandex qidiruvidan yoki Google Maps, Yandex Maps va 2GIS kartochkasidan kelgan odamni to'g'ridan-to'g'ri sizga olib keladi. Mashinangizni bir marta olgan mijoz esa keyingi safar o'zi bron qila oladi."
+    },
+    {
+     "k": "h2",
+     "text": "Qo'shimcha daromad: aeroport, to'y korteji va uzoq muddatli ijara"
+    },
+    {
+     "k": "p",
+     "text": "Uch toifa mijoz boshqalardan ko'proq tushum beradi va har biriga alohida sahifa kerak. Chet ellik mehmon «rent a car Tashkent» deb ingliz tilida qidiradi va mashinani aeroportga keltirishni so'raydi: unga inglizcha versiya va yetkazish sharti kerak. To'y egasi kortej uchun bir xil rangdagi, haydovchili mashinalarni izlaydi. Kompaniya esa o'z xodimlari uchun mashinalarni oylab ijaraga oladi va shartnoma hamda hisob-faktura bilan ishlashni xohlaydi. Bolalar o'rindig'i, haydovchi va mehmonxonaga yetkazish ham bron shaklida turishi kerak: so'ralmagan xizmat sotilmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtopark sahifasi: har bir mashina kartochkasida nima bo'lishi kerak"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "O'z mashinangizning suratlari",
+       "d": "Saloni va yukxonasi bilan, katalogdan olingan rasm emas."
+      },
+      {
+       "t": "Asosiy ma'lumot",
+       "d": "Sinfi, uzatmalar qutisi, o'rindiqlar soni, konditsioner."
+      },
+      {
+       "t": "Muddatga qarab narx",
+       "d": "Garov va kilometr limiti ham yozishmada emas, shu yerning o'zida turadi."
+      },
+      {
+       "t": "Bron tugmasi",
+       "d": "Tanlangan mashina va sanalar shaklga o'zi yoziladi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Prokat sayti qancha turadi va qaysi turini tanlash kerak"
+    },
+    {
+     "k": "p",
+     "text": "Bir necha sinfdagi mashinalari bor prokat uchun asosiy tanlov — 8 mln so'mdan boshlanadigan korporativ sayt, muddati 2–3 hafta. Narxlar va avtopark tez-tez o'zgarsa, boshqaruv panelli variant (18 mln so'mdan) o'rinli: mashina qo'shish yoki mavsumiy narxni almashtirish uchun dasturchiga murojaat qilmaysiz. Uch-to'rtta mashina uchun 4 mln so'mdan boshlanadigan landing kifoya, u 1–2 haftada tayyor bo'ladi. Avtopark kattalashib, bronlar ustma-ust tusha boshlasa, 25 mln so'mdan boshlanadigan CRM tizimi haqida o'ylash vaqti keladi. Barcha variantlar [sayt narxlari jadvalida](/uz/narxlar) solishtirilgan. Innosoft Systems bepul maslahatdan keyin bir kun ichida aniq taklif beradi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Har bir mashinani saytga qo'yishdan oldin bir xil joyda, kunduzgi yorug'likda suratga oling. Sotilgan yoki uzoq ta'mirga kirgan mashinani saytdan o'sha kuniyoq olib tashlang."
     },
     {
      "k": "h2",
-     "text": "Onlayn bron va narxlar — mijoz uchun qulaylik"
-    },
-    {
-     "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn bron va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Google'da \"avto ijara Toshkent\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"avto ijara Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn bron va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Avtomobil ijarasi (prokat) uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn bron va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Avtomobil ijarasi (prokat) biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Prokat saytlariga xos xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Shartlari yozilmagan «...dan boshlab» narxi",
+       "d": "Garov va kilometr limiti yashirilgan, mijoz ularni mashinani olayotganda bilib, rad etadi."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Katalogdan olingan rasm",
+       "d": "Saytda yangi mashina, maydonchada esa boshqa yil va rangdagisi."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Inglizcha versiya yo'q",
+       "d": "Sayyoh shartlarni tushunmaydi va boshqa prokatga o'tadi."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Sanasiz bron shakli",
+       "d": "Faqat telefon raqami so'raladi, menejer hammasini qaytadan so'rashga majbur bo'ladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn bron va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga onlayn bron va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
+     "text": "Sayt prokatda nimani tuzatmaydi va qachon kutsa bo'ladi"
     },
     {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Sayt mashinaning holatini va uni topshirish jarayonini tuzatmaydi: iflos salon yoki kechikkan menejer har qanday reklamani yo'qqa chiqaradi. U shartnoma va topshirish-qabul qilish dalolatnomasining o'rnini ham bosmaydi: mashina baribir ko'zdan kechirib topshiriladi. Sug'urta va ijara shartlari amaldagi talablarga mos bo'lishi kerak, buni o'zingiz tekshirib oling. Ikki-uchta mashinangiz bo'lib, ularni doim tanishlar band qilib tursa, sayt bilan shoshilmang: xaritalardagi kartochka va Telegram yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Avtomobil ijarasi (prokat) biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn bron va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Avto prokat uchun sayt qancha turadi?",
+       "a": "Avtopark sahifalari, shartlar va bron shakli bor korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Mashina va narxlarni o'zingiz tahrirlaydigan boshqaruv panelli variant 18 mln so'mdan turadi. Kichik avtopark uchun landing 4 mln so'mdan. Yakuniy summa ish tarkibiga bog'liq."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"avto ijara Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Saytda mashina band yoki bo'shligini ko'rsatsa bo'ladimi?",
+       "a": "Bo'ladi, lekin bu ikki xil ish. Oddiy variantda mijoz sanalarni yuboradi, menejer bandlikni tekshirib tasdiqlaydi; bu korporativ sayt tarkibiga kiradi. Bandlikni real vaqtda ko'rsatadigan va o'zi band qiladigan taqvim alohida ishlab chiqiladi va kelishuv asosida baholanadi. Kichik avtoparkka birinchi variant yetadi."
       },
       {
-       "q": "Saytda onlayn bron va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn bron va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Oldindan to'lovni sayt orqali olsa bo'ladimi?",
+       "a": "Ha. Saytga Payme, Click yoki Uzum ulanadi va mijoz bron paytida kelishilgan summani to'laydi, shunda mijoz kelmay qoladigan bronlar kamayadi. Pul qaytariladigan holatlarni shartlar sahifasida yozing: bron necha kun oldin bekor qilinsa pul qaytadi, mijoz kechiksa nima bo'ladi. Garovni mashinani topshirayotganda olishingiz mumkin."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Instagram va OLX bor, sayt yana nimaga kerak?",
+       "a": "Instagram mashinalarni ko'rsatadi, OLX e'loni esa tez pastga tushadi, lekin ikkalasida ham shartlar, narx jadvali va sanali bron shakli yo'q. Qidiruvga «avto prokat Toshkent» deb yozgan odam e'lonlarni emas, saytlarni solishtiradi. Sayt uning savollariga javob beradi, ijtimoiy tarmoqlardagi havolalar esa mijozni kerakli mashina sahifasiga olib keladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+     "k": "links",
+     "h": "Shu mavzuda",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Landing sahifalar",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "CRM tizimlar",
+       "href": "/uz/xizmatlar/crm-tizimlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Avtomobil ijarasi (prokat) uchun sayt",
-    "Avtomobil ijarasi (prokat) sayt yasash",
-    "Avtomobil ijarasi (prokat) veb-sayt",
-    "avto ijara Toshkent",
-    "Avtomobil ijarasi (prokat) SEO"
+    "avto prokat uchun sayt",
+    "avtomobil ijarasi sayti yaratish",
+    "rent a car sayt Toshkent",
+    "mashina ijarasi onlayn bron",
+    "prokat sayti narxi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт сервису аренды авто? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт сервису аренды авто? Доверие клиентов, онлайн-бронь и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт сервису аренды авто? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт сервису аренды авто? Доверие клиентов, онлайн-бронь и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем сервису аренды авто нужен сайт?",
+   "excerpt": "Прокат теряет деньги на простое машин, однотипных вопросах и сорванных бронях. Показываем, как сайт закрывает каждую из этих точек и как посчитать это на своих цифрах.",
+   "metaTitle": "Зачем сервису аренды авто нужен сайт",
+   "metaDescription": "Сайт для проката авто: автопарк с суточными ценами, залог и условия, форма брони, предоплата. Корпоративный сайт — от 8 млн сум, 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт сервису аренды авто? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Аренда авто» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «аренда авто Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт сервису аренды авто и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем сервису аренды авто нужен сайт",
+   "lead": "В день, когда прокатная машина стоит на площадке, она не приносит денег, а расходы на неё не останавливаются. Тем временем менеджер с утра до вечера отвечает на одни и те же вопросы: сколько в сутки, есть ли залог, можно ли выезжать из города. Разбираем, где прокат теряет деньги и что сайт меняет в каждой точке. В каждом разделе есть формула, в которую можно подставить свои цифры.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен сервису аренды авто для трёх вещей: загрузить простаивающие машины, отвечать на типовые вопросы без менеджера и закреплять бронь предоплатой. Прокату подходит [корпоративный сайт со страницами автопарка](/ru/uslugi/korporativnye-sayty): карточка каждой машины, суточная цена в зависимости от срока, залог и лимит пробега, список документов, форма брони с выбором дат, а также версии на узбекском, русском и английском. В Innosoft Systems такой сайт стоит от 8 млн сум и готов за 2–3 недели. Вариант с панелью управления, где вы сами меняете машины и цены, — от 18 млн сум. Если в парке три-четыре машины, хватит лендинга от 4 млн сум. Онлайн-бронирование с календарём занятости в реальном времени — это уже веб-приложение, оно оценивается по договорённости."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Простой машин: главная потеря проката"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Аренда авто» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Посчитайте сами: количество машин × дни простоя каждой за месяц × суточная цена. Получится выручка, которую вы не получили в этом месяце. В выходные и в свадебный сезон машины разбирают и так, а пустоты обычно приходятся на будни. Их заполняет клиент из поиска: водитель, чья машина в ремонте, гость в командировке, семья, которой нужно на день в область. Он вас не знает и не подписан на ваш Instagram. Он пишет «аренда авто Ташкент без водителя» или «прокат авто посуточно» и сравнивает цены на первых сайтах."
+    },
+    {
+     "k": "h2",
+     "text": "Время менеджера: сотый вопрос про цену, залог и лимит пробега"
+    },
+    {
+     "k": "p",
+     "text": "Второй расчёт: число обращений в день × минуты на каждое. Большинство вопросов одинаковые, и ответы на них не меняются. Сайт даёт эти ответы заранее — на странице каждой машины и на странице условий, а менеджеру пишет клиент, уже готовый бронировать."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Цена",
+       "d": "Суточная ставка отдельно для 1–3 дней, недели и месяца."
+      },
+      {
+       "t": "Залог",
+       "d": "Как он определяется и когда возвращается."
+      },
+      {
+       "t": "Лимит пробега",
+       "d": "Суточный лимит и что будет при его превышении."
+      },
+      {
+       "t": "Документы",
+       "d": "Паспорт, водительское удостоверение, требования к возрасту и стажу."
+      },
+      {
+       "t": "Территория",
+       "d": "Можно ли выезжать за пределы города или области."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Клиент забронировал и не приехал: что меняет предоплата"
+    },
+    {
+     "k": "p",
+     "text": "Если клиент сказал по телефону «заберу завтра» и не приехал, машина на этот день осталась без другого арендатора. Расчёт: сорванные брони за месяц × забронированные дни × суточная цена. Форма брони на сайте спрашивает даты, машину и место выдачи, а предоплата через Payme, Click или Uzum делает бронь серьёзной. О каждой новой заявке менеджер получает [уведомление в Telegram-боте](/ru/uslugi/telegram-boty), проверяет занятость и подтверждает бронь."
+    },
+    {
+     "k": "h2",
+     "text": "Бронь через посредника и прямая бронь: в чём разница"
+    },
+    {
+     "k": "p",
+     "text": "Клиента приводят и объявление на OLX, и реклама в Instagram, и агрегатор, но за каждого вы платите: поднятие объявления, рекламный бюджет или плата за бронь. Расчёт: брони через посредников × плата за одну бронь. Сайт эти каналы не отменяет. Он напрямую приводит тех, кто ищет в Google и Яндексе или открыл вашу карточку в Google Maps, Яндекс Картах и 2GIS. А клиент, который уже брал у вас машину, в следующий раз может забронировать сам."
+    },
+    {
+     "k": "h2",
+     "text": "Дополнительный доход: аэропорт, свадебный кортеж и долгосрочная аренда"
+    },
+    {
+     "k": "p",
+     "text": "Три группы клиентов приносят больше остальных, и каждой нужна своя страница. Иностранный гость ищет на английском «rent a car Tashkent» и просит подать машину в аэропорт: ему нужны английская версия и условия подачи. Организатор свадьбы ищет для кортежа машины одного цвета с водителями. Компания берёт машины для сотрудников на месяцы и хочет работать по договору и счёту-фактуре. Детское кресло, водитель и подача к отелю тоже должны быть в форме брони: услугу, которую не предложили, не купят."
+    },
+    {
+     "k": "h2",
+     "text": "Страница автопарка: что должно быть в карточке каждой машины"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Фото вашей машины",
+       "d": "С салоном и багажником, а не картинка из каталога."
+      },
+      {
+       "t": "Основные данные",
+       "d": "Класс, коробка передач, число мест, кондиционер."
+      },
+      {
+       "t": "Цена по срокам",
+       "d": "Залог и лимит пробега указаны здесь же, а не в переписке."
+      },
+      {
+       "t": "Кнопка брони",
+       "d": "Выбранная машина и даты сами подставляются в форму."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Сколько стоит сайт проката и какой тип выбрать"
+    },
+    {
+     "k": "p",
+     "text": "Для проката с машинами нескольких классов основной выбор — корпоративный сайт от 8 млн сум со сроком 2–3 недели. Если цены и автопарк меняются часто, уместен вариант с панелью управления (от 18 млн сум): чтобы добавить машину или поменять сезонную цену, не придётся обращаться к разработчику. Для трёх-четырёх машин достаточно лендинга от 4 млн сум, он готов за 1–2 недели. Когда парк вырастет и брони начнут накладываться друг на друга, пора думать о CRM-системе от 25 млн сум. Все варианты сведены в [таблице цен на сайты](/ru/tseny). После бесплатной консультации Innosoft Systems в течение дня даёт конкретное предложение."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Прежде чем выкладывать машины на сайт, снимите каждую в одном и том же месте при дневном свете. Проданную или надолго вставшую на ремонт машину убирайте с сайта в тот же день."
     },
     {
      "k": "h2",
-     "text": "Онлайн-бронь и цены — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-бронь и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «аренда авто Ташкент»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «аренда авто Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-бронь и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Аренда авто», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-бронь и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Ошибки, типичные для сайтов проката"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Цена «от» без условий",
+       "d": "Залог и лимит пробега скрыты, клиент узнаёт о них при выдаче и отказывается."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Картинка из каталога",
+       "d": "На сайте новая машина, на площадке — другого года и цвета."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Нет английской версии",
+       "d": "Турист не понимает условий и уходит в другой прокат."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Форма без дат",
+       "d": "Спрашивают только телефон, и менеджеру приходится выяснять всё заново."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-бронь и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-бронь и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
+     "text": "Что сайт в прокате не исправит и когда с ним можно подождать"
     },
     {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Сайт не исправит состояние машины и то, как её выдают: грязный салон или опоздавший менеджер перечеркнут любую рекламу. Он не заменит договор и акт приёма-передачи: машину всё равно осматривают при выдаче. Условия страхования и аренды должны соответствовать действующим требованиям, и проверить это стоит самому. Если у вас две-три машины и их постоянно берут знакомые, с сайтом можно не спешить: хватит карточки на картах и Telegram."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт сервису аренды авто?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-бронь и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для проката авто?",
+       "a": "Корпоративный сайт со страницами автопарка, условиями и формой брони в Innosoft Systems стоит от 8 млн сум и готов за 2–3 недели. Вариант с панелью управления, где вы сами редактируете машины и цены, — от 18 млн сум. Для небольшого парка подойдёт лендинг от 4 млн сум. Итоговая сумма зависит от состава работ."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «аренда авто Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Можно ли показывать на сайте, свободна ли машина?",
+       "a": "Можно, но это две разные задачи. В простом варианте клиент отправляет даты, а менеджер проверяет занятость и подтверждает — это входит в корпоративный сайт. Календарь, который показывает занятость в реальном времени и бронирует сам, разрабатывается отдельно и оценивается по договорённости. Небольшому парку хватает первого варианта."
       },
       {
-       "q": "Будет ли на сайте «онлайн-бронь и цены»?",
-       "a": "Да, мы подключим «онлайн-бронь и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Можно ли принимать предоплату через сайт?",
+       "a": "Да. К сайту подключается Payme, Click или Uzum, и клиент при бронировании вносит оговорённую сумму, поэтому сорванных броней становится меньше. Случаи возврата опишите на странице условий: за сколько дней нужно отменить бронь, чтобы вернуть деньги, и что будет при опоздании. Залог можно принимать уже при выдаче машины."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Есть Instagram и OLX — зачем ещё сайт?",
+       "a": "Instagram показывает машины, объявление на OLX быстро уходит вниз, но ни там, ни там нет условий, таблицы цен и формы брони с датами. Человек, который пишет в поиске «аренда авто Ташкент», сравнивает сайты, а не объявления. Сайт отвечает на его вопросы, а ссылки из соцсетей ведут клиента на страницу нужной машины."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+     "k": "links",
+     "h": "По теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Лендинги",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "CRM-системы",
+       "href": "/ru/uslugi/crm-sistemy"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт сервису аренды авто",
-    "создание сайта сервису аренды авто",
-    "Аренда авто сайт",
-    "аренда авто Ташкент",
-    "SEO сервису аренды авто"
+    "сайт для проката авто",
+    "сайт аренды автомобилей Ташкент",
+    "создание сайта для rent a car",
+    "онлайн-бронирование авто на сайте",
+    "сколько стоит сайт проката авто"
    ]
   },
   "en": {
-   "title": "Why does a car rental need a website?",
-   "excerpt": "Why does a car rental need a website? Customer trust, online booking and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a car rental need a website?",
-   "metaDescription": "Why does a car rental need a website? Customer trust, online booking and prices, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a car rental company need a website?",
+   "excerpt": "A rental company loses money on idle cars, repeated questions and no-show bookings. Here is how a website closes each gap, with formulas you can fill in with your own numbers.",
+   "metaTitle": "Why a car rental company needs a website",
+   "metaDescription": "A car rental website: fleet pages with daily rates, deposit and terms, a booking form, prepayment. Corporate site from 8 million UZS, 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a car rental need a website?",
-   "lead": "Owners of a car rental often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"car rental Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a car rental and why it is essential today.",
+   "coverAlt": "Article cover: Why does a car rental company need a website",
+   "lead": "A rental car sitting in the car park earns nothing, while its costs keep running. Meanwhile your manager answers the same questions all day: the daily rate, the deposit, whether the car may leave the city. We show where a rental business loses money and what a website changes at each point, with a formula for your own numbers in every section.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A car rental company needs a website for three things: to fill idle cars, to answer routine questions without a manager, and to secure bookings with a prepayment. The format that fits is [a corporate website with fleet pages](/en/services/corporate-websites): a card for every car, daily rates by rental length, the deposit and mileage limit, the required documents, a booking form with dates, and versions in Uzbek, Russian and English. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks. With an admin panel for changing cars and rates yourself, it starts from 18 million UZS. For three or four cars a landing page from 4 million UZS is enough. Online booking with a real-time availability calendar is a web application, priced individually."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Idle cars: the biggest loss in a rental business"
     },
     {
      "k": "p",
-     "text": "Before choosing a car rental, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "Do the sum: number of cars × idle days per car per month × daily rate. That is revenue you did not earn. Weekends and the wedding season fill themselves; the gaps fall on weekdays. Customers from search fill them: a driver whose car is in for repair, a visitor on a business trip, a family going to another region for a day. They do not follow your Instagram; they type \"rent a car Tashkent\" or \"arenda avto Tashkent bez voditelya\" (car rental without a driver) and compare rates on the first few sites."
+    },
+    {
+     "k": "h2",
+     "text": "Manager time: the hundredth question about the rate, deposit and mileage limit"
+    },
+    {
+     "k": "p",
+     "text": "The second sum: enquiries per day × minutes spent on each. Most are identical and the answers never change. A site gives them in advance, on each car's page and on the terms page, so the manager hears from customers ready to book."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Rate",
+       "d": "The daily rate for 1–3 days, a week and a month."
+      },
+      {
+       "t": "Deposit",
+       "d": "How it is set and when it is returned."
+      },
+      {
+       "t": "Mileage limit",
+       "d": "The daily limit and what happens beyond it."
+      },
+      {
+       "t": "Documents",
+       "d": "Passport, driving licence, age and experience requirements."
+      },
+      {
+       "t": "Territory",
+       "d": "Whether the car may leave the city or the region."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The customer who booked and did not come: what prepayment changes"
+    },
+    {
+     "k": "p",
+     "text": "When a customer says \"I'll pick it up tomorrow\" and does not show, the car has no other renter that day. The sum: no-shows per month × days booked × daily rate. A booking form on the site asks for dates, car and pickup location, and a prepayment through Payme, Click or Uzum makes the booking serious. The manager gets [a Telegram bot notification](/en/services/telegram-bots) about each request, checks availability and confirms."
+    },
+    {
+     "k": "h2",
+     "text": "A booking through an intermediary versus a direct booking"
+    },
+    {
+     "k": "p",
+     "text": "An OLX ad, Instagram advertising or an aggregator also brings customers, but you pay for each: boosting the ad, the ad budget or a booking fee. The sum: bookings through intermediaries × fee per booking. A site does not replace these channels; it adds direct bookings from people who search Google and Yandex or open your listing on Google Maps, Yandex Maps and 2GIS. A returning customer can book on his own."
+    },
+    {
+     "k": "h2",
+     "text": "Extra income: airport delivery, wedding convoys and long-term rental"
+    },
+    {
+     "k": "p",
+     "text": "Three customer groups bring in more than the rest, and each needs its own page. A foreign visitor searches in English and wants the car at the airport: he needs an English version and delivery terms. A wedding organiser looks for a convoy of same-colour cars with drivers. A company rents cars for staff for months and wants a contract and an invoice. A child seat, a driver and hotel delivery belong in the booking form too: a service that is not offered will not be bought."
+    },
+    {
+     "k": "h2",
+     "text": "The fleet page: what every car card must show"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Photos of your actual car",
+       "d": "With the interior and boot, not a catalogue picture."
+      },
+      {
+       "t": "Key facts",
+       "d": "Class, gearbox, number of seats, air conditioning."
+      },
+      {
+       "t": "Rate by rental length",
+       "d": "Deposit and mileage limit stated right there, not in a chat."
+      },
+      {
+       "t": "Booking button",
+       "d": "The chosen car and dates fill in automatically."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "What a rental website costs and which type to choose"
+    },
+    {
+     "k": "p",
+     "text": "For a rental company with cars in several classes the main choice is a corporate site from 8 million UZS, ready in 2–3 weeks. If rates and the fleet change often, the admin-panel version (from 18 million UZS) is justified: you add a car or change a seasonal rate without a developer. For three or four cars a landing page from 4 million UZS is enough and takes 1–2 weeks. When the fleet grows and bookings start to overlap, consider a CRM system from 25 million UZS. The options are compared in [the website price table](/en/pricing). Innosoft Systems gives a concrete offer within one day of a free consultation."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Photograph every car in the same spot in daylight before it goes on the site. Remove a sold car, or one in for long repairs, the same day."
     },
     {
      "k": "h2",
-     "text": "Online booking and prices — convenience for the client"
-    },
-    {
-     "k": "p",
-     "text": "Today's customer values convenience. The \"online booking and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
-    },
-    {
-     "k": "h2",
-     "text": "Being found on Google for \"car rental Tashkent\""
-    },
-    {
-     "k": "p",
-     "text": "People search for the service with queries like \"car rental Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online booking and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a car rental that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online booking and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "Mistakes typical of car rental websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "A \"from\" price with no terms",
+       "d": "The deposit and mileage limit are hidden; the customer learns them at pickup and leaves."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "A catalogue picture",
+       "d": "A new car on the site, another year and colour in the car park."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "No English version",
+       "d": "A tourist cannot read the terms and goes elsewhere."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "A form without dates",
+       "d": "It asks only for a phone number, so the manager asks everything again."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, online booking and prices or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add online booking and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
+     "text": "What a site will not fix in a rental business, and when it can wait"
     },
     {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site will not fix the state of the car or the handover: a dirty interior or a late manager cancels out any advertising. Nor does it replace the contract and the handover certificate: the car is still inspected on delivery. Insurance and rental terms must follow the current requirements; check them yourself. With two or three cars that acquaintances keep booked, there is no rush: a map listing and Telegram will do."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a car rental cost?",
-       "a": "The price depends on the number of pages, the \"online booking and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a car rental website cost?",
+       "a": "A corporate site with fleet pages, terms and a booking form starts from 8 million UZS at Innosoft Systems and takes 2–3 weeks. With an admin panel for editing cars and rates yourself it starts from 18 million UZS. For a small fleet, a landing page from 4 million UZS is enough."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"car rental Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Can the site show whether a car is free?",
+       "a": "Yes, but these are two different jobs. In the simple version the customer sends dates and a manager checks availability and confirms; a corporate site includes this. A calendar that shows availability in real time and books by itself is developed separately and priced individually."
       },
       {
-       "q": "Will the site have online booking and prices?",
-       "a": "Yes, we add online booking and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can we take a prepayment through the site?",
+       "a": "Yes. Payme, Click or Uzum is connected and the customer pays the agreed amount when booking, so fewer bookings fall through. Describe refunds on the terms page: how far ahead a booking must be cancelled to get the money back, and what happens if the customer is late. The deposit can be taken at handover."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "We have Instagram and OLX. Why add a site?",
+       "a": "Instagram shows the cars and an OLX ad sinks quickly, but neither has your terms, a rate table or a booking form with dates. Someone who types \"car rental Tashkent\" into search compares sites, not ads. The site answers their questions, and links from social media lead straight to the right car's page."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "CRM development",
+       "href": "/en/services/crm-development"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a car rental",
     "car rental website",
-    "car rental Tashkent",
-    "car rental SEO",
-    "car rental online"
+    "website for car rental company",
+    "rent a car Tashkent website",
+    "car rental booking form",
+    "car rental website cost Uzbekistan"
    ]
   }
  }

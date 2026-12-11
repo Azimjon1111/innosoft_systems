@@ -6,7 +6,8 @@
   "en": "why-rehab-center-needs-a-website"
  },
  "date": "2026-03-24",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,874 +17,660 @@
  ],
  "content": {
   "uz": {
-   "title": "Reabilitatsiya markazi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Reabilitatsiya markazi uchun veb-sayt nega zarur? Mijoz ishonchi, kurslarga yozilish va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Reabilitatsiya markazi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Reabilitatsiya markazi uchun veb-sayt nega zarur? Mijoz ishonchi, kurslarga yozilish va narxlar, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Reabilitatsiya markaziga nega veb-sayt kerak?",
+   "excerpt": "Reabilitatsiya markazini bemorning o'zi emas, yaqinlari qidiradi. Saytning qaysi sahifalari ularning savollariga javob berishi, qaysi integratsiyalar kerakligi va narxi haqida.",
+   "metaTitle": "Reabilitatsiya markaziga nega sayt kerak: sahifalar va narx",
+   "metaDescription": "Reabilitatsiya markazi saytiga qaysi sahifalar kerak: dasturlar, mutaxassislar, yotib davolanish shartlari, qabul tartibi. Narx 8 mln so'mdan, muddat 2–3 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Reabilitatsiya markazi biznesiga nega veb-sayt kerak?",
-   "lead": "Reabilitatsiya markazi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"reabilitatsiya markazi\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Reabilitatsiya markazi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Reabilitatsiya markaziga nega veb-sayt kerak",
+   "lead": "Insult yoki og'ir jarohatdan keyin shifoxonadan chiqqan bemorga reabilitatsiya markazini odatda o'zi emas, o'g'li, qizi yoki turmush o'rtog'i qidiradi. Ular kechqurun telefonda bir nechta markazni solishtiradi: qaysi holatlar qabul qilinadi, kim shug'ullanadi, yotib davolanish mumkinmi, kurs qancha turadi. Bu savollarga saytingiz javob bermasa, qo'ng'iroq javob bergan markazga ketadi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Reabilitatsiya markaziga sayt bemorning yaqinlari qaror qilishdan oldin so'raydigan narsalarni bir joyda ko'rsatish uchun kerak: qaysi holatlar bilan qabul qilasiz, dasturlar nimalardan iborat, kim shug'ullanadi, sharoit qanday, kurs qancha turadi. Bunga landing emas, [reabilitatsiya markazi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir yo'nalishga alohida sahifa, mutaxassislar, yotib davolanish shartlari, qabul tartibi va konsultatsiyaga yozilish formasi. Sayt Google va Yandex qidiruvida «insultdan keyin reabilitatsiya» kabi so'rovlar bo'yicha topiladi va arizalarni administratorga Telegram orqali yetkazadi. Innosoft Systems jamoasida bunday sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; ma'lumotni o'zingiz tahrirlaydigan admin panelli variantning narxi 18 mln so'mdan boshlanadi. Sayt shifokor ko'rigining o'rnini bosmaydi: bemorni qabul qilish haqidagi qaror yuzma-yuz konsultatsiyada chiqariladi."
     },
     {
      "k": "h2",
-     "text": "Ushbu maqolada nimalarni bilib olasiz"
+     "text": "Bemorning yaqinlari reabilitatsiya markazini qanday qidiradi"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv ko'pincha shifoxonadan chiqish kuni yaqinlashganda boshlanadi. Yaqinlar tashxis va shahar nomini yozadi: «insultdan keyin reabilitatsiya Toshkent», «bolalar reabilitatsiya markazi», «son suyagi singandan keyin tiklanish». Shu so'rovlar rus tilida ham yoziladi, shuning uchun sayt ikki tilda bo'lishi kerak. Topilgan ikki-uch markazni ular Google Maps va Yandex Maps sharhlari bo'yicha tekshiradi, Instagram sahifasida zallarni ko'radi, keyin qo'ng'iroq qiladi. Nevrolog yoki travmatolog tavsiya qilgan markazning ham avval sayti ochiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Bosh sahifa: birinchi ekranda nima turishi kerak"
+    },
+    {
+     "k": "p",
+     "text": "Bosh sahifaga kirgan odam bir necha soniyada uchta narsani tushunishi kerak: uning holati bo'yicha yordam berasizmi, markaz qayerda va hozir kim bilan gaplashsa bo'ladi. Shuning uchun birinchi ekranda yo'nalishlar ro'yxati (insultdan keyin, jarohat va operatsiyadan keyin, bolalar reabilitatsiyasi, umurtqa va bo'g'imlar), mo'ljal bilan yozilgan manzil, bosilganda o'zi teriladigan telefon raqami va «Konsultatsiyaga yozilish» tugmasi turadi."
+    },
+    {
+     "k": "h2",
+     "text": "Dastur sahifalari: har bir yo'nalishga alohida sahifa"
+    },
+    {
+     "k": "p",
+     "text": "Insultdan keyin otasiga joy izlayotgan qiz bilan serebral falajli bolaning onasi butunlay boshqa-boshqa narsalarni o'qimoqchi. Ikkalasini bitta «Xizmatlar» sahifasiga jamlasangiz, hech biri o'z javobini topa olmaydi. Har bir dastur sahifasida quyidagilar bo'lsin:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Kimlar uchun",
+       "d": "Qaysi holatlarda va kasallikning qaysi bosqichida qabul qilasiz, qaysi hollarda qabul qilmaysiz."
       },
       {
-       "t": "Kurslarga yozilish va narxlar — mijoz uchun qulaylik"
+       "t": "Kurs tarkibi",
+       "d": "Davolash jismoniy tarbiyasi, massaj, fizioterapiya, logoped mashg'ulotlari — bir kunlik tartib ko'rinishida."
       },
       {
-       "t": "Google'da \"reabilitatsiya markazi\" bo'yicha topilish"
+       "t": "Davomiyligi va shakli",
+       "d": "Kurs necha kun davom etadi, bemor markazda yotadimi yoki kunduzi qatnaydimi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Narx",
+       "d": "Bir kun yoki butun kursning boshlang'ich narxi va unga nimalar kirishi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Natija va'da qilmang. «Oyoqqa turg'izamiz» degan jumla o'rniga dastur qanday tuzilishini va bemorning holati kurs davomida qanday baholanishini yozing."
+    },
+    {
+     "k": "h2",
+     "text": "Mutaxassislar va jihozlar sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "Yaqinini begona odamlarga ishonib topshirayotgan kishi avvalo u bilan kim shug'ullanishini bilmoqchi. Har bir mutaxassisning surati, ism-familiyasi, mutaxassisligi (reabilitolog, nevrolog, davolash jismoniy tarbiyasi instruktori, logoped, massajchi) va qaysi dasturda ishlashi yoziladi. Zallar va trenajyorlarni o'z markazingizda suratga oling: oila ko'rikka kelganda saytda ko'rgan zalni tanishi kerak. Bemorlar tushgan surat va videolarni faqat ularning o'zi yoki qonuniy vakili rozi bo'lsa joylang."
+    },
+    {
+     "k": "h2",
+     "text": "Yotib davolanish shartlari va narxlar sahifasi"
+    },
+    {
+     "k": "p",
+     "text": "Viloyatdan keladigan oila uchun asosiy savol tashxis emas, yashash sharoiti: palatada necha kishi yotadi, hamroh qolishi mumkinmi, ovqat narxga kiradimi, nogironlar aravachasida harakatlanish qulaymi. Bu sahifada palatalar suratlari, kun tartibi, hamrohning yashash shartlari va narxlar jadvali turadi: birlamchi konsultatsiya, bir kunlik yotish, alohida muolajalar."
+    },
+    {
+     "k": "h2",
+     "text": "Qabul tartibi va konsultatsiyaga yozilish formasi"
+    },
+    {
+     "k": "p",
+     "text": "Bu sahifada administratoringiz kuniga o'nlab marta aytadigan gaplar yozib qo'yiladi: birlamchi ko'rik qanday o'tadi, o'zi bilan nimalarni olib kelish kerak (shifoxonadan ko'chirma, tekshiruv natijalari, tasvirlar), bemorni kim va qanday olib keladi. Formada to'rtta maydon yetadi: ism, telefon, bemorning yoshi va holatning qisqacha tavsifi."
+    },
+    {
+     "k": "h2",
+     "text": "Reabilitatsiya markazi saytiga qaysi integratsiyalar kerak"
+    },
+    {
+     "k": "p",
+     "text": "Eng foydali ulanish — [arizalarni qabul qiladigan Telegram bot](/uz/xizmatlar/telegram-botlar): formadagi ariza darhol administratorlar guruhiga tushadi, bot esa bemorning yaqiniga konsultatsiya vaqtini eslatadi. Qolganlari vaziyatga qarab ulanadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Xaritalar",
+       "d": "Google Maps va Yandex Maps nuqtasi, mo'ljal va avtoturargoh haqida izoh: bemorni ko'pincha mashinada olib kelishadi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
+       "t": "Yozilish taqvimi",
+       "d": "Birlamchi ko'rik uchun bo'sh vaqtlarni ko'rsatadi; konsultatsiyalar oqimi katta bo'lsa foydali."
       },
       {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Onlayn to'lov",
+       "d": "Faqat konsultatsiya yoki kurs uchun oldindan to'lov olsangiz kerak bo'ladi; Payme, Click yoki Uzum orqali ulanadi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Savat, bonus tizimi va tovarlar katalogi bu yerda ortiqcha. CRM arizalar ko'payib, administratorlar ularni yo'qota boshlaganda kerak bo'ladi; ungacha Telegram guruhi yetadi."
+    },
+    {
+     "k": "links",
+     "h": "Reabilitatsiya markazi uchun xizmatlar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Reabilitatsiya markazi sayti qancha turadi va qachon tayyor bo'ladi"
     },
     {
      "k": "p",
-     "text": "Reabilitatsiya markazi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Bir necha yo'nalishli markazga korporativ sayt mos: Innosoft Systems uni 8 mln so'mdan boshlab, 2–3 haftada tayyorlaydi. Narxlar, shifokorlar tarkibi va dasturlar tez-tez o'zgarsa, 18 mln so'mdan boshlanadigan admin panelli variantni tanlang: har bir tuzatish uchun dasturchiga murojaat qilmaysiz. Bitta yo'nalishli kichik kabinetga 4 mln so'mdan boshlanadigan vizitka sayt yetadi, u 1–2 haftada ishga tushadi. Saytlarning barcha turlari [narxlar sahifasida](/uz/narxlar) solishtirilgan."
     },
     {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "k": "note",
+     "label": "Muhim",
+     "text": "Tibbiy faoliyat haqidagi matnlar va reklama amaldagi talablarga mos bo'lishi kerak. Saytni e'lon qilishdan oldin ularni yuristingiz bilan tekshirib oling."
     },
     {
      "k": "h2",
-     "text": "Kurslarga yozilish va narxlar — mijoz uchun qulaylik"
+     "text": "Reabilitatsiya markazlari saytidagi xatolar va sayt hal qilmaydigan narsa"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Tibbiy atamalarga to'la matn",
+       "d": "Sahifani shifokor emas, charchagan va xavotirdagi qarindosh o'qiydi."
+      },
+      {
+       "t": "Eskirgan shifokorlar ro'yxati",
+       "d": "Oila saytda ko'rgan mutaxassisni so'raydi, u esa allaqachon ishdan ketgan."
+      },
+      {
+       "t": "Surat qilib qo'yilgan narxlar ro'yxati",
+       "d": "Telefonda o'qib bo'lmaydi, qidiruv tizimi ham uni matn sifatida ko'rmaydi."
+      }
+     ]
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi kurslarga yozilish va narxlar imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Sayt xizmat sifatini yashirmaydi: norozi oilaning sharhi baribir xaritalarda paydo bo'ladi. Markazingiz shifokorlar yo'llanmasi hisobiga oldindan to'lib tursa va navbat bo'lsa, katta sayt shoshilinch emas: manzil, qabul tartibi va telefon yozilgan vizitka kifoya."
     },
     {
-     "k": "h2",
-     "text": "Google'da \"reabilitatsiya markazi\" bo'yicha topilish"
-    },
-    {
-     "k": "p",
-     "text": "Odamlar xizmatni \"reabilitatsiya markazi\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
+     "k": "faq",
+     "items": [
+      {
+       "q": "Reabilitatsiya markazi sayti qancha turadi?",
+       "a": "Innosoft Systems jamoasida bir necha yo'nalishli markaz uchun korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Admin panelli variant 18 mln so'mdan boshlanadi. Yakuniy narx sahifalar soni, tillar va integratsiyalarga bog'liq; aniq taklif bepul konsultatsiyadan keyin bir kun ichida beriladi."
+      },
+      {
+       "q": "Har bir bemorning holati har xil bo'lsa, saytga narx yozish shartmi?",
+       "a": "Aniq summani ko'rikdan keyin aytasiz, lekin saytda boshlang'ich narxlar bo'lishi kerak: birlamchi konsultatsiya, bir kunlik yotish, asosiy muolajalar. Yoniga dastur shifokor ko'rigidan keyin tuzilishini yozing. Narx umuman ko'rsatilmasa, yaqinlar narxi ochiq yozilgan boshqa markazni tanlaydi."
+      },
+      {
+       "q": "Bemorlarning surat va videolarini saytga qo'ysa bo'ladimi?",
+       "a": "Faqat bemorning o'zi yoki qonuniy vakili rozilik bergan bo'lsa. Rozilik bo'lmasa, zallar, jihozlar va mutaxassislarni bemorlarsiz suratga oling. Tibbiy xizmatlar reklamasi va shaxsiy ma'lumotlarga oid amaldagi talablarni saytni e'lon qilishdan oldin yuristingiz bilan tekshiring."
+      },
+      {
+       "q": "Instagram sahifamiz bor, reabilitatsiya markaziga sayt yana nimaga kerak?",
+       "a": "Instagram markazni allaqachon taniganlarga zallar va mashg'ulotlarni ko'rsatadi. Lekin «insultdan keyin reabilitatsiya Toshkent» deb qidirgan odam Google yoki Yandex natijalarida saytlarni ko'radi, postlarni emas. Dasturlar, narxlar va qabul tartibini postlar orasidan topish qiyin, saytda esa ular doim bir joyda turadi."
+      }
+     ]
     },
     {
      "k": "links",
-     "h": "Savollaringiz bormi?",
+     "h": "Narx va aloqa",
      "items": [
       {
-       "label": "Bog'lanish",
+       "label": "Klinikalar uchun yechimlar",
+       "href": "/uz/sohalar/klinikalar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bepul konsultatsiyaga yozilish",
        "href": "/uz/aloqa"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Kurslarga yozilish va narxlar, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Reabilitatsiya markazi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, kurslarga yozilish va narxlar, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Reabilitatsiya markazi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, kurslarga yozilish va narxlar yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga kurslarga yozilish va narxlar imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Reabilitatsiya markazi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, kurslarga yozilish va narxlar va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
-      },
-      {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"reabilitatsiya markazi\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
-      },
-      {
-       "q": "Saytda kurslarga yozilish va narxlar imkoniyati bo'ladimi?",
-       "a": "Ha, kurslarga yozilish va narxlar imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
     }
    ],
    "keywords": [
-    "Reabilitatsiya markazi uchun sayt",
-    "Reabilitatsiya markazi sayt yasash",
-    "Reabilitatsiya markazi veb-sayt",
-    "reabilitatsiya markazi",
-    "Reabilitatsiya markazi SEO"
+    "reabilitatsiya markazi uchun sayt",
+    "reabilitatsiya markazi sayti narxi",
+    "tibbiyot markazi uchun sayt yaratish",
+    "klinika sayti buyurtma qilish",
+    "reabilitatsiya markazi sayt tuzilmasi"
    ]
   },
   "ru": {
-   "title": "Зачем сайт реабилитационному центру? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт реабилитационному центру? Доверие клиентов, запись на курсы и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт реабилитационному центру? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт реабилитационному центру? Доверие клиентов, запись на курсы и цены, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем реабилитационному центру сайт?",
+   "excerpt": "Реабилитационный центр ищет не сам пациент, а его близкие. Разбираем, какие страницы сайта отвечают на их вопросы, какие интеграции нужны и сколько это стоит.",
+   "metaTitle": "Зачем сайт реабилитационному центру: страницы и цена",
+   "metaDescription": "Какие страницы нужны сайту реабилитационного центра: программы, специалисты, условия стационара, порядок приёма. Цена от 8 млн сум, срок 2–3 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт реабилитационному центру? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Реабилитационный центр» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «реабилитационный центр» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт реабилитационному центру и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем реабилитационному центру сайт",
+   "lead": "После инсульта или тяжёлой травмы реабилитационный центр обычно выбирает не сам пациент, а сын, дочь или супруг. Вечером с телефона они сравнивают несколько центров: с какими состояниями берут, кто занимается, есть ли стационар, сколько стоит курс. Если ваш сайт на эти вопросы не отвечает, звонок уходит в тот центр, который ответил.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен реабилитационному центру, чтобы показать близким пациента всё, о чём они спрашивают до решения: с какими состояниями вы принимаете, из чего состоят программы, кто занимается с пациентом, какие условия, сколько стоит курс. Для этого подходит не лендинг, а [корпоративный сайт реабилитационного центра](/ru/uslugi/korporativnye-sayty): отдельная страница на каждое направление, специалисты, условия стационара, порядок приёма и форма записи на консультацию. Сайт находят в Google и Яндексе по запросам вроде «реабилитация после инсульта», а заявки с него сразу приходят администратору в Telegram. В Innosoft Systems такой сайт стоит от 8 млн сум и готов за 2–3 недели; вариант с админ-панелью, где вы сами правите информацию, — от 18 млн сум. Осмотр врача сайт не заменяет: решение о приёме пациента принимают на очной консультации."
     },
     {
      "k": "h2",
-     "text": "Что вы узнаете из этой статьи"
+     "text": "Как близкие пациента ищут реабилитационный центр"
+    },
+    {
+     "k": "p",
+     "text": "Поиск чаще всего начинается, когда приближается день выписки из больницы. Близкие вводят диагноз и город: «реабилитация после инсульта Ташкент», «детский реабилитационный центр», «восстановление после перелома шейки бедра». Те же запросы пишут и на узбекском, поэтому сайт нужен на двух языках. Два-три найденных центра проверяют по отзывам в Google Maps и Яндекс Картах, смотрят залы в Instagram и только потом звонят. Даже если центр посоветовал невролог или травматолог, сначала всё равно открывают сайт."
+    },
+    {
+     "k": "h2",
+     "text": "Главная страница: что должно быть на первом экране"
+    },
+    {
+     "k": "p",
+     "text": "За несколько секунд на главной человек должен понять три вещи: помогаете ли вы в его ситуации, где находится центр и с кем можно поговорить сейчас. Поэтому на первом экране стоят список направлений (после инсульта, после травм и операций, детская реабилитация, позвоночник и суставы), адрес с ориентиром, номер телефона, который набирается по нажатию, и кнопка «Записаться на консультацию»."
+    },
+    {
+     "k": "h2",
+     "text": "Страницы программ: каждому направлению — своя"
+    },
+    {
+     "k": "p",
+     "text": "Дочь, которая ищет место для отца после инсульта, и мама ребёнка с ДЦП хотят прочитать совершенно разное. Если собрать всё на одной странице «Услуги», ни одна из них не найдёт свой ответ. На странице каждой программы должно быть следующее:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Для кого",
+       "d": "При каких состояниях и на каком этапе болезни вы принимаете, а в каких случаях не берёте."
       },
       {
-       "t": "Запись на курсы и цены — удобство для клиента"
+       "t": "Из чего состоит курс",
+       "d": "Лечебная физкультура, массаж, физиотерапия, занятия с логопедом — в виде распорядка одного дня."
       },
       {
-       "t": "Поиск в Google по запросу «реабилитационный центр»"
+       "t": "Длительность и формат",
+       "d": "Сколько дней длится курс, лежит ли пациент в центре или приезжает на день."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Цена",
+       "d": "Стартовая стоимость дня или всего курса и что в неё входит."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Не обещайте результат. Вместо фразы «поставим на ноги» напишите, как составляется программа и как во время курса оценивают состояние пациента."
+    },
+    {
+     "k": "h2",
+     "text": "Страница специалистов и оборудования"
+    },
+    {
+     "k": "p",
+     "text": "Человек, который доверяет близкого чужим людям, прежде всего хочет знать, кто будет с ним заниматься. Для каждого специалиста нужны фото, имя и фамилия, специальность (реабилитолог, невролог, инструктор лечебной физкультуры, логопед, массажист) и программа, в которой он работает. Залы и тренажёры снимайте у себя: на осмотре семья должна узнать зал, который видела на сайте. Фото и видео с пациентами публикуйте только с согласия самого пациента или его законного представителя."
+    },
+    {
+     "k": "h2",
+     "text": "Страница условий стационара и цен"
+    },
+    {
+     "k": "p",
+     "text": "Для семьи из области главный вопрос не диагноз, а быт: сколько человек в палате, может ли остаться сопровождающий, входит ли питание в цену, удобно ли передвигаться на инвалидной коляске. На этой странице размещают фотографии палат, распорядок дня, условия проживания сопровождающего и таблицу цен: первичная консультация, день в стационаре, отдельные процедуры."
+    },
+    {
+     "k": "h2",
+     "text": "Порядок приёма и форма записи на консультацию"
+    },
+    {
+     "k": "p",
+     "text": "На этой странице записано то, что ваш администратор повторяет десятки раз в день: как проходит первичный осмотр, что взять с собой (выписку из больницы, результаты обследований, снимки), кто и как привозит пациента. В форме достаточно четырёх полей: имя, телефон, возраст пациента и краткое описание состояния."
+    },
+    {
+     "k": "h2",
+     "text": "Какие интеграции нужны сайту реабилитационного центра"
+    },
+    {
+     "k": "p",
+     "text": "Самое полезное подключение — [Telegram-бот для приёма заявок](/ru/uslugi/telegram-boty): заявка из формы сразу попадает в группу администраторов, а бот напоминает близкому пациента о времени консультации. Остальное подключают по ситуации:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Карты",
+       "d": "Точка в Google Maps и Яндекс Картах, ориентир и пояснение про парковку: пациента чаще всего привозят на машине."
       },
       {
-       "t": "Преимущество над конкурентами"
+       "t": "Календарь записи",
+       "d": "Показывает свободное время для первичного осмотра; полезен, когда поток консультаций большой."
       },
       {
-       "t": "С чего начать?"
+       "t": "Онлайн-оплата",
+       "d": "Нужна, только если вы берёте предоплату за консультацию или курс; подключается через Payme, Click или Uzum."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Корзина, бонусная система и каталог товаров здесь лишние. CRM понадобится, когда заявок станет много и администраторы начнут их терять; до этого хватит группы в Telegram."
+    },
+    {
+     "k": "links",
+     "h": "Услуги для реабилитационного центра",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Сколько стоит сайт реабилитационного центра и когда он будет готов"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Реабилитационный центр» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Центру с несколькими направлениями подходит корпоративный сайт: в Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели. Если цены, состав врачей и программы меняются часто, выбирайте вариант с админ-панелью от 18 млн сум: вам не придётся обращаться к программисту ради каждой правки. Небольшому кабинету с одним направлением хватит сайта-визитки от 4 млн сум, он запускается за 1–2 недели. Все варианты сведены [на странице цен](/ru/tseny)."
     },
     {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "k": "note",
+     "label": "Важно",
+     "text": "Тексты о медицинской деятельности и реклама должны соответствовать действующим требованиям. Перед публикацией сайта проверьте их вместе с вашим юристом."
     },
     {
      "k": "h2",
-     "text": "Запись на курсы и цены — удобство для клиента"
+     "text": "Ошибки сайтов реабилитационных центров и то, чего сайт не решает"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Текст из медицинских терминов",
+       "d": "Страницу читает не врач, а уставший и встревоженный родственник."
+      },
+      {
+       "t": "Устаревший список врачей",
+       "d": "Семья просит специалиста, которого видела на сайте, а он уже не работает."
+      },
+      {
+       "t": "Прайс в виде картинки",
+       "d": "С телефона его не прочитать, и поисковик не видит в нём текста."
+      }
+     ]
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «запись на курсы и цены» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Сайт не скроет низкое качество услуг: отзыв недовольной семьи всё равно появится на картах. А если центр заполнен заранее по направлениям врачей и к вам стоит очередь, с большим сайтом можно не спешить: достаточно визитки с адресом, порядком приёма и телефоном."
     },
     {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «реабилитационный центр»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «реабилитационный центр» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
+     "k": "faq",
+     "items": [
+      {
+       "q": "Сколько стоит сайт для реабилитационного центра?",
+       "a": "В Innosoft Systems корпоративный сайт для центра с несколькими направлениями стоит от 8 млн сум и готов за 2–3 недели, вариант с админ-панелью — от 18 млн сум. Итоговая цена зависит от числа страниц, языков и интеграций; точное предложение вы получите в течение дня после бесплатной консультации."
+      },
+      {
+       "q": "Обязательно ли писать цены, если состояние у каждого пациента своё?",
+       "a": "Точную сумму вы назовёте после осмотра, но стартовые цены на сайте нужны: первичная консультация, день в стационаре, основные процедуры. Рядом напишите, что программу составляют после осмотра врача. Если цен нет совсем, близкие выбирают центр, где стоимость указана открыто."
+      },
+      {
+       "q": "Можно ли размещать на сайте фото и видео пациентов?",
+       "a": "Только если согласие дал сам пациент или его законный представитель. Если согласия нет, снимайте залы, оборудование и специалистов без пациентов. Действующие требования к рекламе медицинских услуг и к персональным данным уточните у юриста до публикации сайта."
+      },
+      {
+       "q": "У нас есть страница в Instagram, зачем реабилитационному центру ещё и сайт?",
+       "a": "Instagram показывает залы и занятия тем, кто уже знает о центре. Но человек, который ищет «реабилитация после инсульта Ташкент», видит в результатах Google и Яндекса сайты, а не посты. Программы, цены и порядок приёма трудно найти среди публикаций, а на сайте они всегда лежат на одном месте."
+      }
+     ]
     },
     {
      "k": "links",
-     "h": "Остались вопросы?",
+     "h": "Цены и контакты",
      "items": [
       {
-       "label": "Связаться",
+       "label": "Решения для клиник",
+       "href": "/ru/otrasli/kliniki"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Записаться на бесплатную консультацию",
        "href": "/ru/kontakty"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Запись на курсы и цены», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Реабилитационный центр», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, запись на курсы и цены, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, запись на курсы и цены или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «запись на курсы и цены»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Сколько стоит сайт реабилитационному центру?",
-       "a": "Цена зависит от числа страниц, функции «запись на курсы и цены» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
-      },
-      {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «реабилитационный центр» и не принадлежат вам. Сайт даёт полный контроль и доверие."
-      },
-      {
-       "q": "Будет ли на сайте «запись на курсы и цены»?",
-       "a": "Да, мы подключим «запись на курсы и цены» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
     }
    ],
    "keywords": [
-    "сайт реабилитационному центру",
-    "создание сайта реабилитационному центру",
-    "Реабилитационный центр сайт",
-    "реабилитационный центр",
-    "SEO реабилитационному центру"
+    "сайт для реабилитационного центра",
+    "создание сайта реабилитационного центра",
+    "сайт медицинского центра цена",
+    "заказать сайт для клиники Ташкент",
+    "структура сайта реабилитационного центра"
    ]
   },
   "en": {
-   "title": "Why does a rehab center need a website?",
-   "excerpt": "Why does a rehab center need a website? Customer trust, course booking and prices, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a rehab center need a website?",
-   "metaDescription": "Why does a rehab center need a website? Customer trust, course booking and prices, customers from Google and process automation — what a website gives your…",
+   "title": "Why does a rehabilitation centre need a website?",
+   "excerpt": "A rehabilitation centre is chosen by the patient's family, not the patient. Here is which pages answer their questions, which integrations help and what it costs.",
+   "metaTitle": "Why a rehabilitation centre needs a website: pages and cost",
+   "metaDescription": "The pages a rehabilitation centre website needs: programmes, specialists, inpatient conditions, admission steps. From 8 million UZS, ready in 2–3 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a rehab center need a website?",
-   "lead": "Owners of a rehab center often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"rehabilitation center\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a rehab center and why it is essential today.",
+   "coverAlt": "Article cover: Why does a rehabilitation centre need a website",
+   "lead": "After a stroke or a serious injury, the rehabilitation centre is usually chosen not by the patient but by a son, a daughter or a spouse. In the evening they compare several centres on a phone: which conditions are accepted, who works with patients, whether there is an inpatient unit, what a course costs. If your site is silent, they call the centre whose site answered.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A rehabilitation centre needs a website to show a patient's family what they want to know before deciding: which conditions you accept, what the programmes consist of, who works with the patient and what a course costs. The right format is not a landing page but [a corporate website for a rehabilitation centre](/en/services/corporate-websites): one page per programme, the specialists, inpatient conditions, the admission procedure and a consultation request form. The site is found on Google and Yandex for searches such as \"rehabilitation after a stroke\" and sends requests straight to the administrator on Telegram. At Innosoft Systems such a site starts from 8 million UZS and takes 2–3 weeks; with an admin panel for editing the content yourself, from 18 million UZS. A site does not replace a doctor's examination: the decision to admit a patient is made at an in-person consultation."
     },
     {
      "k": "h2",
-     "text": "What you'll learn in this article"
+     "text": "How relatives search for a rehabilitation centre"
+    },
+    {
+     "k": "p",
+     "text": "The search usually starts when the hospital discharge date is close. Relatives type the diagnosis and the city: \"insultdan keyin reabilitatsiya Toshkent\" (Uzbek: rehabilitation after a stroke, Tashkent) or \"detskiy reabilitatsionnyy tsentr\" (Russian: children's rehabilitation centre). The site therefore needs both languages. They check two or three centres against reviews on Google Maps and Yandex Maps, look at the gyms on Instagram, and only then call. Even when a neurologist or trauma surgeon recommends a centre, the family opens its site first."
+    },
+    {
+     "k": "h2",
+     "text": "Home page: what belongs on the first screen"
+    },
+    {
+     "k": "p",
+     "text": "Within seconds a visitor should understand three things: whether you help in their situation, where the centre is and who to talk to. So the first screen carries the list of programmes (after a stroke, after injuries and surgery, children's rehabilitation, spine and joints), the address with a landmark, a phone number that dials when tapped and a \"Book a consultation\" button."
+    },
+    {
+     "k": "h2",
+     "text": "Programme pages: one page per condition"
+    },
+    {
+     "k": "p",
+     "text": "A daughter looking for a place for her father after a stroke and the mother of a child with cerebral palsy want to read completely different things. On a single \"Services\" page neither finds her answer. Each programme page should include:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Who it is for",
+       "d": "Which conditions and stages of illness you accept, and which cases you do not take."
       },
       {
-       "t": "Course booking and prices — convenience for the client"
+       "t": "What the course consists of",
+       "d": "Exercise therapy, massage, physiotherapy, speech therapy sessions, laid out as one day's schedule."
       },
       {
-       "t": "Being found on Google for \"rehabilitation center\""
+       "t": "Length and format",
+       "d": "How many days a course lasts, and whether the patient stays at the centre or comes in for the day."
       },
       {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Price",
+       "d": "A starting price per day or per course, and what it includes."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "A website builds customer trust"
-    },
-    {
      "k": "p",
-     "text": "Before choosing a rehab center, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "Do not promise outcomes. Instead of \"we will get them back on their feet\", describe how a programme is put together and how the patient's condition is assessed during the course."
     },
     {
      "k": "h2",
-     "text": "Course booking and prices — convenience for the client"
+     "text": "Specialists and equipment page"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"course booking and prices\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Someone handing a relative over to strangers first wants to know who will work with them. Each specialist needs a photo, a full name, a specialty (rehabilitation physician, neurologist, exercise therapy instructor, speech therapist, massage therapist) and their programme. Photograph your own gyms and equipment: on the first visit the family should recognise the gym from the site. Publish photos and videos showing patients only with the consent of the patient or their legal representative."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"rehabilitation center\""
+     "text": "Inpatient conditions and price list page"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"rehabilitation center\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
+     "text": "For a family from another region the main question is not the diagnosis but daily life: how many people share a ward, whether a companion can stay, whether meals are included, whether the building suits a wheelchair. This page holds photos of the wards, the daily schedule, the terms for a companion's stay and a price table: the initial consultation, a day of inpatient care, individual procedures."
+    },
+    {
+     "k": "h2",
+     "text": "Admission procedure and the consultation request form"
+    },
+    {
+     "k": "p",
+     "text": "This page puts in writing what your administrator repeats dozens of times a day: how the initial examination goes, what to bring (the hospital discharge summary, test results, scans), and who brings the patient and how. Four fields are enough for the form: name, phone, the patient's age and a short description of the condition."
+    },
+    {
+     "k": "h2",
+     "text": "Which integrations a rehabilitation centre website needs"
+    },
+    {
+     "k": "p",
+     "text": "The most useful connection is [a Telegram bot that receives requests](/en/services/telegram-bots): a request from the form lands in the administrators' group at once, and the bot reminds the relative of the consultation time. The rest depends on your situation:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Maps",
+       "d": "A pin on Google Maps and Yandex Maps, a landmark and a note about parking, since patients usually arrive by car."
+      },
+      {
+       "t": "Booking calendar",
+       "d": "Shows free slots for the initial examination; useful when the flow of consultations is heavy."
+      },
+      {
+       "t": "Online payment",
+       "d": "Needed only if you take prepayment for a consultation or a course; connects through Payme, Click or Uzum."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "A cart, a bonus system and a product catalogue are out of place here. A CRM can wait until administrators start losing requests; before that a Telegram group is enough."
     },
     {
      "k": "links",
-     "h": "Still have questions?",
+     "h": "Services for a rehabilitation centre",
      "items": [
       {
-       "label": "Get in touch",
-       "href": "/en/contact"
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Process automation"
+     "text": "What a rehabilitation centre website costs and how long it takes"
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Course booking and prices, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a rehab center that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, course booking and prices, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "A centre with several programmes needs a corporate site: Innosoft Systems builds one from 8 million UZS in 2–3 weeks. If prices, doctors and programmes change often, choose the version with an admin panel from 18 million UZS, so you do not need a developer for every correction. A small practice with a single programme can do with a business-card site from 4 million UZS, launched in 1–2 weeks. All options are compared on [the pricing page](/en/pricing)."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Texts about medical activity and any advertising must follow the current requirements. Check them with your lawyer before the site is published."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Common mistakes on rehab centre websites, and what a site cannot fix"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, course booking and prices or automation"
+       "t": "Text made of medical terms",
+       "d": "The page is read not by a doctor but by a tired and worried relative."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "An outdated list of doctors",
+       "d": "The family asks for a specialist they saw on the site, and that person no longer works there."
       },
       {
-       "t": "Add course booking and prices on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "A price list posted as an image",
+       "d": "It cannot be read on a phone, and a search engine sees no text in it."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "A site does not hide the quality of care: a review from an unhappy family will appear on the maps anyway. And if your centre is filled in advance through doctors' referrals and has a waiting list, a large site is not urgent: a business-card site with the address, the admission procedure and a phone number is enough."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a rehab center cost?",
-       "a": "The price depends on the number of pages, the \"course booking and prices\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a website for a rehabilitation centre cost?",
+       "a": "At Innosoft Systems a corporate site for a centre with several programmes starts from 8 million UZS and takes 2–3 weeks; with an admin panel, from 18 million UZS. The final price depends on the number of pages, languages and integrations. A concrete proposal comes within a day of a free consultation."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"rehabilitation center\" and isn't yours. A website gives full control and trust."
+       "q": "Do we have to publish prices if every patient's condition is different?",
+       "a": "You name the exact amount after the examination, but the site needs starting prices: the initial consultation, a day of inpatient care, the main procedures. Add that the programme is drawn up after a doctor's examination. With no prices at all, relatives choose a centre that states them openly."
       },
       {
-       "q": "Will the site have course booking and prices?",
-       "a": "Yes, we add course booking and prices on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can we publish photos and videos of patients on the site?",
+       "a": "Only if the patient or their legal representative has given consent. Without it, photograph the gyms, equipment and specialists with no patients in the frame. Check the current requirements for advertising medical services and for personal data with a lawyer before publishing."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "We already have an Instagram page. Why would a rehabilitation centre need a site as well?",
+       "a": "Instagram shows the gyms and sessions to people who already know the centre. Someone searching for rehabilitation after a stroke in Tashkent sees websites on Google and Yandex, not posts. And programmes, prices and admission rules are hard to find among posts, while on a site they stay in one place."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Prices and contact",
+     "items": [
+      {
+       "label": "Solutions for clinics",
+       "href": "/en/industries/clinics"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Book a free consultation",
+       "href": "/en/contact"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a rehab center",
-    "rehab center website",
-    "rehabilitation center",
-    "rehab center SEO",
-    "rehab center online"
+    "website for a rehabilitation centre",
+    "rehab centre website cost Uzbekistan",
+    "medical centre website development Tashkent",
+    "rehabilitation clinic website structure",
+    "clinic website design Uzbekistan"
    ]
   }
  }

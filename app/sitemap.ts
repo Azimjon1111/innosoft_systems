@@ -134,7 +134,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts = BLOG_POSTS.flatMap((post) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}`,
-      lastModified: new Date(post.date),
+      lastModified: new Date(post.updated ?? post.date),
       changeFrequency: "yearly" as const,
       priority: 0.6,
       alternates: {

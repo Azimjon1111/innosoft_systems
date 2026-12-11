@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
@@ -17,7 +18,40 @@ import { CONTACT, SITE_URL, absUrl } from "@/lib/constants";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
 
+/** `p` bloklaridagi `[matn](/ichki-yo'l)` belgilanishi — kontekstli ichki havola */
+const INLINE_LINK = /\[([^\][]+)\]\((\/[^)\s]*)\)/g;
+
+const plainText = (text: string) => text.replace(INLINE_LINK, "$1");
+
+function renderInline(text: string): ReactNode {
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const match of text.matchAll(INLINE_LINK)) {
+    const start = match.index ?? 0;
+    if (start > last) parts.push(text.slice(last, start));
+    parts.push(
+      <Link
+        key={start}
+        href={match[2]}
+        className="font-medium text-foreground underline decoration-line-brand decoration-2 underline-offset-4 transition-colors hover:decoration-current"
+      >
+        {match[1]}
+      </Link>
+    );
+    last = start + match[0].length;
+  }
+  if (parts.length === 0) return text;
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
+
+const UPDATED_LABEL: Record<Locale, string> = {
+  uz: "Yangilandi:",
+  ru: "Обновлено:",
+  en: "Updated:",
+};
 
 const SERVICES_H: Record<Locale, string> = {
   uz: "Mavzuga oid xizmatlar",
@@ -71,12 +105,12 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
       description: c.excerpt,
       image: absUrl(post.cover),
       datePublished: post.date,
-      dateModified: post.date,
+      dateModified: post.updated ?? post.date,
       inLanguage: locale,
       keywords: c.keywords.join(", "),
       wordCount: c.blocks.reduce(
         (sum, block) =>
-          sum + ("text" in block ? block.text.split(/\s+/).length : 0),
+          sum + ("text" in block ? plainText(block.text).split(/\s+/).length : 0),
         c.lead.split(/\s+/).length
       ),
       articleSection: c.category,
@@ -137,7 +171,13 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                 <span className="border border-line-strong px-2.5 py-1 text-[12px] font-medium uppercase tracking-[0.1em] text-secondary">
                   {c.category}
                 </span>
-                <span>{formatBlogDate(post.date, locale)}</span>
+                <time dateTime={post.date}>{formatBlogDate(post.date, locale)}</time>
+                {post.updated && post.updated !== post.date && (
+                  <span>
+                    {UPDATED_LABEL[locale]}{" "}
+                    <time dateTime={post.updated}>{formatBlogDate(post.updated, locale)}</time>
+                  </span>
+                )}
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="size-3.5" aria-hidden />
                   {post.readingMinutes} {t("readTime")}
@@ -189,7 +229,7 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                   return (
                     <Reveal key={i} className="mt-6 first:mt-0">
                       <p className="text-[17px] leading-relaxed text-secondary md:text-[18px] md:leading-[1.75]">
-                        {block.text}
+                        {renderInline(block.text)}
                       </p>
                     </Reveal>
                   );

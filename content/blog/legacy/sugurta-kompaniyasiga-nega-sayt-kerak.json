@@ -6,7 +6,8 @@
   "en": "why-insurance-company-needs-a-website"
  },
  "date": "2026-03-06",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,874 +17,585 @@
  ],
  "content": {
   "uz": {
-   "title": "Sug'urta kompaniyasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Sug'urta kompaniyasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn polis va kalkulyator, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Sug'urta kompaniyasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Sug'urta kompaniyasi uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn polis va kalkulyator, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt…",
+   "title": "Sug'urta kompaniyasiga nega veb-sayt kerak?",
+   "excerpt": "Polis muddati tugayotgan haydovchi sug'urta kompaniyasini qanday tanlashi va saytingiz narxdan tortib sug'urta hodisasigacha har bir qadamda nima qilishi kerakligi haqida.",
+   "metaTitle": "Sug'urta kompaniyasiga nega sayt kerak: mijoz yo'li",
+   "metaDescription": "Sug'urta kompaniyasi sayti mijozga har qadamda nima berishi kerak: kalkulyator, onlayn polis, eslatma, sug'urta hodisasi sahifasi. Narx 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Sug'urta kompaniyasi biznesiga nega veb-sayt kerak?",
-   "lead": "Sug'urta kompaniyasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"sug'urta onlayn\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Sug'urta kompaniyasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Sug'urta kompaniyasiga nega veb-sayt kerak",
+   "lead": "Haydovchining avtosug'urta polisi bir haftadan keyin tugaydi. U ofisga borishni rejalashtirmaydi: telefonni oladi, narxlarni solishtiradi va eng tez rasmiylashtirib bergan kompaniyadan polis oladi. Bir yil o'tgach esa uni butunlay boshqa narsa qiziqtiradi: avariyadan keyin kimga qo'ng'iroq qilish va qaysi hujjatlarni yig'ish kerak. Sug'urta kompaniyasining sayti shu yo'lning har bir qadamida javob berishi lozim.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Sug'urta kompaniyasiga sayt mijoz yo'lining har bir bosqichida kerak: polis izlayotgan odam narxni ko'radi, kompaniya ishonchli ekanini tekshiradi, ariza qoldiradi yoki polisni onlayn rasmiylashtiradi, sug'urta hodisasi yuz berganda esa nima qilishni shu yerdan o'qiydi. Asos sifatida [sug'urta kompaniyasi uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi: har bir sug'urta turiga alohida sahifa, hujjatlar bo'limi, ofislar xaritasi, ariza formalari va sug'urta hodisasi bo'yicha yo'riqnoma. Innosoft Systems bunday saytni 8 mln so'mdan boshlab, 2–3 haftada tayyorlaydi; yangilik va hujjatlarni o'zingiz yangilaydigan admin panelli variant 18 mln so'mdan boshlanadi. Kalkulyator va onlayn polis keyingi bosqichda qo'shiladi. Sayt to'lovlarni tezlashtirmaydi: obro'ni baribir sug'urta tovonini qanday to'lashingiz belgilaydi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Sayt mijoz ishonchini oshiradi"
-      },
-      {
-       "t": "Onlayn polis va kalkulyator — mijoz uchun qulaylik"
-      },
-      {
-       "t": "Google'da \"sug'urta onlayn\" bo'yicha topilish"
-      },
-      {
-       "t": "Jarayonlarni avtomatlashtirish"
-      },
-      {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Polis muddati tugayapti: mijoz sug'urtani qayerdan qidiradi"
     },
     {
      "k": "p",
-     "text": "Sug'urta kompaniyasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Ehtiyoj aniq sabab bilan paydo bo'ladi: polis muddati tugayapti, mashina sotib olindi, chet elga safar oldidan sug'urta kerak. Odam qidiruvga «OSAGO onlayn», «KASKO narxi», «chet elga chiqish uchun sug'urta» deb yozadi; rus tilida ham xuddi shunday so'raladi. Boshqa kanallar ham bor: to'lov ilovalaridagi sug'urta bo'limlari, agentlar, bank va avtosalonlardagi hamkorlar, eng yaqin ofisni ko'rsatadigan Google Maps, Yandex Maps va 2GIS. Qaysi kanaldan kelmasin, mijoz kompaniya nomini qidirib, baribir saytni ochadi."
     },
     {
      "k": "h2",
-     "text": "Onlayn polis va kalkulyator — mijoz uchun qulaylik"
+     "text": "Kalkulyator: narxni ko'rmagan mijoz keyingi saytga o'tadi"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn polis va kalkulyator imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Mijozning birinchi savoli: qancha turadi. Kalkulyator undan bir nechta ma'lumot so'raydi (KASKO uchun mashina modeli va yili, safar sug'urtasi uchun mamlakat va kunlar soni) va narxni darhol ko'rsatadi. Eng ko'p uchraydigan xato — natijadan oldin telefon raqamini talab qilish: odam raqam qoldirmaydi va sahifani yopadi. Avval narx, keyin rasmiylashtirish tugmasi turishi kerak. Narxini onlayn hisoblab bo'lmaydigan turlar, masalan, korxona mol-mulki sug'urtasi uchun qisqa ariza formasi qo'yiladi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"sug'urta onlayn\" bo'yicha topilish"
+     "text": "Mijoz sug'urta kompaniyasini qanday tekshiradi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"sug'urta onlayn\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn polis va kalkulyator, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Sug'urta kompaniyasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn polis va kalkulyator, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Sug'urta kompaniyasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Sug'urta olgan odam aslida va'da sotib oladi, shuning uchun pul to'lashdan oldin kompaniyaning o'zini o'rganadi. «Kompaniya haqida» bo'limida litsenziya ma'lumotlari, rahbariyat, ofislar manzili va ish vaqti, sug'urta qoidalari hamda boshqa hujjatlar turadi. Qoidalarni faqat PDF qilib qo'yish yetmaydi: har bir sug'urta turi sahifasida nima qoplanishi va nima qoplanmasligini oddiy tilda, misollar bilan yozing. Mijoz xaritalardagi sharhlarni ham o'qiydi, shuning uchun ularga javob bering."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Muhim",
+     "text": "Sug'urta faoliyati tartibga solinadi: saytda e'lon qilinadigan ma'lumotlar va reklama matnlari amaldagi talablarga mos bo'lishi kerak. Ularni yuristingiz bilan tekshirib oling."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Polisni saytda rasmiylashtirish va to'lash"
+    },
+    {
+     "k": "p",
+     "text": "Narx ma'qul kelgach, mijoz ishni shu yerning o'zida tugatmoqchi bo'ladi. Oddiy mahsulotlarda u ma'lumotlarini kiritadi, Payme, Click yoki Uzum orqali to'laydi va polisni elektron pochta yoki Telegram orqali oladi. Buning uchun sayt kompaniyangizda polislar hisobi yuritiladigan tizimga ulanadi; bu alohida loyihalanadigan ish. Ko'rik yoki baholash talab qilinadigan mahsulotlarda sayt arizani qabul qiladi va uni tegishli menejer yoki agentga yo'naltiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Polis berilgandan keyin: eslatma va shaxsiy kabinet"
+    },
+    {
+     "k": "p",
+     "text": "Polisini uzaytiradigan mijozni qayta izlab topish shart emas, unga vaqtida eslatish kifoya. [Polis muddatini eslatadigan Telegram bot](/uz/xizmatlar/telegram-botlar) muddat tugashidan oldin xabar yuboradi va uzaytirish havolasini beradi. Shaxsiy kabinetda mijoz amaldagi polislarini, to'lovlar tarixini va arizasining holatini ko'radi. Kabinet kichik kompaniyaga boshidan shart emas, lekin polislar soni ko'paygach, u qo'ng'iroqlar markaziga tushadigan «polisim qachon tugaydi» degan savollarni kamaytiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Sug'urta hodisasi sahifasi: sayt eng qattiq sinovdan o'tadigan joy"
+    },
+    {
+     "k": "p",
+     "text": "Avariyadan keyin yo'l chetida turgan odam saytingizni telefonda ochadi. Unga reklama emas, aniq tartib kerak. Bu sahifada quyidagilar bo'lsin:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn polis va kalkulyator yoki avtomatlashtirish"
+       "t": "Tun-u kun ishlaydigan telefon",
+       "d": "Sahifaning eng tepasida turadi va bir bosishda teriladi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Qadam-baqadam yo'riqnoma",
+       "d": "Har bir sug'urta turi uchun alohida: avval nima qilinadi, kimga xabar beriladi, nimalar suratga olinadi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn polis va kalkulyator imkoniyatini ulang"
+       "t": "Hujjatlar ro'yxati",
+       "d": "Qaysi hujjat qayerdan olinadi va qancha muddat ichida topshiriladi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Ariza holatini tekshirish",
+       "d": "Mijoz ishi qaysi bosqichda ekanini qo'ng'iroq qilmasdan ko'radi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Integratsiyalar va narx: sug'urta kompaniyasi sayti qancha turadi"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+     "text": "Sug'urta kompaniyasiga onlayn to'lov, arizalar tushadigan CRM, Telegram bot va ofislar xaritasi kerak. Savat, tovarlar katalogi va yozilish taqvimi ortiqcha: polis savatga solinmaydi."
     },
     {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
+     "k": "p",
+     "text": "Korporativ sayt Innosoft Systems jamoasida 8 mln so'mdan boshlanadi, muddati 2–3 hafta. Hujjat va yangiliklar tez-tez yangilangani uchun amalda 18 mln so'mdan boshlanadigan admin panelli variant ko'proq mos keladi. Kalkulyator, onlayn polis va shaxsiy kabinet esa veb-ilova hisoblanadi, uning narxi hajmga qarab kelishuv asosida belgilanadi. Agentlar va arizalar bilan ishlash uchun CRM 25 mln so'mdan boshlanadi va 1,5–3 oyda tayyor bo'ladi. Qolgan variantlar va ularning narxi [narxlar sahifasida](/uz/narxlar) keltirilgan."
     },
     {
-     "k": "list",
+     "k": "links",
+     "h": "Sug'urta kompaniyasi uchun xizmatlar",
      "items": [
       {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
       },
       {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
+       "label": "Veb-ilovalar",
+       "href": "/uz/xizmatlar/veb-ilovalar"
       },
       {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
       },
       {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
+       "label": "CRM tizimlar",
+       "href": "/uz/xizmatlar/crm-tizimlar"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sug'urta saytlaridagi xatolar va sayt o'zgartira olmaydigan narsa"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Sug'urta hodisasi bo'limi menyuning tubida",
+       "d": "Eng shoshilinch sahifa bosh sahifadan bir bosishda ochilishi kerak."
+      },
+      {
+       "t": "Faqat yuridik tilda yozilgan mahsulot sahifalari",
+       "d": "Mijoz nima qoplanishini tushunmasa, shunchaki arzonroq ko'ringan polisni oladi."
+      },
+      {
+       "t": "Ish vaqti ko'rsatilmagan ofislar ro'yxati",
+       "d": "Odam yopiq ofis eshigi oldiga keladi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Sayt tovonni tezroq to'lab bermaydi va rad javobini chiroyli qilmaydi. Mijoz kompaniyani polis olgan kuni emas, sug'urta hodisasi kuni baholaydi. Korporativ mijozlar esa baribir agentlar va shaxsiy muzokaralar orqali keladi; ular uchun sayt sotuv kanali emas, tekshirish joyi. Arizalarni ko'rib chiqish jarayoni tartibga solinmagan bo'lsa, avval uni tuzating, keyin onlayn sotuvga pul sarflang."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Sug'urta kompaniyasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn polis va kalkulyator va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Sug'urta kompaniyasi sayti qancha turadi?",
+       "a": "Sug'urta kompaniyasi uchun korporativ sayt Innosoft Systems jamoasida 8 mln so'mdan boshlanadi, muddati 2–3 hafta; admin panelli variant 18 mln so'mdan boshlanadi. Kalkulyator, onlayn polis va shaxsiy kabinet alohida veb-ilova sifatida kelishuv asosida baholanadi. Bepul konsultatsiyadan so'ng bir kun ichida aniq taklif olasiz."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"sug'urta onlayn\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Polislarni agentlar va to'lov ilovalari orqali sotamiz, sayt nimaga kerak?",
+       "a": "Hamkor kanallar polisni sotadi, lekin mijoz sizniki bo'lib qolmaydi: uzaytirish vaqti kelganda u yana eng arzonini tanlaydi. O'z saytingizda mijoz bilan aloqa, eslatmalar va qo'shimcha mahsulotlar taklifi sizda qoladi. Sug'urta hodisasi yuz berganda ham mijoz hamkor ilovasini emas, sizning saytingizni ochadi."
       },
       {
-       "q": "Saytda onlayn polis va kalkulyator imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn polis va kalkulyator imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Polisni onlayn sotishni birdaniga ishga tushirish shartmi?",
+       "a": "Yo'q. Birinchi bosqichda mahsulot sahifalari, ariza formalari va sug'urta hodisasi yo'riqnomasi bo'lgan korporativ sayt yetadi. Onlayn rasmiylashtirish ichki tizimingizga ulanishni talab qiladi, shuning uchun u ikkinchi bosqich sifatida rejalashtiriladi. Eng ommabop bitta mahsulotdan, masalan, avtosug'urta yoki safar sug'urtasidan boshlash oqilona."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Sug'urta kompaniyasi saytida qanday ma'lumotlar bo'lishi shart?",
+       "a": "Sug'urta faoliyati tartibga solinadi va saytda e'lon qilinadigan ma'lumotlarga talablar mavjud. Ularning aniq ro'yxatini yuristingiz yoki komplayens xizmatingiz bilan tekshiring. Sayt esa shunday quriladiki, hujjatlar bo'limini xodimlaringiz dasturchisiz yangilay oladi va mijoz har bir hujjatni oson topadi."
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    }
-   ],
-   "keywords": [
-    "Sug'urta kompaniyasi uchun sayt",
-    "Sug'urta kompaniyasi sayt yasash",
-    "Sug'urta kompaniyasi veb-sayt",
-    "sug'urta onlayn",
-    "Sug'urta kompaniyasi SEO"
-   ]
-  },
-  "ru": {
-   "title": "Зачем сайт страховой компании? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт страховой компании? Доверие клиентов, онлайн-полис и калькулятор, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт страховой компании? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт страховой компании? Доверие клиентов, онлайн-полис и калькулятор, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт страховой компании? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Страховая компания» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «страхование онлайн» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт страховой компании и почему он сегодня необходим.",
-   "blocks": [
-    {
-     "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
-    },
-    {
-     "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Сайт повышает доверие клиентов"
-      },
-      {
-       "t": "Онлайн-полис и калькулятор — удобство для клиента"
-      },
-      {
-       "t": "Поиск в Google по запросу «страхование онлайн»"
-      },
-      {
-       "t": "Автоматизация процессов"
-      },
-      {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
-    },
-    {
-     "k": "p",
-     "text": "Перед выбором услуги в сфере «Страховая компания» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Онлайн-полис и калькулятор — удобство для клиента"
-    },
-    {
-     "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-полис и калькулятор» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
-    },
-    {
-     "k": "h2",
-     "text": "Поиск в Google по запросу «страхование онлайн»"
-    },
-    {
-     "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «страхование онлайн» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
     },
     {
      "k": "links",
-     "h": "Остались вопросы?",
+     "h": "Moliya sohasi va narxlar",
      "items": [
       {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
+       "label": "Moliya sohasi uchun yechimlar",
+       "href": "/uz/sohalar/moliya"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bepul konsultatsiyaga yozilish",
+       "href": "/uz/aloqa"
       }
      ]
+    }
+   ],
+   "keywords": [
+    "sug'urta kompaniyasi uchun sayt",
+    "sug'urta kompaniyasi sayti narxi",
+    "sug'urta kalkulyatori saytga",
+    "onlayn polis rasmiylashtirish sayti",
+    "sug'urta kompaniyasi uchun Telegram bot"
+   ]
+  },
+  "ru": {
+   "title": "Зачем страховой компании сайт?",
+   "excerpt": "Как водитель с истекающим полисом выбирает страховую компанию и что сайт должен делать на каждом шаге его пути — от цены до страхового случая.",
+   "metaTitle": "Зачем сайт страховой компании: путь клиента и цена",
+   "metaDescription": "Что сайт страховой компании должен дать клиенту на каждом шаге: калькулятор, онлайн-полис, напоминание, страницу страхового случая. Цена от 8 млн сум.",
+   "category": "Бизнес и цифровизация",
+   "coverAlt": "Обложка статьи: Зачем страховой компании сайт",
+   "lead": "У водителя через неделю заканчивается полис автострахования. В офис он не собирается: берёт телефон, сравнивает цены и покупает полис там, где его оформляют быстрее всего. А через год его интересует совсем другое: кому звонить после аварии и какие документы собирать. Сайт страховой компании должен отвечать на каждом шаге этого пути.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Сайт нужен страховой компании на каждом этапе пути клиента: человек, который ищет полис, видит цену, проверяет надёжность компании, оставляет заявку или оформляет полис онлайн, а при страховом случае читает здесь же, что делать. В качестве основы подходит [корпоративный сайт страховой компании](/ru/uslugi/korporativnye-sayty): отдельная страница на каждый вид страхования, раздел документов, карта офисов, формы заявок и инструкция на случай страхового события. В Innosoft Systems такой сайт стоит от 8 млн сум и готов за 2–3 недели, вариант с админ-панелью, где вы сами обновляете новости и документы, — от 18 млн сум. Калькулятор и онлайн-полис добавляют на следующем этапе. Выплаты сайт не ускоряет: репутацию всё равно определяет то, как вы выплачиваете страховое возмещение."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "Полис заканчивается: где клиент ищет страховку"
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-полис и калькулятор», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
+     "text": "Потребность появляется по конкретной причине: заканчивается полис, куплена машина, перед поездкой за границу нужна страховка. Человек пишет в поиске «ОСАГО онлайн», «КАСКО цена», «страховка для выезда за границу»; на узбекском спрашивают то же самое. Есть и другие каналы: страховые разделы в платёжных приложениях, агенты, партнёры в банках и автосалонах, Google Maps, Яндекс Карты и 2GIS, где ищут ближайший офис. Откуда бы клиент ни пришёл, он вводит название компании и всё равно открывает сайт."
     },
     {
      "k": "h2",
-     "text": "Преимущество над конкурентами"
+     "text": "Калькулятор: клиент, который не увидел цену, уходит на следующий сайт"
     },
     {
      "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Страховая компания», который хочет стать лидером в своём районе."
+     "text": "Первый вопрос клиента: сколько стоит. Калькулятор запрашивает несколько параметров (для КАСКО — модель и год машины, для страховки в поездку — страну и число дней) и сразу показывает цену. Самая частая ошибка — требовать номер телефона до результата: человек номер не оставляет и закрывает страницу. Сначала должна стоять цена, потом кнопка оформления. Для видов, где цену онлайн не посчитать, например для страхования имущества предприятия, ставят короткую форму заявки."
     },
     {
      "k": "h2",
-     "text": "С чего начать?"
+     "text": "Как клиент проверяет страховую компанию"
     },
     {
      "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-полис и калькулятор, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Покупая страховку, человек покупает обещание, поэтому до оплаты он изучает саму компанию. В разделе «О компании» размещают сведения о лицензии, руководство, адреса и режим работы офисов, правила страхования и другие документы. Выложить правила только в PDF недостаточно: на странице каждого вида страхования простым языком и с примерами напишите, что покрывается, а что нет. Клиент читает и отзывы на картах, поэтому отвечайте на них."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Страховая деятельность регулируется: сведения, которые публикуются на сайте, и рекламные тексты должны соответствовать действующим требованиям. Проверьте их вместе с вашим юристом."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Оформление и оплата полиса на сайте"
+    },
+    {
+     "k": "p",
+     "text": "Когда цена устроила, клиент хочет закончить дело здесь же. В простых продуктах он вводит данные, платит через Payme, Click или Uzum и получает полис на электронную почту или в Telegram. Для этого сайт подключают к системе, в которой ваша компания ведёт учёт полисов; это отдельная интеграция, которую проектируют под вашу систему. В продуктах, где нужен осмотр или оценка, сайт принимает заявку и передаёт её нужному менеджеру или агенту."
+    },
+    {
+     "k": "h2",
+     "text": "После выдачи полиса: напоминание и личный кабинет"
+    },
+    {
+     "k": "p",
+     "text": "Клиента, который продлевает полис, не нужно искать заново — ему достаточно вовремя напомнить. [Telegram-бот с напоминанием о сроке полиса](/ru/uslugi/telegram-boty) пишет клиенту до окончания срока и даёт ссылку на продление. В личном кабинете клиент видит действующие полисы, историю платежей и статус своего заявления. Небольшой компании кабинет на старте не обязателен, но когда полисов становится много, он сокращает число звонков с вопросом «когда заканчивается мой полис»."
+    },
+    {
+     "k": "h2",
+     "text": "Страница страхового случая: место, где сайт проходит главную проверку"
+    },
+    {
+     "k": "p",
+     "text": "После аварии человек стоит на обочине и открывает ваш сайт с телефона. Ему нужна не реклама, а чёткий порядок действий. На этой странице должно быть следующее:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-полис и калькулятор или автоматизация"
+       "t": "Круглосуточный телефон",
+       "d": "Стоит в самом верху страницы и набирается в одно нажатие."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Пошаговая инструкция",
+       "d": "Отдельно для каждого вида страхования: что сделать сначала, кому сообщить, что сфотографировать."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-полис и калькулятор»"
+       "t": "Список документов",
+       "d": "Какой документ где получить и в какой срок его нужно подать."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Проверка статуса заявления",
+       "d": "Клиент без звонка видит, на каком этапе находится его дело."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Интеграции и цена: сколько стоит сайт страховой компании"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+     "text": "Страховой компании нужны онлайн-оплата, CRM для заявок, Telegram-бот и карта офисов. Корзина, каталог товаров и календарь записи лишние: полис в корзину не кладут."
     },
     {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
+     "k": "p",
+     "text": "Корпоративный сайт в Innosoft Systems стоит от 8 млн сум, срок — 2–3 недели. Документы и новости обновляются часто, поэтому на практике лучше подходит вариант с админ-панелью от 18 млн сум. Калькулятор, онлайн-полис и личный кабинет — это уже веб-приложение; его стоимость зависит от объёма и определяется по договорённости. CRM для работы с агентами и заявками стоит от 25 млн сум и готова за 1,5–3 месяца. Остальные варианты и цены смотрите [на странице цен](/ru/tseny)."
     },
     {
-     "k": "list",
+     "k": "links",
+     "h": "Услуги для страховой компании",
      "items": [
       {
-       "t": "Честный совет по выбору технологии под вашу задачу"
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
       },
       {
-       "t": "Работа поэтапно, по согласованному плану"
+       "label": "Веб-приложения",
+       "href": "/ru/uslugi/veb-prilojeniya"
       },
       {
-       "t": "Возможность проверки и утверждения на каждом этапе"
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
       },
       {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
+       "label": "CRM-системы",
+       "href": "/ru/uslugi/crm-sistemy"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Ошибки страховых сайтов и то, чего сайт не изменит"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Раздел страхового случая спрятан в глубине меню",
+       "d": "Самая срочная страница должна открываться с главной в одно нажатие."
+      },
+      {
+       "t": "Страницы продуктов написаны только юридическим языком",
+       "d": "Если клиент не понял, что покрывается, он просто берёт полис, который выглядит дешевле."
+      },
+      {
+       "t": "Список офисов без режима работы",
+       "d": "Человек приезжает к закрытой двери."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Сайт не выплатит возмещение быстрее и не сделает отказ приятнее. Клиент оценивает компанию не в день покупки полиса, а в день страхового случая. Корпоративные клиенты всё равно приходят через агентов и личные переговоры; для них сайт не канал продаж, а место проверки. Если сам процесс рассмотрения заявлений не налажен, сначала исправьте его, а потом тратьте деньги на онлайн-продажи."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "Сколько стоит сайт страховой компании?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-полис и калькулятор» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "a": "Корпоративный сайт страховой компании в Innosoft Systems стоит от 8 млн сум, срок — 2–3 недели; с админ-панелью — от 18 млн сум. Калькулятор, онлайн-полис и личный кабинет оцениваются отдельно как веб-приложение, по договорённости. После бесплатной консультации точное предложение приходит в течение дня."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «страхование онлайн» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Мы продаём полисы через агентов и платёжные приложения, зачем нам сайт?",
+       "a": "Партнёрские каналы продают полис, но клиент не становится вашим: когда придёт время продления, он снова выберет самое дешёвое предложение. На своём сайте контакт с клиентом, напоминания и предложение дополнительных продуктов остаются у вас. И при страховом случае клиент открывает не приложение партнёра, а ваш сайт."
       },
       {
-       "q": "Будет ли на сайте «онлайн-полис и калькулятор»?",
-       "a": "Да, мы подключим «онлайн-полис и калькулятор» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Обязательно ли сразу запускать онлайн-продажу полисов?",
+       "a": "Нет. На первом этапе достаточно корпоративного сайта со страницами продуктов, формами заявок и инструкцией на случай страхового события. Онлайн-оформление требует подключения к вашей внутренней системе, поэтому его планируют вторым этапом. Разумно начать с одного самого массового продукта, например с автострахования или страховки для поездок."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Какие сведения обязательно должны быть на сайте страховой компании?",
+       "a": "Страховая деятельность регулируется, и к сведениям, которые публикуются на сайте, есть требования. Их точный перечень уточните у вашего юриста или в службе комплаенса. Сайт же строится так, чтобы сотрудники обновляли раздел документов без программиста, а клиент легко находил каждый документ."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Финансовая сфера и цены",
+     "items": [
+      {
+       "label": "Решения для финансовой сферы",
+       "href": "/ru/otrasli/finansy"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Записаться на бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт страховой компании",
+    "сайт для страховой компании",
     "создание сайта страховой компании",
-    "Страховая компания сайт",
-    "страхование онлайн",
-    "SEO страховой компании"
+    "калькулятор страховки на сайт",
+    "онлайн-оформление полиса на сайте",
+    "Telegram-бот для страховой компании"
    ]
   },
   "en": {
    "title": "Why does an insurance company need a website?",
-   "excerpt": "Why does an insurance company need a website? Customer trust, online policy and calculator, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does an insurance company need a website?",
-   "metaDescription": "Why does an insurance company need a website? Customer trust, online policy and calculator, customers from Google and process automation — what a website gives…",
+   "excerpt": "How a driver with an expiring policy chooses an insurer, and what your website has to do at every step of that path, from the price to the claim.",
+   "metaTitle": "Why an insurance company needs a website: customer path",
+   "metaDescription": "What an insurance company website must give a customer at each step: a calculator, an online policy, reminders, a claims page. From 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does an insurance company need a website?",
-   "lead": "Owners of an insurance company often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"insurance Uzbekistan\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives an insurance company and why it is essential today.",
+   "coverAlt": "Article cover: Why does an insurance company need a website",
+   "lead": "A driver's motor insurance policy expires in a week. He is not planning a trip to the office: he picks up the phone, compares prices and buys from the company that issues the policy fastest. A year later he cares about something else entirely: whom to call after an accident and which documents to collect. An insurer's website has to answer at every step of that path.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "An insurance company needs a website at every stage of the customer's path: a person looking for a policy sees the price, checks that the company is reliable, submits a request or buys the policy online, and after an insured event reads what to do in the same place. The right base is [a corporate website for an insurance company](/en/services/corporate-websites): a page for each line of insurance, a documents section, a map of offices, request forms and instructions for an insured event. Innosoft Systems builds such a site from 8 million UZS in 2–3 weeks; with an admin panel for updating news and documents yourself, from 18 million UZS. A calculator and online policies are added at the next stage. A site does not speed up payouts: your reputation still depends on how you pay claims."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A website builds customer trust"
-      },
-      {
-       "t": "Online policy and calculator — convenience for the client"
-      },
-      {
-       "t": "Being found on Google for \"insurance Uzbekistan\""
-      },
-      {
-       "t": "Process automation"
-      },
-      {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The policy is expiring: where a customer looks for insurance"
     },
     {
      "k": "p",
-     "text": "Before choosing an insurance company, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "The need has a specific cause: a policy is running out, a car has been bought, a trip abroad requires insurance. The person searches for \"OSAGO onlayn\" (mandatory motor insurance online), \"KASKO narxi\" (Uzbek: price of comprehensive car insurance) or \"strakhovka dlya vyezda za granitsu\" (Russian: insurance for travel abroad). There are other channels too: insurance sections in payment apps, agents, partners in banks and car dealerships, and Google Maps, Yandex Maps and 2GIS for the nearest office. Whatever the channel, the customer still looks up the company and opens its site."
     },
     {
      "k": "h2",
-     "text": "Online policy and calculator — convenience for the client"
+     "text": "The calculator: a customer who sees no price moves to the next site"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online policy and calculator\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The customer's first question is the cost. A calculator asks for a few details (the car model and year for comprehensive car insurance, the country and number of days for travel insurance) and shows the price at once. The most common mistake is to demand a phone number before the result: people do not leave one and close the page. The price comes first, then the button to buy. For lines where the price cannot be calculated online, such as business property insurance, a short request form is used."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"insurance Uzbekistan\""
+     "text": "How a customer checks an insurance company"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"insurance Uzbekistan\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online policy and calculator, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for an insurance company that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online policy and calculator, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "Someone buying insurance is buying a promise, so before paying they study the company itself. The \"About\" section holds the licence details, the management, office addresses and opening hours, the insurance rules and other documents. Posting the rules only as a PDF is not enough: on the page for each line of insurance, state in plain language and with examples what is covered and what is not. Customers also read reviews on the maps, so reply to them."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Important",
+     "text": "Insurance is a regulated activity: the information published on the site and the advertising texts must follow the current requirements. Check them with your lawyer."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Buying and paying for a policy on the site"
+    },
+    {
+     "k": "p",
+     "text": "Once the price suits them, customers want to finish on the spot. For simple products they enter their details, pay through Payme, Click or Uzum and receive the policy by email or on Telegram. For that the site is connected to the system where your company keeps its policy records, which is a separate piece of work. For products that need an inspection or a valuation, the site takes a request and passes it to the right manager or agent."
+    },
+    {
+     "k": "h2",
+     "text": "After the policy is issued: reminders and a personal account"
+    },
+    {
+     "k": "p",
+     "text": "A customer who renews does not have to be found again; a timely reminder is enough. [A Telegram bot with expiry reminders](/en/services/telegram-bots) writes before the term ends and gives a renewal link. In a personal account the customer sees current policies, payment history and the status of a claim. A small company can start without one, but as policies multiply it cuts the calls asking \"when does my policy end\"."
+    },
+    {
+     "k": "h2",
+     "text": "The claims page: where the site faces its hardest test"
+    },
+    {
+     "k": "p",
+     "text": "After an accident a person stands on the roadside and opens your site on a phone. They need clear steps, not advertising. This page should contain:"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online policy and calculator or automation"
+       "t": "A 24-hour phone number",
+       "d": "At the very top of the page, dialled in one tap."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "Step-by-step instructions",
+       "d": "Separate for each line of insurance: what to do first, whom to notify, what to photograph."
       },
       {
-       "t": "Add online policy and calculator on the website or in a Telegram bot"
+       "t": "A list of documents",
+       "d": "Which document comes from where and by when it must be submitted."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "Claim status check",
+       "d": "The customer sees what stage the case is at without calling."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "Integrations and price: what an insurance company website costs"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+     "text": "An insurance company needs online payment, a CRM for requests, a Telegram bot and a map of offices. A cart, a product catalogue and a booking calendar are unnecessary: nobody puts a policy in a cart."
     },
     {
-     "k": "h2",
-     "text": "What to expect from the partnership"
+     "k": "p",
+     "text": "A corporate site from Innosoft Systems starts from 8 million UZS, with a 2–3 week timeline. Documents and news are updated often, so the version with an admin panel, from 18 million UZS, is usually the better fit. A calculator, online policies and a personal account already amount to a web application, which is priced individually according to scope. A CRM for working with agents and requests starts from 25 million UZS and takes 1.5–3 months. The other options and prices are on [the pricing page](/en/pricing)."
     },
     {
-     "k": "list",
+     "k": "links",
+     "h": "Services for an insurance company",
      "items": [
       {
-       "t": "Honest advice on choosing the right technology for your task"
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
       },
       {
-       "t": "Work in stages, following an agreed plan"
+       "label": "Web applications",
+       "href": "/en/services/web-applications"
       },
       {
-       "t": "Review and approval at every stage"
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
       },
       {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
+       "label": "CRM development",
+       "href": "/en/services/crm-development"
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Questions & answers"
+     "text": "Mistakes on insurance websites, and what a site cannot change"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "The claims section is buried deep in the menu",
+       "d": "The most urgent page should open from the home page in one tap."
+      },
+      {
+       "t": "Product pages written only in legal language",
+       "d": "A customer who does not understand what is covered simply takes the policy that looks cheaper."
+      },
+      {
+       "t": "A list of offices with no opening hours",
+       "d": "People arrive at a closed door."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "A site will not pay a claim faster or make a refusal pleasant. A customer judges the company not on the day the policy is bought but on the day of the insured event. Corporate clients still come through agents and personal negotiations; for them the site is not a sales channel but a place to check you out. If claims handling itself is not in order, fix it first and spend on online sales afterwards."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for an insurance company cost?",
-       "a": "The price depends on the number of pages, the \"online policy and calculator\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does an insurance company website cost?",
+       "a": "A corporate site for an insurer starts from 8 million UZS at Innosoft Systems and takes 2–3 weeks; the admin-panel version starts from 18 million UZS. A calculator, online policies and a personal account form a separate web application, priced individually. After a free consultation you get an exact quote within a day."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"insurance Uzbekistan\" and isn't yours. A website gives full control and trust."
+       "q": "We sell policies through agents and payment apps. Why do we need a site?",
+       "a": "Partner channels sell the policy, but the customer does not become yours: at renewal time they again choose the cheapest offer. On your own site the customer contact, the reminders and the offer of further products stay with you. And when an insured event happens, the customer opens your site, not the partner's app."
       },
       {
-       "q": "Will the site have online policy and calculator?",
-       "a": "Yes, we add online policy and calculator on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Do we have to launch online policy sales right away?",
+       "a": "No. At the first stage a corporate site with product pages, request forms and instructions for an insured event is enough. Online purchase requires a connection to your internal system, so it is planned as a second stage. It makes sense to begin with the single most popular product, for example motor or travel insurance."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "What information must an insurance company website contain?",
+       "a": "Insurance is a regulated activity, and there are requirements for the information published on a site. Check the exact list with your lawyer or compliance team. The site is built so that your staff update the documents section without a developer and customers find every document easily."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Finance sector and prices",
+     "items": [
+      {
+       "label": "Solutions for finance",
+       "href": "/en/industries/finance"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Book a free consultation",
+       "href": "/en/contact"
+      }
+     ]
     }
    ],
    "keywords": [
     "website for an insurance company",
-    "insurance company website",
-    "insurance Uzbekistan",
-    "insurance company SEO",
-    "insurance company online"
+    "insurance company website cost Uzbekistan",
+    "insurance calculator for a website",
+    "online insurance policy website development",
+    "Telegram bot for an insurance company"
    ]
   }
  }

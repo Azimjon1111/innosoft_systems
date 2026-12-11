@@ -6,807 +6,554 @@
   "en": "why-barbershop-needs-a-website"
  },
  "date": "2026-03-18",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
+  "vizitka-saytlar",
   "korporativ-saytlar",
-  "seo-xizmatlar",
-  "telegram-botlar"
+  "seo-xizmatlar"
  ],
  "content": {
   "uz": {
-   "title": "Barbershop biznesiga nega veb-sayt kerak?",
-   "excerpt": "Barbershop uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Barbershop biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Barbershop uchun veb-sayt nega zarur? Mijoz ishonchi, onlayn navbatga yozilish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq…",
+   "title": "Barbershopga nega sayt kerak?",
+   "excerpt": "Barbershop mijozi ustani, narxni va bo'sh vaqtni ko'rib tanlaydi. Saytning har bir sahifasida nima turishi kerakligini va bu qancha turishini sahifama-sahifa ko'rib chiqamiz.",
+   "metaTitle": "Barbershopga nega sayt kerak?",
+   "metaDescription": "Barbershop sayti: xizmat narxlari, ustalar va ularning ishlari, onlayn yozilish, xaritadagi manzil. Vizitka sayt 4 mln so'mdan, 1–2 haftada tayyor.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Barbershop biznesiga nega veb-sayt kerak?",
-   "lead": "Barbershop egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"barbershop Toshkent\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Barbershop biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Barbershopga nega sayt kerak",
+   "lead": "Juma kuni kechqurun barcha kreslolar band, administrator esa direktdagi «ertaga soat yettiga bo'sh joy bormi?» degan xabarlarga javob berishga ulgurmayapti. Seshanba kuni ertalab esa zal bo'sh. Mijoz barbershopni ustaga, narxga va uyiga yaqinligiga qarab tanlaydi, yozilishni esa bir daqiqada bitirmoqchi bo'ladi. Quyida barbershop saytining har bir sahifasida nima bo'lishi kerakligini va nega kerakligini ko'ramiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Barbershopga sayt mijoz yozilishdan oldin beradigan savollarga administratorsiz javob berish uchun kerak: soch olish qancha turadi, qaysi usta qanday ishlaydi, qachon bo'sh vaqt bor, salon qayerda joylashgan va nechagacha ishlaydi. Bitta filialli salonga [barbershop uchun vizitka sayt](/uz/xizmatlar/vizitka-saytlar) mos keladi: xizmatlar va narxlar, ustalar va ularning ishlari, «Yozilish» tugmasi, xarita hamda ish vaqti bitta ixcham saytga jamlanadi. Innosoft Systems'da vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Filiallar bir nechta bo'lsa yoki har bir usta va xizmatga alohida sahifa kerak bo'lsa, 8 mln so'mdan boshlanadigan korporativ sayt o'rinli. Bo'sh soatlar ko'rinadigan onlayn taqvim va Telegram bot alohida, kelishuv asosida baholanadi."
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Bosh sahifa: birinchi ekranda manzil, narx va «Yozilish» tugmasi"
     },
     {
      "k": "p",
-     "text": "Barbershop xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
+     "text": "Mijoz saytni telefonda, ko'pincha xaritadagi kartochkangizdan o'tib ochadi. Birinchi ekranda u to'rt narsani ko'rishi kerak: barbershop qayerda joylashgani (tuman va mo'ljal), bugun soat nechagacha ishlashi, oddiy soch olish narxi va «Yozilish» tugmasi. Zalning og'ir videosi bu yerga to'g'ri kelmaydi: mobil internetda sahifa ochilguncha mijoz ortga qaytib ketadi. Zal va ustalarning bitta yaxshi surati yetadi. Tugma sahifa pastga aylantirilganda ham ekranda qolsin."
+    },
+    {
+     "k": "h2",
+     "text": "Xizmatlar va narxlar: soch, soqol va usta darajasi"
+    },
+    {
+     "k": "p",
+     "text": "Bu sahifa «qancha?» degan savolga javob beradi. Har bir xizmat alohida qatorda turadi: soch olish, soqolni shakllantirish, soch va soqol birga, bolalar uchun soch olish, ustara bilan soqol olish, oq sochni yashirish. Yoniga narxi va davomiyligi yoziladi. Narx usta darajasiga bog'liq bo'lsa, uni ustunlarga ajrating: barber, katta barber, top-barber. Birgina «...dan boshlab» degan yozuv yetmaydi: mijoz kassada kutilmagan summani eshitishni xohlamaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Ustalar sahifasi: mijoz barbershopni emas, ustani tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Barbershopga mijoz salon uchun emas, usta uchun keladi. Har bir ustaga alohida blok bering: surati, darajasi, kuchli tomoni (feyd, klassik soch turmagi, soqol), ish kunlari va o'z ishlaridan bir nechta surat. Yonida «Shu ustaga yozilish» tugmasi turadi. Bu sahifaning salon egasiga ham foydasi bor: mijoz ustaning shaxsiy Instagrami orqali emas, sizning saytingiz orqali yoziladi va uning kontakti barbershop bazasida qoladi. Ishdan ketgan ustani sahifadan o'sha kuniyoq olib tashlang."
+    },
+    {
+     "k": "h2",
+     "text": "Onlayn yozilish: xizmat, usta, kun va soat"
+    },
+    {
+     "k": "p",
+     "text": "Yozilish to'rt qadamdan iborat: xizmat, usta, kun, soat. Ro'yxatdan o'tish va parol kerak emas, ism va telefon raqami yetadi. Vizitka saytda eng sodda yechim — ariza shakli: mijoz qulay vaqtni yuboradi, administrator tasdiqlaydi. Keyingi bosqich — [yozilish uchun Telegram bot](/uz/xizmatlar/telegram-botlar): u arizani qabul qiladi, administratorga xabar beradi va mijozga tashrifdan oldin eslatma yuboradi. Onlayn to'lov barbershopda majburiy emas; Payme, Click yoki Uzum sovg'a sertifikati sotishda yoki eng band soatlar uchun oldindan to'lov olishda kerak bo'ladi. Savat, yetkazib berish va 1C bilan bog'lanish esa bu yerda ortiqcha."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+     "label": "Maslahat",
+     "text": "Eslatmaga vaqtni ko'chirish va yozilishni bekor qilish tugmalarini qo'shing. Mijoz kela olmasligini oldindan bildirsa, bo'shagan soatga boshqa odamni yozishga ulgurasiz."
     },
     {
      "k": "h2",
-     "text": "Onlayn navbatga yozilish — mijoz uchun qulaylik"
+     "text": "Ishlar galereyasi: o'z kreslongizda olingan suratlar"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi onlayn navbatga yozilish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Galereya Instagramni takrorlamaydi, uni tartibga soladi. Suratlarni soch turmagi bo'yicha guruhlang: feyd, krop, klassika, soqol. Shunda mijoz ustaga «mana shunday» deb ko'rsata oladi. Faqat o'z kreslongizda qilingan ishlarni qo'ying. Internetdan olingan rasm birinchi tashrifdayoq fosh bo'ladi: mijoz suratdagi natijani kutadi. Har bir surat ostiga ustaning ismini yozing va uni ustalar sahifasidagi blokka bog'lang."
     },
     {
      "k": "h2",
-     "text": "Google'da \"barbershop Toshkent\" bo'yicha topilish"
+     "text": "Kontaktlar va xaritalar: mijoz «yaqin atrofdagi barbershop»ni qidiradi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"barbershop Toshkent\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Barbershopni ko'pincha joylashuviga qarab qidirishadi: «barbershop Chilonzor», «Yunusobodda soch olish narxi», «yaqin atrofdagi barbershop». Bunday so'rovlarda Google odatda avval xaritani ko'rsatadi, shuning uchun saytdagi manzil, telefon va ish vaqti Google Maps, Yandex Maps va 2GIS kartochkalaridagi ma'lumot bilan aynan bir xil bo'lishi kerak. Kontaktlar sahifasiga xarita, mo'ljal, to'xtash joyi haqida bir jumla va marshrut tugmasini qo'ying. Instagram ishlaringizni ko'rsatishda davom etadi, lekin profildagi havola saytdagi yozilish sahifasiga olib borsin."
     },
     {
      "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Onlayn navbatga yozilish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Barbershop uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, onlayn navbatga yozilish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Barbershop biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Tadbirkor uchun amaliy foyda"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+     "text": "Barbershop sayti qancha turadi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+       "t": "Vizitka sayt — 4 mln so'mdan, 1–2 hafta",
+       "d": "Bitta filial uchun: narxlar, ustalar, galereya, ariza shakli va xarita."
       },
       {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+       "t": "Korporativ sayt — 8 mln so'mdan, 2–3 hafta",
+       "d": "Bir necha filial, har bir usta va xizmatga alohida sahifa."
       },
       {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+       "t": "Boshqaruv panelli korporativ sayt — 18 mln so'mdan",
+       "d": "Narx, usta va suratlarni o'zingiz almashtirasiz."
       },
       {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+       "t": "Onlayn taqvim va Telegram bot — kelishuv asosida",
+       "d": "Bo'sh soatlar real vaqtda ko'rinadi, eslatmalar avtomatik yuboriladi."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Ko'pchilik barbershoplar uchun to'g'ri boshlanish — vizitka sayt: u tez ishga tushadi va asosiy savollarga javob beradi. Kattaroq variantga yozilishlar soni administrator ulgura olmaydigan darajaga yetganda o'tiladi. Boshqa sayt turlari [sayt ishlab chiqish narxlari ro'yxatida](/uz/narxlar) bor. Maslahat bepul, aniq taklifni esa Innosoft Systems bir kun ichida beradi."
+    },
+    {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Barbershop saytlarida takrorlanadigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, onlayn navbatga yozilish yoki avtomatlashtirish"
+       "t": "«Yozilish» tugmasi Instagram direktiga olib boradi",
+       "d": "Mijoz yana xabar yozib, javob kutishga majbur bo'ladi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Ishdan ketgan usta hali ham saytda",
+       "d": "Mijoz aynan unga yozilmoqchi bo'lib keladi va hafsalasi pir bo'ladi."
       },
       {
-       "t": "Saytga yoki Telegram botga onlayn navbatga yozilish imkoniyatini ulang"
+       "t": "Narxlar ko'rsatilmagan",
+       "d": "«Narxni administratordan so'rang» degan yozuv mijozni narxi ko'rsatilgan barbershopga yuboradi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx qanday shakllanadi: ichki oshxona"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Texnik tomondan: nimani tanlaymiz va nega"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Sayt faqat bitta tilda",
+       "d": "Tumaningizdagi mijozlarning bir qismi o'zbekcha, bir qismi ruscha o'qiydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
+     "text": "Sayt soch olmaydi: barbershop uchun uning cheklovlari"
     },
     {
      "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems bilan nima olasiz"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p beriladigan savollar"
+     "text": "Ustalar tez-tez almashsa yoki ish sifati bir xil bo'lmasa, sayt mijozni bir marta olib keladi, u esa qaytib kelmaydi. Dam olish kunlaridagi navbatni ham sayt yo'qotmaydi: kreslolar soni o'sha-o'sha, u faqat bo'sh soatlarni ko'rsatib, yuklamani tekisroq taqsimlashga yordam beradi. Mahalladagi kichik barbershopingizning jadvali doimiy mijozlar bilan to'la bo'lsa, shoshilmang: avval xaritalardagi kartochkalarni to'g'ri to'ldiring, saytga esa ikkinchi usta yoki ikkinchi filial paydo bo'lganda qayting."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Barbershop biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, onlayn navbatga yozilish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Barbershop sayti qancha turadi?",
+       "a": "Bitta filialli barbershop uchun vizitka sayt Innosoft Systems'da 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Unga narxlar, ustalar, galereya, ariza shakli va xarita kiradi. Bir necha filial uchun korporativ sayt 8 mln so'mdan, uning boshqaruv panelli varianti esa 18 mln so'mdan turadi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"barbershop Toshkent\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Instagram sahifamiz yaxshi ishlayapti, sayt nimaga kerak?",
+       "a": "Instagram ishlaringizni ko'rsatadi, lekin narxlar jadvali, ustalarning ish kunlari va yozilish shaklini bir joyda bermaydi. «Barbershop Chilonzor» deb qidirgan odam esa Instagramga emas, xarita va saytlarga tushadi. Sayt Instagram o'rnini bosmaydi: profildagi havola mijozni yozilish sahifasiga olib boradi."
       },
       {
-       "q": "Saytda onlayn navbatga yozilish imkoniyati bo'ladimi?",
-       "a": "Ha, onlayn navbatga yozilish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Mijoz saytda bo'sh vaqtni o'zi ko'rib yozila oladimi?",
+       "a": "Ha, lekin bu vizitka saytdan kattaroq ish. Oddiy variantda mijoz qulay vaqtni yuboradi va administrator tasdiqlaydi. Bo'sh soatlarni real vaqtda ko'rsatadigan taqvim ustalar jadvaliga bog'lanadi, alohida ishlab chiqiladi va kelishuv asosida baholanadi. Unga administrator yozilishlarga ulgurmay qolganda o'tgan ma'qul."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt uchun bizdan nima kerak bo'ladi?",
+       "a": "Narxlar ro'yxati, har bir ustaning surati va ish kunlari, har bir soch turmagi bo'yicha bir nechta sifatli surat, aniq manzil va mo'ljal kerak bo'ladi. Suratlar bir xil yorug'likda olingan bo'lsa, sayt tartibli ko'rinadi. Matnlar odatda o'zbek va rus tillarida tayyorlanadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Yakuniy fikrlar"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Foydali havolalar",
+     "items": [
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Telegram botlar",
+       "href": "/uz/xizmatlar/telegram-botlar"
+      },
+      {
+       "label": "Loyihalarimiz",
+       "href": "/uz/loyihalar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Barbershop uchun sayt",
-    "Barbershop sayt yasash",
-    "Barbershop veb-sayt",
-    "barbershop Toshkent",
-    "Barbershop SEO"
+    "barbershop uchun sayt",
+    "barbershop sayti narxi",
+    "barbershop onlayn yozilish",
+    "sartaroshxona uchun sayt yaratish",
+    "barbershop vizitka sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт барбершопу? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт барбершопу? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт барбершопу? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт барбершопу? Доверие клиентов, онлайн-запись, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем барбершопу сайт?",
+   "excerpt": "Клиент барбершопа выбирает по мастеру, цене и свободному времени. Разбираем страницу за страницей, что должно быть на сайте и сколько это стоит.",
+   "metaTitle": "Зачем барбершопу сайт",
+   "metaDescription": "Сайт барбершопа: цены на услуги, мастера и их работы, онлайн-запись, адрес на карте. Сайт-визитка — от 4 млн сум, готов за 1–2 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт барбершопу? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Барбершоп» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «барбершоп Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт барбершопу и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем барбершопу сайт",
+   "lead": "В пятницу вечером все кресла заняты, а администратор не успевает отвечать в директе на «есть окно завтра в семь?». Во вторник утром зал пустой. Клиент выбирает барбершоп по мастеру, цене и близости к дому, а записаться хочет за минуту. Ниже — что должно быть на каждой странице сайта барбершопа и зачем.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Сайт нужен барбершопу, чтобы без администратора отвечать на вопросы, которые клиент задаёт перед записью: сколько стоит стрижка, как работает конкретный мастер, когда есть свободное время, где находится салон и до которого часа он работает. Салону с одним филиалом подходит [сайт-визитка для барбершопа](/ru/uslugi/sayt-vizitka): услуги и цены, мастера и их работы, кнопка «Записаться», карта и часы работы собраны на одном компактном сайте. В Innosoft Systems сайт-визитка стоит от 4 млн сум и готов за 1–2 недели. Если филиалов несколько или каждому мастеру и услуге нужна отдельная страница, уместен корпоративный сайт от 8 млн сум. Онлайн-календарь со свободными окнами и Telegram-бот оцениваются отдельно, по договорённости."
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Главная страница: адрес, цена и кнопка «Записаться» на первом экране"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Барбершоп» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
+     "text": "Клиент открывает сайт с телефона, часто — перейдя из вашей карточки на карте. На первом экране он должен увидеть четыре вещи: где находится барбершоп (район и ориентир), до которого часа он сегодня работает, сколько стоит обычная стрижка и кнопку «Записаться». Тяжёлое видео зала здесь не к месту: на мобильном интернете клиент уйдёт раньше, чем страница откроется. Хватит одного хорошего фото зала и мастеров. Кнопка записи должна оставаться на экране и при прокрутке."
+    },
+    {
+     "k": "h2",
+     "text": "Услуги и цены: стрижка, борода и уровень мастера"
+    },
+    {
+     "k": "p",
+     "text": "Эта страница закрывает вопрос «сколько?». Каждая услуга идёт отдельной строкой: стрижка, оформление бороды, стрижка с бородой, детская стрижка, бритьё опасной бритвой, камуфляж седины. Рядом — цена и длительность. Если цена зависит от уровня мастера, разнесите её по столбцам: барбер, старший барбер, топ-барбер. Одной пометки «от» мало: клиент не хочет услышать на кассе неожиданную сумму."
+    },
+    {
+     "k": "h2",
+     "text": "Страница мастеров: клиент выбирает не барбершоп, а мастера"
+    },
+    {
+     "k": "p",
+     "text": "Клиент идёт не в салон, а к мастеру. Дайте каждому отдельный блок: фото, уровень, сильная сторона (фейд, классика, борода), рабочие дни и несколько его собственных работ. Рядом — кнопка «Записаться к этому мастеру». Владельцу эта страница тоже полезна: клиент записывается через ваш сайт, а не через личный Instagram мастера, и его контакт остаётся в базе барбершопа. Уволившегося мастера убирайте со страницы в тот же день."
+    },
+    {
+     "k": "h2",
+     "text": "Онлайн-запись: услуга, мастер, день и время"
+    },
+    {
+     "k": "p",
+     "text": "Запись состоит из четырёх шагов: услуга, мастер, день, время. Регистрация и пароли не нужны — достаточно имени и телефона. На сайте-визитке самое простое решение — форма заявки: клиент отправляет удобное время, администратор подтверждает. Следующий шаг — [Telegram-бот для записи](/ru/uslugi/telegram-boty): он принимает заявку, сообщает администратору и напоминает клиенту о визите. Онлайн-оплата барбершопу не обязательна; Payme, Click или Uzum нужны для продажи подарочных сертификатов или предоплаты за самые загруженные часы. Корзина, доставка и связка с 1С здесь лишние."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+     "label": "Совет",
+     "text": "Добавьте в напоминание кнопки переноса и отмены записи. Если клиент предупредит заранее, вы успеете записать на освободившееся время другого человека."
     },
     {
      "k": "h2",
-     "text": "Онлайн-запись — удобство для клиента"
+     "text": "Галерея работ: фото, снятые в вашем кресле"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «онлайн-запись» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Галерея не повторяет Instagram, а наводит в нём порядок. Сгруппируйте фото по типам стрижек: фейд, кроп, классика, борода. Тогда клиент сможет показать мастеру: «вот так». Выкладывайте только работы, сделанные в вашем кресле. Картинка из интернета выдаст себя на первом же визите: клиент ждёт такого же результата, как на фото. Под каждым снимком укажите имя мастера и дайте ссылку на его блок на странице мастеров."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «барбершоп Ташкент»"
+     "text": "Контакты и карты: клиент ищет «барбершоп рядом»"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «барбершоп Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Барбершоп чаще всего ищут по месту: «барбершоп Юнусабад», «мужская стрижка Чиланзар цена», «барбершоп рядом». По таким запросам Google обычно сначала показывает карту, поэтому адрес, телефон и часы работы на сайте должны точно совпадать с карточками в Google Maps, Яндекс Картах и 2GIS. На странице контактов разместите карту, ориентир, фразу о парковке и кнопку маршрута. Instagram продолжит показывать работы, но ссылка в профиле пусть ведёт на страницу записи на сайте."
     },
     {
      "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Онлайн-запись», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Барбершоп», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, онлайн-запись, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "Практическая польза для предпринимателя"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+     "text": "Сколько стоит сайт барбершопа"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+       "t": "Сайт-визитка — от 4 млн сум, 1–2 недели",
+       "d": "Для одного филиала: цены, мастера, галерея, форма заявки и карта."
       },
       {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+       "t": "Корпоративный сайт — от 8 млн сум, 2–3 недели",
+       "d": "Несколько филиалов, отдельная страница для каждого мастера и услуги."
       },
       {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+       "t": "Корпоративный сайт с панелью управления — от 18 млн сум",
+       "d": "Цены, мастеров и фото вы меняете сами."
       },
       {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+       "t": "Онлайн-календарь и Telegram-бот — по договорённости",
+       "d": "Свободные окна видны в реальном времени, напоминания уходят автоматически."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Для большинства барбершопов правильный старт — сайт-визитка: он быстро запускается и отвечает на главные вопросы. К варианту крупнее переходят, когда записей становится больше, чем успевает обработать администратор. Остальные типы сайтов есть в [прайс-листе на разработку сайтов](/ru/tseny). Консультация бесплатная, а конкретное предложение Innosoft Systems даёт в течение дня."
+    },
+    {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Ошибки, которые повторяются на сайтах барбершопов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, онлайн-запись или автоматизация"
+       "t": "Кнопка «Записаться» ведёт в директ Instagram",
+       "d": "Клиенту снова приходится писать и ждать ответа."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Уволившийся мастер всё ещё на сайте",
+       "d": "Клиент приходит именно к нему и разочаровывается."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «онлайн-запись»"
+       "t": "Цены не указаны",
+       "d": "Фраза «цену уточняйте у администратора» отправляет клиента в барбершоп, где цены есть."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Из чего складывается цена: внутренняя кухня"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Техническая сторона: что выбираем и почему"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Сайт только на одном языке",
+       "d": "Одни клиенты вашего района читают по-узбекски, другие — по-русски."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Подход Innosoft Systems"
+     "text": "Сайт не стрижёт: чего от него не стоит ждать барбершопу"
     },
     {
      "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Что вы получаете с Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Популярные вопросы"
+     "text": "Если мастера часто меняются или качество работы неровное, сайт приведёт клиента один раз, и он не вернётся. Очередь в выходные сайт тоже не уберёт: кресел столько же, он лишь показывает свободные часы и помогает распределить загрузку ровнее. Если расписание вашего небольшого барбершопа у дома заполнено постоянными клиентами, не спешите: сначала правильно заполните карточки на картах, а к сайту вернитесь, когда появится второй мастер или второй филиал."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт барбершопу?",
-       "a": "Цена зависит от числа страниц, функции «онлайн-запись» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для барбершопа?",
+       "a": "Сайт-визитка для барбершопа с одним филиалом в Innosoft Systems стоит от 4 млн сум и готов за 1–2 недели. В него входят цены, мастера, галерея, форма заявки и карта. Корпоративный сайт для нескольких филиалов — от 8 млн сум, а его вариант с панелью управления — от 18 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «барбершоп Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Instagram у нас работает хорошо — зачем сайт?",
+       "a": "Instagram показывает ваши работы, но не даёт в одном месте таблицу цен, рабочие дни мастеров и форму записи. А человек, который ищет «барбершоп Чиланзар», попадает не в Instagram, а на карту и сайты. Сайт не заменяет Instagram: ссылка в профиле ведёт клиента на страницу записи."
       },
       {
-       "q": "Будет ли на сайте «онлайн-запись»?",
-       "a": "Да, мы подключим «онлайн-запись» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Сможет ли клиент сам увидеть свободное время и записаться?",
+       "a": "Да, но это работа крупнее сайта-визитки. В простом варианте клиент отправляет удобное время, а администратор подтверждает. Календарь, который показывает свободные окна в реальном времени, связывается с расписанием мастеров, разрабатывается отдельно и оценивается по договорённости. Переходить на него стоит, когда администратор перестаёт успевать."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Что нужно от нас для сайта?",
+       "a": "Нужны прайс-лист, фото и рабочие дни каждого мастера, несколько качественных снимков по каждому типу стрижки, точный адрес и ориентир. Если фото сняты при одинаковом свете, сайт выглядит аккуратно. Тексты обычно готовят на узбекском и русском языках."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Итоги"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
-    },
-    {
-     "k": "p",
-     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «цифровизация бизнеса» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
+     "k": "links",
+     "h": "Полезные ссылки",
+     "items": [
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Telegram-боты",
+       "href": "/ru/uslugi/telegram-boty"
+      },
+      {
+       "label": "Наши проекты",
+       "href": "/ru/proekty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт барбершопу",
-    "создание сайта барбершопу",
-    "Барбершоп сайт",
-    "барбершоп Ташкент",
-    "SEO барбершопу"
+    "сайт для барбершопа",
+    "сайт барбершопа цена",
+    "онлайн-запись в барбершоп на сайте",
+    "создание сайта барбершопа Ташкент",
+    "сайт-визитка для барбершопа"
    ]
   },
   "en": {
    "title": "Why does a barbershop need a website?",
-   "excerpt": "Why does a barbershop need a website? Customer trust, online appointment booking, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a barbershop need a website?",
-   "metaDescription": "Why does a barbershop need a website? Customer trust, online appointment booking, customers from Google and process automation — what a website gives your…",
+   "excerpt": "A barbershop client chooses by barber, price and free time slot. We go page by page through what the site must contain and what it costs.",
+   "metaTitle": "Why a barbershop needs a website",
+   "metaDescription": "A barbershop website: service prices, barbers and their work, online booking, address on the map. Business-card site from 4 million UZS, 1–2 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a barbershop need a website?",
-   "lead": "Owners of a barbershop often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"barbershop Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a barbershop and why it is essential today.",
+   "coverAlt": "Article cover: Why does a barbershop need a website",
+   "lead": "On Friday evening every chair is taken and the administrator cannot keep up with messages asking \"any slot tomorrow at seven?\". On Tuesday morning the shop is empty. A client picks a barbershop by barber, price and distance from home, and wants to book in a minute. Here is what each page of a barbershop site should hold, and why.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A barbershop needs a website to answer, without an administrator, what a client asks before booking: what a haircut costs, how a particular barber works, when there is a free slot, where the shop is and how late it is open. For a single-location shop the right format is [a business-card site for a barbershop](/en/services/business-card-websites): services and prices, barbers and their work, a \"Book\" button, a map and opening hours on one compact site. At Innosoft Systems it starts from 4 million UZS and takes 1–2 weeks. With several locations, or when every barber and service needs its own page, a corporate site from 8 million UZS makes sense. An online calendar with free slots and a Telegram bot are priced individually."
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "Home page: address, price and the \"Book\" button on the first screen"
     },
     {
      "k": "p",
-     "text": "Before choosing a barbershop, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
+     "text": "Clients open the site on a phone, often from your map listing. The first screen must show four things: where the shop is (district and landmark), how late it is open today, the price of a regular haircut and a \"Book\" button. A heavy video of the interior does not belong here: on mobile internet the client leaves before it loads. One good photo of the interior and the barbers is enough. Keep the button on screen as the page scrolls."
+    },
+    {
+     "k": "h2",
+     "text": "Services and prices: haircut, beard and barber level"
+    },
+    {
+     "k": "p",
+     "text": "This page settles the \"how much?\" question. Each service gets its own line: haircut, beard trim, haircut with beard, kids' haircut, straight-razor shave, grey blending, with price and duration next to it. If the price depends on the barber's level, split it into columns: barber, senior barber, top barber. A bare \"from\" is not enough: nobody wants a surprise at the till."
+    },
+    {
+     "k": "h2",
+     "text": "The barbers page: clients choose a barber, not a shop"
+    },
+    {
+     "k": "p",
+     "text": "People come to a barber, not to a salon. Give each one a block: photo, level, strong suit (fades, classic cuts, beards), working days and several examples of his own work, plus a \"Book this barber\" button. The owner benefits too: the client books through your site, not the barber's personal Instagram, so the contact stays in the shop's database. When a barber leaves, remove him from the site the same day."
+    },
+    {
+     "k": "h2",
+     "text": "Online booking: service, barber, day and time"
+    },
+    {
+     "k": "p",
+     "text": "Booking takes four steps: service, barber, day, time. No registration or passwords: a name and phone number are enough. On a business-card site the simplest solution is a request form: the client sends a convenient time and the administrator confirms. The next step is [a Telegram bot for bookings](/en/services/telegram-bots): it takes the request, alerts the administrator and reminds the client before the visit. Online payment is optional; Payme, Click and Uzum are for gift certificates or prepaying for peak hours. A cart, delivery and 1C integration are unnecessary here."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+     "label": "Tip",
+     "text": "Put reschedule and cancel buttons in the reminder. If a client warns you in advance, you have time to give the slot to someone else."
     },
     {
      "k": "h2",
-     "text": "Online appointment booking — convenience for the client"
+     "text": "Gallery: photos taken in your own chair"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"online appointment booking\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The gallery does not copy Instagram; it puts it in order. Group photos by cut: fade, crop, classic, beard, so a client can show the barber \"like this\". Post only work done in your chair. A picture from the internet gives itself away on the first visit: the client expects the result in the photo. Under each picture name the barber and link to his block."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"barbershop Tashkent\""
+     "text": "Contact details and maps: clients search for a \"barbershop near me\""
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"barbershop Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Barbershops are mostly searched for by location: \"barbershop Chilonzor\", \"muzhskaya strizhka Yunusabad tsena\" (men's haircut price, Yunusabad), \"barbershop near me\". For such queries Google usually shows the map first, so the address, phone and hours on the site must exactly match your listings on Google Maps, Yandex Maps and 2GIS. The contact page needs a map, a landmark, a line about parking and a directions button. Instagram keeps showing your work, but its profile link should lead to the booking page."
     },
     {
      "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Online appointment booking, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a barbershop that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, online appointment booking, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "The practical payoff for a business owner"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+     "text": "What a barbershop website costs"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+       "t": "Business-card site — from 4 million UZS, 1–2 weeks",
+       "d": "One location: prices, barbers, gallery, request form and map."
       },
       {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+       "t": "Corporate site — from 8 million UZS, 2–3 weeks",
+       "d": "Several locations, a page for each barber and service."
       },
       {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+       "t": "Corporate site with admin panel — from 18 million UZS",
+       "d": "You change prices, barbers and photos yourself."
       },
       {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+       "t": "Online calendar and Telegram bot — priced individually",
+       "d": "Free slots show in real time and reminders go out automatically."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "For most barbershops the right start is a business-card site: it launches fast and answers the main questions. Move up when bookings outgrow what the administrator can handle. Other site types are in [the website development price list](/en/pricing). The consultation is free, and Innosoft Systems sends a concrete offer within a day."
+    },
+    {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Recurring mistakes on barbershop websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, online appointment booking or automation"
+       "t": "The \"Book\" button opens Instagram direct messages",
+       "d": "The client has to write again and wait for a reply."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "A barber who left is still on the site",
+       "d": "A client comes for him and leaves disappointed."
       },
       {
-       "t": "Add online appointment booking on the website or in a Telegram bot"
+       "t": "No prices",
+       "d": "\"Ask the administrator\" sends the client to a shop that shows them."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "How the price is formed: behind the scenes"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "The technical side: what we choose and why"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "One language only",
+       "d": "Some clients in your district read Uzbek, others Russian."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "The Innosoft Systems approach"
+     "text": "A site does not cut hair: its limits for a barbershop"
     },
     {
      "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What you get with Innosoft Systems"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Common questions"
+     "text": "If barbers change often or quality is uneven, a site brings a client once and he does not return. Nor will it remove the weekend queue: the chairs are the same; it only shows free hours and helps spread the load. If your small neighbourhood shop is full of regulars, do not hurry: fill in the map listings properly first and return to the site when a second barber or location appears."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How much does a website for a barbershop cost?",
-       "a": "The price depends on the number of pages, the \"online appointment booking\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "q": "How much does a barbershop website cost?",
+       "a": "A business-card site for a single-location barbershop starts from 4 million UZS at Innosoft Systems and takes 1–2 weeks. It includes prices, barbers, a gallery, a request form and a map. A corporate site for several locations starts from 8 million UZS, and from 18 million UZS with an admin panel."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"barbershop Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Our Instagram works well. Why do we need a site?",
+       "a": "Instagram shows your work, but it does not put a price table, the barbers' working days and a booking form in one place. And someone searching \"barbershop Chilonzor\" lands on the map and on websites, not on Instagram. A site does not replace Instagram: the profile link takes the client to the booking page."
       },
       {
-       "q": "Will the site have online appointment booking?",
-       "a": "Yes, we add online appointment booking on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Can clients see free slots and book by themselves?",
+       "a": "Yes, but that is a bigger job than a business-card site. In the simple version the client sends a convenient time and the administrator confirms. A real-time calendar of free slots is tied to the barbers' schedule, developed separately and priced individually. Switch when the administrator can no longer keep up."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "What do you need from us for the site?",
+       "a": "A price list, a photo and working days for each barber, several good pictures of each type of cut, the exact address and a landmark. Photos shot in the same light make the site look tidy. Texts are usually prepared in Uzbek and Russian."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Final thoughts"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful links",
+     "items": [
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Telegram bots",
+       "href": "/en/services/telegram-bots"
+      },
+      {
+       "label": "Our projects",
+       "href": "/en/projects"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a barbershop",
     "barbershop website",
-    "barbershop Tashkent",
-    "barbershop SEO",
-    "barbershop online"
+    "website for a barbershop",
+    "barbershop online booking",
+    "barbershop website cost",
+    "barber shop website Tashkent"
    ]
   }
  }

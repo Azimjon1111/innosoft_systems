@@ -6,7 +6,8 @@
   "en": "why-building-materials-store-needs-a-website"
  },
  "date": "2026-04-22",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,870 +17,573 @@
  ],
  "content": {
   "uz": {
-   "title": "Qurilish mollari do'koni biznesiga nega veb-sayt kerak?",
-   "excerpt": "Qurilish mollari do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog, narx va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Qurilish mollari do'koni biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Qurilish mollari do'koni uchun veb-sayt nega zarur? Mijoz ishonchi, katalog, narx va yetkazib berish, Google'dan mijozlar va jarayonlarni avtomatlashtirish …",
+   "title": "Qurilish mollari do'koniga nega veb-sayt kerak?",
+   "excerpt": "Qurilish mollari do'koni pulni qayerda yo'qotadi va sayt har bir nuqtada nimani o'zgartiradi: narx so'rab qilingan qo'ng'iroqlar, o'rtacha chek, ustalar, yetkazib berish.",
+   "metaTitle": "Qurilish mollari do'koniga nega veb-sayt kerak?",
+   "metaDescription": "Qurilish mollari do'koni uchun sayt hisobi: javobsiz qo'ng'iroqlar, o'rtacha chek, doimiy ustalar, yetkazib berish. Internet-do'kon 15 mln so'mdan, 3–4 hafta.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Qurilish mollari do'koni biznesiga nega veb-sayt kerak?",
-   "lead": "Qurilish mollari do'koni egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"qurilish mollari\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Qurilish mollari do'koni biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Qurilish mollari do'koniga nega veb-sayt kerak",
+   "lead": "Ertalab soat sakkizda do'koningizda uch ish bir vaqtda bo'ladi. Prorab armatura yuklayapti, telefon «sement qanchadan?» degan savol bilan jiringlayapti, sotuvchi esa xaridorga gipsokartonga nechta profil kerakligini hisoblab beryapti. Telefonni hech kim ko'tarmaydi. Qo'ng'iroq qilgan odam keyingi do'konning raqamini teradi. Bu kuniga bir necha marta takrorlanadi, lekin kassada ko'rinmaydi: bo'lmagan savdo hech qayerga yozilmaydi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, biznesni raqamlashtirish bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Qurilish mollari do'koniga sayt narx va qoldiq haqidagi savollarga sotuvchi o'rniga javob berish, buyurtmani to'liqroq yig'ish va doimiy ustalarni ushlab qolish uchun kerak. Xaridor saytda bugungi narxni va tovar bor-yo'qligini ko'radi, kalkulyatorda kerakli miqdorni hisoblaydi va manzili bilan buyurtma qoldiradi. Sotuvchi tayyor ro'yxatni oladi. Bunga katalogi, savati va yetkazib berish hisobi bor sayt — [qurilish mollari uchun internet-do'kon](/uz/xizmatlar/internet-dukonlar) mos keladi. Innosoft Systems studiyasida u 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. 1C bilan narx va qoldiqlar almashinuvi, ulgurji narxlar va ustalar uchun shaxsiy kabinet kerak bo'lsa, kengaytirilgan variant 30 mln so'mdan. Quyida pul qayerda yo'qolishi va sayt uni qanday qaytarishi ko'rsatilgan — o'z raqamlaringiz bilan hisoblab ko'ring."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "«Sement qanchadan?» qo'ng'iroqlari: javobsiz qolgan savdoning hisobi"
+    },
+    {
+     "k": "p",
+     "text": "Qurilish mollarining narxi tez-tez o'zgaradi, shuning uchun odamlar kelishdan oldin qo'ng'iroq qiladi. Qo'ng'iroqlarning ko'pi ertalab, do'kon eng band paytda tushadi. Javob berilmagan har bir qo'ng'iroq — boshqa do'konga ketgan xaridor."
+    },
+    {
+     "k": "p",
+     "text": "O'zingiz hisoblang: bir kunda javobsiz qolgan qo'ng'iroqlar sonini ulardan xarid qilishi mumkin bo'lganlar ulushiga va o'rtacha chekka ko'paytiring. Birinchi raqamni telefoningizdagi o'tkazib yuborilgan qo'ng'iroqlar ro'yxati beradi. Saytda bugungi narx va qoldiq ko'rinib tursa, bunday savollarning katta qismi telefongacha yetib kelmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "O'rtacha chek: kalkulyator va yo'ldosh tovarlar"
+    },
+    {
+     "k": "p",
+     "text": "Xaridor sement uchun keladi, gruntovka, setka va mayoqlarni esa unutadi — ularni keyin yo'l ustidagi boshqa do'kondan oladi. Saytda tovar kartochkasi yonida unga qo'shib olinadigan narsalar chiqadi: gipsokartonga profil, shurup va lenta, plitkaga yelim va chok aralashmasi."
+    },
+    {
+     "k": "p",
+     "text": "Kalkulyator ham shu ishni qiladi. Xaridor devor maydonini kiritadi, sayt esa nechta gazoblok va necha qop yelim kerakligini hisoblaydi. Hisob formulasi: oylik buyurtmalar soni × har bir buyurtmaga qo'shilgan tovarlar summasi × sizning ustamangiz."
+    },
+    {
+     "k": "h2",
+     "text": "Ustalar va prorablar: bitta doimiy xaridor qancha olib keladi"
+    },
+    {
+     "k": "p",
+     "text": "Do'konning asosiy puli bir martalik xaridordan emas, yil bo'yi obyektdan obyektga o'tib, har safar sizdan xarid qiladigan usta va prorablardan keladi. Ularni narxdan tashqari qulaylik ushlab turadi: oldingi buyurtmani bir bosishda takrorlash, o'z narx darajasini ko'rish, buyurtmalar tarixini mijoziga hisobot uchun yuklab olish."
+    },
+    {
+     "k": "p",
+     "text": "Bularni saytdagi shaxsiy kabinet beradi. [Narx o'zgarishini xabar qiladigan Telegram-bot](/uz/xizmatlar/telegram-botlar) esa ustani har hafta do'koningizga qaytaradi; botning narxi kelishuv asosida. Hisob: doimiy ustalar soni × ularning oylik buyurtmalari × o'rtacha chek. Bitta ustani yo'qotish qanchaga tushishi shu yerdan ko'rinadi."
+    },
+    {
+     "k": "h2",
+     "text": "Yetkazib berish: yarim bo'sh mashina va «bepul» reyslar"
+    },
+    {
+     "k": "p",
+     "text": "Og'ir yukni yetkazib berish — alohida xarajat. Telefonda qabul qilingan buyurtmada manzil chala yoziladi, vazn hisoblanmaydi, mashina esa yarim bo'sh ketadi yoki ikki marta qatnaydi. «Bepul yetkazamiz» degan va'da kichik buyurtmada foydani yeb qo'yadi."
+    },
+    {
+     "k": "p",
+     "text": "Saytda yetkazish narxi hudud va vaznga qarab avtomatik hisoblanadi, xaridor esa vaqt oralig'ini tanlaydi. Dispetcher bir yo'nalishdagi buyurtmalarni bitta reysga yig'adi. Hisob: oylik reyslar soni × bitta reysning tannarxi; natijani mashinalar to'liq yuklangandagi holat bilan solishtiring."
+    },
+    {
+     "k": "h2",
+     "text": "Xaridor sizni qanday qidiradi: «gazoblok narxi» so'rovidan xaritagacha"
+    },
+    {
+     "k": "p",
+     "text": "Qurilish mollarini odamlar tovar nomi va narxi bilan qidiradi: «sement narxi bugun», «gazoblok narxi Toshkent», «armatura narxi», «gipsokarton optom». Shuning uchun har bir toifaning va har bir xaridorgir tovarning o'z sahifasi, unda esa haqiqiy narx bo'lishi kerak. Do'kon va omboringizni Google Maps, Yandex Maps va 2GISga qo'shing: o'z mashinasida keladigan xaridor yo'lni o'sha yerdan topadi."
+    },
+    {
+     "k": "p",
+     "text": "OLX va Telegram kanallaridagi e'lonlar ham ishlaydi, lekin ular bitta tovarni ko'rsatadi. Uzum Market mayda qadoqlangan tovarlarga — asbob, bo'yoq, mahkamlagichlarga mos keladi; sement va g'isht kabi og'ir yuk uchun esa o'z saytingiz va o'z yetkazib berishingiz qulayroq."
+    },
+    {
+     "k": "h2",
+     "text": "1C qoldiqlari, to'lov va CRM: nimani ulash kerak, nimani yo'q"
+    },
+    {
+     "k": "p",
+     "text": "Bu sohadagi eng muhim ulanish — 1C yoki boshqa ombor dasturingiz bilan narx va qoldiqlar almashinuvi. Narxlar haftada bir necha marta o'zgaradigan do'konda saytni qo'lda yangilab ulgurmaysiz, eskirgan narx esa narxsiz saytdan ham yomon. Bu ish [savdo va ombor hisobini avtomatlashtirish](/uz/xizmatlar/biznes-avtomatlashtirish) doirasiga kiradi va loyihaga qarab baholanadi."
+    },
+    {
+     "k": "p",
+     "text": "Payme, Click va Uzum chakana savdo va kichik buyurtmalar uchun kerak. Yirik buyurtmalar uchun odatda yuk qabul qilinganda yoki hisob bo'yicha pul o'tkazmasi bilan to'lanadi, shuning uchun saytda «Hisob so'rash» tugmasi ham bo'lsin. CRM ulgurji bo'lim alohida ishlagan taqdirda o'rinli — u 25 mln so'mdan. Onlayn bron taqvimi va mobil ilova esa bunday do'konga kerak emas."
+    },
+    {
+     "k": "h2",
+     "text": "Qurilish mollari saytlarini nima buzadi"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Eskirgan narx",
+       "d": "Xaridor saytdagi narxni ko'rib keladi, kassada boshqasini eshitadi va qaytib kelmaydi."
       },
       {
-       "t": "Katalog, narx va yetkazib berish — mijoz uchun qulaylik"
+       "t": "O'lchov birligi yozilmagan kartochka",
+       "d": "Narx qop uchunmi, tonna uchunmi yoki dona uchunmi — tushunarsiz."
       },
       {
-       "t": "Google'da \"qurilish mollari\" bo'yicha topilish"
+       "t": "Yetkazish narxi faqat telefonda",
+       "d": "Xaridor yakuniy summani ko'rmaguncha buyurtma bermaydi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Filtrsiz katta katalog",
+       "d": "Minglab tovar ichidan kerakli o'lcham va markani topib bo'lmaydi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Ishlab chiqaruvchining rasmlari",
+       "d": "Hamma do'konda bir xil surat turadi, sizda aynan shu tovar bor-yo'qligi esa noma'lum."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Sayt narxi va uni o'z raqamlaringiz bilan oqlash"
     },
     {
      "k": "p",
-     "text": "Qurilish mollari do'koni xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
-    },
-    {
-     "k": "h2",
-     "text": "Katalog, narx va yetkazib berish — mijoz uchun qulaylik"
+     "text": "Qurilish mollari uchun internet-do'kon Innosoft Systems'da 15 mln so'mdan boshlanadi, muddati 3–4 hafta: katalog, savat, yetkazib berish hisobi, onlayn to'lov. 1C bilan almashinuv, ulgurji narx darajalari va shaxsiy kabinetlar qo'shilsa, kengaytirilgan variant 30 mln so'mdan. Asosan telefon orqali sotadigan va savatga ehtiyoji yo'q do'konga narxlari ko'rsatilgan katalogli korporativ sayt yetadi — 8 mln so'mdan, 2–3 hafta."
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi katalog, narx va yetkazib berish imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Qoplanish muddatini shunday hisoblang: yuqoridagi to'rt nuqta bo'yicha bir oyda qo'shiladigan foydani jamlang va sayt narxini shu summaga bo'ling. Natija sayt necha oyda o'zini oqlashini ko'rsatadi. Do'koningiz uchun aniq taklifni bepul maslahatdan keyin bir kun ichida olasiz."
     },
     {
      "k": "h2",
-     "text": "Google'da \"qurilish mollari\" bo'yicha topilish"
+     "text": "Sayt siz uchun narxni tushirib bermaydi"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"qurilish mollari\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
+     "text": "Qurilish mollarida xaridor narxni so'mma-so'm solishtiradi. Sementingiz bozordagidan qimmat bo'lsa, sayt buni faqat tezroq ko'rsatadi. Sayt narx bilan emas, aniqlik, tezlik va yetkazib berish bilan yutadigan do'konga foyda keltiradi."
     },
     {
      "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Katalog, narx va yetkazib berish, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Qurilish mollari do'koni uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, katalog, narx va yetkazib berish, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Qurilish mollari do'koni biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
-    },
-    {
-     "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, katalog, narx va yetkazib berish yoki avtomatlashtirish"
-      },
-      {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
-      },
-      {
-       "t": "Saytga yoki Telegram botga katalog, narx va yetkazib berish imkoniyatini ulang"
-      },
-      {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "biznesni raqamlashtirish narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Ombor hisobingiz daftarda yuritilsa va narxlarni yangilaydigan odam bo'lmasa, avval hisobni tartibga keltiring. Qurilish bozoridagi kichik rastaga esa hozircha kunlik narxlar e'lon qilinadigan Telegram kanali yetadi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Qurilish mollari do'koni biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, katalog, narx va yetkazib berish va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Qurilish mollari do'koni uchun sayt qancha turadi?",
+       "a": "Katalog, savat, yetkazib berish hisobi va onlayn to'lovi bor internet-do'kon 15 mln so'mdan boshlanadi va 3–4 haftada tayyor bo'ladi. 1C bilan almashinuv va ustalar uchun shaxsiy kabinet qo'shilgan kengaytirilgan variant 30 mln so'mdan. Savatsiz, narxlari ko'rsatilgan katalogli korporativ sayt 8 mln so'mdan."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"qurilish mollari\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Narxlar har hafta o'zgaradi, saytni qanday yangilab turamiz?",
+       "a": "Eng ishonchli yo'l — 1C bilan almashinuv: dasturda narxni o'zgartirsangiz, sayt o'zi yangilanadi. Soddaroq variantda narxlar admin panelga bitta jadval fayli bilan yuklanadi. Ikkala holatda ham narxlarga mas'ul bitta xodim tayinlang. Qo'lda, tovarma-tovar yangilash katta katalogda ish bermaydi."
       },
       {
-       "q": "Saytda katalog, narx va yetkazib berish imkoniyati bo'ladimi?",
-       "a": "Ha, katalog, narx va yetkazib berish imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Narxlarni ochiq yozsak, raqobatchilar ko'rmaydimi?",
+       "a": "Ko'radi, lekin ular narxingizni qo'ng'iroq qilib ham bilib oladi. Narxini yashirgan do'kon raqobatchidan emas, narxlarni taqqoslayotgan xaridordan yashirinadi. Chakana narxni ochiq qoldiring, ulgurji narx darajalarini esa shaxsiy kabinetda, faqat ro'yxatdan o'tgan usta va tashkilotlarga ko'rsating."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      },
-      {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Sement va g'ishtni haqiqatan ham onlayn sotib bo'ladimi?",
+       "a": "Sementni telefon kabi savatga solib, darhol to'lashmaydi. Lekin odamlar saytda tanlaydi, miqdorni hisoblaydi va manzili bilan buyurtma qoldiradi, to'lovni esa yukni qabul qilganda yoki hisob bo'yicha qiladi. Bu yerda sayt vitrina emas, kecha-yu kunduz ishlaydigan buyurtma stoli."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+     "k": "links",
+     "h": "Qurilish mollari do'koni uchun xizmatlar",
+     "items": [
+      {
+       "label": "Internet-do'konlar yaratish",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Savdo sohasi uchun yechimlar",
+       "href": "/uz/sohalar/savdo"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Qurilish mollari do'koni uchun sayt",
-    "Qurilish mollari do'koni sayt yasash",
-    "Qurilish mollari do'koni veb-sayt",
-    "qurilish mollari",
-    "Qurilish mollari do'koni SEO"
+    "qurilish mollari do'koni uchun sayt",
+    "qurilish mollari internet-do'koni",
+    "qurilish mollari sayti yaratish",
+    "narxlari bor qurilish mollari katalogi",
+    "saytni 1C bilan integratsiya qilish"
    ]
   },
   "ru": {
-   "title": "Зачем сайт магазину стройматериалов? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт магазину стройматериалов? Доверие клиентов, каталог, цены и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт магазину стройматериалов? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт магазину стройматериалов? Доверие клиентов, каталог, цены и доставка, клиенты из Google и автоматизация процессов — что сайт даёт вашему…",
+   "title": "Зачем магазину стройматериалов сайт?",
+   "excerpt": "Где магазин стройматериалов теряет деньги и что сайт меняет в каждой точке: звонки с вопросом о цене, средний чек, постоянные мастера, доставка.",
+   "metaTitle": "Зачем магазину стройматериалов сайт?",
+   "metaDescription": "Расчёт для магазина стройматериалов: пропущенные звонки, средний чек, постоянные мастера, доставка. Интернет-магазин от 15 млн сум, срок 3–4 недели.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт магазину стройматериалов? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Магазин стройматериалов» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «стройматериалы Ташкент» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт магазину стройматериалов и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем магазину стройматериалов сайт",
+   "lead": "В восемь утра в вашем магазине происходят три вещи сразу. Прораб грузит арматуру, телефон звонит с вопросом «почём цемент?», а продавец считает покупателю, сколько профиля нужно на гипсокартон. Трубку никто не берёт. Звонивший набирает следующий магазин. Так повторяется несколько раз в день, но в кассе этого не видно: несостоявшаяся продажа нигде не записывается.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «цифровизация бизнеса» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Сайт нужен магазину стройматериалов, чтобы отвечать на вопросы о цене и наличии вместо продавца, собирать заказ полнее и удерживать постоянных мастеров. Покупатель видит на сайте сегодняшнюю цену и наличие, считает нужное количество в калькуляторе и оставляет заказ с адресом. Продавец получает готовый список. Для этого подходит сайт с каталогом, корзиной и расчётом доставки — [интернет-магазин стройматериалов](/ru/uslugi/internet-magazini). В студии Innosoft Systems он стоит от 15 млн сум и готов за 3–4 недели. Если нужны обмен ценами и остатками с 1С, оптовые цены и личный кабинет для мастеров, расширенная версия стоит от 30 млн сум. Ниже показано, где теряются деньги и как сайт их возвращает, — посчитайте на своих цифрах."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Звонки «почём цемент?»: во что обходится каждый пропущенный"
+    },
+    {
+     "k": "p",
+     "text": "Цены на стройматериалы меняются часто, поэтому люди звонят, прежде чем ехать. Большинство звонков приходится на утро, когда магазин загружен сильнее всего. Каждый звонок без ответа — покупатель, который ушёл в другой магазин."
+    },
+    {
+     "k": "p",
+     "text": "Посчитайте сами: число пропущенных за день звонков умножьте на долю тех, кто мог бы купить, и на средний чек. Первую цифру даст список пропущенных вызовов в вашем телефоне. Когда на сайте видны сегодняшняя цена и остаток, значительная часть таких вопросов до телефона просто не доходит."
+    },
+    {
+     "k": "h2",
+     "text": "Средний чек: калькулятор и сопутствующие товары"
+    },
+    {
+     "k": "p",
+     "text": "Покупатель приезжает за цементом, а про грунтовку, сетку и маяки забывает — и потом берёт их в другом магазине по дороге. На сайте рядом с карточкой товара показано то, что к нему понадобится: к гипсокартону — профиль, саморезы и лента, к плитке — клей и затирка."
+    },
+    {
+     "k": "p",
+     "text": "Ту же работу делает калькулятор. Покупатель вводит площадь стены, а сайт считает, сколько нужно газоблоков и мешков клея. Формула расчёта: число заказов в месяц × сумма товаров, добавленных к каждому заказу, × ваша наценка."
+    },
+    {
+     "k": "h2",
+     "text": "Мастера и прорабы: сколько приносит один постоянный покупатель"
+    },
+    {
+     "k": "p",
+     "text": "Основные деньги магазину приносит не разовый покупатель, а мастера и прорабы, которые весь год переходят с объекта на объект и каждый раз закупаются у вас. Кроме цены, их удерживает удобство: повторить прошлый заказ одним нажатием, видеть свой уровень цен, выгрузить историю заказов для отчёта перед клиентом."
+    },
+    {
+     "k": "p",
+     "text": "Всё это даёт личный кабинет на сайте. А [Telegram-бот с уведомлениями об изменении цен](/ru/uslugi/telegram-boty) каждую неделю возвращает мастера в ваш магазин; цена бота — по договорённости. Расчёт: число постоянных мастеров × их заказы в месяц × средний чек. Отсюда видно, во что обходится потеря одного мастера."
+    },
+    {
+     "k": "h2",
+     "text": "Доставка: полупустая машина и «бесплатные» рейсы"
+    },
+    {
+     "k": "p",
+     "text": "Доставка тяжёлого груза — отдельная статья расходов. В заказе, принятом по телефону, адрес записан неполно, вес не посчитан, и машина уходит полупустой или делает два рейса. А обещание «доставим бесплатно» на небольшом заказе съедает прибыль."
+    },
+    {
+     "k": "p",
+     "text": "На сайте стоимость доставки считается автоматически по зоне и весу, а покупатель выбирает интервал времени. Диспетчер собирает заказы одного направления в один рейс. Расчёт: число рейсов в месяц × себестоимость одного рейса; сравните результат с тем, что получится при полной загрузке машин."
+    },
+    {
+     "k": "h2",
+     "text": "Как вас ищет покупатель: от запроса «газоблок цена» до карты"
+    },
+    {
+     "k": "p",
+     "text": "Стройматериалы ищут по названию товара и цене: «цемент цена Ташкент», «газоблок с доставкой», «арматура цена за тонну», «гипсокартон оптом». Поэтому у каждой категории и у каждого ходового товара должна быть своя страница с настоящей ценой. Добавьте магазин и склад в Google Maps, Яндекс Карты и 2GIS: покупатель, который едет на своей машине, строит маршрут оттуда."
+    },
+    {
+     "k": "p",
+     "text": "Объявления на OLX и в Telegram-каналах тоже работают, но показывают один товар. Uzum Market подходит для мелкого фасованного товара — инструмента, краски, крепежа; для тяжёлого груза вроде цемента и кирпича удобнее свой сайт и своя доставка."
+    },
+    {
+     "k": "h2",
+     "text": "Остатки из 1С, оплата и CRM: что подключать, а что нет"
+    },
+    {
+     "k": "p",
+     "text": "Главное подключение в этой сфере — обмен ценами и остатками с 1С или другой вашей складской программой. В магазине, где цены меняются несколько раз в неделю, обновлять сайт вручную вы не успеете, а устаревшая цена хуже, чем сайт без цен. Эта работа относится к [автоматизации торгового и складского учёта](/ru/uslugi/avtomatizaciya-biznesa) и оценивается под проект."
+    },
+    {
+     "k": "p",
+     "text": "Payme, Click и Uzum нужны для розницы и небольших заказов. Крупные заказы обычно оплачивают при получении груза или переводом по счёту, поэтому на сайте должна быть и кнопка «Запросить счёт». CRM уместна, когда оптовый отдел работает отдельно, — она стоит от 25 млн сум. А календарь онлайн-записи и мобильное приложение такому магазину не нужны."
+    },
+    {
+     "k": "h2",
+     "text": "Что портит сайты магазинов стройматериалов"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Устаревшая цена",
+       "d": "Покупатель приезжает, рассчитывая на цену с сайта, слышит на кассе другую и больше не возвращается."
       },
       {
-       "t": "Каталог, цены и доставка — удобство для клиента"
+       "t": "Карточка без единицы измерения",
+       "d": "Непонятно, за что указана цена: за мешок, за тонну или за штуку."
       },
       {
-       "t": "Поиск в Google по запросу «стройматериалы Ташкент»"
+       "t": "Стоимость доставки только по телефону",
+       "d": "Покупатель не оформляет заказ, пока не видит итоговую сумму."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Большой каталог без фильтров",
+       "d": "Среди тысяч позиций невозможно найти нужный размер и марку."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Картинки производителя",
+       "d": "Во всех магазинах одни и те же фото, а есть ли у вас именно этот товар — неизвестно."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Цена сайта и как оправдать её своими цифрами"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Магазин стройматериалов» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
-    },
-    {
-     "k": "h2",
-     "text": "Каталог, цены и доставка — удобство для клиента"
+     "text": "Интернет-магазин стройматериалов в Innosoft Systems стоит от 15 млн сум, срок — 3–4 недели: каталог, корзина, расчёт доставки, онлайн-оплата. Если добавить обмен с 1С, уровни оптовых цен и личные кабинеты, расширенная версия стоит от 30 млн сум. Магазину, который продаёт в основном по телефону и обходится без корзины, хватит корпоративного сайта с каталогом и ценами — от 8 млн сум, 2–3 недели."
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «каталог, цены и доставка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Срок окупаемости считайте так: сложите прибыль, которая добавляется за месяц по четырём точкам выше, и разделите цену сайта на эту сумму. Результат — число месяцев, за которое сайт себя оправдает. Расчёт под ваш магазин вы получите в течение дня после бесплатной консультации."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «стройматериалы Ташкент»"
+     "text": "Сайт не снизит цены за вас"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «стройматериалы Ташкент» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
+     "text": "В стройматериалах покупатель сравнивает цены до сума. Если ваш цемент дороже, чем на рынке, сайт лишь покажет это быстрее. Сайт приносит пользу магазину, который выигрывает не ценой, а точностью, скоростью и доставкой."
     },
     {
      "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Каталог, цены и доставка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Магазин стройматериалов», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, каталог, цены и доставка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите цель",
-       "d": "Новые клиенты, каталог, цены и доставка или автоматизация"
-      },
-      {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
-      },
-      {
-       "t": "Подключите на сайте или в Telegram-боте «каталог, цены и доставка»"
-      },
-      {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Если на вопрос о цене «цифровизация бизнеса» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Если складской учёт у вас ведётся в тетради и обновлять цены некому, сначала наведите порядок в учёте. А небольшой точке на строительном рынке пока хватит Telegram-канала с ежедневными ценами."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт магазину стройматериалов?",
-       "a": "Цена зависит от числа страниц, функции «каталог, цены и доставка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для магазина стройматериалов?",
+       "a": "Интернет-магазин с каталогом, корзиной, расчётом доставки и онлайн-оплатой стоит от 15 млн сум и готов за 3–4 недели. Расширенная версия с обменом с 1С и личным кабинетом для мастеров — от 30 млн сум. Корпоративный сайт с каталогом и ценами, но без корзины — от 8 млн сум."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «стройматериалы Ташкент» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "Цены меняются каждую неделю. Как обновлять сайт?",
+       "a": "Самый надёжный способ — обмен с 1С: вы меняете цену в программе, и сайт обновляется сам. В более простом варианте цены загружаются в админ-панель одним файлом-таблицей. В обоих случаях назначьте одного сотрудника, который отвечает за цены. Обновлять вручную, позицию за позицией, в большом каталоге не получится."
       },
       {
-       "q": "Будет ли на сайте «каталог, цены и доставка»?",
-       "a": "Да, мы подключим «каталог, цены и доставка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Если указать цены открыто, их увидят конкуренты?",
+       "a": "Увидят, но ваши цены они узнают и по телефону. Магазин, который скрывает цену, прячется не от конкурента, а от покупателя, который сравнивает. Розничные цены оставьте открытыми, а уровни оптовых цен показывайте в личном кабинете — только зарегистрированным мастерам и организациям."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
-      },
-      {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Разве цемент и кирпич реально продавать онлайн?",
+       "a": "Цемент не кладут в корзину и не оплачивают сразу, как телефон. Но на сайте люди выбирают, считают количество и оставляют заказ с адресом, а платят при получении груза или по счёту. Сайт здесь не витрина, а стол заказов, который работает круглосуточно."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Услуги для магазина стройматериалов",
+     "items": [
+      {
+       "label": "Разработка интернет-магазинов",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Решения для торговли",
+       "href": "/ru/otrasli/torgovlya"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт магазину стройматериалов",
-    "создание сайта магазину стройматериалов",
-    "Магазин стройматериалов сайт",
-    "стройматериалы Ташкент",
-    "SEO магазину стройматериалов"
+    "сайт для магазина стройматериалов",
+    "интернет-магазин стройматериалов",
+    "создать сайт стройматериалов",
+    "каталог стройматериалов с ценами",
+    "интеграция сайта с 1С"
    ]
   },
   "en": {
    "title": "Why does a building materials store need a website?",
-   "excerpt": "Why does a building materials store need a website? Customer trust, catalog, prices and delivery, customers from Google and process automation — what a website gives your business.",
+   "excerpt": "Where a building materials store loses money and what a website changes at each point: price calls, average order value, regular tradespeople and delivery.",
    "metaTitle": "Why does a building materials store need a website?",
-   "metaDescription": "Why does a building materials store need a website? Customer trust, catalog, prices and delivery, customers from Google and process automation — what a website…",
+   "metaDescription": "The numbers for a building materials store: missed calls, average order, regular tradespeople, delivery. Online store from 15 million UZS, 3–4 weeks.",
    "category": "Business & digital",
-   "coverAlt": "Why does a building materials store need a website?",
-   "lead": "Owners of a building materials store often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"building materials Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a building materials store and why it is essential today.",
+   "coverAlt": "Article cover: Why does a building materials store need a website",
+   "lead": "At eight in the morning three things happen in your store at once. A foreman is loading rebar, the phone rings with \"how much is cement?\", and the salesperson is working out how many profiles a customer needs for drywall. Nobody picks up. The caller dials the next store. This repeats several times a day, yet the cash register never shows it: a sale that did not happen is recorded nowhere.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, business digitalization built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "A building materials store needs a website to answer price and stock questions in place of the salesperson, to make each order more complete and to keep regular tradespeople. The buyer sees today's price and availability, works out the quantity in a calculator and places an order with a delivery address. The salesperson receives a finished list. The format that fits is a site with a catalogue, a cart and delivery calculation: an [online store for building materials](/en/services/e-commerce). At Innosoft Systems it starts from 15 million UZS and takes 3–4 weeks. If you need price and stock synchronisation with 1C, wholesale prices and personal accounts for tradespeople, the extended version starts from 30 million UZS. Below you will see where the money leaks and how a site recovers it, so you can run the numbers with your own figures."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "Calls asking the price of cement: what each missed one costs"
+    },
+    {
+     "k": "p",
+     "text": "Building material prices change often, so people call before they drive over. Most calls come in the morning, when the store is at its busiest. Every unanswered call is a buyer who went to another store."
+    },
+    {
+     "k": "p",
+     "text": "Work it out yourself: multiply the number of calls missed in a day by the share of callers who would have bought and by your average order. The missed-calls list on your phone gives the first figure. When today's price and stock are visible on the site, a large part of these questions never reaches the phone."
+    },
+    {
+     "k": "h2",
+     "text": "Average order: a calculator and companion products"
+    },
+    {
+     "k": "p",
+     "text": "A buyer comes for cement and forgets primer, mesh and plaster beads, then picks them up at another store on the way. On the site, the product page shows what goes with the item: profiles, screws and tape for drywall; adhesive and grout for tiles."
+    },
+    {
+     "k": "p",
+     "text": "A calculator does the same job. The buyer enters the wall area and the site works out how many blocks and bags of adhesive are needed. The formula: orders per month × value of items added to each order × your margin."
+    },
+    {
+     "k": "h2",
+     "text": "Tradespeople and foremen: what one regular buyer brings in"
+    },
+    {
+     "k": "p",
+     "text": "The store's main income comes not from one-off buyers but from tradespeople and foremen who move from site to site all year and buy from you each time. Besides price, convenience keeps them: repeating the last order in one tap, seeing their own price tier, downloading the order history to report to their client."
+    },
+    {
+     "k": "p",
+     "text": "A personal account on the site provides all of this. A [Telegram bot with price change alerts](/en/services/telegram-bots) brings the tradesperson back to your store every week; the bot is priced individually. The calculation: number of regular tradespeople × their orders per month × average order. It shows what losing one of them costs."
+    },
+    {
+     "k": "h2",
+     "text": "Delivery: half-empty trucks and \"free\" runs"
+    },
+    {
+     "k": "p",
+     "text": "Delivering heavy goods is a cost of its own. In an order taken by phone the address is incomplete, the weight is not calculated, and the truck leaves half-empty or makes two trips. And a promise of free delivery eats the profit on a small order."
+    },
+    {
+     "k": "p",
+     "text": "On the site the delivery fee is calculated automatically by zone and weight, and the buyer picks a time slot. A dispatcher combines orders going the same way into one run. The calculation: runs per month × cost of one run; compare the result with what you would get if every truck left full."
+    },
+    {
+     "k": "h2",
+     "text": "How buyers look for you: from a block price query to the map"
+    },
+    {
+     "k": "p",
+     "text": "People search for building materials by product name and price: \"sement narxi bugun\" (cement price today), \"gazoblok s dostavkoy\" (aerated blocks with delivery), \"armatura tsena za tonnu\" (rebar price per tonne), \"drywall wholesale Tashkent\". So every category and every popular product needs its own page with a real price. Add the store and warehouse to Google Maps, Yandex Maps and 2GIS: a buyer coming in their own vehicle gets directions there."
+    },
+    {
+     "k": "p",
+     "text": "Ads on OLX and in Telegram channels also work, but they show a single product. Uzum Market suits small packaged goods such as tools, paint and fasteners; for heavy loads like cement and bricks, your own site and your own delivery are more convenient."
+    },
+    {
+     "k": "h2",
+     "text": "1C stock, payment and CRM: what to connect and what to skip"
+    },
+    {
+     "k": "p",
+     "text": "The key integration in this trade is price and stock synchronisation with 1C or whatever warehouse software you use. In a store where prices change several times a week you cannot keep the site current by hand, and an outdated price is worse than a site with no prices. This work falls under [automation of sales and warehouse accounting](/en/services/business-automation) and is priced for each project."
+    },
+    {
+     "k": "p",
+     "text": "Payme, Click and Uzum are needed for retail and small orders. Large orders are usually paid for on receipt of the goods or by bank transfer against an invoice, so the site should also have a \"Request an invoice\" button. A CRM makes sense when the wholesale department works separately; it starts from 25 million UZS. An online booking calendar and a mobile app are not needed for a store like this."
+    },
+    {
+     "k": "h2",
+     "text": "What spoils building materials websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "An outdated price",
+       "d": "The buyer comes in for the price shown on the site, hears another at the till and does not come back."
       },
       {
-       "t": "Catalog, prices and delivery — convenience for the client"
+       "t": "A product page with no unit",
+       "d": "It is unclear whether the price is per bag, per tonne or per piece."
       },
       {
-       "t": "Being found on Google for \"building materials Tashkent\""
+       "t": "Delivery cost by phone only",
+       "d": "Buyers do not place an order until they see the final total."
       },
       {
-       "t": "Process automation"
+       "t": "A large catalogue without filters",
+       "d": "The right size and brand cannot be found among thousands of items."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Manufacturer images",
+       "d": "Every store shows the same picture, and whether you actually stock the item is unknown."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "The price of the site and how to justify it with your own numbers"
     },
     {
      "k": "p",
-     "text": "Before choosing a building materials store, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
-    },
-    {
-     "k": "h2",
-     "text": "Catalog, prices and delivery — convenience for the client"
+     "text": "An online store for building materials starts from 15 million UZS at Innosoft Systems and takes 3–4 weeks: catalogue, cart, delivery calculation, online payment. With 1C synchronisation, wholesale price tiers and personal accounts, the extended version starts from 30 million UZS. A store that sells mainly by phone and can do without a cart is fine with a corporate site with a priced catalogue, from 8 million UZS in 2–3 weeks."
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"catalog, prices and delivery\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "Calculate the payback like this: add up the extra monthly profit from the four points above and divide the price of the site by that sum. The result is the number of months the site needs to pay for itself. You receive a concrete proposal for your store within a day of a free consultation."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"building materials Tashkent\""
+     "text": "A website will not lower prices for you"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"building materials Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
+     "text": "In building materials the buyer compares prices down to the smallest difference. If your cement costs more than at the market, a site only shows that faster. A site helps a store that wins on accuracy, speed and delivery rather than on price."
     },
     {
      "k": "p",
-     "text": "A website doesn't just present — it automates work. Catalog, prices and delivery, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a building materials store that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, catalog, prices and delivery, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
-    },
-    {
-     "k": "h2",
-     "text": "Steps to bring your business online"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the goal",
-       "d": "New customers, catalog, prices and delivery or automation"
-      },
-      {
-       "t": "Create a professional site with the most essential pages"
-      },
-      {
-       "t": "Add catalog, prices and delivery on the website or in a Telegram bot"
-      },
-      {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of business digitalization and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "If your stock records are kept in a notebook and nobody is available to update prices, put the records in order first. And for a small stall at a construction market, a Telegram channel with daily prices is enough for now."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a building materials store cost?",
-       "a": "The price depends on the number of pages, the \"catalog, prices and delivery\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "An online store with a catalogue, cart, delivery calculation and online payment starts from 15 million UZS and takes 3–4 weeks. The extended version with 1C synchronisation and personal accounts for tradespeople starts from 30 million UZS. A corporate site with a priced catalogue but no cart starts from 8 million UZS."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"building materials Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "Prices change every week. How do we keep the site current?",
+       "a": "The most reliable way is synchronisation with 1C: you change the price in the software and the site updates itself. In a simpler setup, prices are uploaded to the admin panel as one spreadsheet file. Either way, make one employee responsible for prices. Updating by hand, item by item, does not work in a large catalogue."
       },
       {
-       "q": "Will the site have catalog, prices and delivery?",
-       "a": "Yes, we add catalog, prices and delivery on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "If we show prices openly, will competitors see them?",
+       "a": "They will, but they can also learn your prices with a phone call. A store that hides its prices hides them not from the competitor but from the buyer who is comparing. Keep retail prices open and show wholesale price tiers in the personal account, only to registered tradespeople and organisations."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      },
-      {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Can cement and bricks really be sold online?",
+       "a": "Nobody drops cement into a cart and pays at once, as they would when buying a phone. But people choose on the site, work out the quantity and place an order with an address, then pay on receipt or against an invoice. Here the site is not a showcase but an order desk that works around the clock."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Services for a building materials store",
+     "items": [
+      {
+       "label": "Online store development",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Solutions for retail",
+       "href": "/en/industries/retail"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a building materials store",
     "building materials store website",
-    "building materials Tashkent",
-    "building materials store SEO",
-    "building materials store online"
+    "online store for building materials",
+    "construction materials catalogue with prices",
+    "building materials website Uzbekistan",
+    "1C integration for an online store"
    ]
   }
  }

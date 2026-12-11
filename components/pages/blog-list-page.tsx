@@ -48,7 +48,7 @@ function matches(post: (typeof BLOG_POSTS)[number], locale: Locale, q: string): 
     c.excerpt,
     c.lead,
     ...c.keywords,
-    ...c.blocks.map((b) => ("text" in b ? b.text : "")),
+    ...c.blocks.map((b) => ("text" in b ? b.text.replace(/\]\([^)]*\)/g, "") : "")),
   ]
     .join(" ")
     .toLowerCase();

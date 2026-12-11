@@ -53,6 +53,7 @@ export async function generateMetadata({
       type: "article",
       locale: OG_LOCALE[locale as Locale],
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
       images: [
         localCover
           ? { url: absUrl(post.cover), width: 1400, height: 875, alt: c.coverAlt }

@@ -6,7 +6,8 @@
   "en": "why-design-studio-needs-a-website"
  },
  "date": "2026-05-23",
- "readingMinutes": 5,
+ "updated": "2026-12-11",
+ "readingMinutes": 7,
  "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "business",
  "services": [
@@ -16,874 +17,543 @@
  ],
  "content": {
   "uz": {
-   "title": "Dizayn studiyasi biznesiga nega veb-sayt kerak?",
-   "excerpt": "Dizayn studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, portfolio va so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga aniq nima beradi.",
-   "metaTitle": "Dizayn studiyasi biznesiga nega veb-sayt kerak?",
-   "metaDescription": "Dizayn studiyasi uchun veb-sayt nega zarur? Mijoz ishonchi, portfolio va so'rov, Google'dan mijozlar va jarayonlarni avtomatlashtirish — sayt biznesingizga…",
+   "title": "Dizayn studiyasiga nega sayt kerak?",
+   "excerpt": "Instagram ishlarni ko'rsatadi, Behance hamkasblarga tanitadi, sayt esa loyihani tushuntiradi va brif qabul qiladi. Dizayn studiyasi uchun uch kanalni solishtiramiz.",
+   "metaTitle": "Dizayn studiyasiga nega sayt kerak?",
+   "metaDescription": "Dizayn studiyasi sayti: keyslar, ish bosqichlari, narx mantig'i va brif shakli. Instagram va Behance bilan taqqoslash. Korporativ sayt 8 mln so'mdan.",
    "category": "Biznes va raqamlashtirish",
-   "coverAlt": "Dizayn studiyasi biznesiga nega veb-sayt kerak?",
-   "lead": "Dizayn studiyasi egalari ko'pincha \"menga ijtimoiy tarmoq yoki tanish-bilish yetarli\" deb o'ylaydi. Lekin bugun mijoz xizmatni tanlashdan oldin uni internetdan — \"dizayn studiya\" kabi so'rovlar bilan qidiradi va sayti yo'q biznesga unchalik ishonmaydi. Ushbu maqolada professional veb-sayt aynan Dizayn studiyasi biznesiga nima berishini va nega u bugun zarurat ekanini ko'rib chiqamiz.",
+   "coverAlt": "Maqola muqovasi: Dizayn studiyasiga nega sayt kerak",
+   "lead": "Interyer yoki brending loyihasini buyurtma qilmoqchi bo'lgan odam studiyani bir kunda tanlamaydi. U ishlaringizni Instagramda ko'radi, tanishlaridan so'raydi, keyin jarayon, muddat va narxni bilmoqchi bo'ladi. Instagram ham, Behance ham bu savollarga to'liq javob bermaydi. Quyida dizayn studiyasi uchun uch kanalni solishtiramiz: ijtimoiy tarmoqlar, portfolio platformalari va o'z saytingiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "Dizayn studiyasiga sayt loyihani chiroyli rasm bilan cheklanmay tushuntirish uchun kerak: vazifa qanday edi, studiya nima qildi, ish qanday bosqichlardan iborat va narx nimadan tashkil topadi. Instagram va Behance ishni ko'rsatadi, lekin mijozning qaror qabul qilishi uchun zarur bo'lgan keys tafsilotlari, xizmatlar tarkibi va brif shaklini bir joyga jamlamaydi. Shuning uchun studiyaga [keyslar bo'limi bor korporativ sayt](/uz/xizmatlar/korporativ-saytlar) mos keladi. Innosoft Systems'da u 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Yangi loyihalarni o'zingiz qo'shib borishingiz uchun boshqaruv panelli variant kerak, u 18 mln so'mdan turadi. Endi ish boshlagan, loyihalari hali sanoqli bo'lgan dizaynerga 4 mln so'mdan boshlanadigan landing yetadi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Mijoz dizayn studiyasini qanday tanlaydi"
+    },
+    {
+     "k": "p",
+     "text": "Dizaynga ko'pincha tavsiya bilan kelishadi, lekin tavsiya olgan odam ham avval studiyani tekshiradi. U nomingizni qidiruvga yozadi yoki umumiy so'rov beradi: «interyer dizayn narxi Toshkent», «kvartira dizayn loyihasi», «logotip va firma uslubi buyurtma». Uslubni u Instagram va Pinterestda baholaydi, ofis manzilini Google Maps yoki Yandex Maps orqali topadi. Qaror esa uchta savolga bog'liq: menikiga o'xshash loyiha qilganmisiz, ish qanday bosqichlardan o'tadi va bu taxminan qancha turadi."
+    },
+    {
+     "k": "h2",
+     "text": "Faqat Instagram va Telegram: nimaga yetadi, nimaga yetmaydi"
+    },
+    {
+     "k": "p",
+     "text": "Instagram — studiyaning ko'rgazmasi: u uslubni bir qarashda ko'rsatadi, ish jarayonidan lavhalar beradi va direkt orqali tez yozish imkonini yaratadi. Telegram kanal doimiy kuzatuvchilarni yangi loyihalardan xabardor qiladi. Ammo lenta xronologik: eng yaxshi loyihangiz bir oyda pastga tushib ketadi. Postga loyihaning to'liq hikoyasi, xizmatlar tarkibi va narx mantig'i sig'maydi. «Interyer dizayn narxi» deb qidirgan odam postga emas, saytlarga tushadi. Har bir yangi mijoz esa direktda o'sha savollarni qaytadan beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Behance, Pinterest va frilans birjalari: kim ko'radi, kim buyurtma beradi"
+    },
+    {
+     "k": "p",
+     "text": "Behance — professional portfolio: uni asosan hamkasblar, ish beruvchilar va chet ellik buyurtmachilar ko'radi. Kvartirasiga interyer buyurtma qilmoqchi bo'lgan mahalliy mijoz u yerda studiya qidirmaydi. Pinterestda mijozlar namunalar yig'adi, lekin rasmlaringiz u yerda ko'pincha nomingizsiz aylanib yuradi. Frilans birjalari va OLXda asosan bir martalik kichik ish uchun ijrochi izlanadi va u narxga qarab tanlanadi. Bu platformalar obro' va ko'rinish uchun foydali, ammo sahifa sizniki emas: uning tuzilishini, tilini va ariza shaklini o'zingiz belgilay olmaysiz."
+    },
+    {
+     "k": "h2",
+     "text": "O'z saytingiz: keys, jarayon va narx bir joyda"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sayt mijoz ishonchini oshiradi"
+       "t": "Keyslar",
+       "d": "Vazifa, obyekt turi yoki maydoni, bajarilgan ish va muddat; vizualizatsiya va tayyor obyekt suratlari alohida belgilanadi."
       },
       {
-       "t": "Portfolio va so'rov — mijoz uchun qulaylik"
+       "t": "Xizmatlar va bosqichlar",
+       "d": "Interyerda: o'lchov, rejalashtirish yechimi, 3D vizualizatsiya, ishchi chizmalar, mualliflik nazorati. Brendingda: logotip, firma uslubi, brendbuk."
       },
       {
-       "t": "Google'da \"dizayn studiya\" bo'yicha topilish"
+       "t": "Narx mantig'i",
+       "d": "Interyer uchun kvadrat metr narxi, brending uchun paketlar; «...dan boshlab» shaklida ko'rsatiladi."
       },
       {
-       "t": "Jarayonlarni avtomatlashtirish"
+       "t": "Jamoa",
+       "d": "Loyihani kim olib boradi: mijoz mavhum studiya bilan emas, aniq bir dizayner bilan ishlaydi."
       },
       {
-       "t": "Raqobatchilardan ustunlik"
-      },
-      {
-       "t": "Qayerdan boshlash kerak?"
+       "t": "Brif shakli",
+       "d": "Obyekt turi, maydoni, muddat, byudjet oralig'i va yoqqan namunalarga havolalar."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sayt mijoz ishonchini oshiradi"
+     "text": "Uch kanal birga qanday ishlaydi"
     },
     {
      "k": "p",
-     "text": "Dizayn studiyasi xizmatini tanlashdan oldin mijoz uni internetdan qidiradi va birinchi navbatda ishonchli ko'ringaniga murojaat qiladi. Professional sayt xizmatlaringiz, narxlar, manzil, ish vaqti va mijoz sharhlarini bir joyda ko'rsatadi — natijada ishonch oshadi va qaror tezlashadi. Sayti yo'q biznes esa ko'pchilik nazarida tasodifiy yoki ishonchsiz ko'rinadi."
-    },
-    {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "text": "Kanallar bir-birining o'rnini bosmaydi, har biri o'z ishini qiladi. Instagram e'tiborni tortadi va uslubni ko'rsatadi. Behance professional doirada obro' beradi. Sayt esa mijozni qarorga keltiradi: Instagram profilidagi, Behance sahifasidagi va tijorat taklifidagi barcha havolalar keys sahifasiga yoki brif shakliga olib boradi. Tavsiya bilan kelgan odam ham nomingizni qidirganda tartibli saytni ko'radi. Qaysi keys ko'proq ariza keltirayotganini esa Google Analytics yoki Yandex Metrika ko'rsatadi."
     },
     {
      "k": "h2",
-     "text": "Portfolio va so'rov — mijoz uchun qulaylik"
+     "text": "Brif shakli va integratsiyalar: studiyaga nima kerak, nima ortiqcha"
     },
     {
      "k": "p",
-     "text": "Bugungi mijoz qulaylikni qadrlaydi. Saytdagi portfolio va so'rov imkoniyati mijozga kunning istalgan vaqtida — hatto yarim tunda yoki dam olish kunlari ham — siz bilan bog'lanish va xizmatdan foydalanish imkonini beradi. Bu qo'ng'iroqlarni kutish, uzun navbat va yo'qotilgan mijozlar muammosini hal qiladi va sizni 24 soat ishlaydigan biznesga aylantiradi."
+     "text": "Studiya saytining eng muhim funksiyasi — brif shakli. U menejer birinchi qo'ng'iroqda beradigan savollarni oldindan beradi, mijoz esa ularga shoshilmasdan, o'ylab javob yozadi. To'ldirilgan brif haqida menejerga [studiyaning Telegram boti](/uz/xizmatlar/telegram-botlar) darhol xabar beradi. Arizalar ko'payib, muzokaralar oylab cho'zila boshlaganda CRM kerak bo'ladi: u kimga qachon qayta qo'ng'iroq qilishni eslatadi. Ofisga keladigan mijozlar uchun xarita qo'ying. Onlayn to'lov va savat ortiqcha: loyiha haqi shartnoma asosida, bosqichma-bosqich to'lanadi."
     },
     {
      "k": "h2",
-     "text": "Google'da \"dizayn studiya\" bo'yicha topilish"
+     "text": "Studiya sayti: narx, muddat va boshqaruv paneli"
     },
     {
      "k": "p",
-     "text": "Odamlar xizmatni \"dizayn studiya\" kabi so'rovlar bilan Google va Yandeksdan qidiradi. To'g'ri sozlangan SEO bilan saytingiz aynan shu qidiruvlarda yuqori chiqadi va sizga bepul, maqsadli mijozlar oqimini olib keladi. Ijtimoiy tarmoqdan farqli, bu trafik algoritmga bog'liq emas va vaqt o'tgani sari faqat o'sadi — bu uzoq muddatli aktiv."
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Jarayonlarni avtomatlashtirish"
-    },
-    {
-     "k": "p",
-     "text": "Sayt nafaqat tanitadi, balki ishni avtomatlashtiradi. Portfolio va so'rov, onlayn ariza, to'lov va mijozlar bazasi qo'lda bajariladigan ishni kamaytiradi va xatolarni yo'qotadi. Telegram bot va CRM bilan bog'langan sayt esa butun jarayonni — birinchi so'rovdan to'langan xizmatgacha — yagona boshqariladigan tizimga aylantiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Raqobatchilardan ustunlik"
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilaringizning ba'zilari allaqachon onlayn. Agar ularning sayti bo'lib, sizniki bo'lmasa, mijoz ularga ketadi. Professional sayt va lokal SEO bilan siz qidiruvda birinchi ko'rinasiz va mijozni \"qo'lga olasiz\". Bu ayniqsa o'z hududingizda yetakchi bo'lishni xohlaydigan Dizayn studiyasi uchun muhim."
-    },
-    {
-     "k": "h2",
-     "text": "Qayerdan boshlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Boshlash uchun katta byudjet shart emas. Avval eng zarur sahifalar (xizmatlar, narx, portfolio va so'rov, kontakt) bilan oddiy, lekin professional sayt yarating, so'ng natijaga qarab rivojlantiring. Innosoft Systems bepul konsultatsiya o'tkazib, Dizayn studiyasi biznesiga aynan nima kerakligini aniqlaydi va shaffof reja bilan ishni boshlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xodim vaqti bo'shaydi",
-       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
-      },
-      {
-       "t": "Buyurtma yo'qolmaydi",
-       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
-      },
-      {
-       "t": "Rahbar rasmni ko'radi",
-       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
-      },
-      {
-       "t": "Masshtablash osonlashadi",
-       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
-      },
-      {
-       "t": "Mijoz tajribasi yaxshilanadi",
-       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
-      }
-     ]
+     "text": "Asosiy variant — 8 mln so'mdan boshlanadigan korporativ sayt, muddati 2–3 hafta. Studiya uchun boshqaruv paneli deyarli shart, chunki portfolio doim yangilanib turadi: bunday variant 18 mln so'mdan turadi. Loyihalari hali kam bo'lgan dizayner 4 mln so'mdan boshlanadigan, 1–2 haftada tayyor bo'ladigan landingdan boshlashi mumkin. Variantlar [narxlar sahifasidagi jadvalda](/uz/narxlar) solishtirilgan. Bepul maslahatdan so'ng bir kun ichida Innosoft Systems'dan aniq taklif olasiz."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+     "label": "Eslatma",
+     "text": "Ko'p studiyalar sayt dizaynini o'zi chizishni xohlaydi. Bu mumkin: tayyor maketingiz asosida ishlab chiqish yoki individual dizayn alohida kelishiladi."
     },
     {
      "k": "h2",
-     "text": "Biznesni onlayn olib chiqish bosqichlari"
+     "text": "Dizayn studiyalari saytlarida uchraydigan xatolar"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsadni aniqlang",
-       "d": "Yangi mijozlar, portfolio va so'rov yoki avtomatlashtirish"
+       "t": "Siqilmagan og'ir renderlar",
+       "d": "Har bir rasm bir necha megabayt bo'ladi va sahifa telefonda ochilmay qoladi."
       },
       {
-       "t": "Eng zarur sahifalar bilan professional sayt yarating"
+       "t": "Matnsiz portfolio",
+       "d": "Rasmlar to'ri bor, vazifa va natija yozilmagan: qidiruv tizimi ham, mijoz ham hech narsani tushunmaydi."
       },
       {
-       "t": "Saytga yoki Telegram botga portfolio va so'rov imkoniyatini ulang"
+       "t": "Tajriba uchun qilingan navigatsiya",
+       "d": "Yashirin menyu va gorizontal aylantirish hamkasblarga yoqadi, mijoz esa narxlarni topa olmaydi."
       },
       {
-       "t": "Lokal SEO va Google biznes profilini sozlang"
-      },
-      {
-       "t": "Ariza, to'lov va mijozlar bazasini CRM bilan bog'lang"
-      },
-      {
-       "t": "Natijani o'lchang va bosqichma-bosqich rivojlantiring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
-      },
-      {
-       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
-      },
-      {
-       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
-      },
-      {
-       "t": "Integratsiyalar",
-       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
-      },
-      {
-       "t": "Bosqichli joriy etish",
-       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+       "t": "Vizualizatsiya tayyor obyekt sifatida berilgan",
+       "d": "Mijoz renderni haqiqiy suratdan ajrata olmasa, keyinchalik ishonch yo'qoladi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Tavsiya, portfolio va vaqt: sayt studiya uchun nimani hal qilmaydi"
     },
     {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
-      },
-      {
-       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
-      },
-      {
-       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
-      },
-      {
-       "t": "Ishga tushirishda o'qitish va hujjatlar"
-      },
-      {
-       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Sayt tavsiyaning o'rnini bosmaydi: u tavsiyani tasdiqlaydi va sizni tanimagan odamga ishingizni tushuntiradi. Portfolio zaif bo'lsa, sayt buni yashirmaydi, aksincha, aniqroq ko'rsatadi. Qidiruvdan arizalar ham birdaniga kelmaydi: sahifalar indekslanishi uchun vaqt kerak. Agar yakka ishlaydigan dizayner bo'lsangiz va jadvalingiz tavsiyalar hisobiga bir necha oy oldinga band bo'lsa, Instagram va Behance yetadi. Saytga jamoa kengayganda yoki yirikroq buyurtmachilar bilan ishlamoqchi bo'lganingizda qayting."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Dizayn studiyasi biznesiga sayt qancha turadi?",
-       "a": "Narx sahifalar soni, portfolio va so'rov va integratsiyalarga bog'liq. Aniq narxni bepul konsultatsiyada, sizning vazifangizga moslab hisoblab beramiz."
+       "q": "Dizayn studiyasi uchun sayt qancha turadi?",
+       "a": "Keyslar, xizmatlar va brif shakli bor korporativ sayt Innosoft Systems'da 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi. Loyihalarni o'zingiz qo'shadigan boshqaruv panelli variant 18 mln so'mdan turadi. Ish boshlayotgan dizaynerga 4 mln so'mdan boshlanadigan landing yetadi. Individual dizayn alohida kelishiladi."
       },
       {
-       "q": "Menga ijtimoiy tarmoq yetarli emasmi?",
-       "a": "Ijtimoiy tarmoq yaxshi qo'shimcha, lekin u Google'dan \"dizayn studiya\" bo'yicha trafik bermaydi va sizniki emas. Sayt to'liq nazorat va ishonch beradi."
+       "q": "Behance'da portfoliomiz bor, sayt shartmi?",
+       "a": "Behance hamkasblar va xalqaro buyurtmachilar oldida yaxshi ishlaydi, lekin mahalliy mijoz u yerda studiya qidirmaydi. Unda xizmatlar tarkibi, narx mantig'i va o'zbek yoki rus tilidagi brif shakli yo'q. Sayt shu bo'shliqni to'ldiradi. Behance'ni yopmang: keys sahifasidan unga havola bering."
       },
       {
-       "q": "Saytda portfolio va so'rov imkoniyati bo'ladimi?",
-       "a": "Ha, portfolio va so'rov imkoniyatini saytga yoki Telegram botga ulaymiz — mijoz o'zi uchun qulay tarzda foydalanadi."
+       "q": "Loyihalar har xil bo'lsa, saytga narx yozish kerakmi?",
+       "a": "Aniq summani yozish shart emas, lekin narx mantig'ini ko'rsatish kerak: interyerda kvadrat metr narxi qanchadan boshlanadi, brending paketiga nimalar kiradi. Shunda byudjeti mos kelmaydigan odam vaqtingizni olmaydi, mos keladigani esa tayyor holda yozadi. Yakuniy narx brifdan keyin hisoblanishini ham aytib qo'ying."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Saytga nechta loyiha qo'yish kerak?",
+       "a": "Hammasini emas, eng yaxshilarini qo'ying. Har bir yo'nalish bo'yicha bir nechta to'liq yozilgan keys o'nlab izohsiz rasmdan kuchliroq. Har bir keysda vazifa, bajarilgan ish, muddat va natija bo'lsin. Yangi loyihalarni boshqaruv paneli orqali qo'shib borasiz, eskirganlarini esa olib tashlaysiz."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+     "k": "links",
+     "h": "Mavzuga oid sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Landing sahifalar",
+       "href": "/uz/xizmatlar/lending-saytlar"
+      },
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Loyihalarimiz",
+       "href": "/uz/loyihalar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "Dizayn studiyasi uchun sayt",
-    "Dizayn studiyasi sayt yasash",
-    "Dizayn studiyasi veb-sayt",
-    "dizayn studiya",
-    "Dizayn studiyasi SEO"
+    "dizayn studiyasi uchun sayt",
+    "interyer dizayn studiyasi sayti",
+    "dizayner portfolio sayt yaratish",
+    "dizayn studiya sayt narxi",
+    "brending studiyasi uchun sayt"
    ]
   },
   "ru": {
-   "title": "Зачем сайт дизайн-студии? Полный разбор выгод",
-   "excerpt": "Зачем нужен сайт дизайн-студии? Доверие клиентов, портфолио и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
-   "metaTitle": "Зачем сайт дизайн-студии? Полный разбор выгод",
-   "metaDescription": "Зачем нужен сайт дизайн-студии? Доверие клиентов, портфолио и заявка, клиенты из Google и автоматизация процессов — что сайт даёт вашему бизнесу.",
+   "title": "Зачем дизайн-студии сайт?",
+   "excerpt": "Instagram показывает работы, Behance знакомит с коллегами, а сайт объясняет проект и принимает бриф. Сравниваем три канала для дизайн-студии и смотрим, как они работают вместе.",
+   "metaTitle": "Зачем дизайн-студии сайт",
+   "metaDescription": "Сайт дизайн-студии: кейсы, этапы работы, логика цены и форма брифа. Сравнение с Instagram и Behance. Корпоративный сайт — от 8 млн сум.",
    "category": "Бизнес и цифровизация",
-   "coverAlt": "Зачем сайт дизайн-студии? Полный разбор выгод",
-   "lead": "Владельцы бизнеса в сфере «Дизайн-студия» часто думают: «мне хватает соцсетей или сарафанного радио». Но сегодня клиент перед выбором ищет услугу в интернете — по запросам вроде «дизайн студия» — и не очень доверяет бизнесу без сайта. В этой статье разберём, что профессиональный сайт даёт дизайн-студии и почему он сегодня необходим.",
+   "coverAlt": "Обложка статьи: Зачем дизайн-студии сайт",
+   "lead": "Человек, который заказывает дизайн интерьера или брендинг, не выбирает студию за один день. Он смотрит работы в Instagram, спрашивает знакомых, а потом хочет понять процесс, сроки и цену. Ни Instagram, ни Behance не отвечают на эти вопросы полностью. Ниже сравниваем три канала для дизайн-студии: соцсети, портфолио-платформы и собственный сайт.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "Сайт нужен дизайн-студии, чтобы объяснять проект, а не только показывать красивую картинку: какой была задача, что сделала студия, из каких этапов состоит работа и из чего складывается цена. Instagram и Behance показывают работы, но не собирают в одном месте подробности кейса, состав услуг и форму брифа, которые нужны клиенту для решения. Студии подходит [корпоративный сайт с разделом кейсов](/ru/uslugi/korporativnye-sayty). В Innosoft Systems он стоит от 8 млн сум и готов за 2–3 недели. Чтобы добавлять новые проекты самостоятельно, нужен вариант с панелью управления — от 18 млн сум. Дизайнеру, который только начинает и у которого пока немного проектов, хватит лендинга от 4 млн сум."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Как клиент выбирает дизайн-студию"
+    },
+    {
+     "k": "p",
+     "text": "В дизайн-студию часто приходят по рекомендации, но и такой клиент сначала проверяет студию. Он вбивает в поиск ваше название или общий запрос: «дизайн интерьера Ташкент цена за м2», «дизайн-проект квартиры», «разработка логотипа и фирменного стиля». Стиль он оценивает в Instagram и Pinterest, адрес офиса находит в Google Maps или Яндекс Картах. А решение зависит от трёх вопросов: делали ли вы проект, похожий на мой, через какие этапы пройдёт работа и сколько это примерно стоит."
+    },
+    {
+     "k": "h2",
+     "text": "Только Instagram и Telegram: на что хватает и на что нет"
+    },
+    {
+     "k": "p",
+     "text": "Instagram — витрина студии: он с первого взгляда показывает стиль, даёт кадры процесса и позволяет быстро написать в директ. Telegram-канал сообщает постоянным подписчикам о новых проектах. Но лента хронологическая: лучший проект за месяц уходит вниз. В пост не помещаются полная история проекта, состав услуг и логика цены. Человек, который ищет «дизайн интерьера цена», попадает не на пост, а на сайты. А каждый новый клиент заново задаёт в директе одни и те же вопросы."
+    },
+    {
+     "k": "h2",
+     "text": "Behance, Pinterest и фриланс-биржи: кто смотрит и кто заказывает"
+    },
+    {
+     "k": "p",
+     "text": "Behance — профессиональное портфолио: его смотрят в основном коллеги, работодатели и зарубежные заказчики. Местный клиент, которому нужен интерьер квартиры, студию там не ищет. В Pinterest клиенты собирают референсы, но ваши картинки часто гуляют там без вашего имени. На фриланс-биржах и OLX в основном ищут исполнителя на разовую небольшую работу и выбирают по цене. Эти площадки полезны для репутации и видимости, но страница там не ваша: её структуру, язык и форму заявки определяете не вы."
+    },
+    {
+     "k": "h2",
+     "text": "Собственный сайт: кейс, процесс и цена в одном месте"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Сайт повышает доверие клиентов"
+       "t": "Кейсы",
+       "d": "Задача, тип или площадь объекта, что сделано и срок; визуализации и фото готового объекта помечены отдельно."
       },
       {
-       "t": "Портфолио и заявка — удобство для клиента"
+       "t": "Услуги и этапы",
+       "d": "В интерьере: обмер, планировочное решение, 3D-визуализация, рабочие чертежи, авторский надзор. В брендинге: логотип, фирменный стиль, брендбук."
       },
       {
-       "t": "Поиск в Google по запросу «дизайн студия»"
+       "t": "Логика цены",
+       "d": "Для интерьера — цена за квадратный метр, для брендинга — пакеты; указывается в формате «от»."
       },
       {
-       "t": "Автоматизация процессов"
+       "t": "Команда",
+       "d": "Кто ведёт проект: клиент работает не со студией вообще, а с конкретным дизайнером."
       },
       {
-       "t": "Преимущество над конкурентами"
-      },
-      {
-       "t": "С чего начать?"
+       "t": "Форма брифа",
+       "d": "Тип объекта, площадь, срок, диапазон бюджета и ссылки на понравившиеся примеры."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Сайт повышает доверие клиентов"
+     "text": "Как три канала работают вместе"
     },
     {
      "k": "p",
-     "text": "Перед выбором услуги в сфере «Дизайн-студия» клиент ищет её в интернете и в первую очередь обращается к тем, кто выглядит надёжно. Профессиональный сайт показывает ваши услуги, цены, адрес, часы работы и отзывы клиентов в одном месте — это повышает доверие и ускоряет решение. Бизнес без сайта в глазах многих выглядит случайным или ненадёжным."
-    },
-    {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "text": "Каналы не заменяют друг друга: у каждого своя работа. Instagram привлекает внимание и показывает стиль. Behance даёт репутацию в профессиональной среде. Сайт помогает принять решение: все ссылки из профиля Instagram, со страницы Behance и из коммерческого предложения ведут на страницу кейса или на форму брифа. Человек, пришедший по рекомендации, тоже видит аккуратный сайт, когда ищет ваше название. А какой кейс приносит больше заявок, показывают Google Analytics или Яндекс Метрика."
     },
     {
      "k": "h2",
-     "text": "Портфолио и заявка — удобство для клиента"
+     "text": "Форма брифа и интеграции: что студии нужно, а что лишнее"
     },
     {
      "k": "p",
-     "text": "Сегодня клиент ценит удобство. Возможность «портфолио и заявка» на сайте позволяет клиенту связаться с вами и воспользоваться услугой в любое время — даже ночью или в выходные. Это решает проблему ожидания на линии, длинных очередей и потерянных клиентов и превращает вас в бизнес, работающий 24 часа."
+     "text": "Главная функция сайта студии — форма брифа. Она заранее задаёт вопросы, которые менеджер задал бы на первом звонке, а клиент отвечает спокойно и обдуманно. О заполненном брифе менеджеру сразу сообщает [Telegram-бот студии](/ru/uslugi/telegram-boty). Когда заявок станет много, а переговоры начнут тянуться месяцами, понадобится CRM: она напомнит, кому и когда перезвонить. Для клиентов, которые приезжают в офис, добавьте карту. Онлайн-оплата и корзина лишние: проект оплачивается по договору, поэтапно."
     },
     {
      "k": "h2",
-     "text": "Поиск в Google по запросу «дизайн студия»"
+     "text": "Сайт дизайн-студии: цена, сроки и панель управления"
     },
     {
      "k": "p",
-     "text": "Люди ищут услугу по запросам вроде «дизайн студия» в Google и Яндексе. При правильном SEO ваш сайт выходит в топ именно по этим запросам и приносит бесплатный поток целевых клиентов. В отличие от соцсетей, этот трафик не зависит от алгоритма и со временем только растёт — это долгосрочный актив."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Автоматизация процессов"
-    },
-    {
-     "k": "p",
-     "text": "Сайт не только презентует, но и автоматизирует работу. «Портфолио и заявка», онлайн-заявки, оплата и база клиентов сокращают ручной труд и устраняют ошибки. А сайт в связке с Telegram-ботом и CRM превращает весь процесс — от первого обращения до оплаченной услуги — в единую управляемую систему."
-    },
-    {
-     "k": "h2",
-     "text": "Преимущество над конкурентами"
-    },
-    {
-     "k": "p",
-     "text": "Часть ваших конкурентов уже онлайн. Если у них есть сайт, а у вас нет, клиент уходит к ним. С профессиональным сайтом и локальным SEO вы видны в поиске первыми и «перехватываете» клиента. Это особенно важно для бизнеса «Дизайн-студия», который хочет стать лидером в своём районе."
-    },
-    {
-     "k": "h2",
-     "text": "С чего начать?"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы начать, большой бюджет не нужен. Сначала создайте простой, но профессиональный сайт с самыми нужными страницами (услуги, цены, портфолио и заявка, контакты), а затем развивайте по результату. Innosoft Systems проведёт бесплатную консультацию, определит, что именно нужно вашему бизнесу, и начнёт работу с прозрачным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Освобождается время сотрудников",
-       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
-      },
-      {
-       "t": "Заказы не теряются",
-       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
-      },
-      {
-       "t": "Руководитель видит картину",
-       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
-      },
-      {
-       "t": "Масштабирование упрощается",
-       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
-      },
-      {
-       "t": "Улучшается клиентский опыт",
-       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
-      }
-     ]
+     "text": "Основной вариант — корпоративный сайт от 8 млн сум со сроком 2–3 недели. Панель управления для студии почти обязательна, потому что портфолио постоянно обновляется: такой вариант стоит от 18 млн сум. Дизайнер, у которого проектов пока немного, может начать с лендинга от 4 млн сум — такой сайт готов за 1–2 недели. Варианты сравниваются в [таблице на странице цен](/ru/tseny). После бесплатной консультации вы в течение дня получите от Innosoft Systems конкретное предложение."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+     "label": "Важно",
+     "text": "Многие студии хотят нарисовать дизайн сайта сами. Это возможно: разработка по вашему готовому макету или индивидуальный дизайн согласуются отдельно."
     },
     {
      "k": "h2",
-     "text": "Этапы вывода бизнеса в онлайн"
+     "text": "Ошибки на сайтах дизайн-студий"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Определите цель",
-       "d": "Новые клиенты, портфолио и заявка или автоматизация"
+       "t": "Тяжёлые несжатые рендеры",
+       "d": "Каждая картинка весит несколько мегабайт, и страница не открывается с телефона."
       },
       {
-       "t": "Создайте профессиональный сайт с самыми нужными страницами"
+       "t": "Портфолио без текста",
+       "d": "Сетка картинок без задачи и результата: ни поисковик, ни клиент ничего не понимают."
       },
       {
-       "t": "Подключите на сайте или в Telegram-боте «портфолио и заявка»"
+       "t": "Экспериментальная навигация",
+       "d": "Скрытое меню и горизонтальная прокрутка нравятся коллегам, а клиент не может найти цены."
       },
       {
-       "t": "Настройте локальное SEO и профиль Google Бизнес"
-      },
-      {
-       "t": "Свяжите заявки, оплату и базу клиентов с CRM"
-      },
-      {
-       "t": "Измеряйте результат и развивайтесь поэтапно"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
-      },
-      {
-       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
-      },
-      {
-       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
-      },
-      {
-       "t": "Интеграции",
-       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
-      },
-      {
-       "t": "Поэтапное внедрение",
-       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+       "t": "Визуализация выдана за готовый объект",
+       "d": "Если клиент не отличает рендер от реального фото, позже теряется доверие."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Рекомендации, портфолио и время: чего сайт за студию не решит"
     },
     {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Честный совет по выбору технологии под вашу задачу"
-      },
-      {
-       "t": "Работа поэтапно, по согласованному плану"
-      },
-      {
-       "t": "Возможность проверки и утверждения на каждом этапе"
-      },
-      {
-       "t": "Обучение и документация при запуске"
-      },
-      {
-       "t": "Чёткая дорожная карта дальнейшего развития"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Сайт не заменит рекомендацию: он её подтверждает и рассказывает о вас тому, кто вас не знает. Слабое портфолио сайт не спрячет, а наоборот, покажет яснее. Заявки из поиска тоже не приходят сразу: страницам нужно время, чтобы попасть в индекс. Если вы работаете в одиночку и ваш график на месяцы вперёд занят заказами по рекомендациям, хватит Instagram и Behance. К сайту стоит вернуться, когда вырастет команда или вы захотите работать с более крупными заказчиками."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько стоит сайт дизайн-студии?",
-       "a": "Цена зависит от числа страниц, функции «портфолио и заявка» и интеграций. Точную стоимость рассчитаем на бесплатной консультации под вашу задачу."
+       "q": "Сколько стоит сайт для дизайн-студии?",
+       "a": "Корпоративный сайт с кейсами, услугами и формой брифа в Innosoft Systems стоит от 8 млн сум и готов за 2–3 недели. Вариант с панелью управления, где вы сами добавляете проекты, — от 18 млн сум. Начинающему дизайнеру хватит лендинга от 4 млн сум. Индивидуальный дизайн согласуется отдельно."
       },
       {
-       "q": "Разве соцсетей мне недостаточно?",
-       "a": "Соцсети — хорошее дополнение, но они не дают трафик из Google по запросу «дизайн студия» и не принадлежат вам. Сайт даёт полный контроль и доверие."
+       "q": "У нас есть портфолио на Behance — сайт обязателен?",
+       "a": "Behance хорошо работает для коллег и зарубежных заказчиков, но местный клиент студию там не ищет. Там нет состава услуг, логики цены и формы брифа на узбекском или русском. Сайт закрывает этот пробел. Behance при этом не закрывайте: дайте на него ссылку со страницы кейса."
       },
       {
-       "q": "Будет ли на сайте «портфолио и заявка»?",
-       "a": "Да, мы подключим «портфолио и заявка» на сайте или в Telegram-боте — клиент воспользуется удобным для себя способом."
+       "q": "Нужно ли указывать цены, если все проекты разные?",
+       "a": "Точную сумму писать не обязательно, но логику цены показать нужно: с какой суммы начинается цена за квадратный метр интерьера, что входит в пакет брендинга. Тогда человек с неподходящим бюджетом не займёт ваше время, а подходящий клиент напишет подготовленным. Добавьте, что итоговая цена считается после брифа."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Сколько проектов выкладывать на сайт?",
+       "a": "Не все, а лучшие. Несколько подробно описанных кейсов по каждому направлению сильнее десятков картинок без пояснений. В каждом кейсе должны быть задача, состав работ, срок и результат. Новые проекты вы добавляете через панель управления, а устаревшие убираете."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+     "k": "links",
+     "h": "Страницы по теме",
+     "items": [
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Лендинги",
+       "href": "/ru/uslugi/lending-sayty"
+      },
+      {
+       "label": "SEO-продвижение",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Наши проекты",
+       "href": "/ru/proekty"
+      }
+     ]
     }
    ],
    "keywords": [
-    "сайт дизайн-студии",
-    "создание сайта дизайн-студии",
-    "Дизайн-студия сайт",
-    "дизайн студия",
-    "SEO дизайн-студии"
+    "сайт для дизайн-студии",
+    "сайт студии дизайна интерьера",
+    "сайт-портфолио дизайнера",
+    "создание сайта дизайн-студии Ташкент",
+    "сайт для брендингового агентства"
    ]
   },
   "en": {
    "title": "Why does a design studio need a website?",
-   "excerpt": "Why does a design studio need a website? Customer trust, portfolio and request, customers from Google and process automation — what a website gives your business.",
-   "metaTitle": "Why does a design studio need a website?",
-   "metaDescription": "Why does a design studio need a website? Customer trust, portfolio and request, customers from Google and process automation — what a website gives your…",
+   "excerpt": "Instagram shows the work, Behance introduces you to peers, and a website explains the project and takes the brief. We compare the three channels for a design studio.",
+   "metaTitle": "Why a design studio needs a website",
+   "metaDescription": "A design studio website: case studies, work stages, pricing logic and a brief form, compared with Instagram and Behance. From 8 million UZS.",
    "category": "Business & digital",
-   "coverAlt": "Why does a design studio need a website?",
-   "lead": "Owners of a design studio often think \"social media or word of mouth is enough.\" But today a customer searches online before choosing — with queries like \"design studio Tashkent\" — and doesn't really trust a business without a website. In this article we look at what a professional website gives a design studio and why it is essential today.",
+   "coverAlt": "Article cover: Why does a design studio need a website",
+   "lead": "Someone commissioning an interior or a brand identity does not choose a studio in a day. They look at your work on Instagram, ask people they know, then want to understand the process, timing and price. Neither Instagram nor Behance answers those questions in full. We compare three channels for a design studio: social media, portfolio platforms and your own website.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "A design studio needs a website to explain a project, not just show a beautiful picture: what the task was, what the studio did, which stages the work goes through and what the price is made up of. Instagram and Behance show the work, but they do not gather in one place the project details, scope of services and brief form a client needs to decide. The format that fits is [a corporate website with a case studies section](/en/services/corporate-websites). At Innosoft Systems it starts from 8 million UZS and takes 2–3 weeks. To add new projects yourself you need the admin-panel version, from 18 million UZS. A designer just starting out can manage with a landing page from 4 million UZS."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "How a client chooses a design studio"
+    },
+    {
+     "k": "p",
+     "text": "Design clients often come through recommendations, but even they check the studio first. They search for your name or type a general query: \"interyer dizayn narxi Toshkent\" (interior design price Tashkent), \"dizayn interyera tsena za m2\" (price per square metre), \"logo and brand identity design\". They judge style on Instagram and Pinterest and find the office on Google Maps or Yandex Maps. The decision rests on three questions: have you done a project like mine, what stages will the work go through, and roughly what will it cost."
+    },
+    {
+     "k": "h2",
+     "text": "Instagram and Telegram alone: what they can and cannot do"
+    },
+    {
+     "k": "p",
+     "text": "Instagram is the studio's shop window: it shows style at a glance, gives glimpses of the process and lets people message you quickly. A Telegram channel tells followers about new projects. But the feed is chronological: your best project sinks within a month. A post cannot hold a project's full story, the scope of services or the pricing logic. Someone searching \"interior design price\" lands on websites, not on a post. And every new client asks the same questions again in direct messages."
+    },
+    {
+     "k": "h2",
+     "text": "Behance, Pinterest and freelance marketplaces: who looks and who orders"
+    },
+    {
+     "k": "p",
+     "text": "Behance is a professional portfolio, viewed mostly by peers, employers and clients abroad. A local client who needs an apartment interior does not look for a studio there. On Pinterest clients collect references, but your images often circulate without your name. On freelance marketplaces and OLX people mostly seek someone for a small one-off job and choose by price. These platforms help reputation and visibility, but the page is not yours: you do not decide its structure, language or request form."
+    },
+    {
+     "k": "h2",
+     "text": "Your own website: case study, process and price in one place"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A website builds customer trust"
+       "t": "Case studies",
+       "d": "Task, property type or area, work done and timeline; renders and photos of the finished space are labelled separately."
       },
       {
-       "t": "Portfolio and request — convenience for the client"
+       "t": "Services and stages",
+       "d": "Interiors: survey, layout, 3D visualisation, working drawings, design supervision. Branding: logo, visual identity, brand book."
       },
       {
-       "t": "Being found on Google for \"design studio Tashkent\""
+       "t": "Pricing logic",
+       "d": "A price per square metre for interiors, packages for branding, shown as \"from\"."
       },
       {
-       "t": "Process automation"
+       "t": "Team",
+       "d": "Who leads the project: the client works with a particular designer, not a studio in general."
       },
       {
-       "t": "An edge over competitors"
-      },
-      {
-       "t": "Where to start?"
+       "t": "Brief form",
+       "d": "Type of property, area, deadline, budget range and links to examples they like."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "A website builds customer trust"
+     "text": "How the three channels work together"
     },
     {
      "k": "p",
-     "text": "Before choosing a design studio, a customer searches online and turns first to whoever looks trustworthy. A professional website shows your services, prices, address, working hours and customer reviews in one place — this builds trust and speeds up the decision. A business without a website looks random or unreliable to many."
-    },
-    {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "text": "The channels do not replace each other; each has its own job. Instagram attracts attention and shows style. Behance builds reputation among professionals. The website settles the decision: every link from the Instagram profile, the Behance page and a commercial proposal leads to a case study page or the brief form. Google Analytics or Yandex Metrika shows which case study brings the most requests."
     },
     {
      "k": "h2",
-     "text": "Portfolio and request — convenience for the client"
+     "text": "The brief form and integrations: what a studio needs"
     },
     {
      "k": "p",
-     "text": "Today's customer values convenience. The \"portfolio and request\" capability on your site lets the customer reach you and use your service at any time — even at night or on weekends. This solves the problem of waiting on the line, long queues and lost customers, turning you into a 24-hour business."
+     "text": "The key function of a studio site is the brief form. It asks in advance what a manager would ask on the first call, and the client answers with time to think. [The studio's Telegram bot](/en/services/telegram-bots) alerts the manager to each completed brief. When requests multiply and negotiations stretch over months, you will need a CRM to remind you whom to call back and when. Add a map for clients who visit the office. Online payment and a cart are unnecessary: a project is paid for under a contract, in stages."
     },
     {
      "k": "h2",
-     "text": "Being found on Google for \"design studio Tashkent\""
+     "text": "A design studio website: cost, timeline and the admin panel"
     },
     {
      "k": "p",
-     "text": "People search for the service with queries like \"design studio Tashkent\" on Google. With proper SEO your website ranks high for exactly these searches and brings a free flow of targeted customers. Unlike social media, this traffic doesn't depend on an algorithm and only grows over time — it's a long-term asset."
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Process automation"
-    },
-    {
-     "k": "p",
-     "text": "A website doesn't just present — it automates work. Portfolio and request, online requests, payments and a customer base reduce manual work and eliminate errors. And a website combined with a Telegram bot and CRM turns the whole process — from the first inquiry to the paid service — into a single, manageable system."
-    },
-    {
-     "k": "h2",
-     "text": "An edge over competitors"
-    },
-    {
-     "k": "p",
-     "text": "Some of your competitors are already online. If they have a website and you don't, the customer goes to them. With a professional website and local SEO you appear first in search and capture the customer. This matters especially for a design studio that wants to lead in its area."
-    },
-    {
-     "k": "h2",
-     "text": "Where to start?"
-    },
-    {
-     "k": "p",
-     "text": "You don't need a big budget to start. First create a simple but professional website with the most essential pages (services, prices, portfolio and request, contacts), then grow based on results. Innosoft Systems holds a free consultation, identifies exactly what your business needs and starts work with a transparent plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Staff time is freed",
-       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
-      },
-      {
-       "t": "Orders stop getting lost",
-       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
-      },
-      {
-       "t": "The owner sees the picture",
-       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
-      },
-      {
-       "t": "Scaling gets easier",
-       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
-      },
-      {
-       "t": "Customer experience improves",
-       "d": "Automatic status messages cut the 'when will it be ready?' calls"
-      }
-     ]
+     "text": "The main option is a corporate site from 8 million UZS, ready in 2–3 weeks. An admin panel is almost a must for a studio because the portfolio keeps changing; that version starts from 18 million UZS. A designer with few projects so far can start with a landing page from 4 million UZS, ready in 1–2 weeks. The options are compared in [the table on the pricing page](/en/pricing). After a free consultation you get a concrete offer from Innosoft Systems within a day."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+     "label": "Note",
+     "text": "Many studios want to design their own site. That is possible: development from your finished layout, or a bespoke design, is agreed separately."
     },
     {
      "k": "h2",
-     "text": "Steps to bring your business online"
+     "text": "Mistakes on design studio websites"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define the goal",
-       "d": "New customers, portfolio and request or automation"
+       "t": "Heavy uncompressed renders",
+       "d": "Each image is several megabytes and the page will not open on a phone."
       },
       {
-       "t": "Create a professional site with the most essential pages"
+       "t": "A portfolio without text",
+       "d": "A grid of pictures with no task or result tells a search engine and a client nothing."
       },
       {
-       "t": "Add portfolio and request on the website or in a Telegram bot"
+       "t": "Experimental navigation",
+       "d": "A hidden menu and horizontal scrolling please peers, while the client cannot find the prices."
       },
       {
-       "t": "Set up local SEO and a Google Business Profile"
-      },
-      {
-       "t": "Connect requests, payments and the customer base to a CRM"
-      },
-      {
-       "t": "Measure results and grow step by step"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
-      },
-      {
-       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
-      },
-      {
-       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
-      },
-      {
-       "t": "Integrations",
-       "d": "Payment systems, 1C, telephony — data is entered once"
-      },
-      {
-       "t": "Staged rollout",
-       "d": "First automate one painful process, measure the result, then expand"
+       "t": "A render presented as a finished space",
+       "d": "If the client cannot tell a render from a real photo, trust is lost later."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "Recommendations, portfolio and time: what a site will not solve"
     },
     {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Honest advice on choosing the right technology for your task"
-      },
-      {
-       "t": "Work in stages, following an agreed plan"
-      },
-      {
-       "t": "Review and approval at every stage"
-      },
-      {
-       "t": "Training and documentation at launch"
-      },
-      {
-       "t": "A clear roadmap for further growth"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "A site does not replace a recommendation: it confirms one and explains you to people who do not know you. It will not hide a weak portfolio; it shows it more clearly. Requests from search do not come at once either: pages need time to be indexed. If you work alone and recommendations fill your schedule for months ahead, Instagram and Behance are enough. Return to a site when the team grows or you want larger clients."
     },
     {
      "k": "faq",
      "items": [
       {
        "q": "How much does a website for a design studio cost?",
-       "a": "The price depends on the number of pages, the \"portfolio and request\" feature and integrations. We'll calculate an exact quote for your task during a free consultation."
+       "a": "A corporate site with case studies, services and a brief form starts from 8 million UZS at Innosoft Systems and takes 2–3 weeks. With an admin panel for adding projects yourself it starts from 18 million UZS. A designer starting out can do with a landing page from 4 million UZS. A bespoke design is agreed separately."
       },
       {
-       "q": "Isn't social media enough for me?",
-       "a": "Social media is a good addition, but it doesn't bring Google traffic for \"design studio Tashkent\" and isn't yours. A website gives full control and trust."
+       "q": "We have a Behance portfolio. Is a site necessary?",
+       "a": "Behance works well for peers and clients abroad, but a local client does not look for a studio there. It has no scope of services, no pricing logic and no brief form in Uzbek or Russian. A site fills that gap. Keep Behance and link to it from your case study pages."
       },
       {
-       "q": "Will the site have portfolio and request?",
-       "a": "Yes, we add portfolio and request on the website or in a Telegram bot — the customer uses whichever way is convenient."
+       "q": "Should we show prices when every project is different?",
+       "a": "You need not state an exact sum, but show the logic: where the price per square metre of an interior starts, what a branding package includes. Then someone with the wrong budget does not take your time, and the right client writes prepared. Add that the final price follows the brief."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "How many projects should go on the site?",
+       "a": "Not all of them, only the best. A few fully described case studies in each field are stronger than dozens of pictures without explanation. Each one should give the task, the work done, the timeline and the result. You add new projects through the admin panel and remove outdated ones."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Related pages",
+     "items": [
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Landing pages",
+       "href": "/en/services/landing-websites"
+      },
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Our projects",
+       "href": "/en/projects"
+      }
+     ]
     }
    ],
    "keywords": [
-    "website for a design studio",
     "design studio website",
-    "design studio Tashkent",
-    "design studio SEO",
-    "design studio online"
+    "website for interior design studio",
+    "designer portfolio website",
+    "design studio website cost",
+    "branding studio website Tashkent"
    ]
   }
  }

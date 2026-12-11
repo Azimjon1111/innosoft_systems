@@ -21,6 +21,7 @@ import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
 import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
+import { ServiceArticles } from "@/components/sections/service-articles";
 import { JsonLd } from "@/components/seo/json-ld";
 import { faqSchema } from "@/components/seo/schemas";
 import { PROJECTS } from "@/content/projects";
@@ -473,6 +474,9 @@ export function ServicePage({
             </ol>
           </Container>
         </Section>
+
+        {/* ── Shu xizmatga bog'langan maqolalar ── */}
+        <ServiceArticles locale={locale} serviceKey={serviceKey} />
 
         {/* ── FAQ ── */}
         <Section density="mid" surface="elevated" labelledBy="op-faq">
