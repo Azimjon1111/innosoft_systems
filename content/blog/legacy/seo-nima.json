@@ -1,0 +1,845 @@
+{
+ "slug": "seo-nima",
+ "slugs": {
+  "uz": "seo-nima",
+  "ru": "chto-takoe-seo",
+  "en": "what-is-seo"
+ },
+ "date": "2026-04-18",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "seo-marketing",
+ "services": [
+  "seo-xizmatlar",
+  "korporativ-saytlar",
+  "lending-saytlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "SEO nima va qanday ishlaydi? Boshlovchilar uchun qo'llanma",
+   "excerpt": "SEO nima? Google'da yuqori chiqish, bepul mijozlar oqimi va kalit so'zlar. SEO qanday ishlaydi, natija qachon ko'rinadi va narxi.",
+   "metaTitle": "SEO nima va qanday ishlaydi? Boshlovchilar uchun qo'llanma",
+   "metaDescription": "SEO nima? Google'da yuqori chiqish, bepul mijozlar oqimi va kalit so'zlar. SEO qanday ishlaydi, natija qachon ko'rinadi va narxi.",
+   "category": "SEO va marketing",
+   "coverAlt": "SEO nima — SEO nima va qanday ishlaydi? Boshlovchilar uchun qo'llanma",
+   "lead": "SEO (Search Engine Optimization) — saytni Google va boshqa qidiruv tizimlarida yuqori o'ringa chiqarish jarayoni. Yaxshi sozlangan SEO reklama pulisiz, doimiy va maqsadli mijozlar oqimini beradi. Ushbu maqolada SEO nima, u qanday ishlaydi va natijaga qanday erishilishini sodda tilda tushuntiramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz SEO bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+    },
+    {
+     "k": "h2",
+     "text": "SEO nega muhim?"
+    },
+    {
+     "k": "p",
+     "text": "Odamlar har qanday xizmat yoki mahsulotni avval Google'dan qidiradi. Birinchi sahifada chiqmasa, sayt deyarli ko'rinmaydi — trafikning katta qismi dastlabki 3–5 natijaga tegishli. SEO aynan shu joyga chiqishga yordam beradi va reklamadan farqli, to'xtaganingizda ham natija qoladi."
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Tadbirkorlarga doim aytamiz: SEO'da eng xavfli va'da — 'bir oyda TOP-1'. Qidiruv pozitsiyalari 3-6 oyda jamg'ariladi, lekin buning evaziga to'xtaganda ham ishlashda davom etadi — reklamadan farqli o'laroq, o'chirgan kuningiz trafik nolga tushmaydi. Bu kanalning asl qiymati ana shunda."
+    },
+    {
+     "k": "h2",
+     "text": "Kalit so'zlar va niyat"
+    },
+    {
+     "k": "p",
+     "text": "SEO kalit so'zlardan boshlanadi — odamlar aynan qanday so'rov yozadi (masalan, \"Toshkentda sayt yasash narxi\"). To'g'ri kalit so'zlar mijoz niyatini ochadi: kimdir o'rganmoqchi, kimdir sotib olmoqchi. Innosoft Systems sizning biznesingiz uchun eng foydali, sotuvga yaqin so'rovlarni tanlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik SEO va sayt tezligi"
+    },
+    {
+     "k": "p",
+     "text": "Google tez, mobilga moslashgan va toza tuzilgan saytlarni afzal ko'radi. Texnik SEO — sahifa tezligi, mobil moslik, to'g'ri sarlavhalar, sitemap, schema va xatolarni tuzatish. Bu poydevor to'g'ri bo'lmasa, boshqa harakatlar samara bermaydi. Shuning uchun ish avval texnikadan boshlanadi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Texnik SEO va sayt tezligi — SEO nima va qanday ishlaydi? Boshlovchilar uchun qo'llanma"
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Kontent — SEO'ning yuragi"
+    },
+    {
+     "k": "p",
+     "text": "Google foydali, savolga to'liq javob beradigan kontentni yuqoriga chiqaradi. Bloglar, xizmat sahifalari va FAQ mijoz savollarini yopadi va sizni ekspert sifatida ko'rsatadi. Muntazam sifatli kontent — bu vaqt o'tgani sari o'sadigan bepul trafik manbai. Aynan shu bilan raqobatchilardan o'zib ketiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Backlink va ishonch"
+    },
+    {
+     "k": "p",
+     "text": "Boshqa ishonchli saytlar sizga havola bersa, Google buni \"tavsiya\" deb qabul qiladi va ishonchni oshiradi. Sifatli backlink'lar — kataloglar, media, hamkorlar — reytingni ko'taradi. Bu uzoq muddatli ish, lekin barqaror natija beradi. Biz to'g'ri, xavfsiz backlink strategiyasini tuzamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Natija qachon ko'rinadi va narxi"
+    },
+    {
+     "k": "p",
+     "text": "SEO — sprint emas, marafon. Dastlabki o'zgarishlar 1–2 oyda, barqaror natija odatda 3–6 oyda ko'rinadi. Narx raqobat, kalit so'zlar soni va ishlar hajmiga bog'liq. Innosoft Systems shaffof reja, oylik hisobot va real natijaga yo'naltirilgan yondashuv bilan ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Bu biznesga real nima beradi"
+    },
+    {
+     "k": "p",
+     "text": "SEO'ning biznes-mantig'i oddiy: reklama — ijaraga olingan trafik, organika — o'z mulkingiz. Amaliy foyda quyidagicha:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Lead narxi vaqt o'tishi bilan pasayadi",
+       "d": "Pozitsiya mustahkamlangach, har yangi mijoz reklama to'lovisiz keladi"
+      },
+      {
+       "t": "Trafik jamg'ariladi",
+       "d": "To'g'ri yozilgan maqola yillar davomida mijoz olib keladi"
+      },
+      {
+       "t": "Sotuvga tayyor auditoriya",
+       "d": "Qidiruvdan kelgan odam allaqachon ehtiyojini biladi — konversiya sovuq reklamadan yuqori"
+      },
+      {
+       "t": "Ishonch",
+       "d": "Google'ning birinchi sahifasida turish o'zi brend uchun ishonch signali"
+      },
+      {
+       "t": "Reklamaga qaramlik kamayadi",
+       "d": "Byudjet qisqarganda ham sotuv kanali ishlashda davom etadi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "SEO ishlari bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Audit va raqobatchilar tahlili"
+      },
+      {
+       "t": "Kalit so'zlar strategiyasi"
+      },
+      {
+       "t": "Texnik xatolarni tuzatish"
+      },
+      {
+       "t": "Kontent va sahifalarni optimallashtirish"
+      },
+      {
+       "t": "Backlink va lokal SEO"
+      },
+      {
+       "t": "Natijani kuzatish va rivojlantirish"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+    },
+    {
+     "k": "p",
+     "text": "SEO'da sehrli vositalar yo'q — bor-yo'g'i to'g'ri o'lchash va tartibli ish. Bizning ish stolimiz:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Google Search Console — qaysi so'rovlar allaqachon pozitsiyaga ega ekanini ko'rsatadi (ishni shundan boshlaymiz)"
+      },
+      {
+       "t": "Google Analytics 4 — trafik emas, konversiya o'lchanadi",
+       "d": "Qo'ng'iroq, ariza, buyurtma"
+      },
+      {
+       "t": "PageSpeed Insights / Core Web Vitals — texnik SEO'ning poydevori"
+      },
+      {
+       "t": "Semantik yadro va kontent-reja — har maqola bitta aniq so'rovlar guruhiga yoziladi"
+      },
+      {
+       "t": "Schema.org strukturalangan ma'lumotlar — qidiruv natijasida boy ko'rinish (yulduz, FAQ, breadcrumb)"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bu ishda kim yordam beradi?"
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu SEO loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+    },
+    {
+     "k": "h2",
+     "text": "Biz bilan ishlashning amaliy foydasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
+      },
+      {
+       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
+      },
+      {
+       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
+      },
+      {
+       "t": "Ishga tushirishda o'qitish va hujjatlar"
+      },
+      {
+       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "SEO qanday ishlaydi"
+    },
+    {
+     "k": "h2",
+     "text": "Tez-tez so'raladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "SEO natijasi qancha vaqtda ko'rinadi?",
+       "a": "Dastlabki o'sish 1–2 oyda, barqaror natija 3–6 oyda. Raqobat qancha yuqori bo'lsa, shuncha ko'proq vaqt kerak."
+      },
+      {
+       "q": "SEO reklamadan farqi nima?",
+       "a": "Reklama to'lovni to'xtatsangiz tugaydi; SEO esa uzoq muddatli aktiv — natija to'xtaganda ham qoladi."
+      },
+      {
+       "q": "SEO'ni o'zim qila olamanmi?",
+       "a": "Asosiy narsalarni ha, lekin texnik SEO, kontent va backlink strategiyasi tajriba talab qiladi — professional jamoa tezroq natija beradi."
+      },
+      {
+       "q": "Ish jarayonini kuzatib bora olamanmi?",
+       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+      },
+      {
+       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
+       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa"
+    },
+    {
+     "k": "p",
+     "text": "Tajribamizda SEO bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
+    },
+    {
+     "k": "p",
+     "text": "Yuqoridagi bosqichlar SEO bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+    },
+    {
+     "k": "p",
+     "text": "Ishga tushirish — marra emas, start chizig'i. SEO dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+    },
+    {
+     "k": "p",
+     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular SEO masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+    },
+    {
+     "k": "p",
+     "text": "Xavfsizlik haqida ikki og'iz: SEO ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+    },
+    {
+     "k": "p",
+     "text": "Analitikasiz loyiha — mildan mahrum kema. SEO ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+    }
+   ],
+   "keywords": [
+    "SEO nima",
+    "SEO qanday ishlaydi",
+    "Google'da topga chiqish",
+    "sayt optimizatsiyasi",
+    "SEO O'zbekiston"
+   ]
+  },
+  "ru": {
+   "title": "Что такое SEO и как оно работает? Руководство для новичков",
+   "excerpt": "Что такое SEO? Высокие позиции в Google, бесплатный поток клиентов и ключевые слова. Как работает SEO, когда результат и цена.",
+   "metaTitle": "Что такое SEO и как оно работает? Руководство для новичков",
+   "metaDescription": "Что такое SEO? Высокие позиции в Google, бесплатный поток клиентов и ключевые слова. Как работает SEO, когда результат и цена.",
+   "category": "SEO и маркетинг",
+   "coverAlt": "что такое SEO — Что такое SEO и как оно работает? Руководство для новичков",
+   "lead": "SEO (Search Engine Optimization) — процесс вывода сайта на высокие позиции в Google и других поисковиках. Хорошо настроенное SEO даёт постоянный и целевой поток клиентов без затрат на рекламу. В статье простым языком объясняем, что такое SEO, как оно работает и как достигается результат.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «SEO», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+    },
+    {
+     "k": "h2",
+     "text": "Почему SEO важно?"
+    },
+    {
+     "k": "p",
+     "text": "Люди сначала ищут любую услугу или товар в Google. Если сайта нет на первой странице, его почти не видно — большая часть трафика приходится на первые 3–5 результатов. SEO помогает попасть именно туда и, в отличие от рекламы, результат сохраняется даже после остановки работ."
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Предпринимателям мы всегда говорим: самое опасное обещание в SEO — «ТОП-1 за месяц». Позиции в поиске накапливаются за 3-6 месяцев, зато продолжают работать и после остановки работ — в отличие от рекламы, где трафик обнуляется в день отключения. В этом настоящая ценность канала."
+    },
+    {
+     "k": "h2",
+     "text": "Ключевые слова и намерение"
+    },
+    {
+     "k": "p",
+     "text": "SEO начинается с ключевых слов — как именно люди формулируют запрос (например, «цена создания сайта в Ташкенте»). Правильные ключи раскрывают намерение: кто-то хочет узнать, кто-то купить. Innosoft Systems подбирает самые полезные, близкие к продаже запросы для вашего бизнеса."
+    },
+    {
+     "k": "h2",
+     "text": "Технический SEO и скорость сайта"
+    },
+    {
+     "k": "p",
+     "text": "Google предпочитает быстрые, адаптивные и чисто структурированные сайты. Технический SEO — скорость, мобильная адаптивность, правильные заголовки, sitemap, schema и исправление ошибок. Без верного фундамента остальные действия не дают эффекта. Поэтому работа начинается с техники."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Технический SEO и скорость сайта — Что такое SEO и как оно работает? Руководство для новичков"
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Контент — сердце SEO"
+    },
+    {
+     "k": "p",
+     "text": "Google выводит вверх полезный контент, полностью отвечающий на вопрос. Блоги, сервисные страницы и FAQ закрывают вопросы клиента и показывают вас как эксперта. Регулярный качественный контент — источник бесплатного трафика, растущего со временем. Именно так обгоняют конкурентов."
+    },
+    {
+     "k": "h2",
+     "text": "Ссылки и доверие"
+    },
+    {
+     "k": "p",
+     "text": "Когда другие авторитетные сайты ссылаются на вас, Google воспринимает это как «рекомендацию» и повышает доверие. Качественные ссылки — каталоги, СМИ, партнёры — поднимают позиции. Это долгосрочная работа, но она даёт устойчивый результат. Мы строим правильную и безопасную стратегию ссылок."
+    },
+    {
+     "k": "h2",
+     "text": "Когда виден результат и цена"
+    },
+    {
+     "k": "p",
+     "text": "SEO — не спринт, а марафон. Первые изменения видны за 1–2 месяца, устойчивый результат — обычно за 3–6 месяцев. Цена зависит от конкуренции, числа ключей и объёма работ. Innosoft Systems работает с прозрачным планом, ежемесячным отчётом и ориентацией на реальный результат."
+    },
+    {
+     "k": "h2",
+     "text": "Что это реально даёт бизнесу"
+    },
+    {
+     "k": "p",
+     "text": "Бизнес-логика SEO проста: реклама — арендованный трафик, органика — ваша собственность. Практическая польза такова:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Цена лида со временем падает",
+       "d": "Когда позиции закреплены, каждый новый клиент приходит без платы за рекламу"
+      },
+      {
+       "t": "Трафик накапливается",
+       "d": "Правильно написанная статья приводит клиентов годами"
+      },
+      {
+       "t": "Готовая к покупке аудитория",
+       "d": "Человек из поиска уже знает свою потребность — конверсия выше, чем с холодной рекламы"
+      },
+      {
+       "t": "Доверие",
+       "d": "Само присутствие на первой странице Google — сигнал доверия к бренду"
+      },
+      {
+       "t": "Снижается зависимость от рекламы",
+       "d": "Канал продаж продолжает работать даже при урезанном бюджете"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Этапы работ по SEO"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Аудит и анализ конкурентов"
+      },
+      {
+       "t": "Стратегия ключевых слов"
+      },
+      {
+       "t": "Исправление технических ошибок"
+      },
+      {
+       "t": "Оптимизация контента и страниц"
+      },
+      {
+       "t": "Ссылки и локальное SEO"
+      },
+      {
+       "t": "Отслеживание и развитие"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Как правильно спланировать бюджет?"
+    },
+    {
+     "k": "p",
+     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
+    },
+    {
+     "k": "h2",
+     "text": "Что мы используем в 2026 году"
+    },
+    {
+     "k": "p",
+     "text": "В SEO нет волшебных инструментов — есть только правильные замеры и системная работа. Наш рабочий стол:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Google Search Console — показывает, какие запросы уже имеют позиции (с этого начинаем работу)"
+      },
+      {
+       "t": "Google Analytics 4 — измеряется не трафик, а конверсия",
+       "d": "Звонок, заявка, заказ"
+      },
+      {
+       "t": "PageSpeed Insights / Core Web Vitals — фундамент технического SEO"
+      },
+      {
+       "t": "Семантическое ядро и контент-план — каждая статья пишется под одну чёткую группу запросов"
+      },
+      {
+       "t": "Структурированные данные Schema.org — расширенный вид в выдаче (звёзды, FAQ, хлебные крошки)"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Кто поможет в этом деле?"
+    },
+    {
+     "k": "p",
+     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «SEO» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза работы с нами"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Честный совет по выбору технологии под вашу задачу"
+      },
+      {
+       "t": "Работа поэтапно, по согласованному плану"
+      },
+      {
+       "t": "Возможность проверки и утверждения на каждом этапе"
+      },
+      {
+       "t": "Обучение и документация при запуске"
+      },
+      {
+       "t": "Чёткая дорожная карта дальнейшего развития"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "как работает SEO"
+    },
+    {
+     "k": "h2",
+     "text": "Часто задаваемые вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Когда виден результат SEO?",
+       "a": "Первый рост — за 1–2 месяца, устойчивый — за 3–6. Чем выше конкуренция, тем больше времени нужно."
+      },
+      {
+       "q": "Чем SEO отличается от рекламы?",
+       "a": "Реклама заканчивается с остановкой оплаты; SEO — долгосрочный актив, результат остаётся и после остановки."
+      },
+      {
+       "q": "Могу ли я делать SEO сам?",
+       "a": "Базовое — да, но технический SEO, контент и ссылки требуют опыта — профессиональная команда даёт результат быстрее."
+      },
+      {
+       "q": "Смогу ли я следить за ходом работы?",
+       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+      },
+      {
+       "q": "Сколько времени займёт проект?",
+       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Заключение"
+    },
+    {
+     "k": "p",
+     "text": "По нашему опыту, лучших результатов в «SEO» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
+    },
+    {
+     "k": "p",
+     "text": "Шаги выше показывают реальный порядок работы по теме «SEO» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+    },
+    {
+     "k": "p",
+     "text": "Запуск — не финиш, а стартовая линия. После «SEO» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
+    },
+    {
+     "k": "p",
+     "text": "Выделите время на анализ конкурентов: как они решили вопрос «SEO», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
+    },
+    {
+     "k": "p",
+     "text": "Два слова о безопасности: после запуска «SEO» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+    }
+   ],
+   "keywords": [
+    "что такое SEO",
+    "как работает SEO",
+    "продвижение в Google",
+    "оптимизация сайта",
+    "SEO Узбекистан"
+   ]
+  },
+  "en": {
+   "title": "What is SEO and how does it work? A beginner's guide",
+   "excerpt": "What is SEO? Ranking high on Google, a free flow of customers and keywords. How SEO works, when results appear and pricing.",
+   "metaTitle": "What is SEO and how does it work? A beginner's guide",
+   "metaDescription": "What is SEO? Ranking high on Google, a free flow of customers and keywords. How SEO works, when results appear and pricing.",
+   "category": "SEO & marketing",
+   "coverAlt": "what is SEO — What is SEO and how does it work? A beginner's guide",
+   "lead": "SEO (Search Engine Optimization) is the process of getting a website to rank high on Google and other search engines. Well-tuned SEO brings a steady, targeted flow of customers without ad spend. In this article we explain in simple terms what SEO is, how it works and how results are achieved.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving SEO every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+    },
+    {
+     "k": "h2",
+     "text": "Why is SEO important?"
+    },
+    {
+     "k": "p",
+     "text": "People search for any service or product on Google first. If a site isn't on the first page, it's almost invisible — most traffic goes to the first 3–5 results. SEO helps you get exactly there and, unlike ads, the result remains even after you stop the work."
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "We always tell business owners: the most dangerous promise in SEO is 'TOP-1 in a month'. Search positions build up over 3-6 months — but in return they keep working even when you pause, unlike ads where traffic drops to zero the day you switch off. That's the real value of the channel."
+    },
+    {
+     "k": "h2",
+     "text": "Keywords and intent"
+    },
+    {
+     "k": "p",
+     "text": "SEO starts with keywords — how exactly people phrase a query (e.g., \"website cost in Tashkent\"). The right keywords reveal intent: some want to learn, some want to buy. Innosoft Systems selects the most valuable, purchase-ready queries for your business."
+    },
+    {
+     "k": "h2",
+     "text": "Technical SEO and site speed"
+    },
+    {
+     "k": "p",
+     "text": "Google prefers fast, mobile-friendly, cleanly structured sites. Technical SEO covers page speed, mobile-friendliness, correct headings, sitemap, schema and fixing errors. Without the right foundation, other efforts don't pay off. That's why work starts with the technical side."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/590016/pexels-photo-590016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Technical SEO and site speed — What is SEO and how does it work? A beginner's guide"
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Content — the heart of SEO"
+    },
+    {
+     "k": "p",
+     "text": "Google ranks up useful content that fully answers the question. Blogs, service pages and FAQs address customer questions and position you as an expert. Regular quality content is a source of free traffic that grows over time. This is exactly how you outrank competitors."
+    },
+    {
+     "k": "h2",
+     "text": "Backlinks and trust"
+    },
+    {
+     "k": "p",
+     "text": "When other authoritative sites link to you, Google treats it as a \"recommendation\" and raises trust. Quality backlinks — directories, media, partners — lift rankings. This is long-term work, but it delivers stable results. We build a correct, safe link strategy."
+    },
+    {
+     "k": "h2",
+     "text": "When results appear and pricing"
+    },
+    {
+     "k": "p",
+     "text": "SEO is a marathon, not a sprint. First changes appear in 1–2 months; stable results usually in 3–6 months. The price depends on competition, the number of keywords and the scope of work. Innosoft Systems works with a transparent plan, monthly reporting and a focus on real results."
+    },
+    {
+     "k": "h2",
+     "text": "What this really gives your business"
+    },
+    {
+     "k": "p",
+     "text": "The business logic of SEO is simple: ads are rented traffic, organic is property you own. The practical payoff:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Cost per lead falls over time",
+       "d": "Once positions are established, each new customer arrives without an ad fee"
+      },
+      {
+       "t": "Traffic compounds",
+       "d": "A well-written article keeps bringing customers for years"
+      },
+      {
+       "t": "A purchase-ready audience",
+       "d": "Someone from search already knows their need — conversion is higher than from cold ads"
+      },
+      {
+       "t": "Trust",
+       "d": "Simply being on Google's first page is a trust signal for the brand"
+      },
+      {
+       "t": "Less dependence on ads",
+       "d": "The sales channel keeps working even when the budget is cut"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "SEO work steps"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Audit and competitor analysis"
+      },
+      {
+       "t": "Keyword strategy"
+      },
+      {
+       "t": "Fix technical errors"
+      },
+      {
+       "t": "Optimize content and pages"
+      },
+      {
+       "t": "Backlinks and local SEO"
+      },
+      {
+       "t": "Track results and grow"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How to plan the budget properly?"
+    },
+    {
+     "k": "p",
+     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
+    },
+    {
+     "k": "h2",
+     "text": "What we use in 2026"
+    },
+    {
+     "k": "p",
+     "text": "There are no magic tools in SEO — only correct measurement and systematic work. Our desk:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Google Search Console — shows which queries already have positions (we start work from there)"
+      },
+      {
+       "t": "Google Analytics 4 — we measure conversion, not traffic",
+       "d": "Calls, requests, orders"
+      },
+      {
+       "t": "PageSpeed Insights / Core Web Vitals — the foundation of technical SEO"
+      },
+      {
+       "t": "A keyword core and content plan — each article targets one clear query group"
+      },
+      {
+       "t": "Schema.org structured data — rich appearance in results (stars, FAQ, breadcrumbs)"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Who can help with this?"
+    },
+    {
+     "k": "p",
+     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a SEO project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+    },
+    {
+     "k": "h2",
+     "text": "The practical value of working with us"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Honest advice on choosing the right technology for your task"
+      },
+      {
+       "t": "Work in stages, following an agreed plan"
+      },
+      {
+       "t": "Review and approval at every stage"
+      },
+      {
+       "t": "Training and documentation at launch"
+      },
+      {
+       "t": "A clear roadmap for further growth"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "how SEO works"
+    },
+    {
+     "k": "h2",
+     "text": "Frequently asked questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "When do SEO results appear?",
+       "a": "First growth in 1–2 months, stable results in 3–6. The higher the competition, the more time it takes."
+      },
+      {
+       "q": "How is SEO different from ads?",
+       "a": "Ads stop when you stop paying; SEO is a long-term asset — results remain even after you stop."
+      },
+      {
+       "q": "Can I do SEO myself?",
+       "a": "The basics, yes, but technical SEO, content and backlinks require experience — a professional team gets results faster."
+      },
+      {
+       "q": "Can I follow the progress of the work?",
+       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+      },
+      {
+       "q": "How long will the project take?",
+       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Conclusion"
+    },
+    {
+     "k": "p",
+     "text": "In our experience, the best results with SEO go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
+    },
+    {
+     "k": "p",
+     "text": "The steps above show the real working order for SEO — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+    }
+   ],
+   "keywords": [
+    "what is SEO",
+    "how SEO works",
+    "rank on Google",
+    "website optimization",
+    "SEO Uzbekistan"
+   ]
+  }
+ }
+}

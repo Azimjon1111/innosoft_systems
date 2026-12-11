@@ -1,0 +1,925 @@
+{
+ "slug": "crm-nima",
+ "slugs": {
+  "uz": "crm-nima",
+  "ru": "chto-takoe-crm",
+  "en": "what-is-crm"
+ },
+ "date": "2026-04-04",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "business",
+ "services": [
+  "korporativ-saytlar",
+  "telegram-botlar",
+  "startap-saytlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "CRM nima va biznesga nima uchun kerak? To'liq qo'llanma",
+   "excerpt": "CRM nima? Mijozlar bazasi, sotuv voronkasi va avtomatlashtirish — CRM tizimi biznesga qanday foyda beradi, narxi va qanday tanlash kerak.",
+   "metaTitle": "CRM nima va biznesga nima uchun kerak? To'liq qo'llanma",
+   "metaDescription": "CRM nima? Mijozlar bazasi, sotuv voronkasi va avtomatlashtirish — CRM tizimi biznesga qanday foyda beradi, narxi va qanday tanlash kerak.",
+   "category": "Biznes va raqamlashtirish",
+   "coverAlt": "CRM nima — CRM nima va biznesga nima uchun kerak? To'liq qo'llanma",
+   "lead": "CRM (Customer Relationship Management) — mijozlar bilan munosabatlarni boshqarish tizimi. U barcha mijozlar, so'rovlar va bitimlarni bitta joyda saqlaydi, sotuv jarayonini avtomatlashtiradi va hech bir mijoz e'tibordan chetda qolmasligini ta'minlaydi. Ushbu maqolada CRM nima, u qanday ishlaydi va biznesingizga qanday foyda berishini sodda tilda tushuntiramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. biznesni raqamlashtirish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Maqola rejasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM aslida nima qiladi?"
+      },
+      {
+       "t": "Sotuv voronkasi va yo'qotilgan mijozlar"
+      },
+      {
+       "t": "Avtomatlashtirish va integratsiyalar"
+      },
+      {
+       "t": "Tayyor CRM yoki individual ishlab chiqish?"
+      },
+      {
+       "t": "CRM narxi nimaga bog'liq?"
+      },
+      {
+       "t": "Qayerdan boshlash kerak?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "CRM aslida nima qiladi?"
+    },
+    {
+     "k": "p",
+     "text": "CRM — bu mijozlaringiz haqidagi barcha ma'lumotni (kontakt, tarix, so'rovlar, to'lovlar) bitta tizimga jamlaydigan dastur. Endi mijoz kim bilan gaplashgani, nima so'ragani va qaysi bosqichda ekani hammaga ko'rinadi. Bu Excel jadvallari va yozib olingan qog'ozlar tarqoqligini yo'qotadi va jamoani yagona tizimda ishlashga o'tkazadi."
+    },
+    {
+     "k": "quote",
+     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+    },
+    {
+     "k": "h2",
+     "text": "Sotuv voronkasi va yo'qotilgan mijozlar"
+    },
+    {
+     "k": "p",
+     "text": "CRM'ning eng katta foydasi — birorta ham so'rov yo'qolmaydi. Har bir mijoz sotuv voronkasida (yangi so'rov → muzokara → bitim) kuzatiladi, menejerga eslatmalar keladi. Natijada \"unutib qo'yildi\" degan yo'qotishlar tugaydi va sotuv sezilarli oshadi. Ko'p kompaniyalar CRM'dan keyin xuddi shu trafik bilan 20–40% ko'proq sotadi."
+    },
+    {
+     "k": "h2",
+     "text": "Avtomatlashtirish va integratsiyalar"
+    },
+    {
+     "k": "p",
+     "text": "Zamonaviy CRM sayt, Telegram bot, telefoniya, to'lov va ijtimoiy tarmoqlar bilan bog'lanadi. Saytdan kelgan ariza avtomatik CRM'ga tushadi, mijozga SMS/xabar yuboriladi, hisobot o'zi tayyorlanadi. Bu qo'lda ishni kamaytiradi va xatolarni yo'qotadi. Innosoft Systems CRM'ni aynan sizning jarayoningizga moslab integratsiya qiladi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Avtomatlashtirish va integratsiyalar — CRM nima va biznesga nima uchun kerak? To'liq qo'llanma"
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Tayyor CRM yoki individual ishlab chiqish?"
+    },
+    {
+     "k": "p",
+     "text": "Bozorda tayyor CRM'lar (Bitrix24, amoCRM va b.) bor — ular tez ishga tushadi, lekin sizning jarayoningizga to'liq mos kelmasligi mumkin. Individual CRM esa aynan sizning biznesingiz uchun quriladi va cheklovsiz kengaytiriladi. Tanlash biznes hajmi va vazifalariga bog'liq — biz bepul tahlildan so'ng eng to'g'ri yechimni tavsiya qilamiz."
+    },
+    {
+     "k": "h2",
+     "text": "CRM narxi nimaga bog'liq?"
+    },
+    {
+     "k": "p",
+     "text": "Narx foydalanuvchilar soni, kerakli modullar (sotuv, ombor, buxgalteriya), integratsiyalar va individual funksiyalarga bog'liq. Tayyor CRM oylik obuna bilan arzonroq boshlanadi, individual CRM esa bir martalik investitsiya bo'lib, uzoq muddatda o'zini oqlaydi. Aniq narxni vazifalaringizni ko'rgach hisoblab beramiz."
+    },
+    {
+     "k": "h2",
+     "text": "Qayerdan boshlash kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Avval jarayoningizni yozib chiqing: mijoz qayerdan keladi, kim qabul qiladi, keyin nima bo'ladi. Shu asosda sizga qaysi CRM va qaysi modullar kerakligini aniqlaymiz. Innosoft Systems bepul konsultatsiya o'tkazadi, jarayonni tahlil qiladi va shaffof reja bilan CRM'ni ishga tushiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Bu biznesga real nima beradi"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Xodim vaqti bo'shaydi",
+       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+      },
+      {
+       "t": "Buyurtma yo'qolmaydi",
+       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+      },
+      {
+       "t": "Rahbar rasmni ko'radi",
+       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+      },
+      {
+       "t": "Masshtablash osonlashadi",
+       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+      },
+      {
+       "t": "Mijoz tajribasi yaxshilanadi",
+       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+    },
+    {
+     "k": "h2",
+     "text": "CRM'ni joriy qilish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznes jarayonini tahlil qilish"
+      },
+      {
+       "t": "CRM turini tanlash (tayyor yoki individual)"
+      },
+      {
+       "t": "Sotuv voronkasi va rollarni sozlash"
+      },
+      {
+       "t": "Sayt, bot, telefoniya integratsiyasi"
+      },
+      {
+       "t": "Jamoani o'qitish"
+      },
+      {
+       "t": "Natijani o'lchash va rivojlantirish"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). biznesni raqamlashtirish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+    },
+    {
+     "k": "h2",
+     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
+      },
+      {
+       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
+      },
+      {
+       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
+      },
+      {
+       "t": "Integratsiyalar",
+       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
+      },
+      {
+       "t": "Bosqichli joriy etish",
+       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bu ishda kim yordam beradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. biznesni raqamlashtirish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Biz bilan ishlashning amaliy foydasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+      },
+      {
+       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+      },
+      {
+       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
+      },
+      {
+       "t": "GA4 + Search Console sozlangan holda topshirish"
+      },
+      {
+       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "CRM tizimi"
+    },
+    {
+     "k": "h2",
+     "text": "Tez-tez so'raladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "CRM kichik biznesga ham kerakmi?",
+       "a": "Ha. Hatto 2–3 kishilik jamoada ham CRM so'rovlarni tartibga soladi va yo'qotishlarni kamaytiradi."
+      },
+      {
+       "q": "CRM'ni saytim va Telegram botim bilan bog'lasa bo'ladimi?",
+       "a": "Ha, biz saytdagi ariza, Telegram bot va telefoniya CRM'ga avtomatik tushadigan qilib integratsiya qilamiz."
+      },
+      {
+       "q": "CRM'ni joriy qilish qancha vaqt oladi?",
+       "a": "Tayyor CRM 1–2 haftada, individual CRM vazifaga qarab bir necha haftada ishga tushadi."
+      },
+      {
+       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
+       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: biznesni raqamlashtirish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: biznesni raqamlashtirish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    },
+    {
+     "k": "p",
+     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+    },
+    {
+     "k": "p",
+     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+    }
+   ],
+   "keywords": [
+    "CRM nima",
+    "CRM tizimi",
+    "CRM biznes uchun",
+    "CRM ishlab chiqish",
+    "mijozlar bazasi"
+   ]
+  },
+  "ru": {
+   "title": "Что такое CRM и зачем она бизнесу? Полное руководство",
+   "excerpt": "Что такое CRM? База клиентов, воронка продаж и автоматизация — как CRM помогает бизнесу, цена и как выбрать.",
+   "metaTitle": "Что такое CRM и зачем она бизнесу? Полное руководство",
+   "metaDescription": "Что такое CRM? База клиентов, воронка продаж и автоматизация — как CRM помогает бизнесу, цена и как выбрать.",
+   "category": "Бизнес и цифровизация",
+   "coverAlt": "что такое CRM — Что такое CRM и зачем она бизнесу? Полное руководство",
+   "lead": "CRM (Customer Relationship Management) — система управления взаимоотношениями с клиентами. Она хранит всех клиентов, заявки и сделки в одном месте, автоматизирует процесс продаж и гарантирует, что ни один клиент не потеряется. В этой статье простым языком объясняем, что такое CRM, как она работает и какую пользу приносит бизнесу.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «цифровизация бизнеса» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+    },
+    {
+     "k": "h2",
+     "text": "План статьи"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Что на самом деле делает CRM?"
+      },
+      {
+       "t": "Воронка продаж и потерянные клиенты"
+      },
+      {
+       "t": "Автоматизация и интеграции"
+      },
+      {
+       "t": "Готовая CRM или индивидуальная разработка?"
+      },
+      {
+       "t": "От чего зависит цена CRM?"
+      },
+      {
+       "t": "С чего начать?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Что на самом деле делает CRM?"
+    },
+    {
+     "k": "p",
+     "text": "CRM — это программа, собирающая всю информацию о клиентах (контакты, историю, заявки, оплаты) в одну систему. Теперь видно, с кем клиент общался, что спрашивал и на каком этапе находится. Это устраняет разрозненность Excel-таблиц и бумажек и переводит команду на работу в единой системе."
+    },
+    {
+     "k": "quote",
+     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+    },
+    {
+     "k": "h2",
+     "text": "Воронка продаж и потерянные клиенты"
+    },
+    {
+     "k": "p",
+     "text": "Главная польза CRM — ни одна заявка не теряется. Каждый клиент отслеживается в воронке (новая заявка → переговоры → сделка), менеджеру приходят напоминания. В итоге потери «забыли перезвонить» исчезают, а продажи заметно растут. Многие компании после CRM продают на 20–40% больше при том же трафике."
+    },
+    {
+     "k": "h2",
+     "text": "Автоматизация и интеграции"
+    },
+    {
+     "k": "p",
+     "text": "Современная CRM связывается с сайтом, Telegram-ботом, телефонией, оплатой и соцсетями. Заявка с сайта автоматически попадает в CRM, клиенту уходит SMS/сообщение, отчёт формируется сам. Это сокращает ручной труд и устраняет ошибки. Innosoft Systems интегрирует CRM именно под ваши процессы."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Автоматизация и интеграции — Что такое CRM и зачем она бизнесу? Полное руководство"
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Готовая CRM или индивидуальная разработка?"
+    },
+    {
+     "k": "p",
+     "text": "На рынке есть готовые CRM (Bitrix24, amoCRM и др.) — они быстро запускаются, но могут не полностью подходить под ваши процессы. Индивидуальная CRM строится именно под ваш бизнес и расширяется без ограничений. Выбор зависит от размера бизнеса и задач — после бесплатного анализа мы порекомендуем оптимальное решение."
+    },
+    {
+     "k": "h2",
+     "text": "От чего зависит цена CRM?"
+    },
+    {
+     "k": "p",
+     "text": "Цена зависит от числа пользователей, нужных модулей (продажи, склад, бухгалтерия), интеграций и индивидуальных функций. Готовая CRM дешевле стартует с месячной подпиской, индивидуальная — разовая инвестиция, окупающаяся в долгосрочной перспективе. Точную цену рассчитаем, увидев ваши задачи."
+    },
+    {
+     "k": "h2",
+     "text": "С чего начать?"
+    },
+    {
+     "k": "p",
+     "text": "Сначала опишите свой процесс: откуда приходит клиент, кто принимает, что дальше. На этой основе определим, какая CRM и какие модули вам нужны. Innosoft Systems проведёт бесплатную консультацию, проанализирует процесс и запустит CRM по прозрачному плану."
+    },
+    {
+     "k": "h2",
+     "text": "Что это реально даёт бизнесу"
+    },
+    {
+     "k": "p",
+     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Освобождается время сотрудников",
+       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+      },
+      {
+       "t": "Заказы не теряются",
+       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+      },
+      {
+       "t": "Руководитель видит картину",
+       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+      },
+      {
+       "t": "Масштабирование упрощается",
+       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+      },
+      {
+       "t": "Улучшается клиентский опыт",
+       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+    },
+    {
+     "k": "h2",
+     "text": "Этапы внедрения CRM"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Анализ бизнес-процесса"
+      },
+      {
+       "t": "Выбор типа CRM (готовая или индивидуальная)"
+      },
+      {
+       "t": "Настройка воронки и ролей"
+      },
+      {
+       "t": "Интеграция сайта, бота, телефонии"
+      },
+      {
+       "t": "Обучение команды"
+      },
+      {
+       "t": "Измерение результата и развитие"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Как правильно спланировать бюджет?"
+    },
+    {
+     "k": "p",
+     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «цифровизация бизнеса» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Что мы используем в 2026 году"
+    },
+    {
+     "k": "p",
+     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+      },
+      {
+       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+      },
+      {
+       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
+      },
+      {
+       "t": "Интеграции",
+       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
+      },
+      {
+       "t": "Поэтапное внедрение",
+       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Кто поможет в этом деле?"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «цифровизация бизнеса» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза работы с нами"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Бесплатный первичный анализ и построчная смета"
+      },
+      {
+       "t": "Решение на современных, документированных технологиях"
+      },
+      {
+       "t": "Payme, Click, CRM и другие нужные интеграции"
+      },
+      {
+       "t": "Сдача проекта с настроенными GA4 и Search Console"
+      },
+      {
+       "t": "Гарантия по договору и постоянная связь"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "CRM система"
+    },
+    {
+     "k": "h2",
+     "text": "Часто задаваемые вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Нужна ли CRM малому бизнесу?",
+       "a": "Да. Даже в команде из 2–3 человек CRM упорядочивает заявки и снижает потери."
+      },
+      {
+       "q": "Можно связать CRM с моим сайтом и Telegram-ботом?",
+       "a": "Да, мы интегрируем так, что заявки с сайта, из Telegram-бота и телефонии автоматически попадают в CRM."
+      },
+      {
+       "q": "Сколько занимает внедрение CRM?",
+       "a": "Готовая CRM — 1–2 недели, индивидуальная — несколько недель в зависимости от задач."
+      },
+      {
+       "q": "Сколько времени займёт проект?",
+       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Заключение"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «цифровизация бизнеса» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «цифровизация бизнеса» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    },
+    {
+     "k": "p",
+     "text": "Выделите время на анализ конкурентов: как они решили вопрос «цифровизация бизнеса», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
+    }
+   ],
+   "keywords": [
+    "что такое CRM",
+    "CRM система",
+    "CRM для бизнеса",
+    "разработка CRM",
+    "база клиентов"
+   ]
+  },
+  "en": {
+   "title": "What is a CRM and why does a business need it? A full guide",
+   "excerpt": "What is a CRM? Customer database, sales funnel and automation — how a CRM helps a business, pricing and how to choose.",
+   "metaTitle": "What is a CRM and why does a business need it? A full guide",
+   "metaDescription": "What is a CRM? Customer database, sales funnel and automation — how a CRM helps a business, pricing and how to choose.",
+   "category": "Business & digital",
+   "coverAlt": "what is a CRM — What is a CRM and why does a business need it? A full guide",
+   "lead": "A CRM (Customer Relationship Management) is a system for managing customer relationships. It keeps all customers, requests and deals in one place, automates the sales process and ensures no customer is missed. In this article we explain in simple terms what a CRM is, how it works and what benefit it brings your business.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around business digitalization simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+    },
+    {
+     "k": "h2",
+     "text": "Article outline"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "What does a CRM actually do?"
+      },
+      {
+       "t": "The sales funnel and lost customers"
+      },
+      {
+       "t": "Automation and integrations"
+      },
+      {
+       "t": "Ready-made CRM or custom development?"
+      },
+      {
+       "t": "What does the CRM price depend on?"
+      },
+      {
+       "t": "Where to start?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "What does a CRM actually do?"
+    },
+    {
+     "k": "p",
+     "text": "A CRM is software that gathers all information about your customers (contacts, history, requests, payments) into one system. Now everyone can see whom the customer talked to, what they asked and what stage they're at. This eliminates scattered Excel sheets and paper notes and moves the team to work in a single system."
+    },
+    {
+     "k": "quote",
+     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+    },
+    {
+     "k": "h2",
+     "text": "The sales funnel and lost customers"
+    },
+    {
+     "k": "p",
+     "text": "The biggest benefit of a CRM is that no request gets lost. Each customer is tracked in the funnel (new request → negotiation → deal), and the manager gets reminders. As a result, \"forgot to follow up\" losses disappear and sales rise noticeably. Many companies sell 20–40% more with the same traffic after adopting a CRM."
+    },
+    {
+     "k": "h2",
+     "text": "Automation and integrations"
+    },
+    {
+     "k": "p",
+     "text": "A modern CRM connects with your website, Telegram bot, telephony, payments and social media. A request from the site automatically enters the CRM, the customer gets an SMS/message, and reports build themselves. This reduces manual work and eliminates errors. Innosoft Systems integrates a CRM tailored to your exact processes."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Automation and integrations — What is a CRM and why does a business need it? A full guide"
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Ready-made CRM or custom development?"
+    },
+    {
+     "k": "p",
+     "text": "The market has ready-made CRMs (Bitrix24, amoCRM, etc.) — they launch fast but may not fully fit your processes. A custom CRM is built exactly for your business and scales without limits. The choice depends on business size and tasks — after a free analysis we recommend the optimal solution."
+    },
+    {
+     "k": "h2",
+     "text": "What does the CRM price depend on?"
+    },
+    {
+     "k": "p",
+     "text": "The price depends on the number of users, required modules (sales, inventory, accounting), integrations and custom features. A ready-made CRM starts cheaper with a monthly subscription, while a custom CRM is a one-time investment that pays off long term. We'll calculate an exact price once we see your tasks."
+    },
+    {
+     "k": "h2",
+     "text": "Where to start?"
+    },
+    {
+     "k": "p",
+     "text": "First describe your process: where the customer comes from, who receives them, what happens next. Based on this we determine which CRM and modules you need. Innosoft Systems holds a free consultation, analyzes the process and launches the CRM with a transparent plan."
+    },
+    {
+     "k": "h2",
+     "text": "What this really gives your business"
+    },
+    {
+     "k": "p",
+     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Staff time is freed",
+       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+      },
+      {
+       "t": "Orders stop getting lost",
+       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+      },
+      {
+       "t": "The owner sees the picture",
+       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+      },
+      {
+       "t": "Scaling gets easier",
+       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+      },
+      {
+       "t": "Customer experience improves",
+       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+    },
+    {
+     "k": "h2",
+     "text": "Steps to implement a CRM"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Analyze the business process"
+      },
+      {
+       "t": "Choose the CRM type (ready-made or custom)"
+      },
+      {
+       "t": "Set up the funnel and roles"
+      },
+      {
+       "t": "Integrate site, bot, telephony"
+      },
+      {
+       "t": "Train the team"
+      },
+      {
+       "t": "Measure results and grow"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How to plan the budget properly?"
+    },
+    {
+     "k": "p",
+     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for business digitalization usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+    },
+    {
+     "k": "h2",
+     "text": "What we use in 2026"
+    },
+    {
+     "k": "p",
+     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+      },
+      {
+       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+      },
+      {
+       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
+      },
+      {
+       "t": "Integrations",
+       "d": "Payment systems, 1C, telephony — data is entered once"
+      },
+      {
+       "t": "Staged rollout",
+       "d": "First automate one painful process, measure the result, then expand"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Who can help with this?"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For business digitalization, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "The practical value of working with us"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A free initial analysis and a line-by-line estimate"
+      },
+      {
+       "t": "A solution built on modern, well-documented technology"
+      },
+      {
+       "t": "Payme, Click, CRM and other needed integrations"
+      },
+      {
+       "t": "Delivery with GA4 and Search Console configured"
+      },
+      {
+       "t": "A contract guarantee and constant communication"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "CRM system"
+    },
+    {
+     "k": "h2",
+     "text": "Frequently asked questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Does a small business need a CRM?",
+       "a": "Yes. Even in a team of 2–3 people, a CRM organizes requests and reduces losses."
+      },
+      {
+       "q": "Can a CRM connect to my website and Telegram bot?",
+       "a": "Yes, we integrate so that requests from the site, Telegram bot and telephony flow automatically into the CRM."
+      },
+      {
+       "q": "How long does CRM implementation take?",
+       "a": "A ready-made CRM takes 1–2 weeks; a custom CRM a few weeks depending on tasks."
+      },
+      {
+       "q": "How long will the project take?",
+       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Conclusion"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on business digitalization, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, business digitalization becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "what is a CRM",
+    "CRM system",
+    "CRM for business",
+    "CRM development",
+    "customer database"
+   ]
+  }
+ }
+}

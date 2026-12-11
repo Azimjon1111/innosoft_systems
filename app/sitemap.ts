@@ -13,7 +13,7 @@ import {
   industryPath,
   LEGAL_KEYS,
 } from "@/lib/routes";
-import { BLOG_POSTS } from "@/content/blog";
+import { BLOG_POSTS, postSlug } from "@/content/blog";
 
 // Kontent oxirgi marta jiddiy yangilangan sana — har deploy'da emas,
 // haqiqiy yangilanishda qo'lda ko'tariladi
@@ -133,13 +133,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPosts = BLOG_POSTS.flatMap((post) =>
     routing.locales.map((locale) => ({
-      url: `${SITE_URL}${blogPostPath(locale, post.slug)}`,
+      url: `${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}`,
       lastModified: new Date(post.date),
       changeFrequency: "yearly" as const,
       priority: 0.6,
       alternates: {
         languages: Object.fromEntries(
-          routing.locales.map((l) => [l, `${SITE_URL}${blogPostPath(l, post.slug)}`])
+          routing.locales.map((l) => [l, `${SITE_URL}${blogPostPath(l, postSlug(post, l))}`])
         ),
       },
     }))

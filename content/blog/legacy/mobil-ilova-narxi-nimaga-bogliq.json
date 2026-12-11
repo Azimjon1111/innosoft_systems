@@ -1,0 +1,1216 @@
+{
+ "slug": "mobil-ilova-narxi-nimaga-bogliq",
+ "slugs": {
+  "uz": "mobil-ilova-narxi-nimaga-bogliq",
+  "ru": "ot-chego-zavisit-cena-prilozheniya",
+  "en": "mobile-app-cost-factors"
+ },
+ "date": "2026-06-30",
+ "readingMinutes": 12,
+ "cover": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "mobile-apps",
+ "services": [
+  "mobile-ilovlar",
+  "startap-saytlar",
+  "telegram-botlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Mobil ilova yaratish narxi nimaga bog'liq? 12 ta asosiy omil",
+   "excerpt": "Mobil ilova narxini nima belgilaydi? Platforma, ekranlar, dizayn, backend, integratsiyalar, xavfsizlik — 12 omil va MVP bilan byudjetni tejash yo'llari.",
+   "metaTitle": "Mobil ilova yaratish narxi nimaga bog'liq? 12 ta asosiy omil",
+   "metaDescription": "Mobil ilova narxini nima belgilaydi? Platforma, ekranlar, dizayn, backend, integratsiyalar, xavfsizlik — 12 omil va MVP bilan byudjetni tejash yo'llari.",
+   "category": "Mobil ilovalar",
+   "coverAlt": "mobil ilova yaratish — Mobil ilova yaratish narxi nimaga bog'liq? 12 ta asosiy omil",
+   "lead": "\"Ilova qancha turadi?\" — bu savolga halol javob har doim bitta: vazifaga bog'liq. Bir qarashda o'xshash ko'ringan ikkita ilova ishlab chiqishda o'n barobar farq qilishi mumkin, chunki narxni ekran ortidagi ko'rinmas ishlar belgilaydi: server, xavfsizlik, integratsiyalar, testlash. Bu maqolada ilova byudjetini shakllantiradigan 12 ta aniq omilni birma-bir ochamiz. O'qib chiqqach, pudratchilar takliflarini ongli taqqoslay olasiz, \"nega bunchalik farq\" savoliga javob topasiz va MVP yondashuvi bilan qanday oqilona tejash mumkinligini bilib olasiz. Maqsad — sizni xarid oldidan savodli buyurtmachiga aylantirish. Shunda har bir so'm o'z o'rnini topadi.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Tajribamizda mobil ilova bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Ushbu maqolada nimalarni bilib olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Nega \"o'xshash\" ilovalar narxi 10 barobar farq qiladi"
+      },
+      {
+       "t": "1-omil. Platforma: iOS, Android yoki krossplatforma"
+      },
+      {
+       "t": "2–3-omillar. Ekranlar soni va funksiyalar murakkabligi"
+      },
+      {
+       "t": "4-omil. Dizayn: shablondan individual UX/UI'gacha"
+      },
+      {
+       "t": "5–6-omillar. Backend, server va admin panel"
+      },
+      {
+       "t": "7-omil. Integratsiyalar: Payme, Click, xaritalar va push"
+      },
+      {
+       "t": "8–9-omillar. Xavfsizlik, autentifikatsiya va offline rejim"
+      },
+      {
+       "t": "10–12-omillar. Do'konlarga chiqarish, testlash va qo'llab-quvvatlash"
+      },
+      {
+       "t": "MVP",
+       "d": "Byudjetni aql bilan tejashning eng yaxshi usuli"
+      },
+      {
+       "t": "Xulosa",
+       "d": "To'g'ri savol \"qancha turadi\" emas, \"nima kerak\""
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega \"o'xshash\" ilovalar narxi 10 barobar farq qiladi"
+    },
+    {
+     "k": "p",
+     "text": "Taksi chaqirish ilovasini oling: foydalanuvchi uchun bu \"tugma bosdim — mashina keldi\". Ammo ichkarida haydovchilar bazasi, real vaqtdagi geolokatsiya, narx hisoblash algoritmi, to'lovlar, dispetcherlik paneli va yuklamaga chidamli server ishlaydi. Yuzaki qaragan buyurtmachi \"shunaqa ilova\" deb oddiy prototip narxini kutadi, professional jamoa esa butun tizim hajmini ko'radi. Farq mana shundan chiqadi — siz ekrandagi qismini ko'rasiz, narx esa aysbergning to'liq hajmiga qarab shakllanadi."
+    },
+    {
+     "k": "p",
+     "text": "Shu sabab birinchi qoida: narxni ilovaning tashqi ko'rinishiga qarab emas, funksiyalar ro'yxatiga qarab baholang. Aynan bitta savol — \"ilova ichida nima sodir bo'ladi?\" — narxning 80 foizini belgilaydi. Quyida biz shu ro'yxatni tashkil qiluvchi 12 omilni ko'rib chiqamiz. Ularni bilsangiz, pudratchi bilan suhbatda professional tildan gaplashasiz va taklif etilgan smetada nima uchun pul so'ralayotganini aniq tushunasiz. Bu bilim yana bir foyda beradi: siz haqiqiy professional jamoani shunchaki chiroyli taqdimot qiladigan jamoadan ajrata olasiz, chunki savollaringizning o'zi suhbat darajasini ko'taradi va yuzaki javoblarni darrov fosh qiladi."
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "App Store va Google Play'ga chiqishda vaqtni ko'pincha kod emas, moderatsiya oladi: to'lovlar, maxfiylik siyosati va test akkauntlari bo'yicha talablar qat'iy. Shuning uchun biz nashr jarayonini loyiha muddatiga alohida bosqich qilib kiritamiz — mijoz 'ertaga chiqamiz' degan xato kutishda qolmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "1-omil. Platforma: iOS, Android yoki krossplatforma"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi strategik qaror — ilova qaysi qurilmalarda ishlaydi. Uchta yo'l bor: faqat iOS uchun nativ ilova, faqat Android uchun nativ ilova yoki bitta kod bilan ikkalasini qamrab oladigan krossplatforma (Flutter yoki React Native). Ikkala platformaga alohida nativ ilova qurish — ikki jamoa, ikki kod bazasi, deyarli ikki barobar ish. Krossplatforma esa bitta jamoa bilan ikkala do'konga chiqish imkonini beradi va byudjetni sezilarli tejaydi."
+    },
+    {
+     "k": "p",
+     "text": "O'zbekiston bozorida foydalanuvchilarning katta qismi Android'da, lekin iOS auditoriyasi to'lov qobiliyati yuqori segment hisoblanadi — shuning uchun ko'p bizneslar ikkala platformani xohlaydi. Bunday holatda Flutter ko'pincha eng oqilona tanlov bo'ladi: bitta kod, ikkala do'kon, tez rivojlantirish. Nativ yondashuv esa maksimal unumdorlik talab qilinadigan holatlar uchun qoladi: og'ir animatsiyalar, chuqur qurilma integratsiyalari, o'yinlar. Platforma tanlovi keyingi barcha omillarga ta'sir qiladi, shuning uchun uni loyiha boshida mutaxassis bilan hal qilish to'g'ri. Keyin o'zgartirish mumkin, lekin qimmat: bitta platformada yozilgan ilovani boshqasiga ko'chirish deyarli yangi loyiha degani. Shuning uchun auditoriyangiz qaysi qurilmalardan foydalanishini boshidayoq o'rganib chiqish arzon va foydali qadamdir."
+    },
+    {
+     "k": "h2",
+     "text": "2–3-omillar. Ekranlar soni va funksiyalar murakkabligi"
+    },
+    {
+     "k": "p",
+     "text": "Ekranlar soni — hajmning eng oddiy o'lchagichi. 5–7 ekranli ilova (kirish, ro'yxat, katalog, tafsilot, profil) va 40 ekranli tizim — bu ikki xil olam. Har bir ekran dizayn, dasturlash va testlashni talab qiladi. Lekin ekran soni hammasini aytmaydi: bitta \"oddiy\" ekran ortida murakkab mantiq yashiringan bo'lishi mumkin. Masalan, buyurtma ekrani chegirmalarni, yetkazib berish zonalarini va aksiyalarni hisoblasa, u beshta statik ekrandan ko'proq mehnat oladi."
+    },
+    {
+     "k": "p",
+     "text": "Shuning uchun baholashda funksiyalar chuqurligi alohida o'lchanadi: qidiruv va filtrlar, chat, geolokatsiya, kalendar, fayl yuklash, video, real vaqtdagi yangilanishlar. Har bir shunday funksiya smetaga o'z vaznini qo'shadi. Amaliy maslahat: funksiyalar ro'yxatini yozayotganda har biriga \"bu birinchi versiyada shartmi?\" degan savolni bering. Tajriba shuni ko'rsatadiki, dastlabki ro'yxatning uchdan bir qismi keyingi bosqichga qoldirilsa, ilova tezroq chiqadi va byudjet nazoratda qoladi. Ro'yxatni tuzishda raqobatchilar ilovalarini o'rganish ham foydali: ularning qaysi funksiyalari ishlayapti, qaysilari ortiqcha yuk bo'lib turibdi — bu kuzatuv sizga bepul saboq bo'ladi va ro'yxatingizni toza saqlashga yordam beradi."
+    },
+    {
+     "k": "links",
+     "h": "Loyihangizni bugun boshlaymizmi?",
+     "items": [
+      {
+       "label": "Bepul konsultatsiya olish",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "4-omil. Dizayn: shablondan individual UX/UI'gacha"
+    },
+    {
+     "k": "p",
+     "text": "Dizayn xarajati uch darajada bo'ladi. Birinchisi — tayyor komponentlar asosidagi standart interfeys: tez va tejamli, ichki korporativ ilovalar uchun yetarli. Ikkinchisi — brendga moslashtirilgan individual dizayn: o'z ranglar tizimi, ikonkalar, illyustratsiyalar. Uchinchisi — premium daraja: maxsus animatsiyalar, mikro-interaksiyalar, har ekranning alohida ishlanishi. Har bir daraja Figma'da prototiplash, foydalanuvchi yo'llarini o'ylash va bir necha ko'rib chiqish davrini o'z ichiga oladi."
+    },
+    {
+     "k": "p",
+     "text": "Bozorga qaratilgan ilovada dizaynni tejash xavfli qaror: foydalanuvchi birinchi daqiqalarda qulaylikka qarab qoladi yoki o'chirib tashlaydi, do'kondagi reyting esa yuklab olishlarga bevosita ta'sir qiladi. Ichki xodimlar ilovasida esa aksincha — murakkab bezaklar o'rniga aniq va tez interfeys muhimroq. Ya'ni dizayn darajasi maqsadga bog'lanishi kerak: \"chiroyliroq bo'lsin\" degan mavhum istak emas, \"foydalanuvchi 30 soniyada buyurtma bera olsin\" degan o'lchanadigan talab byudjetni to'g'ri yo'naltiradi. Dizayn bosqichida interaktiv prototip yig'ish ham arzon sug'urta hisoblanadi: bosiladigan maket foydalanuvchilarga ko'rsatiladi va noqulay joylar kod yozilishidan oldin topiladi, bu esa qayta ishlash xarajatini bir necha barobar kamaytiradi."
+    },
+    {
+     "k": "h2",
+     "text": "5–6-omillar. Backend, server va admin panel"
+    },
+    {
+     "k": "p",
+     "text": "Foydalanuvchi ko'radigan ilova — ishning yarmi xolos. Ikkinchi yarmi serverda yashaydi: backend ma'lumotlarni saqlaydi, hisoblaydi, foydalanuvchilarni tekshiradi va ilovaga API orqali xizmat qiladi. Buyurtmalar, profillar, to'lovlar tarixi — barchasi backend'da. Uning murakkabligi ilova mantiqiga bog'liq: oddiy kontent ilovaga yengil server yetadi, minglab bir vaqtdagi foydalanuvchili marketpleys esa jiddiy arxitektura, kesh va yuklamani taqsimlash talab qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Backend yoniga deyarli har doim admin panel qo'shiladi — biznes ilovani boshqaradigan ichki vosita: mahsulot qo'shish, buyurtmalarni ko'rish, statistika, push-xabar yuborish, foydalanuvchilarni boshqarish. Buyurtmachilar bu qismni tez-tez unutishadi, vaholanki usiz har bir o'zgarish uchun dasturchiga murojaat qilishga to'g'ri keladi. Smeta taqqoslashda albatta so'rang: backend va admin panel narxga kiritilganmi? Ba'zi arzon takliflar aynan shu qismni chetlab o'tadi va keyin \"qo'shimcha ish\" sifatida alohida hisob qilinadi. Yana bir muhim savol — hosting: server quvvati foydalanuvchilar soniga mos tanlanishi va o'sishga tayyor bo'lishi kerak. Kichik boshlang'ich server bilan boshlab, yuklama oshganda bosqichma-bosqich kengaytirish eng tejamli strategiyadir."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "5–6-omillar. Backend, server va admin panel — Mobil ilova yaratish narxi nimaga bog'liq? 12 ta asosiy omil"
+    },
+    {
+     "k": "h2",
+     "text": "7-omil. Integratsiyalar: Payme, Click, xaritalar va push"
+    },
+    {
+     "k": "p",
+     "text": "Zamonaviy ilova yakka o'zi ishlamaydi — u tashqi xizmatlar bilan bog'lanadi va har bir bog'lanish alohida ish. To'lovlar: O'zbekistonda Payme, Click va Uzum to'lov tizimlarini ulash standart talab bo'lib qoldi. Har bir tizim o'z hujjatlari, test muhiti va tasdiqlash jarayoniga ega — bitta to'lov tizimini sifatli ulash bir necha kunlik ish. Xaritalar va geolokatsiya: yetkazib berish, taksi, filial topish uchun xarita servislari ulanadi, manzilni aniqlash va masofa hisoblash sozlanadi."
+    },
+    {
+     "k": "p",
+     "text": "Push-bildirishnomalar FCM (Firebase Cloud Messaging) orqali yo'lga qo'yiladi — bu mijozni qaytarib olib keladigan eng arzon kanal, lekin uni segmentatsiya bilan to'g'ri sozlash kerak. Bundan tashqari SMS-shlyuz, CRM, Telegram bot, analitika (Google Analytics 4, Firebase) va buxgalteriya tizimlari bilan integratsiyalar bo'lishi mumkin. Qoida oddiy: smetadagi har bir integratsiya real ish soatlari demakdir. Ro'yxatni oldindan aniqlashtiring — keyin qo'shilgan integratsiya har doim rejadagidan qimmatroq tushadi. Integratsiyalarni ustuvorlik bo'yicha saralang: birinchi versiyaga faqat pulni harakatga keltiradigan ulanishlar kiritilsin, qolganlari navbatga qo'yilsin. Shunda ishga tushirish tezlashadi va har bir keyingi qadam real ehtiyoj asosida qilinadi."
+    },
+    {
+     "k": "h2",
+     "text": "8–9-omillar. Xavfsizlik, autentifikatsiya va offline rejim"
+    },
+    {
+     "k": "p",
+     "text": "Foydalanuvchi ma'lumotlari bilan ishlaydigan har qanday ilova xavfsizlikka investitsiya talab qiladi. Kirish tizimi qanchalik murakkab bo'lsa — SMS-kod, ijtimoiy tarmoqlar orqali kirish, biometriya, ikki bosqichli tasdiqlash — ish shunchalik ko'p bo'ladi. To'lov va shaxsiy ma'lumotlar saqlanadigan ilovada esa shifrlash, xavfsiz API va hujumlardan himoya qatlamlarisiz bo'lmaydi. Bu qism smetada ko'zga tashlanmaydi, lekin uni tejashning oqibati og'ir: foydalanuvchi bazasi sizib chiqsa, moliyaviy va obro' zarari ilovaning o'zidan qimmatga tushadi. Pudratchidan parollar qanday saqlanishini va to'lov ma'lumotlari qayerdan o'tishini so'rang — aniq javob berolmagan jamoadan uzoq turing."
+    },
+    {
+     "k": "p",
+     "text": "Offline rejim ham xuddi shunday ko'rinmas omil. \"Internetsiz ham ishlasin\" degan qisqa talab ortida katta ish yotadi: ma'lumotlarni qurilmada saqlash, aloqa tiklanganda server bilan sinxronlashish va ziddiyatlarni hal qilish — foydalanuvchi offline holatda o'zgartirgan ma'lumot serverniki bilan farq qilsa, qaysi biri g'olib bo'ladi? Dala agentlari, kuryerlar va ombor xodimlari uchun bu haqiqiy ehtiyoj, kontent ko'rish ilovasi uchun esa oddiy kesh yetarli. Aniq stsenariyni loyiha boshida kelishib olish ortiqcha xarajatdan saqlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "10–12-omillar. Do'konlarga chiqarish, testlash va qo'llab-quvvatlash"
+    },
+    {
+     "k": "p",
+     "text": "Ilova yozib bo'lingach ham xarajatlar tugamaydi. O'ninchi omil — do'konlarga chiqarish: App Store va Google Play'da dasturchi akkauntlari, ilova sahifasini rasmiylashtirish, skrinshotlar, tavsiflar va moderatsiya jarayoni. Apple ko'rib chiqishi qattiqroq — rad javoblari bo'lishi va tuzatishlar talab qilinishi mumkin, bu vaqtga qo'shiladi. O'n birinchi omil — testlash: har xil qurilma, ekran o'lchami va OS versiyalarida tekshirish, xatolarni tuzatish. Sifatli QA loyiha vaqtining sezilarli qismini oladi, lekin do'kondagi past reytingdan himoya qiladi."
+    },
+    {
+     "k": "p",
+     "text": "O'n ikkinchi omil — chiqarilgandan keyingi qo'llab-quvvatlash: OS yangilanishlariga moslashish, server monitoringi, xatolarni kuzatish (crash-analitika), yangi funksiyalar. Ilova bir marta qurilib \"tugaydigan\" mahsulot emas — u tirik tizim. Byudjet rejalashtirishda birinchi yil uchun qo'llab-quvvatlashga ishlab chiqish narxining bir qismini ajratib qo'yish oqilona. Aynan shu uch omil arzon takliflarda \"unutiladi\" va keyin kutilmagan xarajat bo'lib qaytadi. Shartnoma imzolashdan oldin ushbu uch bandning smetada alohida ko'rsatilishini talab qiling. Halol jamoa buni bajonidil qiladi, chunki aniq kelishuv ikkala tomonni ham keyingi tortishuvlardan himoya qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "MVP: byudjetni aql bilan tejashning eng yaxshi usuli"
+    },
+    {
+     "k": "p",
+     "text": "Endi eng muhim amaliy xulosa. Xarajatni kamaytirishning noto'g'ri yo'li — sifatdan kesish: arzon pudratchi, testlashsiz, xavfsizliksiz. To'g'ri yo'li — hajmdan kesish, ya'ni MVP (Minimum Viable Product): faqat asosiy muammoni yechadigan minimal funksiyalar bilan birinchi versiyani chiqarish. Yetkazib berish ilovasimi? Birinchi versiyada katalog, savat, buyurtma va to'lov bo'lsin — bonuslar tizimi, chat va til tanlash keyingi bosqichga qoldirilsin."
+    },
+    {
+     "k": "p",
+     "text": "MVP uch karra foyda beradi: bozorga tez chiqasiz, kam sarflaysiz va eng muhimi — real foydalanuvchi xatti-harakatidan o'rganasiz. Amaliyot qayta-qayta isbotlagan: foydalanuvchilar rejalashtirilgan funksiyalarning bir qismini umuman ishlatmaydi, buning o'rniga siz kutmagan ehtiyojlar chiqadi. MVP'siz bu bilim uchun to'liq byudjet to'laysiz, MVP bilan esa keyingi investitsiyani faktlarga tayanib qilasiz. Innosoft Systems'da biz har bir loyihani aynan shu savoldan boshlaymiz: birinchi versiyada nimani qoldirsak, mahsulot baribir qiymat beradi? Bu savolga birga javob topilgach, loyiha aniq bosqichlarga bo'linadi va har bosqich oxirida siz ishlaydigan mahsulotni ko'rasiz — jarayon oxirigacha qora quti bo'lib qolmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa: to'g'ri savol \"qancha turadi\" emas, \"nima kerak\""
+    },
+    {
+     "k": "p",
+     "text": "Ko'rib chiqqanimizdek, ilova narxi o'nlab qarordan yig'iladi: platforma, ekranlar, dizayn darajasi, backend, integratsiyalar, xavfsizlik, offline, do'konlar, testlash va qo'llab-quvvatlash. Shuning uchun \"ko'rmasdan\" aytilgan har qanday narx — taxmin xolos. Professional jamoa avval funksiyalar ro'yxatini aniqlashtiradi, texnik topshiriq tuzadi va shundan keyingina asoslangan smeta beradi. Bu jarayonning o'zi sizga foyda: loyihangiz haqida chuqurroq o'ylashga majbur qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Amaliy tavsiyalarimiz: g'oyangizni bir sahifada yozing (kim ishlatadi, qanday muammo yechiladi, asosiy 5–7 funksiya), bir nechta jamoadan batafsil smeta so'rang va ularni bir xil ro'yxat bo'yicha taqqoslang, MVP'dan boshlashni muhokama qiling. Innosoft Systems bepul konsultatsiyada loyihangizni tahlil qiladi, 12 omil bo'yicha ochiq baho beradi va byudjetingizga mos bosqichli reja taklif qiladi. Yaxshi ilova — xarajat emas, hisoblangan investitsiya: to'g'ri rejalashtirilsa, u o'zini mijozlar va avtomatlashtirilgan jarayonlar bilan qaytaradi. Va oxirgi maslahat: hamkorni faqat narxiga qarab tanlamang. Loyihangizni tushunadigan, savol beradigan va xatarlarni ochiq aytadigan jamoa arzon, lekin sukut saqlaydigan pudratchidan har doim yaxshiroq natija beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Tadbirkor uchun amaliy foyda"
+    },
+    {
+     "k": "p",
+     "text": "Ilova o'zini oqlashi uchun u biznesning konkret ko'rsatkichini yaxshilashi kerak. Amaliyotda eng ko'p ishlaydiganlari:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Push-bildirishnoma — eng arzon qayta jalb qilish kanali",
+       "d": "SMS'dan farqli, har xabar uchun to'lov yo'q"
+      },
+      {
+       "t": "Takroriy xaridlar o'sadi",
+       "d": "Ilova o'rnatgan mijozning qaytish ehtimoli saytdagidan ancha yuqori"
+      },
+      {
+       "t": "Sodiqlik dasturi",
+       "d": "Ball, keshbek va shaxsiy takliflar ilovada tabiiy ishlaydi"
+      },
+      {
+       "t": "Buyurtma tezligi",
+       "d": "Saqlangan manzil va karta bilan xarid 2-3 bosishga tushadi — savat tashlab ketish kamayadi"
+      },
+      {
+       "t": "Brend telefonda",
+       "d": "Ekrandagi ikonka har kuni ko'rinadi — bu bepul eslatma reklamasi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Ilova byudjetini to'g'ri rejalashtirish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "G'oyani bir sahifada ta'riflash",
+       "d": "Auditoriya, muammo, yechim"
+      },
+      {
+       "t": "Asosiy funksiyalar ro'yxatini tuzish va MVP'ni ajratish"
+      },
+      {
+       "t": "Platformani tanlash",
+       "d": "IOS, Android yoki Flutter/React Native"
+      },
+      {
+       "t": "Integratsiyalar ro'yxatini aniqlash",
+       "d": "To'lov, xarita, push, CRM"
+      },
+      {
+       "t": "Bir nechta jamoadan batafsil smeta olish va taqqoslash"
+      },
+      {
+       "t": "Texnik topshiriq va dizayn prototipini tasdiqlash"
+      },
+      {
+       "t": "MVP'ni ishlab chiqish, testlash va do'konlarga chiqarish"
+      },
+      {
+       "t": "Analitika asosida keyingi versiyalarni rejalashtirish"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx qanday shakllanadi: ichki oshxona"
+    },
+    {
+     "k": "p",
+     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. mobil ilova bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+    },
+    {
+     "k": "p",
+     "text": "Mobil loyihalarda ko'p yillik amaliyot bizni bitta xulosaga olib keldi: ikkala platformaga bitta kod bazasi — byudjetni ikki barobar tejaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "React Native yoki Flutter — iOS va Android uchun bitta kod, bitta jamoa, bitta byudjet"
+      },
+      {
+       "t": "Push-bildirishnomalar",
+       "d": "Firebase Cloud Messaging — qayta jalb qilishning eng arzon kanali"
+      },
+      {
+       "t": "Crash-analitika",
+       "d": "Crashlytics — ilova qayerda yiqilayotganini foydalanuvchi shikoyatidan oldin ko'ramiz"
+      },
+      {
+       "t": "App Store + Google Play nashri",
+       "d": "Moderatsiya talablari (to'lov, maxfiylik) bosqich sifatida rejalashtiriladi"
+      },
+      {
+       "t": "Backend",
+       "d": "Mavjud saytingiz bilan yagona API — ma'lumotlar ikki joyda yuritilmaydi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems yondashuvi"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. mobil ilova bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems bilan nima olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
+      },
+      {
+       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
+      },
+      {
+       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
+      },
+      {
+       "t": "Ishga tushirishda o'qitish va hujjatlar"
+      },
+      {
+       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "mobil ilova narxi"
+    },
+    {
+     "k": "h2",
+     "text": "Ko'p beriladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Ilova qancha vaqtda tayyor bo'ladi?",
+       "a": "MVP odatda 2–4 oyda quriladi, murakkab loyihalar 6 oy va undan ko'proq vaqt oladi. Muddat funksiyalar ro'yxati va integratsiyalar soniga bog'liq."
+      },
+      {
+       "q": "Flutter yoki nativ — qaysi biri yaxshiroq?",
+       "a": "Ko'p biznes vazifalar uchun Flutter optimal: bitta kod, ikkala platforma, tezroq va tejamli. Nativ maksimal unumdorlik kerak bo'lganda tanlanadi."
+      },
+      {
+       "q": "Payme va Click'ni ulash qiyinmi?",
+       "a": "Bu standart, lekin mas'uliyatli ish: har bir tizimning o'z hujjatlari va tasdiqlash jarayoni bor. Biz ikkalasini ham ko'p marta ulaganmiz."
+      },
+      {
+       "q": "Ilovani chiqargandan keyin qanday xarajatlar bo'ladi?",
+       "a": "Server ijarasi, dasturchi akkauntlari, monitoring va yangilanishlar. Birinchi yilga ishlab chiqish narxining bir qismini qo'llab-quvvatlashga ajratish tavsiya etiladi."
+      },
+      {
+       "q": "Nega aniq narxni darhol aytmaysizlar?",
+       "a": "Chunki narx 12 omilga bog'liq va vazifani ko'rmasdan aytilgan raqam sizni chalg'itadi. Bepul konsultatsiyada ro'yxatni aniqlashtirib, asoslangan smeta beramiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Yakuniy fikrlar"
+    },
+    {
+     "k": "p",
+     "text": "Tajribamizda mobil ilova bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
+    },
+    {
+     "k": "p",
+     "text": "Yuqoridagi bosqichlar mobil ilova bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+    }
+   ],
+   "keywords": [
+    "mobil ilova yaratish",
+    "mobil ilova narxi",
+    "ilova ishlab chiqish",
+    "Flutter ilova",
+    "Android iOS ilova"
+   ]
+  },
+  "ru": {
+   "title": "От чего зависит стоимость мобильного приложения? 12 главных факторов",
+   "excerpt": "Что определяет цену мобильного приложения? Платформа, экраны, дизайн, backend, интеграции, безопасность — 12 факторов и как сэкономить с MVP.",
+   "metaTitle": "От чего зависит стоимость мобильного приложения? 12 главных факторов",
+   "metaDescription": "Что определяет цену мобильного приложения? Платформа, экраны, дизайн, backend, интеграции, безопасность — 12 факторов и как сэкономить с MVP.",
+   "category": "Мобильные приложения",
+   "coverAlt": "создание мобильного приложения — От чего зависит стоимость мобильного приложения? 12 главных факторов",
+   "lead": "«Сколько стоит приложение?» — честный ответ на этот вопрос всегда один: зависит от задачи. Два внешне похожих приложения могут отличаться по трудозатратам в десять раз, потому что цену определяет невидимая работа за экраном: сервер, безопасность, интеграции, тестирование. В этой статье мы по одному разберём 12 конкретных факторов, из которых складывается бюджет приложения. Прочитав её, вы сможете осознанно сравнивать предложения подрядчиков, поймёте, откуда берётся разница в оценках, и узнаете, как разумно сэкономить с помощью подхода MVP. Цель — сделать вас грамотным заказчиком ещё до покупки.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «мобильное приложение», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы узнаете из этой статьи"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Почему цены на «похожие» приложения отличаются в 10 раз"
+      },
+      {
+       "t": "Фактор 1. Платформа: iOS, Android или кроссплатформа"
+      },
+      {
+       "t": "Факторы 2–3. Количество экранов и сложность функций"
+      },
+      {
+       "t": "Фактор 4. Дизайн: от шаблона до индивидуального UX/UI"
+      },
+      {
+       "t": "Факторы 5–6. Backend, сервер и админ-панель"
+      },
+      {
+       "t": "Фактор 7. Интеграции: Payme, Click, карты и push"
+      },
+      {
+       "t": "Факторы 8–9. Безопасность, аутентификация и офлайн-режим"
+      },
+      {
+       "t": "Факторы 10–12. Публикация в сторах, тестирование и поддержка"
+      },
+      {
+       "t": "MVP",
+       "d": "Самый разумный способ сэкономить бюджет"
+      },
+      {
+       "t": "Итог",
+       "d": "Правильный вопрос не «сколько стоит», а «что нужно»"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему цены на «похожие» приложения отличаются в 10 раз"
+    },
+    {
+     "k": "p",
+     "text": "Возьмите приложение для вызова такси: для пользователя это «нажал кнопку — приехала машина». Но внутри работают база водителей, геолокация в реальном времени, алгоритм расчёта цены, платежи, диспетчерская панель и сервер, выдерживающий нагрузку. Заказчик, смотрящий поверхностно, ждёт цену простого прототипа «такого же приложения», а профессиональная команда видит объём всей системы. Отсюда и разница — вы видите надводную часть, а цена формируется по полному объёму айсберга."
+    },
+    {
+     "k": "p",
+     "text": "Поэтому первое правило: оценивайте цену не по внешнему виду приложения, а по списку функций. Один вопрос — «что происходит внутри приложения?» — определяет 80 процентов стоимости. Ниже мы разберём 12 факторов, из которых складывается этот список. Зная их, вы будете говорить с подрядчиком на профессиональном языке и точно понимать, за что просят деньги в предложенной смете. У этого знания есть и побочная выгода: вы сможете отличить действительно профессиональную команду от той, что делает лишь красивые презентации, — сами ваши вопросы поднимут уровень разговора и быстро вскроют поверхностные ответы."
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "При выходе в App Store и Google Play время чаще съедает не код, а модерация: требования к платежам, политике конфиденциальности и тестовым аккаунтам строгие. Поэтому мы закладываем публикацию отдельным этапом в срок проекта — клиент не остаётся с ложным ожиданием «выйдем завтра»."
+    },
+    {
+     "k": "h2",
+     "text": "Фактор 1. Платформа: iOS, Android или кроссплатформа"
+    },
+    {
+     "k": "p",
+     "text": "Первое стратегическое решение — на каких устройствах будет работать приложение. Есть три пути: нативное приложение только для iOS, нативное только для Android или кроссплатформа (Flutter или React Native), закрывающая обе системы одним кодом. Строить два отдельных нативных приложения — это две команды, две кодовые базы и почти двойной объём работы. Кроссплатформа позволяет выйти в оба стора силами одной команды и заметно экономит бюджет."
+    },
+    {
+     "k": "p",
+     "text": "На рынке Узбекистана большинство пользователей на Android, но аудитория iOS считается более платёжеспособным сегментом — поэтому многие бизнесы хотят обе платформы. В этом случае Flutter чаще всего оказывается самым разумным выбором: один код, оба стора, быстрая разработка. Нативный подход остаётся для случаев, где нужна максимальная производительность: тяжёлые анимации, глубокие интеграции с устройством, игры. Выбор платформы влияет на все последующие факторы, поэтому его правильно решать со специалистом в самом начале проекта. Поменять решение потом можно, но дорого: перенос приложения с одной платформы на другую — почти новый проект. Поэтому изучить, какими устройствами пользуется ваша аудитория, — дешёвый и полезный первый шаг."
+    },
+    {
+     "k": "h2",
+     "text": "Факторы 2–3. Количество экранов и сложность функций"
+    },
+    {
+     "k": "p",
+     "text": "Количество экранов — самый простой измеритель объёма. Приложение на 5–7 экранов (вход, регистрация, каталог, карточка, профиль) и система на 40 экранов — два разных мира. Каждый экран требует дизайна, программирования и тестирования. Но число экранов говорит не всё: за одним «простым» экраном может скрываться сложная логика. Например, если экран заказа считает скидки, зоны доставки и акции, он потребует больше труда, чем пять статичных экранов."
+    },
+    {
+     "k": "p",
+     "text": "Поэтому при оценке отдельно измеряется глубина функций: поиск и фильтры, чат, геолокация, календарь, загрузка файлов, видео, обновления в реальном времени. Каждая такая функция добавляет свой вес в смету. Практический совет: составляя список функций, задавайте к каждой вопрос «обязательна ли она в первой версии?». Опыт показывает: если треть первоначального списка перенести на следующий этап, приложение выходит быстрее, а бюджет остаётся под контролем. Составляя список, полезно изучить приложения конкурентов: какие их функции реально работают, а какие висят мёртвым грузом — это наблюдение станет бесплатным уроком и поможет держать ваш список чистым."
+    },
+    {
+     "k": "links",
+     "h": "Начнём ваш проект сегодня?",
+     "items": [
+      {
+       "label": "Получить бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Фактор 4. Дизайн: от шаблона до индивидуального UX/UI"
+    },
+    {
+     "k": "p",
+     "text": "Затраты на дизайн делятся на три уровня. Первый — стандартный интерфейс на готовых компонентах: быстро и экономно, достаточно для внутренних корпоративных приложений. Второй — индивидуальный дизайн под бренд: своя цветовая система, иконки, иллюстрации. Третий — премиум-уровень: специальные анимации, микровзаимодействия, проработка каждого экрана. Каждый уровень включает прототипирование в Figma, продумывание пользовательских путей и несколько циклов правок."
+    },
+    {
+     "k": "p",
+     "text": "Экономить на дизайне в приложении для рынка — рискованное решение: пользователь в первые минуты либо привыкает к удобству, либо удаляет приложение, а рейтинг в сторе напрямую влияет на загрузки. Во внутреннем приложении для сотрудников наоборот — важнее ясный и быстрый интерфейс, а не сложные украшения. То есть уровень дизайна должен привязываться к цели: бюджет правильно направляет не размытое «пусть будет красиво», а измеримое требование «пользователь оформляет заказ за 30 секунд». Дешёвой страховкой на этапе дизайна служит интерактивный прототип: кликабельный макет показывают пользователям, и неудобные места находятся до написания кода, что в разы сокращает стоимость переделок."
+    },
+    {
+     "k": "h2",
+     "text": "Факторы 5–6. Backend, сервер и админ-панель"
+    },
+    {
+     "k": "p",
+     "text": "Приложение, которое видит пользователь, — лишь половина работы. Вторая половина живёт на сервере: backend хранит данные, выполняет расчёты, проверяет пользователей и обслуживает приложение через API. Заказы, профили, история платежей — всё это backend. Его сложность зависит от логики приложения: простому контентному приложению хватит лёгкого сервера, а маркетплейсу с тысячами одновременных пользователей нужны серьёзная архитектура, кеширование и распределение нагрузки."
+    },
+    {
+     "k": "p",
+     "text": "Рядом с backend почти всегда строится админ-панель — внутренний инструмент, которым бизнес управляет приложением: добавление товаров, просмотр заказов, статистика, отправка push-уведомлений, управление пользователями. Заказчики часто забывают об этой части, хотя без неё за каждым изменением придётся обращаться к программисту. Сравнивая сметы, обязательно спрашивайте: входят ли backend и админ-панель в цену? Некоторые дешёвые предложения обходят именно эту часть, а потом выставляют её отдельным счётом как «дополнительные работы». Ещё один важный вопрос — хостинг: мощность сервера должна соответствовать числу пользователей и быть готовой к росту. Самая экономная стратегия — начать с небольшого сервера и расширяться по мере роста нагрузки."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Факторы 5–6. Backend, сервер и админ-панель — От чего зависит стоимость мобильного приложения? 12 главных факторов"
+    },
+    {
+     "k": "h2",
+     "text": "Фактор 7. Интеграции: Payme, Click, карты и push"
+    },
+    {
+     "k": "p",
+     "text": "Современное приложение не работает в одиночку — оно связывается с внешними сервисами, и каждая связь — отдельная работа. Платежи: в Узбекистане подключение Payme, Click и Uzum стало стандартным требованием. У каждой системы свои документация, тестовая среда и процесс одобрения — качественное подключение одной платёжной системы занимает несколько дней. Карты и геолокация: для доставки, такси и поиска филиалов подключаются картографические сервисы, настраиваются определение адреса и расчёт расстояний."
+    },
+    {
+     "k": "p",
+     "text": "Push-уведомления настраиваются через FCM (Firebase Cloud Messaging) — это самый дешёвый канал возврата клиента, но его нужно правильно сегментировать. Кроме того, возможны интеграции с SMS-шлюзом, CRM, Telegram-ботом, аналитикой (Google Analytics 4, Firebase) и бухгалтерскими системами. Правило простое: каждая интеграция в смете — это реальные часы работы. Уточняйте список заранее — интеграция, добавленная позже, всегда обходится дороже запланированной. Сортируйте интеграции по приоритету: в первую версию включайте только те связки, что двигают деньги, остальные ставьте в очередь. Так запуск ускоряется, а каждый следующий шаг делается на основе реальной потребности."
+    },
+    {
+     "k": "h2",
+     "text": "Факторы 8–9. Безопасность, аутентификация и офлайн-режим"
+    },
+    {
+     "k": "p",
+     "text": "Любое приложение, работающее с данными пользователей, требует вложений в безопасность. Чем сложнее система входа — SMS-код, вход через соцсети, биометрия, двухфакторное подтверждение — тем больше работы. А приложению, хранящему платежи и личные данные, не обойтись без шифрования, защищённого API и слоёв защиты от атак. В смете эта часть не бросается в глаза, но экономия на ней обходится дорого: утечка базы пользователей принесёт ущерб дороже самого приложения. Спросите подрядчика, как хранятся пароли и через что проходят платёжные данные, — от команды без чёткого ответа держитесь подальше."
+    },
+    {
+     "k": "p",
+     "text": "Офлайн-режим — такой же «невидимый» фактор. За коротким требованием «пусть работает без интернета» стоит большая работа: хранение данных на устройстве, синхронизация с сервером при восстановлении связи и разрешение конфликтов — если данные, изменённые пользователем офлайн, расходятся с серверными, какие побеждают? Для полевых агентов, курьеров и складских работников это реальная потребность, а контентному приложению хватит простого кеша. Сценарий, согласованный в начале проекта, убережёт от лишних затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Факторы 10–12. Публикация в сторах, тестирование и поддержка"
+    },
+    {
+     "k": "p",
+     "text": "Расходы не заканчиваются, когда приложение написано. Десятый фактор — публикация: аккаунты разработчика в App Store и Google Play, оформление страницы приложения, скриншоты, описания и процесс модерации. Проверка Apple строже — возможны отказы и доработки, что добавляет времени. Одиннадцатый фактор — тестирование: проверка на разных устройствах, размерах экрана и версиях ОС, исправление ошибок. Качественное QA занимает заметную часть времени проекта, но защищает от низкого рейтинга в сторе."
+    },
+    {
+     "k": "p",
+     "text": "Двенадцатый фактор — поддержка после релиза: адаптация к обновлениям ОС, мониторинг сервера, отслеживание ошибок (crash-аналитика), новые функции. Приложение — не продукт, который строится один раз и «заканчивается», а живая система. При планировании бюджета разумно заложить на поддержку в первый год часть стоимости разработки. Именно эти три фактора «забываются» в дешёвых предложениях — и потом возвращаются неожиданными расходами. Перед подписанием договора требуйте, чтобы эти три пункта были выделены в смете отдельно. Честная команда сделает это охотно: чёткая договорённость защищает от последующих споров обе стороны."
+    },
+    {
+     "k": "h2",
+     "text": "MVP: самый разумный способ сэкономить бюджет"
+    },
+    {
+     "k": "p",
+     "text": "Теперь самый важный практический вывод. Неправильный способ снизить расходы — резать качество: дешёвый подрядчик, без тестирования, без безопасности. Правильный способ — резать объём, то есть MVP (Minimum Viable Product): выпустить первую версию с минимальным набором функций, решающим главную проблему. Приложение доставки? В первой версии пусть будут каталог, корзина, заказ и оплата — а бонусная система, чат и выбор языка подождут следующего этапа."
+    },
+    {
+     "k": "p",
+     "text": "MVP даёт тройную выгоду: вы быстро выходите на рынок, меньше тратите и, главное, учитесь на реальном поведении пользователей. Практика доказывала это многократно: часть запланированных функций пользователи не трогают вовсе, зато всплывают потребности, которых вы не ждали. Без MVP вы платите за это знание полным бюджетом, с MVP — делаете следующие инвестиции с опорой на факты. В Innosoft Systems мы начинаем каждый проект именно с вопроса: что можно убрать из первой версии так, чтобы продукт всё равно приносил ценность? Когда ответ на этот вопрос найден вместе, проект делится на понятные этапы, и в конце каждого вы видите работающий продукт — процесс не остаётся чёрным ящиком до самого финала."
+    },
+    {
+     "k": "h2",
+     "text": "Итог: правильный вопрос не «сколько стоит», а «что нужно»"
+    },
+    {
+     "k": "p",
+     "text": "Как мы разобрали, цена приложения складывается из десятков решений: платформа, экраны, уровень дизайна, backend, интеграции, безопасность, офлайн, сторы, тестирование и поддержка. Поэтому любая цена, названная «не глядя», — лишь гадание. Профессиональная команда сначала уточняет список функций, составляет техническое задание и только затем даёт обоснованную смету. Сам этот процесс вам полезен: он заставляет глубже продумать проект."
+    },
+    {
+     "k": "p",
+     "text": "Наши практические советы: опишите идею на одной странице (кто пользуется, какая проблема решается, основные 5–7 функций), запросите детальные сметы у нескольких команд и сравнивайте их по одному списку, обсудите старт с MVP. Innosoft Systems на бесплатной консультации проанализирует ваш проект, даст прозрачную оценку по всем 12 факторам и предложит поэтапный план под ваш бюджет. Хорошее приложение — не расход, а просчитанная инвестиция: при правильном планировании оно возвращается клиентами и автоматизированными процессами. И последний совет: не выбирайте партнёра только по цене. Команда, которая понимает ваш проект, задаёт вопросы и честно называет риски, всегда даст лучший результат, чем дешёвый, но молчаливый подрядчик."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза для предпринимателя"
+    },
+    {
+     "k": "p",
+     "text": "Чтобы приложение окупилось, оно должно улучшать конкретный показатель бизнеса. На практике чаще всего работают:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Push-уведомления — самый дешёвый канал возврата",
+       "d": "В отличие от SMS, за каждое сообщение платить не надо"
+      },
+      {
+       "t": "Растут повторные покупки",
+       "d": "Клиент с установленным приложением возвращается заметно чаще, чем с сайта"
+      },
+      {
+       "t": "Программа лояльности",
+       "d": "Баллы, кешбэк и персональные предложения естественно работают в приложении"
+      },
+      {
+       "t": "Скорость заказа",
+       "d": "С сохранённым адресом и картой покупка занимает 2-3 нажатия — меньше брошенных корзин"
+      },
+      {
+       "t": "Бренд в телефоне",
+       "d": "Иконка на экране видна каждый день — это бесплатная напоминающая реклама"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Этапы правильного планирования бюджета приложения"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Описать идею на одной странице",
+       "d": "Аудитория, проблема, решение"
+      },
+      {
+       "t": "Составить список функций и выделить MVP"
+      },
+      {
+       "t": "Выбрать платформу",
+       "d": "IOS, Android или Flutter/React Native"
+      },
+      {
+       "t": "Определить интеграции",
+       "d": "Оплата, карты, push, CRM"
+      },
+      {
+       "t": "Получить детальные сметы от нескольких команд и сравнить"
+      },
+      {
+       "t": "Утвердить техническое задание и дизайн-прототип"
+      },
+      {
+       "t": "Разработать MVP, протестировать и опубликовать в сторах"
+      },
+      {
+       "t": "Планировать следующие версии на основе аналитики"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Из чего складывается цена: внутренняя кухня"
+    },
+    {
+     "k": "p",
+     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «мобильное приложение» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
+    },
+    {
+     "k": "h2",
+     "text": "Техническая сторона: что выбираем и почему"
+    },
+    {
+     "k": "p",
+     "text": "Многолетняя практика в мобильных проектах привела нас к одному выводу: одна кодовая база на обе платформы экономит бюджет вдвое:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "React Native или Flutter — один код для iOS и Android, одна команда, один бюджет"
+      },
+      {
+       "t": "Push-уведомления",
+       "d": "Firebase Cloud Messaging — самый дешёвый канал возврата пользователей"
+      },
+      {
+       "t": "Crash-аналитика",
+       "d": "Crashlytics — видим, где падает приложение, раньше жалоб пользователей"
+      },
+      {
+       "t": "Публикация в App Store и Google Play",
+       "d": "Требования модерации (платежи, приватность) планируются как этап"
+      },
+      {
+       "t": "Backend",
+       "d": "Единый API с вашим сайтом — данные не ведутся в двух местах"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Подход Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «мобильное приложение» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы получаете с Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Честный совет по выбору технологии под вашу задачу"
+      },
+      {
+       "t": "Работа поэтапно, по согласованному плану"
+      },
+      {
+       "t": "Возможность проверки и утверждения на каждом этапе"
+      },
+      {
+       "t": "Обучение и документация при запуске"
+      },
+      {
+       "t": "Чёткая дорожная карта дальнейшего развития"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "стоимость мобильного приложения"
+    },
+    {
+     "k": "h2",
+     "text": "Популярные вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Сколько времени занимает создание приложения?",
+       "a": "MVP обычно строится за 2–4 месяца, сложные проекты — от 6 месяцев. Срок зависит от списка функций и количества интеграций."
+      },
+      {
+       "q": "Flutter или натив — что лучше?",
+       "a": "Для большинства бизнес-задач оптимален Flutter: один код, обе платформы, быстрее и экономнее. Натив выбирают, когда нужна максимальная производительность."
+      },
+      {
+       "q": "Сложно ли подключить Payme и Click?",
+       "a": "Это стандартная, но ответственная работа: у каждой системы своя документация и процесс одобрения. Мы подключали обе многократно."
+      },
+      {
+       "q": "Какие расходы будут после запуска приложения?",
+       "a": "Аренда сервера, аккаунты разработчика, мониторинг и обновления. На первый год рекомендуем заложить на поддержку часть стоимости разработки."
+      },
+      {
+       "q": "Почему вы не называете точную цену сразу?",
+       "a": "Потому что цена зависит от 12 факторов, и цифра «не глядя» только введёт вас в заблуждение. На бесплатной консультации уточним список и дадим обоснованную смету."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Итоги"
+    },
+    {
+     "k": "p",
+     "text": "По нашему опыту, лучших результатов в «мобильное приложение» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
+    },
+    {
+     "k": "p",
+     "text": "Шаги выше показывают реальный порядок работы по теме «мобильное приложение» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+    }
+   ],
+   "keywords": [
+    "создание мобильного приложения",
+    "стоимость мобильного приложения",
+    "разработка приложений",
+    "приложение на Flutter",
+    "приложение Android iOS"
+   ]
+  },
+  "en": {
+   "title": "What determines the cost of a mobile app? 12 key factors",
+   "excerpt": "What drives the price of a mobile app? Platform, screens, design, backend, integrations, security — 12 factors and how to save budget with an MVP.",
+   "metaTitle": "What determines the cost of a mobile app? 12 key factors",
+   "metaDescription": "What drives the price of a mobile app? Platform, screens, design, backend, integrations, security — 12 factors and how to save budget with an MVP.",
+   "category": "Mobile apps",
+   "coverAlt": "mobile app development — What determines the cost of a mobile app? 12 key factors",
+   "lead": "\"How much does an app cost?\" — the honest answer is always the same: it depends on the task. Two apps that look similar on the surface can differ tenfold in development effort, because the price is driven by invisible work behind the screen: servers, security, integrations, testing. In this article we unpack, one by one, the 12 concrete factors that shape an app budget. After reading it you will compare contractor proposals with confidence, understand where the differences in estimates come from, and learn how to save intelligently using the MVP approach.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "In our experience, the biggest problem of clients who come to us about a mobile app is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+    },
+    {
+     "k": "h2",
+     "text": "What you'll learn in this article"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Why \"similar\" apps differ 10x in price"
+      },
+      {
+       "t": "Factor 1. Platform: iOS, Android or cross-platform"
+      },
+      {
+       "t": "Factors 2–3. Screen count and feature complexity"
+      },
+      {
+       "t": "Factor 4. Design: from templates to custom UX/UI"
+      },
+      {
+       "t": "Factors 5–6. Backend, server and admin panel"
+      },
+      {
+       "t": "Factor 7. Integrations: Payme, Click, maps and push"
+      },
+      {
+       "t": "Factors 8–9. Security, authentication and offline mode"
+      },
+      {
+       "t": "Factors 10–12. Store publishing, testing and support"
+      },
+      {
+       "t": "The MVP",
+       "d": "The smartest way to save budget"
+      },
+      {
+       "t": "Conclusion",
+       "d": "The right question is not \"how much\" but \"what do I need\""
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why \"similar\" apps differ 10x in price"
+    },
+    {
+     "k": "p",
+     "text": "Take a taxi-hailing app: to the user it is \"press a button — a car arrives\". But inside there is a driver database, real-time geolocation, a fare calculation algorithm, payments, a dispatcher panel and a server that survives load spikes. A buyer looking at the surface expects the price of a simple prototype of \"the same app\", while a professional team sees the scope of the whole system. That is where the gap comes from — you see the visible part, but the price is shaped by the full size of the iceberg."
+    },
+    {
+     "k": "p",
+     "text": "Hence the first rule: estimate the price by the feature list, not by how the app looks. A single question — \"what happens inside the app?\" — determines 80 percent of the cost. Below we break down the 12 factors that make up that list. Knowing them, you will speak the contractor's professional language and understand precisely what each line in the proposed estimate pays for."
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "When publishing to the App Store and Google Play, it's usually moderation, not code, that eats the time: requirements around payments, privacy policy and test accounts are strict. So we plan the release as a separate project stage — the client isn't left with the false expectation of 'launching tomorrow'."
+    },
+    {
+     "k": "h2",
+     "text": "Factor 1. Platform: iOS, Android or cross-platform"
+    },
+    {
+     "k": "p",
+     "text": "The first strategic decision is which devices the app will run on. There are three paths: a native app for iOS only, a native app for Android only, or cross-platform (Flutter or React Native) covering both systems with a single codebase. Building two separate native apps means two teams, two codebases and nearly double the work. Cross-platform lets one team ship to both stores and saves a substantial share of the budget."
+    },
+    {
+     "k": "p",
+     "text": "In the Uzbekistan market most users are on Android, but the iOS audience is considered the higher-spending segment — so many businesses want both platforms. In that case Flutter is usually the most sensible choice: one codebase, both stores, fast development. The native approach remains for cases demanding maximum performance: heavy animations, deep device integrations, games. The platform choice affects every factor that follows, which is why it should be settled with a specialist at the very start of the project."
+    },
+    {
+     "k": "h2",
+     "text": "Factors 2–3. Screen count and feature complexity"
+    },
+    {
+     "k": "p",
+     "text": "Screen count is the simplest measure of scope. An app with 5–7 screens (login, registration, catalog, detail view, profile) and a 40-screen system are two different worlds. Every screen needs design, programming and testing. But screen count does not tell the whole story: complex logic can hide behind one \"simple\" screen. If the checkout screen calculates discounts, delivery zones and promotions, it takes more effort than five static screens combined."
+    },
+    {
+     "k": "p",
+     "text": "That is why estimates separately weigh feature depth: search and filters, chat, geolocation, calendars, file uploads, video, real-time updates. Each such feature adds its own weight to the quote. A practical tip: as you write your feature list, ask of every item, \"is this mandatory in version one?\". Experience shows that when a third of the initial list is deferred to the next phase, the app ships faster and the budget stays under control. Study competitors' apps too — seeing which of their features actually work keeps your own list honest and lean."
+    },
+    {
+     "k": "links",
+     "h": "Shall we start your project today?",
+     "items": [
+      {
+       "label": "Get a free consultation",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Factor 4. Design: from templates to custom UX/UI"
+    },
+    {
+     "k": "p",
+     "text": "Design costs come in three tiers. The first is a standard interface built on ready components: fast and economical, sufficient for internal corporate apps. The second is custom design matched to the brand: its own color system, icons, illustrations. The third is the premium tier: bespoke animations, micro-interactions, every screen individually crafted. Each tier includes prototyping in Figma, thinking through user flows and several revision cycles."
+    },
+    {
+     "k": "p",
+     "text": "Skimping on design in a consumer-facing app is a risky call: within the first minutes a user either settles into the convenience or deletes the app, and the store rating directly drives downloads. In an internal staff app it is the opposite — a clear, fast interface matters more than elaborate decoration. In other words, the design tier must be tied to the goal: the budget is steered correctly not by a vague \"make it beautiful\" but by a measurable requirement like \"a user completes an order in 30 seconds\"."
+    },
+    {
+     "k": "h2",
+     "text": "Factors 5–6. Backend, server and admin panel"
+    },
+    {
+     "k": "p",
+     "text": "The app the user sees is only half the work. The other half lives on the server: the backend stores data, runs calculations, verifies users and serves the app through an API. Orders, profiles, payment history — all of it is backend. Its complexity follows the app's logic: a simple content app needs only a light server, while a marketplace with thousands of concurrent users demands serious architecture, caching and load distribution."
+    },
+    {
+     "k": "p",
+     "text": "Alongside the backend there is almost always an admin panel — the internal tool the business uses to run the app: adding products, viewing orders, statistics, sending push notifications, managing users. Buyers frequently forget this part, yet without it every small change requires calling a developer. When comparing quotes, always ask: are the backend and admin panel included in the price? Some cheap proposals skip exactly this part, then bill it separately later as \"additional work\"."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Factors 5–6. Backend, server and admin panel — What determines the cost of a mobile app? 12 key factors"
+    },
+    {
+     "k": "h2",
+     "text": "Factor 7. Integrations: Payme, Click, maps and push"
+    },
+    {
+     "k": "p",
+     "text": "A modern app does not work alone — it connects to external services, and every connection is separate work. Payments: in Uzbekistan, integrating Payme, Click and Uzum has become a standard requirement. Each system has its own documentation, sandbox and approval process — properly connecting a single payment provider takes several days. Maps and geolocation: delivery, taxi and branch-finder features require map services, address detection and distance calculation."
+    },
+    {
+     "k": "p",
+     "text": "Push notifications are set up through FCM (Firebase Cloud Messaging) — the cheapest channel for bringing customers back, but it must be configured with proper segmentation. Beyond that, there may be integrations with an SMS gateway, a CRM, a Telegram bot, analytics (Google Analytics 4, Firebase) and accounting systems. The rule is simple: every integration in the estimate means real hours of work. Pin the list down early — an integration added later always costs more than one that was planned."
+    },
+    {
+     "k": "h2",
+     "text": "Factors 8–9. Security, authentication and offline mode"
+    },
+    {
+     "k": "p",
+     "text": "Any app that handles user data requires an investment in security. The more sophisticated the login system — SMS codes, social sign-in, biometrics, two-factor confirmation — the more work it takes. An app that stores payments and personal data cannot do without encryption, a hardened API and layers of attack protection. This part does not stand out in an estimate, but cutting it has heavy consequences: a leaked user database costs more in money and reputation than the app itself. Ask the contractor how passwords are stored and what payment details pass through — and keep away from a team that cannot answer clearly."
+    },
+    {
+     "k": "p",
+     "text": "Offline mode is a similarly \"invisible\" factor. Behind the short requirement \"it should work without internet\" lies serious work: storing data on the device, synchronizing with the server when connectivity returns, and resolving conflicts — if data changed by the user offline diverges from the server's, which version wins? For field agents, couriers and warehouse staff this is a real need, while a content-viewing app can get by with a simple cache. A scenario agreed at the start of the project protects you from overspending."
+    },
+    {
+     "k": "h2",
+     "text": "Factors 10–12. Store publishing, testing and support"
+    },
+    {
+     "k": "p",
+     "text": "Costs do not end once the app is written. The tenth factor is publishing: developer accounts for the App Store and Google Play, preparing the store listing, screenshots, descriptions and the review process. Apple's review is stricter — rejections and rework are possible, which adds time. The eleventh factor is testing: checking across devices, screen sizes and OS versions, then fixing what breaks. Proper QA takes a visible share of project time but protects you from a low store rating."
+    },
+    {
+     "k": "p",
+     "text": "The twelfth factor is post-release support: adapting to OS updates, server monitoring, crash analytics, new features. An app is not a product you build once and \"finish\" — it is a living system. When planning the budget, it is wise to reserve a portion of the development cost for the first year of support. These are exactly the three factors that cheap proposals \"forget\" — and that later come back as unexpected expenses."
+    },
+    {
+     "k": "h2",
+     "text": "The MVP: the smartest way to save budget"
+    },
+    {
+     "k": "p",
+     "text": "Now the most important practical conclusion. The wrong way to cut costs is cutting quality: a cheap contractor, no testing, no security. The right way is cutting scope — the MVP (Minimum Viable Product): launching a first version with the minimal feature set that solves the core problem. A delivery app? Version one gets the catalog, cart, checkout and payment — the bonus program, chat and language switcher wait for the next phase."
+    },
+    {
+     "k": "p",
+     "text": "An MVP pays off three ways: you reach the market fast, you spend less, and most importantly you learn from real user behavior. Practice has proven it again and again: users never touch some of the planned features, while needs you did not expect surface instead. Without an MVP you pay full budget for that knowledge; with one, you make your next investments based on facts. At Innosoft Systems we start every project with exactly this question: what can we remove from version one so that the product still delivers value?"
+    },
+    {
+     "k": "h2",
+     "text": "Conclusion: the right question is not \"how much\" but \"what do I need\""
+    },
+    {
+     "k": "p",
+     "text": "As we have seen, an app's price is assembled from dozens of decisions: platform, screens, design tier, backend, integrations, security, offline, stores, testing and support. That is why any price quoted \"sight unseen\" is just a guess. A professional team first refines the feature list, writes a technical specification and only then produces a grounded estimate. That process itself benefits you: it forces deeper thinking about the project."
+    },
+    {
+     "k": "p",
+     "text": "Our practical advice: describe your idea on one page (who uses it, what problem it solves, the core 5–7 features), request detailed estimates from several teams and compare them against the same list, and discuss starting with an MVP. At a free consultation, Innosoft Systems will analyze your project, give a transparent assessment across all 12 factors and propose a staged plan that fits your budget. A good app is not an expense but a calculated investment: planned correctly, it pays itself back in customers and automated processes."
+    },
+    {
+     "k": "h2",
+     "text": "The practical payoff for a business owner"
+    },
+    {
+     "k": "p",
+     "text": "For an app to pay off, it must improve a specific business metric. In practice, these work most often:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Push notifications — the cheapest re-engagement channel",
+       "d": "Unlike SMS, each message costs nothing"
+      },
+      {
+       "t": "Repeat purchases grow",
+       "d": "A customer with your app installed returns noticeably more often than from the web"
+      },
+      {
+       "t": "Loyalty programs",
+       "d": "Points, cashback and personal offers work naturally in an app"
+      },
+      {
+       "t": "Order speed",
+       "d": "With a saved address and card, a purchase takes 2-3 taps — fewer abandoned carts"
+      },
+      {
+       "t": "Your brand on the phone",
+       "d": "The icon is visible every day — free reminder advertising"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Steps to plan your app budget correctly"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Describe the idea on one page",
+       "d": "Audience, problem, solution"
+      },
+      {
+       "t": "List the core features and carve out the MVP"
+      },
+      {
+       "t": "Choose the platform",
+       "d": "IOS, Android or Flutter/React Native"
+      },
+      {
+       "t": "Define integrations",
+       "d": "Payments, maps, push, CRM"
+      },
+      {
+       "t": "Collect detailed estimates from several teams and compare"
+      },
+      {
+       "t": "Approve the technical specification and design prototype"
+      },
+      {
+       "t": "Build the MVP, test it and publish to the stores"
+      },
+      {
+       "t": "Plan the next versions based on analytics"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How the price is formed: behind the scenes"
+    },
+    {
+     "k": "p",
+     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for a mobile app asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
+    },
+    {
+     "k": "h2",
+     "text": "The technical side: what we choose and why"
+    },
+    {
+     "k": "p",
+     "text": "Years of mobile practice led us to one conclusion: a single codebase for both platforms cuts the budget in half:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "React Native or Flutter — one codebase for iOS and Android, one team, one budget"
+      },
+      {
+       "t": "Push notifications",
+       "d": "Firebase Cloud Messaging — the cheapest user re-engagement channel"
+      },
+      {
+       "t": "Crash analytics",
+       "d": "Crashlytics — we see where the app crashes before users complain"
+      },
+      {
+       "t": "App Store + Google Play release",
+       "d": "Moderation requirements (payments, privacy) planned as a stage"
+      },
+      {
+       "t": "Backend",
+       "d": "A single API shared with your website — data isn't maintained in two places"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The Innosoft Systems approach"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For a mobile app, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "What you get with Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Honest advice on choosing the right technology for your task"
+      },
+      {
+       "t": "Work in stages, following an agreed plan"
+      },
+      {
+       "t": "Review and approval at every stage"
+      },
+      {
+       "t": "Training and documentation at launch"
+      },
+      {
+       "t": "A clear roadmap for further growth"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "mobile app cost"
+    },
+    {
+     "k": "h2",
+     "text": "Common questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "How long does it take to build an app?",
+       "a": "An MVP is usually built in 2–4 months; complex projects take 6 months or more. The timeline depends on the feature list and number of integrations."
+      },
+      {
+       "q": "Flutter or native — which is better?",
+       "a": "For most business tasks Flutter is optimal: one codebase, both platforms, faster and more economical. Native is chosen when maximum performance is required."
+      },
+      {
+       "q": "Is integrating Payme and Click difficult?",
+       "a": "It is standard but demanding work: each system has its own documentation and approval process. We have integrated both many times."
+      },
+      {
+       "q": "What costs come after the app launches?",
+       "a": "Server hosting, developer accounts, monitoring and updates. For the first year we recommend reserving part of the development cost for support."
+      },
+      {
+       "q": "Why don't you quote an exact price right away?",
+       "a": "Because the price depends on 12 factors, and a number quoted blindly would only mislead you. At a free consultation we refine the list and give a grounded estimate."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Final thoughts"
+    },
+    {
+     "k": "p",
+     "text": "In our experience, the best results with a mobile app go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
+    },
+    {
+     "k": "p",
+     "text": "The steps above show the real working order for a mobile app — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+    }
+   ],
+   "keywords": [
+    "mobile app development",
+    "mobile app cost",
+    "app development price",
+    "Flutter app",
+    "Android iOS app"
+   ]
+  }
+ }
+}

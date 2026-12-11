@@ -1,20 +1,44 @@
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight, Clock, Search } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Clock, Search } from "lucide-react";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { Section } from "@/components/ui/section";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { JsonLd } from "@/components/seo/json-ld";
-import { BLOG_POSTS } from "@/content/blog";
+import { BLOG_POSTS, postSlug } from "@/content/blog";
 import { blogPath, blogPostPath } from "@/lib/routes";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, absUrl } from "@/lib/constants";
+import { cn } from "@/lib/utils";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
+
+/** Sahifalash: 1-sahifada katta karta + 12 ta, keyingilarida 12 tadan */
+export const BLOG_PAGE_SIZE = 12;
+
+const PAGER: Record<Locale, { nav: string; prev: string; next: string; page: string }> = {
+  uz: { nav: "Sahifalar", prev: "Oldingi", next: "Keyingi", page: "sahifa" },
+  ru: { nav: "Страницы", prev: "Назад", next: "Вперёд", page: "страница" },
+  en: { nav: "Pages", prev: "Previous", next: "Next", page: "page" },
+};
+
+export function blogPageCount(total: number): number {
+  return 1 + Math.ceil(Math.max(0, total - 1 - BLOG_PAGE_SIZE) / BLOG_PAGE_SIZE);
+}
+
+/** Ro'yxat manzili: 1-sahifa parametrsiz, qolganlari ?page=N (qidiruv so'zi saqlanadi) */
+export function blogListHref(locale: Locale, page: number, query?: string): string {
+  const params = new URLSearchParams();
+  if (query) params.set("q", query);
+  if (page > 1) params.set("page", String(page));
+  const qs = params.toString();
+  return qs ? `${blogPath(locale)}?${qs}` : blogPath(locale);
+}
 
 /** Oddiy matn qidiruvi — sarlavha, tavsif va bloklar bo'ylab */
 function matches(post: (typeof BLOG_POSTS)[number], locale: Locale, q: string): boolean {
@@ -34,10 +58,24 @@ function matches(post: (typeof BLOG_POSTS)[number], locale: Locale, q: string): 
     .every((word) => hay.includes(word));
 }
 
-export async function BlogListPage({ locale, query }: { locale: Locale; query?: string }) {
+export async function BlogListPage({
+  locale,
+  query,
+  page = 1,
+}: {
+  locale: Locale;
+  query?: string;
+  page?: number;
+}) {
   const t = await getTranslations({ locale, namespace: "blog" });
   const url = `${SITE_URL}${blogPath(locale)}`;
-  const posts = query ? BLOG_POSTS.filter((p) => matches(p, locale, query)) : BLOG_POSTS;
+  const found = query ? BLOG_POSTS.filter((p) => matches(p, locale, query)) : BLOG_POSTS;
+  const pageCount = blogPageCount(found.length);
+  if (page > pageCount) notFound();
+  // 1-sahifa: katta karta + 12 ta; keyingi sahifalar: faqat 12 talik to'r
+  const start = page === 1 ? 0 : 1 + (page - 1) * BLOG_PAGE_SIZE;
+  const posts = found.slice(start, start + BLOG_PAGE_SIZE + (page === 1 ? 1 : 0));
+  const pager = PAGER[locale];
 
   const schema = [
     {
@@ -54,8 +92,8 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
         headline: post.content[locale].title,
         description: post.content[locale].excerpt,
         datePublished: post.date,
-        image: `${SITE_URL}${post.cover}`,
-        url: `${SITE_URL}${blogPostPath(locale, post.slug)}`,
+        image: absUrl(post.cover),
+        url: `${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}`,
       })),
     },
     {
@@ -68,7 +106,8 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
     },
   ];
 
-  const [featured, ...rest] = posts;
+  const featured = page === 1 ? posts[0] : undefined;
+  const rest = page === 1 ? posts.slice(1) : posts;
 
   return (
     <>
@@ -127,7 +166,7 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
               </form>
               {query && (
                 <p className="mt-4 text-[14px] text-tertiary">
-                  {t("searchResults", { count: posts.length, query })}
+                  {t("searchResults", { count: found.length, query })}
                 </p>
               )}
             </Reveal>
@@ -137,7 +176,7 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
         {/* ── Maqolalar ── */}
         <Section density="mid" surface="elevated" ariaLabel={t("title")}>
           <Container>
-            {query && posts.length === 0 && (
+            {query && found.length === 0 && (
               <Reveal className="border border-line bg-surface p-10 text-center">
                 <p className="text-lg font-semibold">{t("searchEmpty")}</p>
                 <Link
@@ -153,7 +192,7 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
             {featured && (
               <Reveal as="article">
                 <Link
-                  href={blogPostPath(locale, featured.slug)}
+                  href={blogPostPath(locale, postSlug(featured, locale))}
                   className="group grid gap-8 border border-line bg-surface transition-colors hover:border-line-brand lg:grid-cols-2 lg:gap-0"
                 >
                   <div className="relative aspect-[16/10] overflow-hidden lg:aspect-auto lg:min-h-[380px]">
@@ -197,11 +236,11 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
 
             {/* Qolganlari */}
             {rest.length > 0 && (
-              <div className="mt-8 grid gap-8 md:grid-cols-2">
+              <div className={cn("grid gap-8 md:grid-cols-2", featured && "mt-8")}>
                 {rest.map((post, i) => (
                   <Reveal as="article" key={post.slug} index={i + 1}>
                     <Link
-                      href={blogPostPath(locale, post.slug)}
+                      href={blogPostPath(locale, postSlug(post, locale))}
                       className="group flex h-full flex-col border border-line bg-surface transition-colors hover:border-line-brand"
                     >
                       <div className="relative aspect-[16/10] overflow-hidden">
@@ -235,6 +274,52 @@ export async function BlogListPage({ locale, query }: { locale: Locale; query?: 
                   </Reveal>
                 ))}
               </div>
+            )}
+
+            {/* Sahifalash — oddiy havolalar, qidiruv tizimi barcha maqolalarga yeta oladi */}
+            {pageCount > 1 && (
+              <nav aria-label={pager.nav} className="mt-12 flex flex-wrap items-center justify-center gap-2">
+                {page > 1 && (
+                  <Link
+                    href={blogListHref(locale, page - 1, query)}
+                    rel="prev"
+                    className="inline-flex h-11 items-center gap-2 border border-line-strong px-4 text-[14px] font-medium transition-colors hover:border-line-brand hover:text-accent"
+                  >
+                    <ArrowLeft className="size-4" aria-hidden />
+                    {pager.prev}
+                  </Link>
+                )}
+                {Array.from({ length: pageCount }, (_, n) => n + 1).map((n) =>
+                  n === page ? (
+                    <span
+                      key={n}
+                      aria-current="page"
+                      className="inline-flex size-11 items-center justify-center border border-line-brand text-[14px] font-semibold text-accent"
+                    >
+                      {n}
+                    </span>
+                  ) : (
+                    <Link
+                      key={n}
+                      href={blogListHref(locale, n, query)}
+                      aria-label={`${n}-${pager.page}`}
+                      className="inline-flex size-11 items-center justify-center border border-line text-[14px] font-medium text-secondary transition-colors hover:border-line-brand hover:text-accent"
+                    >
+                      {n}
+                    </Link>
+                  )
+                )}
+                {page < pageCount && (
+                  <Link
+                    href={blogListHref(locale, page + 1, query)}
+                    rel="next"
+                    className="inline-flex h-11 items-center gap-2 border border-line-strong px-4 text-[14px] font-medium transition-colors hover:border-line-brand hover:text-accent"
+                  >
+                    {pager.next}
+                    <ArrowRight className="size-4" aria-hidden />
+                  </Link>
+                )}
+              </nav>
             )}
           </Container>
         </Section>

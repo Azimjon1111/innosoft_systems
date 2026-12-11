@@ -6,7 +6,7 @@ import { Section } from "@/components/ui/section";
 import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Reveal } from "@/components/ui/reveal";
-import { BLOG_POSTS } from "@/content/blog";
+import { BLOG_POSTS, postSlug } from "@/content/blog";
 import { blogPath, blogPostPath } from "@/lib/routes";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
@@ -33,7 +33,7 @@ export async function BlogPreview({ locale }: { locale: Locale }) {
             return (
               <Reveal as="article" key={post.slug} index={i}>
                 <Link
-                  href={blogPostPath(locale, post.slug)}
+                  href={blogPostPath(locale, postSlug(post, locale))}
                   className="group flex h-full flex-col overflow-hidden border border-line bg-surface transition-colors duration-200 hover:border-line-strong"
                 >
                   <div className="relative aspect-video overflow-hidden">

@@ -1,0 +1,933 @@
+{
+ "slug": "erp-nima",
+ "slugs": {
+  "uz": "erp-nima",
+  "ru": "chto-takoe-erp",
+  "en": "what-is-erp"
+ },
+ "date": "2026-04-11",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "business",
+ "services": [
+  "korporativ-saytlar",
+  "startap-saytlar",
+  "seo-xizmatlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "ERP tizimi nima va qachon kerak bo'ladi?",
+   "excerpt": "ERP nima? Ombor, buxgalteriya, ishlab chiqarish va savdoni bitta tizimda boshqarish. ERP biznesga qanday foyda beradi va CRM'dan farqi.",
+   "metaTitle": "ERP tizimi nima va qachon kerak bo'ladi?",
+   "metaDescription": "ERP nima? Ombor, buxgalteriya, ishlab chiqarish va savdoni bitta tizimda boshqarish. ERP biznesga qanday foyda beradi va CRM'dan farqi.",
+   "category": "Biznes va raqamlashtirish",
+   "coverAlt": "ERP nima — ERP tizimi nima va qachon kerak bo'ladi?",
+   "lead": "ERP (Enterprise Resource Planning) — korxonaning barcha resurslarini bitta tizimda boshqarish dasturi. Ombor, buxgalteriya, ishlab chiqarish, xaridlar va savdo — hammasi yagona bazada birlashadi. Ushbu maqolada ERP nima, u CRM'dan qanday farq qiladi va qachon biznesingizga zarur bo'lishini tushuntiramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Ushbu maqolada nimalarni bilib olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "ERP nimani birlashtiradi?"
+      },
+      {
+       "t": "ERP va CRM farqi"
+      },
+      {
+       "t": "ERP qachon kerak bo'ladi?"
+      },
+      {
+       "t": "ERP'ning asosiy foydalari"
+      },
+      {
+       "t": "ERP narxi va joriy qilish"
+      },
+      {
+       "t": "Innosoft Systems bilan ERP"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "ERP nimani birlashtiradi?"
+    },
+    {
+     "k": "p",
+     "text": "ERP kompaniyaning bo'limlarini — ombor, moliya, ishlab chiqarish, kadrlar, savdoni — bitta tizimga bog'laydi. Bir bo'limda kiritilgan ma'lumot avtomatik boshqalarga uzatiladi: masalan, sotuv bo'lganda ombor qoldig'i va buxgalteriya o'zi yangilanadi. Bu takroriy ishni va xatolarni yo'qotadi."
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Avtomatlashtirishning foydasini o'lchashning oddiy usuli bor: bitta buyurtmaga xodim necha daqiqa sarflashini hisoblang. Qo'lda yuritiladigan jarayonda bu ko'pincha 10-15 daqiqa; avtomatlashtirilganda 1-2 daqiqaga tushadi. Oyiga necha buyurtma borligini bilsangiz, tejalgan ish soatlarini o'zingiz ko'rasiz."
+    },
+    {
+     "k": "h2",
+     "text": "ERP va CRM farqi"
+    },
+    {
+     "k": "p",
+     "text": "CRM — mijozlar va sotuvga qaratilgan (tashqi jarayon), ERP esa butun korxona ichki resurslariga qaratilgan. Ko'p kompaniyalar ikkalasini birga ishlatadi: CRM sotuvni yig'adi, ERP esa ombor, ishlab chiqarish va moliyani boshqaradi. To'g'ri qurilgan tizimda ular bir-biriga bog'lanadi."
+    },
+    {
+     "k": "h2",
+     "text": "ERP qachon kerak bo'ladi?"
+    },
+    {
+     "k": "p",
+     "text": "ERP haqida o'ylash vaqti keldi, agar: bo'limlar ma'lumotni qo'lda uzatsa, ombor va buxgalteriya mos kelmasa, hisobot tayyorlash kunlab vaqt olsa yoki kompaniya o'sib, tarqoq dasturlar chalkashlik keltirsa. Bu belgilar paydo bo'lganda ERP xarajatni kamaytirib, boshqaruvni shaffof qiladi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "ERP qachon kerak bo'ladi? — ERP tizimi nima va qachon kerak bo'ladi?"
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "ERP'ning asosiy foydalari"
+    },
+    {
+     "k": "p",
+     "text": "ERP real vaqtda aniq ma'lumot beradi: qancha tovar bor, qancha foyda, qaysi mahsulot ko'p sotilyapti. Rahbar bir ekranda butun biznesni ko'radi va tez qaror qabul qiladi. Bu ortiqcha zaxira, o'g'irlik va yo'qotishlarni kamaytiradi, jarayonlarni tezlashtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "ERP narxi va joriy qilish"
+    },
+    {
+     "k": "p",
+     "text": "ERP — jiddiy tizim, shuning uchun narx modullar soni, foydalanuvchilar va integratsiyalarga bog'liq. To'g'ri yondashuv — bosqichma-bosqich joriy qilish: avval eng kerakli modul (masalan, ombor), keyin qolganlari. Bu byudjetni nazoratda saqlaydi va jamoaga moslashish imkonini beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems bilan ERP"
+    },
+    {
+     "k": "p",
+     "text": "Biz sizning jarayoningizni o'rganib, aynan zarur modullardan iborat ERP quramiz yoki mavjud tizimlarni integratsiya qilamiz. Yechim tez, xavfsiz va kengaytiriladigan bo'ladi. Bepul konsultatsiyada biznesingizga ERP kerakmi yoki hozircha CRM yetarli ekanini ham ochiq aytamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Tadbirkor uchun amaliy foyda"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Xodim vaqti bo'shaydi",
+       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+      },
+      {
+       "t": "Buyurtma yo'qolmaydi",
+       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+      },
+      {
+       "t": "Rahbar rasmni ko'radi",
+       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+      },
+      {
+       "t": "Masshtablash osonlashadi",
+       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+      },
+      {
+       "t": "Mijoz tajribasi yaxshilanadi",
+       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "ERP joriy qilish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Jarayon va bo'limlarni tahlil qilish"
+      },
+      {
+       "t": "Kerakli modullarni aniqlash"
+      },
+      {
+       "t": "Bosqichma-bosqich joriy qilish rejasi"
+      },
+      {
+       "t": "Ma'lumotlarni ko'chirish va integratsiya"
+      },
+      {
+       "t": "Jamoani o'qitish"
+      },
+      {
+       "t": "Monitoring va optimizatsiya"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx qanday shakllanadi: ichki oshxona"
+    },
+    {
+     "k": "p",
+     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. biznesni raqamlashtirish bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
+      },
+      {
+       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
+      },
+      {
+       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
+      },
+      {
+       "t": "Integratsiyalar",
+       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
+      },
+      {
+       "t": "Bosqichli joriy etish",
+       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems yondashuvi"
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu biznesni raqamlashtirish loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems bilan nima olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+      },
+      {
+       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+      },
+      {
+       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
+      },
+      {
+       "t": "GA4 + Search Console sozlangan holda topshirish"
+      },
+      {
+       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "ERP tizimi"
+    },
+    {
+     "k": "h2",
+     "text": "Ko'p beriladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "ERP va CRM — ikkalasi ham kerakmi?",
+       "a": "Ko'pincha ha: CRM sotuvni, ERP ichki resurslarni boshqaradi. Biz ularni bir-biriga bog'lab beramiz."
+      },
+      {
+       "q": "Kichik kompaniyaga ERP kerakmi?",
+       "a": "Har doim emas. Kichik biznesga ko'pincha avval CRM yetarli; ERP o'sish va murakkablashuv bilan kerak bo'ladi."
+      },
+      {
+       "q": "Mavjud dasturlarimni ERP bilan bog'lasa bo'ladimi?",
+       "a": "Ha, biz mavjud tizim va 1C, to'lov, ombor dasturlarini integratsiya qilamiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Yakuniy fikrlar"
+    },
+    {
+     "k": "p",
+     "text": "Tajribamizda biznesni raqamlashtirish bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
+    },
+    {
+     "k": "p",
+     "text": "Yuqoridagi bosqichlar biznesni raqamlashtirish bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+    },
+    {
+     "k": "p",
+     "text": "Xavfsizlik haqida ikki og'iz: biznesni raqamlashtirish ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+    },
+    {
+     "k": "p",
+     "text": "Analitikasiz loyiha — mildan mahrum kema. biznesni raqamlashtirish ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+    },
+    {
+     "k": "p",
+     "text": "Ishga tushirish — marra emas, start chizig'i. biznesni raqamlashtirish dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+    },
+    {
+     "k": "p",
+     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular biznesni raqamlashtirish masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+    }
+   ],
+   "keywords": [
+    "ERP nima",
+    "ERP tizimi",
+    "ERP ishlab chiqish",
+    "biznesni avtomatlashtirish",
+    "ombor tizimi"
+   ]
+  },
+  "ru": {
+   "title": "Что такое ERP-система и когда она нужна?",
+   "excerpt": "Что такое ERP? Управление складом, бухгалтерией, производством и продажами в одной системе. Польза ERP и отличие от CRM.",
+   "metaTitle": "Что такое ERP-система и когда она нужна?",
+   "metaDescription": "Что такое ERP? Управление складом, бухгалтерией, производством и продажами в одной системе. Польза ERP и отличие от CRM.",
+   "category": "Бизнес и цифровизация",
+   "coverAlt": "что такое ERP — Что такое ERP-система и когда она нужна?",
+   "lead": "ERP (Enterprise Resource Planning) — программа управления всеми ресурсами предприятия в одной системе. Склад, бухгалтерия, производство, закупки и продажи объединяются в единой базе. В этой статье объясняем, что такое ERP, чем она отличается от CRM и когда нужна вашему бизнесу.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «цифровизация бизнеса», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы узнаете из этой статьи"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Что объединяет ERP?"
+      },
+      {
+       "t": "Разница между ERP и CRM"
+      },
+      {
+       "t": "Когда нужна ERP?"
+      },
+      {
+       "t": "Основные выгоды ERP"
+      },
+      {
+       "t": "Цена ERP и внедрение"
+      },
+      {
+       "t": "ERP с Innosoft Systems"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Что объединяет ERP?"
+    },
+    {
+     "k": "p",
+     "text": "ERP связывает отделы компании — склад, финансы, производство, кадры, продажи — в одну систему. Данные, введённые в одном отделе, автоматически передаются в другие: например, при продаже сами обновляются остаток на складе и бухгалтерия. Это устраняет двойную работу и ошибки."
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Есть простой способ измерить пользу автоматизации: посчитайте, сколько минут сотрудник тратит на один заказ. В ручном процессе это часто 10-15 минут; после автоматизации — 1-2 минуты. Зная число заказов в месяц, вы сами увидите сэкономленные рабочие часы."
+    },
+    {
+     "k": "h2",
+     "text": "Разница между ERP и CRM"
+    },
+    {
+     "k": "p",
+     "text": "CRM ориентирована на клиентов и продажи (внешний процесс), а ERP — на внутренние ресурсы всего предприятия. Многие компании используют обе: CRM собирает продажи, ERP управляет складом, производством и финансами. В правильно построенной системе они связаны между собой."
+    },
+    {
+     "k": "h2",
+     "text": "Когда нужна ERP?"
+    },
+    {
+     "k": "p",
+     "text": "О ERP стоит задуматься, если: отделы передают данные вручную, склад и бухгалтерия не сходятся, отчёт готовится днями или компания растёт, а разрозненные программы создают путаницу. При этих признаках ERP снижает расходы и делает управление прозрачным."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Когда нужна ERP? — Что такое ERP-система и когда она нужна?"
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Основные выгоды ERP"
+    },
+    {
+     "k": "p",
+     "text": "ERP даёт точные данные в реальном времени: сколько товара, какая прибыль, что продаётся лучше. Руководитель видит весь бизнес на одном экране и быстро принимает решения. Это снижает излишние запасы, воровство и потери, ускоряет процессы."
+    },
+    {
+     "k": "h2",
+     "text": "Цена ERP и внедрение"
+    },
+    {
+     "k": "p",
+     "text": "ERP — серьёзная система, поэтому цена зависит от числа модулей, пользователей и интеграций. Правильный подход — поэтапное внедрение: сначала самый нужный модуль (например, склад), затем остальные. Это держит бюджет под контролем и даёт команде адаптироваться."
+    },
+    {
+     "k": "h2",
+     "text": "ERP с Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "Мы изучаем ваш процесс и строим ERP из нужных именно вам модулей или интегрируем существующие системы. Решение будет быстрым, безопасным и расширяемым. На бесплатной консультации честно скажем, нужна ли вам ERP или пока достаточно CRM."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза для предпринимателя"
+    },
+    {
+     "k": "p",
+     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Освобождается время сотрудников",
+       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+      },
+      {
+       "t": "Заказы не теряются",
+       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+      },
+      {
+       "t": "Руководитель видит картину",
+       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+      },
+      {
+       "t": "Масштабирование упрощается",
+       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+      },
+      {
+       "t": "Улучшается клиентский опыт",
+       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Этапы внедрения ERP"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Анализ процессов и отделов"
+      },
+      {
+       "t": "Определение нужных модулей"
+      },
+      {
+       "t": "План поэтапного внедрения"
+      },
+      {
+       "t": "Миграция данных и интеграция"
+      },
+      {
+       "t": "Обучение команды"
+      },
+      {
+       "t": "Мониторинг и оптимизация"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Из чего складывается цена: внутренняя кухня"
+    },
+    {
+     "k": "p",
+     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «цифровизация бизнеса» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
+    },
+    {
+     "k": "h2",
+     "text": "Техническая сторона: что выбираем и почему"
+    },
+    {
+     "k": "p",
+     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+      },
+      {
+       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+      },
+      {
+       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
+      },
+      {
+       "t": "Интеграции",
+       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
+      },
+      {
+       "t": "Поэтапное внедрение",
+       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Подход Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «цифровизация бизнеса» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы получаете с Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Бесплатный первичный анализ и построчная смета"
+      },
+      {
+       "t": "Решение на современных, документированных технологиях"
+      },
+      {
+       "t": "Payme, Click, CRM и другие нужные интеграции"
+      },
+      {
+       "t": "Сдача проекта с настроенными GA4 и Search Console"
+      },
+      {
+       "t": "Гарантия по договору и постоянная связь"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "ERP система"
+    },
+    {
+     "k": "h2",
+     "text": "Популярные вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Нужны ли и ERP, и CRM?",
+       "a": "Часто да: CRM управляет продажами, ERP — внутренними ресурсами. Мы связываем их между собой."
+      },
+      {
+       "q": "Нужна ли ERP малой компании?",
+       "a": "Не всегда. Малому бизнесу часто сначала достаточно CRM; ERP нужна с ростом и усложнением."
+      },
+      {
+       "q": "Можно связать мои программы с ERP?",
+       "a": "Да, мы интегрируем существующие системы и 1С, оплату, складские программы."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Итоги"
+    },
+    {
+     "k": "p",
+     "text": "По нашему опыту, лучших результатов в «цифровизация бизнеса» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
+    },
+    {
+     "k": "p",
+     "text": "Шаги выше показывают реальный порядок работы по теме «цифровизация бизнеса» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+    },
+    {
+     "k": "p",
+     "text": "Два слова о безопасности: после запуска «цифровизация бизнеса» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+    },
+    {
+     "k": "p",
+     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «цифровизация бизнеса» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
+    },
+    {
+     "k": "p",
+     "text": "Запуск — не финиш, а стартовая линия. После «цифровизация бизнеса» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
+    },
+    {
+     "k": "p",
+     "text": "Выделите время на анализ конкурентов: как они решили вопрос «цифровизация бизнеса», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
+    }
+   ],
+   "keywords": [
+    "что такое ERP",
+    "ERP система",
+    "разработка ERP",
+    "автоматизация бизнеса",
+    "складская система"
+   ]
+  },
+  "en": {
+   "title": "What is an ERP system and when do you need it?",
+   "excerpt": "What is ERP? Managing inventory, accounting, production and sales in one system. The benefits of ERP and how it differs from CRM.",
+   "metaTitle": "What is an ERP system and when do you need it?",
+   "metaDescription": "What is ERP? Managing inventory, accounting, production and sales in one system. The benefits of ERP and how it differs from CRM.",
+   "category": "Business & digital",
+   "coverAlt": "what is ERP — What is an ERP system and when do you need it?",
+   "lead": "ERP (Enterprise Resource Planning) is software that manages all of a company's resources in one system. Inventory, accounting, production, procurement and sales unite in a single database. In this article we explain what ERP is, how it differs from CRM and when your business needs it.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "In our experience, the biggest problem of clients who come to us about business digitalization is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+    },
+    {
+     "k": "h2",
+     "text": "What you'll learn in this article"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "What does ERP unite?"
+      },
+      {
+       "t": "The difference between ERP and CRM"
+      },
+      {
+       "t": "When do you need ERP?"
+      },
+      {
+       "t": "The main benefits of ERP"
+      },
+      {
+       "t": "ERP price and implementation"
+      },
+      {
+       "t": "ERP with Innosoft Systems"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "What does ERP unite?"
+    },
+    {
+     "k": "p",
+     "text": "ERP connects a company's departments — inventory, finance, production, HR, sales — into one system. Data entered in one department flows automatically to others: for example, on a sale the stock balance and accounting update themselves. This eliminates duplicate work and errors."
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "There's a simple way to measure the benefit of automation: count how many minutes an employee spends on one order. In a manual process it's often 10-15 minutes; after automation, 1-2 minutes. Knowing your monthly order volume, you'll see the saved working hours yourself."
+    },
+    {
+     "k": "h2",
+     "text": "The difference between ERP and CRM"
+    },
+    {
+     "k": "p",
+     "text": "A CRM focuses on customers and sales (an external process), while ERP focuses on the internal resources of the whole company. Many companies use both: the CRM captures sales while ERP manages inventory, production and finance. In a well-built system they are linked together."
+    },
+    {
+     "k": "h2",
+     "text": "When do you need ERP?"
+    },
+    {
+     "k": "p",
+     "text": "It's time to consider ERP if: departments pass data manually, inventory and accounting don't match, reports take days, or the company grows and scattered apps create confusion. When these signs appear, ERP cuts costs and makes management transparent."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "When do you need ERP? — What is an ERP system and when do you need it?"
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The main benefits of ERP"
+    },
+    {
+     "k": "p",
+     "text": "ERP provides accurate real-time data: how much stock, what profit, which products sell best. The manager sees the whole business on one screen and decides quickly. This reduces excess inventory, theft and losses, and speeds up processes."
+    },
+    {
+     "k": "h2",
+     "text": "ERP price and implementation"
+    },
+    {
+     "k": "p",
+     "text": "ERP is a serious system, so the price depends on the number of modules, users and integrations. The right approach is phased implementation: first the most needed module (e.g., inventory), then the rest. This keeps the budget under control and lets the team adapt."
+    },
+    {
+     "k": "h2",
+     "text": "ERP with Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "We study your process and build an ERP of exactly the modules you need, or integrate existing systems. The solution will be fast, secure and scalable. In a free consultation we'll also honestly tell you whether you need ERP or a CRM is enough for now."
+    },
+    {
+     "k": "h2",
+     "text": "The practical payoff for a business owner"
+    },
+    {
+     "k": "p",
+     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Staff time is freed",
+       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+      },
+      {
+       "t": "Orders stop getting lost",
+       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+      },
+      {
+       "t": "The owner sees the picture",
+       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+      },
+      {
+       "t": "Scaling gets easier",
+       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+      },
+      {
+       "t": "Customer experience improves",
+       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "ERP implementation steps"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Analyze processes and departments"
+      },
+      {
+       "t": "Identify required modules"
+      },
+      {
+       "t": "Phased rollout plan"
+      },
+      {
+       "t": "Data migration and integration"
+      },
+      {
+       "t": "Train the team"
+      },
+      {
+       "t": "Monitoring and optimization"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How the price is formed: behind the scenes"
+    },
+    {
+     "k": "p",
+     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for business digitalization asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
+    },
+    {
+     "k": "h2",
+     "text": "The technical side: what we choose and why"
+    },
+    {
+     "k": "p",
+     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+      },
+      {
+       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+      },
+      {
+       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
+      },
+      {
+       "t": "Integrations",
+       "d": "Payment systems, 1C, telephony — data is entered once"
+      },
+      {
+       "t": "Staged rollout",
+       "d": "First automate one painful process, measure the result, then expand"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The Innosoft Systems approach"
+    },
+    {
+     "k": "p",
+     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a business digitalization project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+    },
+    {
+     "k": "h2",
+     "text": "What you get with Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A free initial analysis and a line-by-line estimate"
+      },
+      {
+       "t": "A solution built on modern, well-documented technology"
+      },
+      {
+       "t": "Payme, Click, CRM and other needed integrations"
+      },
+      {
+       "t": "Delivery with GA4 and Search Console configured"
+      },
+      {
+       "t": "A contract guarantee and constant communication"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "ERP system"
+    },
+    {
+     "k": "h2",
+     "text": "Common questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Do I need both ERP and CRM?",
+       "a": "Often yes: the CRM manages sales, ERP the internal resources. We link them together."
+      },
+      {
+       "q": "Does a small company need ERP?",
+       "a": "Not always. Small businesses often need a CRM first; ERP becomes necessary with growth and complexity."
+      },
+      {
+       "q": "Can my existing programs connect to ERP?",
+       "a": "Yes, we integrate existing systems and 1C, payments and inventory software."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Final thoughts"
+    },
+    {
+     "k": "p",
+     "text": "In our experience, the best results with business digitalization go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
+    },
+    {
+     "k": "p",
+     "text": "The steps above show the real working order for business digitalization — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+    }
+   ],
+   "keywords": [
+    "what is ERP",
+    "ERP system",
+    "ERP development",
+    "business automation",
+    "inventory system"
+   ]
+  }
+ }
+}

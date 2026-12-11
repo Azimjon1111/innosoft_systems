@@ -108,7 +108,14 @@ function MenuAccordion({
   );
 }
 
-export function SiteHeader({ locale }: { locale: Locale }) {
+export function SiteHeader({
+  locale,
+  alternates,
+}: {
+  locale: Locale;
+  /** Sahifaning boshqa tillardagi aniq manzillari (masalan, slug'i tarjima qilingan maqola) */
+  alternates?: Partial<Record<Locale, string>>;
+}) {
   const t = useTranslations("nav");
   const tInd = useTranslations("industries");
   const tA11y = useTranslations("a11y");
@@ -187,7 +194,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   }, [closeAll]);
 
   // Til almashtirilganda manzil segmentlari ham tarjima qilinadi
-  const switchLocalePath = (target: Locale) => localizePath(pathname, target);
+  const switchLocalePath = (target: Locale) => alternates?.[target] ?? localizePath(pathname, target);
 
   const topLink =
     "relative flex h-full items-center gap-1 text-[15px] font-medium text-secondary transition-colors duration-200 hover:text-foreground after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-primary after:transition-transform after:duration-200 hover:after:scale-x-100";

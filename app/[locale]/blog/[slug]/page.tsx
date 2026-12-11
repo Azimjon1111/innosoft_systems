@@ -4,17 +4,17 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { routing, type Locale } from "@/i18n/routing";
 import { BlogPostPage } from "@/components/pages/blog-post-page";
-import { BLOG_POSTS, getPost } from "@/content/blog";
+import { BLOG_POSTS, getPost, postSlug } from "@/content/blog";
 import { blogPostPath } from "@/lib/routes";
-import { SITE_URL, OG_LOCALE } from "@/lib/constants";
+import { SITE_URL, OG_LOCALE, absUrl } from "@/lib/constants";
 
-/** Maqola sahifasi — /{locale}/blog/{slug}; slug barcha tillarda bir xil */
+/** Maqola sahifasi — /{locale}/blog/{slug}; slug tilga xos bo'lishi mumkin (post.slugs) */
 // Ro'yxatda yo'q slug'lar soft-404 emas, haqiqiy 404 qaytarsin
 export const dynamicParams = false;
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
-    BLOG_POSTS.map((post) => ({ locale, slug: post.slug }))
+    BLOG_POSTS.map((post) => ({ locale, slug: postSlug(post, locale) }))
   );
 }
 
@@ -25,11 +25,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale)) return {};
-  const post = getPost(slug);
+  const post = getPost(slug, locale as Locale);
   if (!post) return {};
   setRequestLocale(locale);
   const c = post.content[locale as Locale];
-  const url = `${SITE_URL}${blogPostPath(locale as Locale, post.slug)}`;
+  const href = (l: Locale) => `${SITE_URL}${blogPostPath(l, postSlug(post, l))}`;
+  const url = href(locale as Locale);
+  const localCover = post.cover.startsWith("/");
   return {
     title: c.metaTitle,
     description: c.metaDescription,
@@ -37,10 +39,10 @@ export async function generateMetadata({
     alternates: {
       canonical: url,
       languages: {
-        uz: `${SITE_URL}${blogPostPath("uz", post.slug)}`,
-        ru: `${SITE_URL}${blogPostPath("ru", post.slug)}`,
-        en: `${SITE_URL}${blogPostPath("en", post.slug)}`,
-        "x-default": `${SITE_URL}${blogPostPath("uz", post.slug)}`,
+        uz: href("uz"),
+        ru: href("ru"),
+        en: href("en"),
+        "x-default": href("uz"),
       },
     },
     openGraph: {
@@ -50,7 +52,11 @@ export async function generateMetadata({
       type: "article",
       locale: OG_LOCALE[locale as Locale],
       publishedTime: post.date,
-      images: [{ url: `${SITE_URL}${post.cover}`, width: 1400, height: 875, alt: c.coverAlt }],
+      images: [
+        localCover
+          ? { url: absUrl(post.cover), width: 1400, height: 875, alt: c.coverAlt }
+          : { url: absUrl(post.cover), alt: c.coverAlt },
+      ],
     },
   };
 }
@@ -62,7 +68,7 @@ export default async function Page({
 }) {
   const { locale, slug } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const post = getPost(slug);
+  const post = getPost(slug, locale as Locale);
   if (!post) notFound();
   setRequestLocale(locale);
   return <BlogPostPage locale={locale as Locale} post={post} />;

@@ -1,0 +1,843 @@
+{
+ "slug": "telegram-bot-qanday-ochiladi",
+ "slugs": {
+  "uz": "telegram-bot-qanday-ochiladi",
+  "ru": "kak-sozdat-telegram-bota",
+  "en": "how-to-create-a-telegram-bot"
+ },
+ "date": "2026-02-10",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "telegram-bots",
+ "services": [
+  "telegram-botlar",
+  "internet-dukonlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Telegram bot qanday ochiladi: to'liq qo'llanma (2026)",
+   "excerpt": "Telegram bot qanday ochiladi? BotFather'dan tortib ishga tushirishgacha bosqichma-bosqich qo'llanma, narx, imkoniyatlar va keng tarqalgan xatolar.",
+   "metaTitle": "Telegram bot qanday ochiladi: to'liq qo'llanma (2026)",
+   "metaDescription": "Telegram bot qanday ochiladi? BotFather'dan tortib ishga tushirishgacha bosqichma-bosqich qo'llanma, narx, imkoniyatlar va keng tarqalgan xatolar.",
+   "category": "Telegram bot",
+   "coverAlt": "telegram bot qanday ochiladi — Telegram bot qanday ochiladi: to'liq qo'llanma (2026)",
+   "lead": "Telegram bot — bu sizning biznesingiz nomidan 24 soat ishlaydigan avtomatik yordamchi. U buyurtma qabul qiladi, savollarga javob beradi, to'lovni rasmiylashtiradi va mijoz bilan aloqani uzluksiz saqlaydi. Ushbu qo'llanmada Telegram bot qanday ochilishini boshidan oxirigacha, hech qanday texnik bilim talab qilmaydigan tilda tushuntiramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, Telegram bot bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram bot nima va u nima qila oladi?"
+    },
+    {
+     "k": "p",
+     "text": "Telegram bot — bu Telegram messenjeri ichida ishlaydigan dastur. U foydalanuvchi yuborgan buyruq yoki tugma bosishiga avtomatik javob beradi. Bot orqali siz mahsulot katalogini ko'rsatishingiz, buyurtma qabul qilishingiz, yetkazib berish manzilini olishingiz, to'lovni qabul qilishingiz va mijozga bildirishnoma yuborishingiz mumkin. Eng muhimi — bot charchamaydi va bir vaqtning o'zida minglab mijoz bilan ishlay oladi."
+    },
+    {
+     "k": "quote",
+     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+    },
+    {
+     "k": "h2",
+     "text": "BotFather orqali botni ro'yxatdan o'tkazish"
+    },
+    {
+     "k": "p",
+     "text": "Har bir Telegram bot BotFather degan rasmiy bot orqali yaratiladi. Telegram'da @BotFather'ni topib, /newbot buyrug'ini yuborasiz, botga nom va username beriб, javobda maxsus token (kalit) olasiz. Bu token — botingizning paroli, uni hech kimga bermang. Token yordamida bot dasturi Telegram serverlariga ulanadi va ishlay boshlaydi. Bu bosqich bepul va bir necha daqiqada bajariladi."
+    },
+    {
+     "k": "h2",
+     "text": "Oddiy bot va biznes-bot o'rtasidagi farq"
+    },
+    {
+     "k": "p",
+     "text": "BotFather faqat bo'sh botni yaratadi — u o'zicha hech narsa qilmaydi. Botni \"jonlantirish\" uchun dasturlash kerak: u qanday tugmalar ko'rsatishi, buyurtmani qanday saqlashi, to'lovni qanday qabul qilishi va ma'lumotlarni qayerga yozishi belgilanadi. Oddiy avtojavob botini o'zingiz qilishingiz mumkin, lekin real biznes uchun ma'lumotlar bazasi, admin panel va to'lov integratsiyasi bo'lgan professional bot zarur. Aynan shu yerda Innosoft Systems yordam beradi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Oddiy bot va biznes-bot o'rtasidagi farq — Telegram bot qanday ochiladi: to'liq qo'llanma (2026)"
+    },
+    {
+     "k": "links",
+     "h": "Loyihangizni bugun boshlaymizmi?",
+     "items": [
+      {
+       "label": "Bepul konsultatsiya olish",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "To'lov va yetkazib berishni ulash"
+    },
+    {
+     "k": "p",
+     "text": "O'zbekistonda bot orqali to'lovni qabul qilish uchun Payme, Click yoki Uzum kabi tizimlarni ulash mumkin. Mijoz mahsulotni tanlaydi, savatga qo'shadi va botning o'zida to'lovni amalga oshiradi — pul to'g'ridan-to'g'ri hisobingizga tushadi. Yetkazib berish uchun bot manzilni so'raydi, kuryerga avtomatik bildirishnoma yuboradi va mijozga holatni xabar qiladi. Bu butun jarayonni inson aralashuvisiz avtomatlashtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram bot ochishda keng tarqalgan xatolar"
+    },
+    {
+     "k": "p",
+     "text": "Eng katta xato — botni shunchaki \"bo'lsin\" deb yaratib, foydalanuvchi yo'lini o'ylamaslik. Agar mijoz nima qilishni tushunmasa, u botni tark etadi. Boshqa xatolar: tokenni ochiq joyda saqlash, ma'lumotlar bazasiz ishlash (buyurtmalar yo'qoladi), admin panelning yo'qligi va testdan o'tkazmasdan ishga tushirish. Professional yondashuvda bot avval loyihalashtiriladi, so'ng sinovdan o'tkaziladi va keyin ishga tushiriladi."
+    },
+    {
+     "k": "h2",
+     "text": "Tayyor botni kim va qanchaga yaratadi?"
+    },
+    {
+     "k": "p",
+     "text": "Oddiy ma'lumot beruvchi botni 1-2 kunda, buyurtma va to'lovli to'liq biznes-botni esa 1-3 haftada tayyorlash mumkin. Narx funksiyalar soniga bog'liq: katalog, savat, to'lov, admin panel, CRM integratsiyasi qo'shilgani sari murakkablashadi. Innosoft Systems sizning biznesingizni o'rganib, aniq texnik topshiriq va shaffof narx taklif qiladi — keyin tayyor, sinovdan o'tgan botni topshiradi va qo'llab-quvvatlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Bu biznesga real nima beradi"
+    },
+    {
+     "k": "p",
+     "text": "Tadbirkor uchun botning qiymati texnologiyada emas, operatsion iqtisodda. To'g'ri qurilgan bot quyidagi joylarda pul tejaydi yoki topadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Operator xarajati",
+       "d": "Buyurtmalarning katta qismini bot o'zi qabul qiladi — xodim faqat nostandart holatlarga ulanadi"
+      },
+      {
+       "t": "Ish vaqti chegarasi yo'qoladi",
+       "d": "Kechqurun va dam olish kunlari kelgan buyurtmalar endi yo'qolmaydi"
+      },
+      {
+       "t": "Javob tezligi",
+       "d": "Mijoz savoliga soniyalarda javob oladi — raqobatchiga ketib qolish ehtimoli kamayadi"
+      },
+      {
+       "t": "Takroriy sotuv",
+       "d": "Bot mijozlar bazasini o'zi yig'adi, aksiya va yangiliklar shu bazaga bepul yuboriladi"
+      },
+      {
+       "t": "Xatolar kamayadi",
+       "d": "Buyurtma qo'lda ko'chirilmagani uchun manzil va summa adashmaydi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Buyurtma qabul qiluvchi botlarda eng ko'p uchratadigan holatimiz: tadbirkor botga pul sarflagan, lekin buyurtmalar oddiy xabar bo'lib adminга tushadi va Excel'da qo'lda yuritiladi. Ma'lumotlar bazasi va admin panelsiz bot — bu avtomatlashtirish emas, qimmat chat. Loyihani baholashda birinchi savolimiz shu: buyurtma qayerda saqlanadi va uni kim, qanday ko'radi?"
+    },
+    {
+     "k": "h2",
+     "text": "Telegram bot ochish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Telegram'da @BotFather'ni oching va /newbot buyrug'ini yuboring"
+      },
+      {
+       "t": "Botga nom va @username bering, tokenni saqlang"
+      },
+      {
+       "t": "Bot vazifasini aniqlang",
+       "d": "Katalog, buyurtma, to'lov yoki qo'llab-quvvatlash"
+      },
+      {
+       "t": "Foydalanuvchi yo'lini (menyu va tugmalar) loyihalang"
+      },
+      {
+       "t": "Botni dasturlang yoki Innosoft Systems'ga buyurtma bering"
+      },
+      {
+       "t": "To'lov va yetkazib berishni ulang, sinovdan o'tkazing va ishga tushiring"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Telegram bot narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+    },
+    {
+     "k": "p",
+     "text": "Bot loyihalarida biz sinovdan o'tgan, hujjatlashtirilgan vositalarni ishlatamiz — bu keyinchalik istalgan dasturchi loyihani davom ettira olishini kafolatlaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bot yadrosi",
+       "d": "Node.js (grammY) yoki Python (aiogram) — ikkalasi ham barqaror va keng qo'llab-quvvatlanadi"
+      },
+      {
+       "t": "Ma'lumotlar bazasi",
+       "d": "PostgreSQL yoki MongoDB — har buyurtma, har mijoz izli saqlanadi"
+      },
+      {
+       "t": "To'lov",
+       "d": "Payme va Click'ning rasmiy API integratsiyasi"
+      },
+      {
+       "t": "Admin panel",
+       "d": "Veb-interfeys — buyurtmalar, statistika va mahsulotlarni telefondan boshqarish"
+      },
+      {
+       "t": "Webhook + server monitoringi",
+       "d": "Bot 'jim o'chib qolgan' holatlarni darhol bildiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bu ishda kim yordam beradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. Telegram bot bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Biz bilan ishlashning amaliy foydasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+      },
+      {
+       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+      },
+      {
+       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+      },
+      {
+       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+      },
+      {
+       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "telegram bot yaratish"
+    },
+    {
+     "k": "h2",
+     "text": "Tez-tez so'raladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Telegram bot ochish bepulmi?",
+       "a": "BotFather orqali botni ro'yxatdan o'tkazish bepul. Lekin uni biznes uchun ishlaydigan qilib dasturlash, hosting va to'lov integratsiyasi xarajat talab qiladi."
+      },
+      {
+       "q": "Bot uchun dasturlashni bilishim shartmi?",
+       "a": "Oddiy bot uchun yo'q, lekin buyurtma, to'lov va admin paneli bo'lgan jiddiy bot uchun dasturlash yoki professional jamoa kerak."
+      },
+      {
+       "q": "Bot ma'lumotlari qayerda saqlanadi?",
+       "a": "Professional botda barcha buyurtma va mijoz ma'lumotlari xavfsiz ma'lumotlar bazasida saqlanadi va admin panel orqali ko'riladi."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      },
+      {
+       "q": "Ish jarayonini kuzatib bora olamanmi?",
+       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: Telegram bot bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: Telegram bot to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    }
+   ],
+   "keywords": [
+    "telegram bot qanday ochiladi",
+    "telegram bot yaratish",
+    "botfather",
+    "telegram bot yasash",
+    "bot ochish"
+   ]
+  },
+  "ru": {
+   "title": "Как создать Telegram-бота: полное руководство (2026)",
+   "excerpt": "Как создать Telegram-бота? Пошаговое руководство от BotFather до запуска, цена, возможности и частые ошибки.",
+   "metaTitle": "Как создать Telegram-бота: полное руководство (2026)",
+   "metaDescription": "Как создать Telegram-бота? Пошаговое руководство от BotFather до запуска, цена, возможности и частые ошибки.",
+   "category": "Telegram-боты",
+   "coverAlt": "как создать телеграм бота — Как создать Telegram-бота: полное руководство (2026)",
+   "lead": "Telegram-бот — это автоматический помощник, который работает 24 часа от имени вашего бизнеса. Он принимает заказы, отвечает на вопросы, оформляет оплату и поддерживает связь с клиентом без перерыва. В этом руководстве мы объясним, как создать Telegram-бота, от начала до конца, простым языком без технических терминов.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «Telegram-бот» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+    },
+    {
+     "k": "h2",
+     "text": "Что такое Telegram-бот и что он умеет?"
+    },
+    {
+     "k": "p",
+     "text": "Telegram-бот — это программа, работающая внутри мессенджера Telegram. Он автоматически отвечает на команды или нажатия кнопок пользователя. Через бота вы можете показывать каталог товаров, принимать заказы, получать адрес доставки, принимать оплату и отправлять клиенту уведомления. Главное — бот не устаёт и может работать с тысячами клиентов одновременно."
+    },
+    {
+     "k": "quote",
+     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+    },
+    {
+     "k": "h2",
+     "text": "Регистрация бота через BotFather"
+    },
+    {
+     "k": "p",
+     "text": "Каждый Telegram-бот создаётся через официальный бот BotFather. Вы находите @BotFather в Telegram, отправляете команду /newbot, задаёте имя и username бота и получаете в ответ специальный токен (ключ). Этот токен — пароль вашего бота, никому его не передавайте. С помощью токена программа бота подключается к серверам Telegram и начинает работать. Этот шаг бесплатный и занимает несколько минут."
+    },
+    {
+     "k": "h2",
+     "text": "Разница между простым ботом и бизнес-ботом"
+    },
+    {
+     "k": "p",
+     "text": "BotFather создаёт только пустого бота — сам по себе он ничего не делает. Чтобы «оживить» бота, нужна разработка: задаётся, какие кнопки показывать, как сохранять заказ, как принимать оплату и куда записывать данные. Простого бота-автоответчика вы можете сделать сами, но для реального бизнеса нужен профессиональный бот с базой данных, админ-панелью и интеграцией оплаты. Именно здесь помогает Innosoft Systems."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Разница между простым ботом и бизнес-ботом — Как создать Telegram-бота: полное руководство (2026)"
+    },
+    {
+     "k": "links",
+     "h": "Начнём ваш проект сегодня?",
+     "items": [
+      {
+       "label": "Получить бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Подключение оплаты и доставки"
+    },
+    {
+     "k": "p",
+     "text": "В Узбекистане для приёма оплаты через бота можно подключить системы Payme, Click или Uzum. Клиент выбирает товар, добавляет в корзину и оплачивает прямо в боте — деньги поступают сразу на ваш счёт. Для доставки бот запрашивает адрес, автоматически уведомляет курьера и сообщает клиенту статус. Это автоматизирует весь процесс без участия человека."
+    },
+    {
+     "k": "h2",
+     "text": "Частые ошибки при создании Telegram-бота"
+    },
+    {
+     "k": "p",
+     "text": "Самая большая ошибка — создать бота просто «чтобы был», не продумав путь пользователя. Если клиент не понимает, что делать, он уходит. Другие ошибки: хранение токена в открытом доступе, работа без базы данных (заказы теряются), отсутствие админ-панели и запуск без тестирования. При профессиональном подходе бот сначала проектируется, затем тестируется и только потом запускается."
+    },
+    {
+     "k": "h2",
+     "text": "Кто и за сколько создаст готового бота?"
+    },
+    {
+     "k": "p",
+     "text": "Простого информационного бота можно сделать за 1-2 дня, а полноценного бизнес-бота с заказами и оплатой — за 1-3 недели. Цена зависит от числа функций: каталог, корзина, оплата, админ-панель, интеграция с CRM усложняют проект. Innosoft Systems изучит ваш бизнес, предложит чёткое ТЗ и прозрачную цену, а затем сдаст готового, протестированного бота и обеспечит поддержку."
+    },
+    {
+     "k": "h2",
+     "text": "Что это реально даёт бизнесу"
+    },
+    {
+     "k": "p",
+     "text": "Ценность бота для предпринимателя не в технологии, а в операционной экономике. Правильно построенный бот экономит или зарабатывает деньги в следующих местах:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Затраты на операторов",
+       "d": "Большую часть заказов бот принимает сам — сотрудник подключается только к нестандартным случаям"
+      },
+      {
+       "t": "Исчезает граница рабочего времени",
+       "d": "Заказы, пришедшие вечером и в выходные, больше не теряются"
+      },
+      {
+       "t": "Скорость ответа",
+       "d": "Клиент получает ответ за секунды — вероятность ухода к конкуренту снижается"
+      },
+      {
+       "t": "Повторные продажи",
+       "d": "Бот сам собирает базу клиентов, акции и новости отправляются по ней бесплатно"
+      },
+      {
+       "t": "Меньше ошибок",
+       "d": "Заказ не переписывается вручную, поэтому адрес и сумма не путаются"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Самый частый случай в ботах приёма заказов: предприниматель заплатил за бота, но заказы падают админу простым сообщением и вручную ведутся в Excel. Бот без базы данных и админ-панели — это не автоматизация, а дорогой чат. Первый вопрос при оценке проекта у нас всегда один: где хранится заказ и кто и как его видит?"
+    },
+    {
+     "k": "h2",
+     "text": "Этапы создания Telegram-бота"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Откройте @BotFather в Telegram и отправьте команду /newbot"
+      },
+      {
+       "t": "Задайте боту имя и @username, сохраните токен"
+      },
+      {
+       "t": "Определите задачу бота",
+       "d": "Каталог, заказы, оплата или поддержка"
+      },
+      {
+       "t": "Спроектируйте путь пользователя (меню и кнопки)"
+      },
+      {
+       "t": "Разработайте бота сами или закажите в Innosoft Systems"
+      },
+      {
+       "t": "Подключите оплату и доставку, протестируйте и запустите"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Как правильно спланировать бюджет?"
+    },
+    {
+     "k": "p",
+     "text": "Если на вопрос о цене «Telegram-бот» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+    },
+    {
+     "k": "h2",
+     "text": "Что мы используем в 2026 году"
+    },
+    {
+     "k": "p",
+     "text": "В бот-проектах мы используем проверенные, документированные инструменты — это гарантирует, что любой разработчик потом сможет продолжить проект:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ядро бота",
+       "d": "Node.js (grammY) или Python (aiogram) — оба стабильны и широко поддерживаются"
+      },
+      {
+       "t": "База данных",
+       "d": "PostgreSQL или MongoDB — каждый заказ и клиент хранится с историей"
+      },
+      {
+       "t": "Оплата",
+       "d": "Официальная API-интеграция Payme и Click"
+      },
+      {
+       "t": "Админ-панель",
+       "d": "Веб-интерфейс — заказы, статистика и товары управляются с телефона"
+      },
+      {
+       "t": "Webhook + мониторинг сервера",
+       "d": "Случаи «бот тихо умер» обнаруживаются сразу"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Кто поможет в этом деле?"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «Telegram-бот» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза работы с нами"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+      },
+      {
+       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+      },
+      {
+       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+      },
+      {
+       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+      },
+      {
+       "t": "Техническое обслуживание и развитие после запуска"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "telegram бот"
+    },
+    {
+     "k": "h2",
+     "text": "Часто задаваемые вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Создание Telegram-бота бесплатное?",
+       "a": "Регистрация бота через BotFather бесплатна. Но разработка под бизнес, хостинг и интеграция оплаты требуют затрат."
+      },
+      {
+       "q": "Нужно ли уметь программировать?",
+       "a": "Для простого бота — нет, но для серьёзного бота с заказами, оплатой и админ-панелью нужна разработка или профессиональная команда."
+      },
+      {
+       "q": "Где хранятся данные бота?",
+       "a": "В профессиональном боте все заказы и данные клиентов хранятся в защищённой базе данных и доступны через админ-панель."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      },
+      {
+       "q": "Смогу ли я следить за ходом работы?",
+       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Заключение"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «Telegram-бот» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «Telegram-бот» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    }
+   ],
+   "keywords": [
+    "как создать телеграм бота",
+    "telegram бот",
+    "botfather",
+    "разработка телеграм бота",
+    "создать бота"
+   ]
+  },
+  "en": {
+   "title": "How to create a Telegram bot: a complete guide (2026)",
+   "excerpt": "How to create a Telegram bot? A step-by-step guide from BotFather to launch, pricing, features and common mistakes.",
+   "metaTitle": "How to create a Telegram bot: a complete guide (2026)",
+   "metaDescription": "How to create a Telegram bot? A step-by-step guide from BotFather to launch, pricing, features and common mistakes.",
+   "category": "Telegram bots",
+   "coverAlt": "how to create a telegram bot — How to create a Telegram bot: a complete guide (2026)",
+   "lead": "A Telegram bot is an automated assistant that works 24 hours on behalf of your business. It takes orders, answers questions, processes payments and keeps in touch with customers non-stop. In this guide we explain how to create a Telegram bot from start to finish, in simple language without technical jargon.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, a Telegram bot built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+    },
+    {
+     "k": "h2",
+     "text": "What is a Telegram bot and what can it do?"
+    },
+    {
+     "k": "p",
+     "text": "A Telegram bot is a program that runs inside the Telegram messenger. It automatically responds to commands or button taps from the user. Through a bot you can show a product catalog, take orders, collect a delivery address, accept payments and send notifications to customers. Most importantly, a bot never gets tired and can handle thousands of customers at once."
+    },
+    {
+     "k": "quote",
+     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+    },
+    {
+     "k": "h2",
+     "text": "Registering a bot via BotFather"
+    },
+    {
+     "k": "p",
+     "text": "Every Telegram bot is created through the official BotFather bot. You find @BotFather in Telegram, send the /newbot command, give the bot a name and username, and receive a special token (key) in response. This token is your bot's password — never share it. Using the token, the bot's program connects to Telegram's servers and starts working. This step is free and takes a few minutes."
+    },
+    {
+     "k": "h2",
+     "text": "The difference between a simple bot and a business bot"
+    },
+    {
+     "k": "p",
+     "text": "BotFather creates only an empty bot — on its own it does nothing. To bring the bot to life, development is needed: you define which buttons to show, how to save an order, how to accept payment and where to record data. A simple auto-reply bot you can make yourself, but for a real business you need a professional bot with a database, an admin panel and payment integration. This is exactly where Innosoft Systems helps."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "The difference between a simple bot and a business bot — How to create a Telegram bot: a complete guide (2026)"
+    },
+    {
+     "k": "links",
+     "h": "Shall we start your project today?",
+     "items": [
+      {
+       "label": "Get a free consultation",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Connecting payments and delivery"
+    },
+    {
+     "k": "p",
+     "text": "In Uzbekistan, to accept payments through a bot you can connect Payme, Click or Uzum. The customer selects a product, adds it to the cart and pays right inside the bot — the money goes straight to your account. For delivery, the bot asks for the address, automatically notifies the courier and tells the customer the status. This automates the whole process without human involvement."
+    },
+    {
+     "k": "h2",
+     "text": "Common mistakes when creating a Telegram bot"
+    },
+    {
+     "k": "p",
+     "text": "The biggest mistake is creating a bot just \"to have one\" without thinking through the user journey. If the customer doesn't understand what to do, they leave. Other mistakes: storing the token in the open, running without a database (orders get lost), having no admin panel and launching without testing. With a professional approach the bot is first designed, then tested, and only then launched."
+    },
+    {
+     "k": "h2",
+     "text": "Who builds a ready bot and for how much?"
+    },
+    {
+     "k": "p",
+     "text": "A simple informational bot can be made in 1-2 days, while a full business bot with orders and payments takes 1-3 weeks. The price depends on the number of features: a catalog, cart, payment, admin panel and CRM integration make it more complex. Innosoft Systems studies your business, offers a clear specification and transparent pricing, then delivers a ready, tested bot and provides support."
+    },
+    {
+     "k": "h2",
+     "text": "What this really gives your business"
+    },
+    {
+     "k": "p",
+     "text": "For a business owner, a bot's value is not in the technology but in the operational economics. A well-built bot saves or earns money in these places:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Operator costs",
+       "d": "The bot takes most orders itself — staff step in only for non-standard cases"
+      },
+      {
+       "t": "Working hours stop being a limit",
+       "d": "Orders that arrive in the evening or on weekends are no longer lost"
+      },
+      {
+       "t": "Response speed",
+       "d": "The customer gets an answer in seconds — less chance they leave for a competitor"
+      },
+      {
+       "t": "Repeat sales",
+       "d": "The bot builds your customer base itself, and promotions go out to it for free"
+      },
+      {
+       "t": "Fewer errors",
+       "d": "Orders aren't retyped by hand, so addresses and amounts don't get mixed up"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "The most common case we see in order-taking bots: the owner paid for a bot, but orders arrive as plain messages to an admin and are tracked by hand in Excel. A bot without a database and admin panel is not automation — it's an expensive chat. Our first question when scoping a project: where is the order stored, and who sees it, how?"
+    },
+    {
+     "k": "h2",
+     "text": "Steps to create a Telegram bot"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Open @BotFather in Telegram and send the /newbot command"
+      },
+      {
+       "t": "Give the bot a name and @username, save the token"
+      },
+      {
+       "t": "Define the bot's purpose",
+       "d": "Catalog, orders, payment or support"
+      },
+      {
+       "t": "Design the user journey (menu and buttons)"
+      },
+      {
+       "t": "Develop the bot yourself or order it from Innosoft Systems"
+      },
+      {
+       "t": "Connect payment and delivery, test and launch"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How to plan the budget properly?"
+    },
+    {
+     "k": "p",
+     "text": "If you ask the price of a Telegram bot and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+    },
+    {
+     "k": "h2",
+     "text": "What we use in 2026"
+    },
+    {
+     "k": "p",
+     "text": "In bot projects we use proven, well-documented tools — this guarantees any developer can continue the project later:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bot core",
+       "d": "Node.js (grammY) or Python (aiogram) — both stable and widely supported"
+      },
+      {
+       "t": "Database",
+       "d": "PostgreSQL or MongoDB — every order and customer stored with history"
+      },
+      {
+       "t": "Payments",
+       "d": "Official Payme and Click API integration"
+      },
+      {
+       "t": "Admin panel",
+       "d": "A web interface — orders, statistics and products managed from a phone"
+      },
+      {
+       "t": "Webhook + server monitoring",
+       "d": "'the bot silently died' cases are caught immediately"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Who can help with this?"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For a Telegram bot, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "The practical value of working with us"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A clear specification tailored to your business"
+      },
+      {
+       "t": "A fast, secure and mobile-friendly solution"
+      },
+      {
+       "t": "An SEO-optimized structure for high Google rankings"
+      },
+      {
+       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+      },
+      {
+       "t": "Maintenance and growth after launch"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "telegram bot"
+    },
+    {
+     "k": "h2",
+     "text": "Frequently asked questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Is creating a Telegram bot free?",
+       "a": "Registering a bot via BotFather is free. But development for business, hosting and payment integration require investment."
+      },
+      {
+       "q": "Do I need to know programming?",
+       "a": "For a simple bot, no, but for a serious bot with orders, payments and an admin panel you need development or a professional team."
+      },
+      {
+       "q": "Where is the bot's data stored?",
+       "a": "In a professional bot, all orders and customer data are stored in a secure database and viewed through an admin panel."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      },
+      {
+       "q": "Can I follow the progress of the work?",
+       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Conclusion"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on a Telegram bot, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, a Telegram bot becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "how to create a telegram bot",
+    "telegram bot",
+    "botfather",
+    "build telegram bot",
+    "make a bot"
+   ]
+  }
+ }
+}

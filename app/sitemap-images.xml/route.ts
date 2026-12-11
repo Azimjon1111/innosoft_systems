@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, absUrl } from "@/lib/constants";
 import { routing } from "@/i18n/routing";
 import { projectsPath, blogPostPath } from "@/lib/routes";
 import { PROJECTS } from "@/content/projects";
-import { BLOG_POSTS } from "@/content/blog";
+import { BLOG_POSTS, postSlug } from "@/content/blog";
 
 export const dynamic = "force-static";
 
@@ -41,13 +41,13 @@ export function GET() {
       const images = imgs
         .map(
           (im) =>
-            `    <image:image><image:loc>${esc(SITE_URL + im.src)}</image:loc><image:title>${esc(
+            `    <image:image><image:loc>${esc(absUrl(im.src))}</image:loc><image:title>${esc(
               im.alt
             )}</image:title></image:image>`
         )
         .join("\n");
       urls.push(
-        `  <url>\n    <loc>${SITE_URL}${blogPostPath(locale, post.slug)}</loc>\n${images}\n  </url>`
+        `  <url>\n    <loc>${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}</loc>\n${images}\n  </url>`
       );
     }
   }

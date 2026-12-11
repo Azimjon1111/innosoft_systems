@@ -1,0 +1,1246 @@
+{
+ "slug": "telegram-bot-24-7-savdo",
+ "slugs": {
+  "uz": "telegram-bot-24-7-savdo",
+  "ru": "telegram-bot-prodazhi-24-7",
+  "en": "telegram-bot-24-7-sales"
+ },
+ "date": "2026-07-08",
+ "readingMinutes": 12,
+ "cover": "https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "telegram-bots",
+ "services": [
+  "telegram-botlar",
+  "internet-dukonlar",
+  "korporativ-saytlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Telegram bot orqali savdoni 24/7 avtomatlashtirish",
+   "excerpt": "Telegram bot qanday qilib katalog, buyurtma, Payme/Click to'lovi va CRM'ni bog'lab, savdoni kechayu kunduz avtomatik yuritadi. Do'kon, restoran va xizmat biznesi uchun real ssenariylar.",
+   "metaTitle": "Telegram bot orqali savdoni 24/7 avtomatlashtirish",
+   "metaDescription": "Telegram bot qanday qilib katalog, buyurtma, Payme/Click to'lovi va CRM'ni bog'lab, savdoni kechayu kunduz avtomatik yuritadi.",
+   "category": "Telegram bot",
+   "coverAlt": "telegram bot yaratish — Telegram bot orqali savdoni 24/7 avtomatlashtirish",
+   "lead": "O'zbekistonda mijoz sizga qo'ng'iroq qilishdan oldin Telegram'da yozadi — bu allaqachon odat. Savol shundaki: kechqurun soat o'nda yozgan mijozga kim javob beradi? Menejer uxlaydi, buyurtma esa raqobatchiga ketadi. Savdo boti aynan shu bo'shliqni yopadi: katalogni ko'rsatadi, buyurtmani qabul qiladi, Payme yoki Click orqali to'lovni o'tkazadi va hammasini CRM'ga yozib qo'yadi — tunda ham, bayramda ham. Ushbu maqolada bot savdoni qanday avtomatlashtirishini, qaysi jarayonlar ishonchli mashinaga topshirilishini va do'kon, restoran hamda xizmat biznesida bu qanday ko'rinishini amaliy misollar bilan ko'rsatamiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, savdo boti bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Ushbu maqolada nimalarni bilib olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Nega Telegram — O'zbekistonda №1 savdo kanali"
+      },
+      {
+       "t": "Tungi soat 2 da bot nima qiladi?"
+      },
+      {
+       "t": "Buyurtma oqimi",
+       "d": "Bot → CRM → menejer"
+      },
+      {
+       "t": "Bot ichida to'lov",
+       "d": "Payme va Click"
+      },
+      {
+       "t": "Rassilka va takroriy savdo",
+       "d": "Bazadan pul chiqarish"
+      },
+      {
+       "t": "Bot va jonli menejer",
+       "d": "Iqtisodiy taqqoslash"
+      },
+      {
+       "t": "Ssenariy 1",
+       "d": "Onlayn do'kon boti"
+      },
+      {
+       "t": "Ssenariy 2",
+       "d": "Restoran yetkazib berish va xizmat broni"
+      },
+      {
+       "t": "Texnologiya",
+       "d": "GrammY va aiogram nima uchun tanlanadi"
+      },
+      {
+       "t": "Qanday boshlash",
+       "d": "Birinchi qadam va to'g'ri hamkor"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega Telegram — O'zbekistonda №1 savdo kanali"
+    },
+    {
+     "k": "p",
+     "text": "O'zbekistonda Telegram shunchaki messenjer emas — u internetning o'zi. Odamlar yangiliklarni kanalda o'qiydi, narsalarni guruhlarda sotadi, biznes bilan shaxsiy chatda gaplashadi. Mijoz uchun sizga Telegram'da yozish sayt ochishdan ham, qo'ng'iroq qilishdan ham osonroq: ilova allaqachon telefonida, raqam allaqachon ulangan. Shu sababli aksariyat mahalliy bizneslarda so'rovlarning katta qismi aynan Telegram orqali keladi."
+    },
+    {
+     "k": "p",
+     "text": "Lekin kanal kuchli bo'lgani bilan, uni qo'lda boshqarish zaif nuqta bo'lib qoladi. Menejer bir vaqtda beshta chatga javob beradi, kechqurun yozganlar ertalabgacha kutadi, ish kuni tugagach so'rovlar umuman javobsiz qoladi. Statistika esa shafqatsiz: birinchi soat ichida javob olmagan mijozning kattagina qismi boshqa sotuvchini topadi. Bot bu muammoni tubdan hal qiladi — u navbatga qo'ymaydi, charchamaydi va har bir so'rovga bir soniyada javob beradi. Kanalning kuchini daromad raqamiga aylantirish uchun esa unga tizim kerak — aynan shu yerda avtomatlashtirish boshlanadi va qo'lda boshqarishdagi barcha zaif nuqtalar birma-bir yopiladi."
+    },
+    {
+     "k": "quote",
+     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Tungi soat 2 da bot nima qiladi?"
+    },
+    {
+     "k": "p",
+     "text": "Tasavvur qiling: tungi soat ikki, mijoz uyqudan oldin telefonini varaqlab, sizning mahsulotingizga duch keldi. U botga kiradi — bot salomlashadi va katalogni ochadi: kategoriyalar, fotolar, narxlar, qoldiq holati. Mijoz mahsulotni tanlaydi, savatga qo'shadi, yetkazib berish manzilini yozadi. Bot buyurtmani rasmiylashtiradi, Payme havolasini yuboradi, to'lov o'tgach chekni tasdiqlaydi va yetkazish vaqtini aytadi."
+    },
+    {
+     "k": "p",
+     "text": "Ertalab menejer ishga kelganda uni javobsiz chatlar emas, CRM'da tayyor buyurtma kutib turadi: mahsulot, manzil, to'langan summa — hammasi joyida. Qolgan yagona ish — jo'natishni tashkil qilish. E'tibor bering: bu jarayonda birorta ham inson qatnashmadi, lekin savdo to'liq yakunlandi. Aynan shu — avtomatlashtirishning mohiyati: bot sizning eng mehnatkash sotuvchingizga aylanadi, u hech qachon kasal bo'lmaydi va ta'til so'ramaydi. Eng muhimi, bu ssenariy uchun mijozdan hech qanday maxsus ko'nikma talab qilinmaydi: u o'ziga tanish Telegram ichida yozadi, tanlaydi va to'laydi. Siz esa uxlab yotgan paytingizda ham do'koningiz ochiq bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Buyurtma oqimi: bot → CRM → menejer"
+    },
+    {
+     "k": "p",
+     "text": "Yaxshi qurilgan tizimda bot yolg'iz ishlamaydi — u zanjirning birinchi halqasi. Mijoz buyurtma berishi bilan ma'lumot avtomatik CRM'ga (amoCRM, Bitrix24 yoki individual tizim) tushadi: yangi bitim ochiladi, mijoz kartochkasi yaratiladi yoki mavjudiga bog'lanadi, buyurtma tarkibi va to'lov holati yoziladi. Menejerga esa bildirishnoma keladi — kim, nima, qayerga."
+    },
+    {
+     "k": "p",
+     "text": "Bu zanjirning qimmati shundaki, hech narsa insonning xotirasiga bog'liq emas. Buyurtma unutilmaydi, chunki u voronkada turibdi va statusi kuzatiladi. Menejer faqat mashina qila olmaydigan ishlarni qiladi: nostandart savolga javob beradi, muammoli holatni hal qiladi, katta mijoz bilan muzokara olib boradi. Rahbar esa istalgan paytda real manzarani ko'radi: bugun nechta buyurtma keldi, qaysi bosqichda turibdi, kim bilan ishlash kerak. Bot ma'lumot yig'adi, CRM tartiblaydi, inson qaror qabul qiladi. Bunday taqsimot jamoaga ham yoqadi: hech kim tungi smenada telefon kutib o'tirmaydi, har kim o'z kuchli tomonida ishlaydi va natija uchun mas'uliyat aniq bo'linadi."
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bot ichida to'lov: Payme va Click"
+    },
+    {
+     "k": "p",
+     "text": "To'lovsiz bot — shunchaki so'rovnoma. Haqiqiy savdo boti pulni ham qabul qiladi. O'zbekistonda buning ikki asosiy yo'li bor: Payme va Click integratsiyasi. Texnik jihatdan bot mijozga to'lov havolasini yoki Telegram'ning ichki to'lov oynasini taqdim etadi, mijoz kartasini kiritadi (yoki saqlangan kartadan foydalanadi), tizim to'lovni tasdiqlaydi va bot avtomatik chek yuboradi. Jarayon bir daqiqadan kam vaqt oladi."
+    },
+    {
+     "k": "p",
+     "text": "Bu yerda muhim biznes-natija bor: to'lov buyurtma bilan bir oqimda bo'lsa, \"keyin to'layman\" degan buyurtmalar kamayadi. Oldindan to'langan buyurtma — bekor bo'lmaydigan buyurtma. Restoran va yetkazib berish bizneslarida bu ayniqsa seziladi: soxta buyurtmalar yo'qoladi, kuryer bekor yo'l bosmaydi. Bundan tashqari, to'lov ma'lumoti CRM'ga tushgani uchun moliyaviy hisobot ham avtomatik yig'iladi — kunlik tushum, o'rtacha chek, to'lov usullari statistikasi doim ko'z oldingizda. Qo'shimcha qulaylik — to'lov holatlari bo'yicha avtomatik eslatmalar: to'lovni yarim yo'lda qoldirgan mijozga bot bir necha soatdan keyin xushmuomala eslatma yuboradi va shu bilan yo'qolayotgan savdoning bir qismini qaytaradi."
+    },
+    {
+     "k": "h2",
+     "text": "Rassilka va takroriy savdo: bazadan pul chiqarish"
+    },
+    {
+     "k": "p",
+     "text": "Botning ko'pincha e'tibordan chetda qoladigan boyligi — obunachilar bazasi. Botga bir marta kirgan har bir mijoz sizning bazangizda qoladi, va siz unga to'g'ridan-to'g'ri, bepul yetib bora olasiz. Instagram'da postingizni algoritm kimga ko'rsatishini bilmaysiz, botda esa xabar to'g'ridan-to'g'ri mijoz chatiga tushadi. Yangi kolleksiya, chegirma, aksiya — bir tugma bilan butun bazaga yoki tanlangan segmentga."
+    },
+    {
+     "k": "p",
+     "text": "Lekin rassilkaning oltin qoidasi bor: qiymatsiz spam baza o'ldiradi. To'g'ri strategiya — segmentatsiya: oxirgi oyda xarid qilganlarga bir xabar, olti oy jim turganlarga boshqa, savatni tashlab ketganlarga uchinchisi. Bot xarid tarixini bilgani uchun taklif shaxsiylashadi: poyabzal olgan mijozga parvarish vositasi, telefon olganga aksessuar. Amaliyotda mavjud bazaga savdo yangi mijoz jalb qilishdan bir necha barobar arzon — bot esa bu ishni tizimli va avtomatik bajaradi. Rassilka natijalarini ham o'lchang: qaysi xabar ko'proq ochildi, qaysi taklif bosildi — bir necha sinovdan keyin bazangizga eng mos ohang va format o'zi ko'rinib qoladi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Rassilka va takroriy savdo: bazadan pul chiqarish — Telegram bot orqali savdoni 24/7 avtomatlashtirish"
+    },
+    {
+     "k": "h2",
+     "text": "Bot va jonli menejer: iqtisodiy taqqoslash"
+    },
+    {
+     "k": "p",
+     "text": "Keling, hisoblaymiz — raqamsiz, mantiq bilan. Bitta menejer kuniga cheklangan miqdordagi chatga sifatli javob bera oladi, smenali ish uchun kamida ikki-uch kishi kerak, har biriga oylik, soliq, o'qitish va nazorat xarajati qo'shiladi. Bot esa bir marta quriladi va cheksiz parallellikda ishlaydi: yuzta mijoz bir vaqtda yozsa ham, har biri bir soniyada javob oladi. Yillar davomida bu farq jiddiy summaga aylanadi."
+    },
+    {
+     "k": "p",
+     "text": "Ammo to'g'ri xulosa \"menejer kerak emas\" degani emas. Bot standart jarayonlarni oladi: katalog, savol-javob, buyurtma, to'lov — bu barcha so'rovlarning katta qismi. Menejer esa murakkab holatlarga o'tadi: nostandart so'rov, shikoyat, yirik mijoz. Natijada bitta menejer avvalgi uch kishining ishini boshqaradi, sifat esa tushmaydi, aksincha oshadi — chunki inson faqat inson kerak bo'lgan joyda ishlaydi. Bu almashtirish emas, kuchaytirish. Hisob-kitob qilayotganda yashirin xarajatlarni ham unutmang: xodim almashganda yangi kishini o'qitish oylar oladi, bot esa bilimini hech qachon yo'qotmaydi va bir kunda yangilanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Ssenariy 1: onlayn do'kon boti"
+    },
+    {
+     "k": "p",
+     "text": "Kiyim do'konini olaylik. Bot menyusida kategoriyalar: erkaklar, ayollar, bolalar. Mijoz kategoriyani ochadi, mahsulotlarni fotosi va narxi bilan varaqlaydi, o'lcham va rangni tanlaydi. Bot omborni tekshiradi: bor bo'lsa savatga qo'shadi, tugagan bo'lsa o'xshash variantni taklif qiladi yoki \"kelganda xabar beraman\" tugmasini ko'rsatadi — bu o'zi alohida savdo kanali, chunki mahsulot kelgach bot avtomatik yozadi."
+    },
+    {
+     "k": "p",
+     "text": "Buyurtma bosqichida bot manzil, telefon va qulay yetkazish vaqtini so'raydi, Payme yoki Click orqali to'lovni qabul qiladi, buyurtma raqamini beradi. Keyin esa kuzatuv ishlaydi: \"buyurtmangiz yig'ilmoqda\", \"kuryer yo'lda\". Yetkazilgandan uch kun o'tib bot fikr so'raydi — bu ham xizmat sifati, ham ijtimoiy isbot uchun material. Bir hafta o'tib esa mos mahsulot taklif qilishi mumkin. Bitta bot butun mijoz sayohatini — tanishuvdan takroriy xaridgacha — o'z ichiga oladi. E'tibor bering, bu ssenariyda menejer faqat bitta joyda kerak bo'ladi — jo'natishni tashkil qilishda; qolgan barcha bosqichlar mijozning o'zi va bot o'rtasida kechadi."
+    },
+    {
+     "k": "h2",
+     "text": "Ssenariy 2: restoran yetkazib berish va xizmat broni"
+    },
+    {
+     "k": "p",
+     "text": "Restoran botida mantiq boshqacha: bu yerda tezlik hal qiluvchi. Mijoz menyuni ochadi — taomlar foto va tarkibi bilan, savatga qo'shadi, manzilni tanlaydi (bot oldingi manzilni eslab qoladi), to'laydi va taxminiy vaqtni oladi. Oshxonaga buyurtma printerga yoki ekranga tushadi, operator telefonda buyurtma yozib o'tirmaydi. Tushlik payti bir soatda o'nlab buyurtma kelsa ham, bot hech kimni kutdirmaydi — telefon liniyasi esa band bo'lardi."
+    },
+    {
+     "k": "p",
+     "text": "Xizmat biznesida (salon, klinika, avtoservis) bot yozuv tizimiga aylanadi: mijoz xizmatni tanlaydi, bo'sh vaqtlar jadvalini ko'radi, o'ziga qulayini band qiladi. Bot bir kun oldin va ikki soat oldin eslatma yuboradi — kelmay qolishlar keskin kamayadi, bu esa to'g'ridan-to'g'ri yo'qotilgan daromadning qaytishi. Bekor qilsa, bo'shagan vaqt avtomatik boshqa mijozga taklif qilinadi. Har uchala biznesda ham tamoyil bir: navbat va telefon o'rniga — bir daqiqalik mustaqil amal. Har uchala holatda ham bot birinchi kundanoq statistika yig'ib boradi: qaysi taom ko'p buyurtilmoqda, qaysi vaqtlar band, qaysi xizmatga talab yuqori — bu ma'lumotlar keyingi biznes qarorlariga asos bo'ladi."
+    },
+    {
+     "k": "h2",
+     "text": "Texnologiya: grammY va aiogram nima uchun tanlanadi"
+    },
+    {
+     "k": "p",
+     "text": "Tadbirkor uchun texnologiya tanlash ikkinchi darajali tuyulishi mumkin, lekin u loyihaning kelajagini belgilaydi. Professional botlar odatda ikki freymvorkdan birida quriladi: grammY (JavaScript/TypeScript ekotizimi) yoki aiogram (Python). Ikkalasi ham Telegram Bot API'ning barcha imkoniyatlarini qo'llab-quvvatlaydi, katta hamjamiyatga ega va yuqori yuklamada barqaror ishlaydi. Tanlash ko'pincha jamoaning texnologik bazasiga bog'liq: veb-loyihalari JavaScript'da bo'lsa grammY, AI va ma'lumotlar bilan ishlash ko'p bo'lsa aiogram qulay."
+    },
+    {
+     "k": "p",
+     "text": "Nega bu sizga muhim? Chunki \"konstruktor\" botlar bilan professional kod orasida katta farq bor. Konstruktor tez, lekin cheklangan: murakkab buyurtma mantiqi, ombor tekshiruvi, CRM integratsiyasi va individual to'lov oqimlariga kelganda devor paydo bo'ladi. Freymvorkda yozilgan bot esa biznes bilan birga o'sadi: bugun katalog, ertaga bonus tizimi, indinga AI-maslahatchi. Pudratchidan qaysi stackda yozishini so'rang — javob loyihaning jiddiylik darajasini ko'rsatadi. Yaxshi yozilgan kod yana bir narsani beradi: bot sizning serveringizda ishlaydi va barcha ma'lumotlar — mijozlar, buyurtmalar, statistika — uchinchi tomon xizmatida emas, o'z nazoratingizda qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "Qanday boshlash: birinchi qadam va to'g'ri hamkor"
+    },
+    {
+     "k": "p",
+     "text": "Botni buyurtma qilishdan oldin bitta hujjat tayyorlang: mijoz sayohati xaritasi. Mijoz sizni qayerdan topadi, birinchi savoli nima, buyurtmagacha qanday yo'l bosadi, to'lovdan keyin nima bo'ladi — shu zanjirni qog'ozga tushiring. Aynan shu xarita texnik topshiriqning asosi bo'ladi va \"chiroyli, lekin sotmaydigan\" bot qurish xavfini yo'qotadi. Bot texnologiya emas, sizning savdo jarayoningizning raqamli ko'rinishi ekanini unutmang."
+    },
+    {
+     "k": "p",
+     "text": "Hamkor tanlashda uchta narsani tekshiring: ishlagan botlarining jonli namunalari, CRM va to'lov integratsiyasi tajribasi, hamda ishga tushirgandan keyingi qo'llab-quvvatlash sharti. Innosoft Systems savdo botlarini aynan shu yondashuvda quradi: avval biznes jarayoningizni tahlil qilamiz, keyin bosqichma-bosqich reja taklif qilamiz — minimal versiyadan to'liq avtomatlashtirilgan tizimgacha. Birinchi konsultatsiya bepul: siz jarayoningizni aytib berasiz, biz botning qanday pul ishlashini ko'rsatamiz. Kichik boshlang, tez ishga tushiring, natijani o'lchang — savdo avtomatlashtirishda aynan shu ketma-ketlik eng kam xarajat bilan eng katta samara beradi. Birinchi haftalardagi real suhbatlar esa botni yanada aniqroq sozlash uchun eng qimmatli material bo'lib xizmat qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Tadbirkor uchun amaliy foyda"
+    },
+    {
+     "k": "p",
+     "text": "Tadbirkor uchun botning qiymati texnologiyada emas, operatsion iqtisodda. To'g'ri qurilgan bot quyidagi joylarda pul tejaydi yoki topadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Operator xarajati",
+       "d": "Buyurtmalarning katta qismini bot o'zi qabul qiladi — xodim faqat nostandart holatlarga ulanadi"
+      },
+      {
+       "t": "Ish vaqti chegarasi yo'qoladi",
+       "d": "Kechqurun va dam olish kunlari kelgan buyurtmalar endi yo'qolmaydi"
+      },
+      {
+       "t": "Javob tezligi",
+       "d": "Mijoz savoliga soniyalarda javob oladi — raqobatchiga ketib qolish ehtimoli kamayadi"
+      },
+      {
+       "t": "Takroriy sotuv",
+       "d": "Bot mijozlar bazasini o'zi yig'adi, aksiya va yangiliklar shu bazaga bepul yuboriladi"
+      },
+      {
+       "t": "Xatolar kamayadi",
+       "d": "Buyurtma qo'lda ko'chirilmagani uchun manzil va summa adashmaydi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Buyurtma qabul qiluvchi botlarda eng ko'p uchratadigan holatimiz: tadbirkor botga pul sarflagan, lekin buyurtmalar oddiy xabar bo'lib adminга tushadi va Excel'da qo'lda yuritiladi. Ma'lumotlar bazasi va admin panelsiz bot — bu avtomatlashtirish emas, qimmat chat. Loyihani baholashda birinchi savolimiz shu: buyurtma qayerda saqlanadi va uni kim, qanday ko'radi?"
+    },
+    {
+     "k": "h2",
+     "text": "Savdo botini yo'lga qo'yish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Mijoz sayohati xaritasini tuzish",
+       "d": "So'rovdan to'lovgacha"
+      },
+      {
+       "t": "Bot funksiyalarini bosqichlarga bo'lish (MVP va kengaytmalar)"
+      },
+      {
+       "t": "Katalog strukturasi va kontentni tayyorlash"
+      },
+      {
+       "t": "Bot mantiqini grammY yoki aiogram'da ishlab chiqish"
+      },
+      {
+       "t": "Payme/Click to'lov integratsiyasini ulash va sinash"
+      },
+      {
+       "t": "CRM bilan bog'lash",
+       "d": "Buyurtma → voronka → menejer"
+      },
+      {
+       "t": "Test guruhida real buyurtmalar bilan sinov o'tkazish"
+      },
+      {
+       "t": "Ishga tushirish, rassilka strategiyasi va natijalarni o'lchash"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx qanday shakllanadi: ichki oshxona"
+    },
+    {
+     "k": "p",
+     "text": "savdo boti narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+    },
+    {
+     "k": "p",
+     "text": "Bot loyihalarida biz sinovdan o'tgan, hujjatlashtirilgan vositalarni ishlatamiz — bu keyinchalik istalgan dasturchi loyihani davom ettira olishini kafolatlaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bot yadrosi",
+       "d": "Node.js (grammY) yoki Python (aiogram) — ikkalasi ham barqaror va keng qo'llab-quvvatlanadi"
+      },
+      {
+       "t": "Ma'lumotlar bazasi",
+       "d": "PostgreSQL yoki MongoDB — har buyurtma, har mijoz izli saqlanadi"
+      },
+      {
+       "t": "To'lov",
+       "d": "Payme va Click'ning rasmiy API integratsiyasi"
+      },
+      {
+       "t": "Admin panel",
+       "d": "Veb-interfeys — buyurtmalar, statistika va mahsulotlarni telefondan boshqarish"
+      },
+      {
+       "t": "Webhook + server monitoringi",
+       "d": "Bot 'jim o'chib qolgan' holatlarni darhol bildiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems yondashuvi"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. savdo boti bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems bilan nima olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+      },
+      {
+       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+      },
+      {
+       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+      },
+      {
+       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+      },
+      {
+       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "telegram bot savdo"
+    },
+    {
+     "k": "h2",
+     "text": "Ko'p beriladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Savdo boti qanday biznesga mos keladi?",
+       "a": "Buyurtmalari takrorlanadigan har qanday biznesga: do'kon, restoran, dorixona, salon, ta'lim markazi. Agar mijozlar sizga Telegram'da yozayotgan bo'lsa, bot allaqachon kerak."
+      },
+      {
+       "q": "Bot Payme va Click orqali to'lov qabul qila oladimi?",
+       "a": "Ha, ikkalasi ham to'liq integratsiya qilinadi. Mijoz botdan chiqmasdan kartasi bilan to'laydi, chek avtomatik yuboriladi va to'lov holati CRM'da aks etadi."
+      },
+      {
+       "q": "Bot menejerlarni butunlay almashtiradimi?",
+       "a": "Yo'q, bot standart so'rovlarni oladi: katalog, buyurtma, to'lov. Murakkab savollar va muzokaralar menejerda qoladi. Amalda bitta menejer bot bilan uch kishining ishini bajaradi."
+      },
+      {
+       "q": "Botni ishlab chiqish qancha vaqt oladi?",
+       "a": "Sodda katalog-buyurtma boti bir-ikki haftada, to'lov va CRM integratsiyali to'liq tizim esa loyiha hajmiga qarab uch-olti haftada tayyor bo'ladi."
+      },
+      {
+       "q": "Tayyor konstruktor o'rniga individual bot nega yaxshi?",
+       "a": "Konstruktor sodda vazifalarga yaraydi, lekin ombor tekshiruvi, individual to'lov oqimi va CRM bog'lanishida cheklovga uchraydi. grammY yoki aiogram'da yozilgan bot biznes bilan birga o'sadi."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      },
+      {
+       "q": "Ish jarayonini kuzatib bora olamanmi?",
+       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Yakuniy fikrlar"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: savdo boti bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: savdo boti to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    }
+   ],
+   "keywords": [
+    "telegram bot yaratish",
+    "telegram bot savdo",
+    "telegram bot buyurtma",
+    "savdo botini avtomatlashtirish",
+    "telegram bot narxi"
+   ]
+  },
+  "ru": {
+   "title": "Автоматизация продаж 24/7 через Telegram-бота",
+   "excerpt": "Как Telegram-бот связывает каталог, заказ, оплату Payme/Click и CRM и ведёт продажи круглосуточно. Реальные сценарии для магазина, ресторана и сервисного бизнеса.",
+   "metaTitle": "Автоматизация продаж 24/7 через Telegram-бота",
+   "metaDescription": "Как Telegram-бот связывает каталог, заказ, оплату Payme/Click и CRM и ведёт продажи круглосуточно. Реальные сценарии для магазина, ресторана и сервисного…",
+   "category": "Telegram-боты",
+   "coverAlt": "создать телеграм бота — Автоматизация продаж 24/7 через Telegram-бота",
+   "lead": "В Узбекистане клиент напишет вам в Telegram раньше, чем позвонит — это уже привычка. Вопрос в другом: кто ответит клиенту, написавшему в десять вечера? Менеджер спит, а заказ уходит конкуренту. Бот для продаж закрывает именно этот разрыв: показывает каталог, принимает заказ, проводит оплату через Payme или Click и записывает всё в CRM — ночью, в праздники, без выходных. В этой статье мы на практических примерах разбираем, как бот автоматизирует продажи, какие процессы стоит доверить машине, а какие оставить людям, и как это выглядит в магазине, ресторане и сервисном бизнесе.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «бот для продаж» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы узнаете из этой статьи"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Почему Telegram — канал продаж №1 в Узбекистане"
+      },
+      {
+       "t": "Что бот делает в два часа ночи?"
+      },
+      {
+       "t": "Поток заказа",
+       "d": "Бот → CRM → менеджер"
+      },
+      {
+       "t": "Оплата внутри бота",
+       "d": "Payme и Click"
+      },
+      {
+       "t": "Рассылки и повторные продажи",
+       "d": "Деньги из базы"
+      },
+      {
+       "t": "Бот против живого менеджера",
+       "d": "Экономика"
+      },
+      {
+       "t": "Сценарий 1",
+       "d": "Бот интернет-магазина"
+      },
+      {
+       "t": "Сценарий 2",
+       "d": "Доставка ресторана и запись на услуги"
+      },
+      {
+       "t": "Технологии",
+       "d": "Почему выбирают grammY и aiogram"
+      },
+      {
+       "t": "С чего начать",
+       "d": "Первый шаг и правильный партнёр"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему Telegram — канал продаж №1 в Узбекистане"
+    },
+    {
+     "k": "p",
+     "text": "В Узбекистане Telegram — не просто мессенджер, это сам интернет. Люди читают новости в каналах, продают вещи в группах, общаются с бизнесом в личных чатах. Клиенту написать вам в Telegram проще, чем открыть сайт или позвонить: приложение уже в телефоне, номер уже привязан. Поэтому у большинства местных бизнесов основной поток обращений приходит именно через Telegram, а не через сайт или звонки."
+    },
+    {
+     "k": "p",
+     "text": "Но сильный канал при ручном управлении становится слабым местом. Менеджер отвечает в пяти чатах одновременно, написавшие вечером ждут до утра, а после окончания рабочего дня обращения вовсе остаются без ответа. Статистика безжалостна: значительная часть клиентов, не получивших ответ в течение первого часа, находит другого продавца. Бот решает проблему в корне — он не ставит в очередь, не устаёт и отвечает на каждое обращение за секунду. Чтобы превратить силу канала в цифры выручки, нужна система — именно здесь начинается автоматизация и одно за другим закрываются слабые места ручного управления."
+    },
+    {
+     "k": "quote",
+     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+    },
+    {
+     "k": "h2",
+     "text": "Что бот делает в два часа ночи?"
+    },
+    {
+     "k": "p",
+     "text": "Представьте: два часа ночи, клиент листает телефон перед сном и натыкается на ваш товар. Он открывает бота — тот здоровается и показывает каталог: категории, фото, цены, наличие. Клиент выбирает товар, добавляет в корзину, вводит адрес доставки. Бот оформляет заказ, отправляет ссылку на Payme, после оплаты подтверждает чек и называет время доставки. Весь путь — три-четыре минуты."
+    },
+    {
+     "k": "p",
+     "text": "Утром менеджера ждут не чаты без ответов, а готовый заказ в CRM: товар, адрес, оплаченная сумма — всё на месте. Осталось только организовать отправку. Заметьте: в этом процессе не участвовал ни один человек, а продажа полностью состоялась. В этом и есть суть автоматизации: бот становится вашим самым трудолюбивым продавцом, который никогда не болеет, не опаздывает и не просит отпуск. Главное — от клиента не требуется никаких особых навыков: он пишет, выбирает и платит внутри привычного Telegram, а ваш магазин открыт, даже когда вы спите."
+    },
+    {
+     "k": "h2",
+     "text": "Поток заказа: бот → CRM → менеджер"
+    },
+    {
+     "k": "p",
+     "text": "В грамотно построенной системе бот работает не в одиночку — он первое звено цепочки. Как только клиент оформил заказ, данные автоматически попадают в CRM (amoCRM, Bitrix24 или индивидуальную систему): открывается сделка, создаётся карточка клиента или дополняется существующая, фиксируются состав заказа и статус оплаты. Менеджеру приходит уведомление: кто, что, куда."
+    },
+    {
+     "k": "p",
+     "text": "Ценность этой цепочки в том, что ничто не зависит от человеческой памяти. Заказ не потеряется, потому что он стоит в воронке и его статус отслеживается. Менеджер занимается только тем, что машина сделать не может: отвечает на нестандартный вопрос, решает проблемную ситуацию, ведёт переговоры с крупным клиентом. А руководитель в любой момент видит реальную картину: сколько заказов пришло сегодня, на каких этапах они находятся, с кем нужно работать. Бот собирает данные, CRM упорядочивает, человек принимает решения. Такое распределение нравится и команде: никто не дежурит у телефона ночью, каждый работает на своей сильной стороне, а ответственность за результат разделена чётко."
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Оплата внутри бота: Payme и Click"
+    },
+    {
+     "k": "p",
+     "text": "Бот без оплаты — просто анкета. Настоящий бот для продаж принимает и деньги. В Узбекистане для этого есть два основных пути: интеграция Payme и Click. Технически бот показывает клиенту ссылку на оплату или встроенное платёжное окно Telegram, клиент вводит карту (или использует сохранённую), система подтверждает платёж, и бот автоматически отправляет чек. Весь процесс занимает меньше минуты."
+    },
+    {
+     "k": "p",
+     "text": "Здесь есть важный бизнес-результат: когда оплата встроена в поток заказа, заказов из серии «оплачу потом» становится меньше. Предоплаченный заказ — заказ, который не отменят. В ресторанах и доставке это особенно ощутимо: исчезают фейковые заказы, курьер не ездит впустую. К тому же данные об оплате попадают в CRM, и финансовая отчётность собирается автоматически — дневная выручка, средний чек, статистика способов оплаты всегда перед глазами. Дополнительное удобство — автоматические напоминания по статусам оплаты: клиенту, бросившему платёж на полпути, бот через несколько часов вежливо напомнит о заказе и вернёт часть ускользающих продаж."
+    },
+    {
+     "k": "h2",
+     "text": "Рассылки и повторные продажи: деньги из базы"
+    },
+    {
+     "k": "p",
+     "text": "Часто недооценённое богатство бота — база подписчиков. Каждый клиент, однажды открывший бота, остаётся в вашей базе, и вы можете дотянуться до него напрямую и бесплатно. В Instagram вы не знаете, кому алгоритм покажет ваш пост, а в боте сообщение падает прямо в чат клиента. Новая коллекция, скидка, акция — одной кнопкой по всей базе или по выбранному сегменту."
+    },
+    {
+     "k": "p",
+     "text": "Но у рассылок есть золотое правило: спам без ценности убивает базу. Правильная стратегия — сегментация: купившим за последний месяц одно сообщение, молчащим полгода — другое, бросившим корзину — третье. Бот знает историю покупок, поэтому предложение персонализируется: купившему обувь — средство ухода, купившему телефон — аксессуар. На практике продажа по существующей базе в несколько раз дешевле привлечения нового клиента, а бот выполняет эту работу системно и автоматически. Измеряйте и результаты рассылок: какое сообщение открывали чаще, какое предложение нажимали — после нескольких тестов подходящие вашей базе тон и формат станут очевидны сами."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Рассылки и повторные продажи: деньги из базы — Автоматизация продаж 24/7 через Telegram-бота"
+    },
+    {
+     "k": "h2",
+     "text": "Бот против живого менеджера: экономика"
+    },
+    {
+     "k": "p",
+     "text": "Давайте посчитаем — без цифр, но с логикой. Один менеджер способен качественно ответить на ограниченное число чатов в день, для посменной работы нужно минимум два-три человека, на каждого — зарплата, налоги, обучение и контроль. Бот строится один раз и работает с неограниченной параллельностью: даже если сто клиентов напишут одновременно, каждый получит ответ за секунду. За годы эта разница превращается в серьёзную сумму."
+    },
+    {
+     "k": "p",
+     "text": "Но правильный вывод — не «менеджер не нужен». Бот забирает стандартные процессы: каталог, типовые вопросы, заказ, оплату — а это львиная доля всех обращений. Менеджер переключается на сложные случаи: нестандартный запрос, жалоба, крупный клиент. В итоге один менеджер управляет работой, которую раньше делали трое, а качество не падает — наоборот, растёт, потому что человек работает только там, где нужен человек. Это не замена, а усиление. Считая экономику, не забудьте скрытые расходы: при смене сотрудника обучение нового занимает месяцы, а бот никогда не теряет знания и обновляется за день."
+    },
+    {
+     "k": "h2",
+     "text": "Сценарий 1: бот интернет-магазина"
+    },
+    {
+     "k": "p",
+     "text": "Возьмём магазин одежды. В меню бота категории: мужское, женское, детское. Клиент открывает категорию, листает товары с фото и ценами, выбирает размер и цвет. Бот проверяет склад: есть — добавляет в корзину, закончился — предлагает похожий вариант или кнопку «сообщить о поступлении». Это, кстати, отдельный канал продаж: когда товар приходит, бот пишет сам, и подогретый клиент возвращается."
+    },
+    {
+     "k": "p",
+     "text": "На этапе заказа бот спрашивает адрес, телефон и удобное время доставки, принимает оплату через Payme или Click, выдаёт номер заказа. Дальше работает сопровождение: «заказ собирается», «курьер в пути». Через три дня после доставки бот просит оценку — это и качество сервиса, и материал для социального доказательства. А через неделю может предложить подходящий товар. Один бот покрывает весь путь клиента — от знакомства до повторной покупки. Заметьте: менеджер в этом сценарии нужен лишь в одной точке — при организации отправки; все остальные этапы проходят между клиентом и ботом."
+    },
+    {
+     "k": "h2",
+     "text": "Сценарий 2: доставка ресторана и запись на услуги"
+    },
+    {
+     "k": "p",
+     "text": "В ресторанном боте логика другая: здесь решает скорость. Клиент открывает меню — блюда с фото и составом, добавляет в корзину, выбирает адрес (бот помнит предыдущий), оплачивает и получает ориентировочное время. Заказ падает на кухонный принтер или экран, оператор не записывает его по телефону. Даже когда в обеденный час приходят десятки заказов, бот никого не заставляет ждать — а телефонная линия была бы занята."
+    },
+    {
+     "k": "p",
+     "text": "В сервисном бизнесе (салон, клиника, автосервис) бот превращается в систему записи: клиент выбирает услугу, видит сетку свободного времени, бронирует удобный слот. Бот напоминает за день и за два часа — неявки резко сокращаются, а это прямой возврат потерянной выручки. При отмене освободившийся слот автоматически предлагается другому клиенту. Во всех трёх бизнесах принцип один: вместо очереди и телефона — самостоятельное действие за одну минуту. И во всех трёх случаях бот с первого дня копит статистику: какие блюда заказывают чаще, какие часы загружены, на какие услуги высокий спрос — готовая основа для следующих бизнес-решений."
+    },
+    {
+     "k": "h2",
+     "text": "Технологии: почему выбирают grammY и aiogram"
+    },
+    {
+     "k": "p",
+     "text": "Предпринимателю выбор технологии может казаться вторичным, но он определяет будущее проекта. Профессиональные боты обычно строятся на одном из двух фреймворков: grammY (экосистема JavaScript/TypeScript) или aiogram (Python). Оба поддерживают все возможности Telegram Bot API, имеют большие сообщества и стабильно работают под высокой нагрузкой. Выбор чаще зависит от технологической базы команды: если веб-проекты на JavaScript — удобнее grammY, если много работы с AI и данными — aiogram."
+    },
+    {
+     "k": "p",
+     "text": "Почему это важно вам? Потому что между ботом-«конструктором» и профессиональным кодом большая разница. Конструктор быстр, но ограничен: на сложной логике заказа, проверке склада, интеграции с CRM и индивидуальных платёжных потоках возникает стена. Бот на фреймворке растёт вместе с бизнесом: сегодня каталог, завтра бонусная система, послезавтра AI-консультант. Спросите подрядчика, на каком стеке он пишет — ответ покажет уровень серьёзности проекта."
+    },
+    {
+     "k": "h2",
+     "text": "С чего начать: первый шаг и правильный партнёр"
+    },
+    {
+     "k": "p",
+     "text": "Перед заказом бота подготовьте один документ: карту пути клиента. Где клиент вас находит, какой у него первый вопрос, какой путь он проходит до заказа, что происходит после оплаты — выпишите эту цепочку на бумагу. Именно эта карта станет основой технического задания и защитит от риска построить бота «красивого, но не продающего». Помните: бот — не технология, а цифровое отражение вашего процесса продаж."
+    },
+    {
+     "k": "p",
+     "text": "При выборе партнёра проверьте три вещи: живые примеры работающих ботов, опыт интеграции с CRM и платёжными системами, условия поддержки после запуска. Innosoft Systems строит ботов для продаж именно в таком подходе: сначала анализируем ваш бизнес-процесс, затем предлагаем поэтапный план — от минимальной версии до полностью автоматизированной системы. Первая консультация бесплатна: вы рассказываете о своём процессе, мы показываем, как бот будет зарабатывать деньги. Начните с малого, запустите быстро, измеряйте результат — в автоматизации продаж именно эта последовательность даёт максимум эффекта при минимуме затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза для предпринимателя"
+    },
+    {
+     "k": "p",
+     "text": "Ценность бота для предпринимателя не в технологии, а в операционной экономике. Правильно построенный бот экономит или зарабатывает деньги в следующих местах:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Затраты на операторов",
+       "d": "Большую часть заказов бот принимает сам — сотрудник подключается только к нестандартным случаям"
+      },
+      {
+       "t": "Исчезает граница рабочего времени",
+       "d": "Заказы, пришедшие вечером и в выходные, больше не теряются"
+      },
+      {
+       "t": "Скорость ответа",
+       "d": "Клиент получает ответ за секунды — вероятность ухода к конкуренту снижается"
+      },
+      {
+       "t": "Повторные продажи",
+       "d": "Бот сам собирает базу клиентов, акции и новости отправляются по ней бесплатно"
+      },
+      {
+       "t": "Меньше ошибок",
+       "d": "Заказ не переписывается вручную, поэтому адрес и сумма не путаются"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Самый частый случай в ботах приёма заказов: предприниматель заплатил за бота, но заказы падают админу простым сообщением и вручную ведутся в Excel. Бот без базы данных и админ-панели — это не автоматизация, а дорогой чат. Первый вопрос при оценке проекта у нас всегда один: где хранится заказ и кто и как его видит?"
+    },
+    {
+     "k": "h2",
+     "text": "Этапы запуска бота для продаж"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Составить карту пути клиента",
+       "d": "От обращения до оплаты"
+      },
+      {
+       "t": "Разбить функции бота на этапы (MVP и расширения)"
+      },
+      {
+       "t": "Подготовить структуру каталога и контент"
+      },
+      {
+       "t": "Разработать логику бота на grammY или aiogram"
+      },
+      {
+       "t": "Подключить и протестировать оплату Payme/Click"
+      },
+      {
+       "t": "Связать с CRM",
+       "d": "Заказ → воронка → менеджер"
+      },
+      {
+       "t": "Провести тест с реальными заказами в тестовой группе"
+      },
+      {
+       "t": "Запустить, настроить стратегию рассылок и измерять результаты"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Из чего складывается цена: внутренняя кухня"
+    },
+    {
+     "k": "p",
+     "text": "Если на вопрос о цене «бот для продаж» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+    },
+    {
+     "k": "h2",
+     "text": "Техническая сторона: что выбираем и почему"
+    },
+    {
+     "k": "p",
+     "text": "В бот-проектах мы используем проверенные, документированные инструменты — это гарантирует, что любой разработчик потом сможет продолжить проект:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ядро бота",
+       "d": "Node.js (grammY) или Python (aiogram) — оба стабильны и широко поддерживаются"
+      },
+      {
+       "t": "База данных",
+       "d": "PostgreSQL или MongoDB — каждый заказ и клиент хранится с историей"
+      },
+      {
+       "t": "Оплата",
+       "d": "Официальная API-интеграция Payme и Click"
+      },
+      {
+       "t": "Админ-панель",
+       "d": "Веб-интерфейс — заказы, статистика и товары управляются с телефона"
+      },
+      {
+       "t": "Webhook + мониторинг сервера",
+       "d": "Случаи «бот тихо умер» обнаруживаются сразу"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Подход Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «бот для продаж» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы получаете с Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+      },
+      {
+       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+      },
+      {
+       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+      },
+      {
+       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+      },
+      {
+       "t": "Техническое обслуживание и развитие после запуска"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "телеграм бот для продаж"
+    },
+    {
+     "k": "h2",
+     "text": "Популярные вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Какому бизнесу подходит бот для продаж?",
+       "a": "Любому бизнесу с повторяющимися заказами: магазину, ресторану, аптеке, салону, учебному центру. Если клиенты уже пишут вам в Telegram, бот вам уже нужен."
+      },
+      {
+       "q": "Может ли бот принимать оплату через Payme и Click?",
+       "a": "Да, обе системы полностью интегрируются. Клиент платит картой, не выходя из бота, чек отправляется автоматически, а статус оплаты отражается в CRM."
+      },
+      {
+       "q": "Заменит ли бот менеджеров полностью?",
+       "a": "Нет, бот забирает стандартные обращения: каталог, заказ, оплату. Сложные вопросы и переговоры остаются за менеджером. На практике один менеджер с ботом делает работу троих."
+      },
+      {
+       "q": "Сколько времени занимает разработка бота?",
+       "a": "Простой бот каталога и заказов готов за одну-две недели, полная система с оплатой и CRM-интеграцией — за три-шесть недель в зависимости от объёма."
+      },
+      {
+       "q": "Чем индивидуальный бот лучше готового конструктора?",
+       "a": "Конструктор годится для простых задач, но упирается в ограничения на проверке склада, индивидуальных платёжных потоках и связке с CRM. Бот на grammY или aiogram растёт вместе с бизнесом."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      },
+      {
+       "q": "Смогу ли я следить за ходом работы?",
+       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Итоги"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «бот для продаж» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «бот для продаж» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    }
+   ],
+   "keywords": [
+    "создать телеграм бота",
+    "телеграм бот для продаж",
+    "бот для заказов",
+    "автоматизация продаж в Telegram",
+    "разработка телеграм бота"
+   ]
+  },
+  "en": {
+   "title": "Automating sales 24/7 with a Telegram bot",
+   "excerpt": "How a Telegram bot ties together a catalog, orders, Payme/Click payments and a CRM to run sales around the clock. Real scenarios for a shop, a restaurant and a service business.",
+   "metaTitle": "Automating sales 24/7 with a Telegram bot",
+   "metaDescription": "How a Telegram bot ties together a catalog, orders, Payme/Click payments and a CRM to run sales around the clock.",
+   "category": "Telegram bots",
+   "coverAlt": "create a Telegram bot — Automating sales 24/7 with a Telegram bot",
+   "lead": "In Uzbekistan a customer will message you on Telegram before they ever call — it is simply a habit now. The real question is: who answers the customer who writes at ten in the evening? The manager is asleep, and the order walks off to a competitor. A sales bot closes exactly this gap: it shows the catalog, takes the order, processes payment through Payme or Click and logs everything into the CRM — at night, on holidays, without weekends. In this article we use practical examples to show how a bot automates sales, which processes you should hand over to the machine, which ones belong to people, and what this looks like for a shop, a restaurant and a service business.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, a sales bot built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+    },
+    {
+     "k": "h2",
+     "text": "What you'll learn in this article"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Why Telegram is the number one sales channel in Uzbekistan"
+      },
+      {
+       "t": "What does the bot do at 2 AM?"
+      },
+      {
+       "t": "The order flow",
+       "d": "Bot → CRM → manager"
+      },
+      {
+       "t": "Payments inside the bot",
+       "d": "Payme and Click"
+      },
+      {
+       "t": "Broadcasts and repeat sales",
+       "d": "Money from your base"
+      },
+      {
+       "t": "Bot versus live manager",
+       "d": "The economics"
+      },
+      {
+       "t": "Scenario 1",
+       "d": "An online shop bot"
+      },
+      {
+       "t": "Scenario 2",
+       "d": "Restaurant delivery and service booking"
+      },
+      {
+       "t": "The stack",
+       "d": "Why grammY and aiogram"
+      },
+      {
+       "t": "How to start",
+       "d": "The first step and the right partner"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why Telegram is the number one sales channel in Uzbekistan"
+    },
+    {
+     "k": "p",
+     "text": "In Uzbekistan, Telegram is not just a messenger — it practically is the internet. People read news in channels, sell things in groups and talk to businesses in private chats. For a customer, messaging you on Telegram is easier than opening a website or making a call: the app is already on their phone, the number is already linked. That is why for most local businesses the main stream of inquiries arrives through Telegram rather than through the site or phone."
+    },
+    {
+     "k": "p",
+     "text": "But a strong channel managed by hand becomes a weak point. A manager juggles five chats at once, evening messages wait until morning, and after working hours inquiries go unanswered entirely. The statistics are unforgiving: a large share of customers who get no reply within the first hour simply find another seller. A bot solves this at the root — it has no queue, never gets tired, and answers every inquiry within a second."
+    },
+    {
+     "k": "quote",
+     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+    },
+    {
+     "k": "h2",
+     "text": "What does the bot do at 2 AM?"
+    },
+    {
+     "k": "p",
+     "text": "Picture this: two in the morning, a customer is scrolling their phone before sleep and stumbles onto your product. They open the bot — it greets them and shows the catalog: categories, photos, prices, stock status. The customer picks an item, adds it to the cart, types the delivery address. The bot places the order, sends a Payme link, confirms the receipt once payment goes through and states the delivery window. The whole journey takes three or four minutes."
+    },
+    {
+     "k": "p",
+     "text": "In the morning, what greets the manager is not a pile of unanswered chats but a finished order in the CRM: product, address, paid amount — all in place. The only remaining task is arranging the shipment. Notice that not a single human took part in this process, yet the sale was fully completed. That is the essence of automation: the bot becomes your hardest-working salesperson, one who is never sick, never late and never asks for a vacation."
+    },
+    {
+     "k": "h2",
+     "text": "The order flow: bot → CRM → manager"
+    },
+    {
+     "k": "p",
+     "text": "In a well-built system the bot does not work alone — it is the first link in a chain. The moment a customer places an order, the data flows automatically into the CRM (amoCRM, Bitrix24 or a custom system): a deal opens, a customer card is created or matched to an existing one, the order contents and payment status are recorded. The manager gets a notification: who, what, where."
+    },
+    {
+     "k": "p",
+     "text": "The value of this chain is that nothing depends on human memory. An order cannot be forgotten, because it sits in the funnel with a tracked status. The manager handles only what a machine cannot: answering a non-standard question, resolving a problem case, negotiating with a large client. And the owner sees the real picture at any moment — how many orders came in today, what stage each one is at, who needs attention. The bot collects the data, the CRM organizes it, and the human makes the decisions."
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Payments inside the bot: Payme and Click"
+    },
+    {
+     "k": "p",
+     "text": "A bot without payments is just a questionnaire. A real sales bot takes the money too. In Uzbekistan there are two main routes: Payme and Click integration. Technically, the bot presents the customer with a payment link or Telegram's built-in payment window; the customer enters a card (or uses a saved one), the system confirms the transaction, and the bot automatically sends a receipt. The whole process takes under a minute."
+    },
+    {
+     "k": "p",
+     "text": "There is an important business outcome here: when payment is built into the order flow, the number of pay-later orders drops. A prepaid order is an order that does not get cancelled. Restaurants and delivery businesses feel this most: fake orders disappear, couriers stop driving in vain. On top of that, payment data lands in the CRM, so financial reporting assembles itself — daily revenue, average order value and payment method statistics are always in front of you."
+    },
+    {
+     "k": "h2",
+     "text": "Broadcasts and repeat sales: money from your base"
+    },
+    {
+     "k": "p",
+     "text": "The most underrated asset of a bot is its subscriber base. Every customer who opens the bot once stays in your base, and you can reach them directly and for free. On Instagram you never know whom the algorithm will show your post to; in a bot the message lands straight in the customer's chat. A new collection, a discount, a promotion — one button sends it to the whole base or a chosen segment."
+    },
+    {
+     "k": "p",
+     "text": "But broadcasts have a golden rule: valueless spam kills the base. The right strategy is segmentation: one message for those who bought last month, another for those silent for six months, a third for those who abandoned a cart. Since the bot knows purchase history, offers become personal: shoe-care products for the shoe buyer, an accessory for the phone buyer. In practice, selling to an existing base costs several times less than acquiring a new customer — and the bot does this work systematically and automatically."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Broadcasts and repeat sales: money from your base — Automating sales 24/7 with a Telegram bot"
+    },
+    {
+     "k": "h2",
+     "text": "Bot versus live manager: the economics"
+    },
+    {
+     "k": "p",
+     "text": "Let us do the math — without numbers, but with logic. One manager can answer a limited number of chats per day with real quality; shift coverage needs at least two or three people, each carrying salary, taxes, training and supervision costs. A bot is built once and works with unlimited parallelism: even if a hundred customers write at the same moment, each gets an answer within a second. Over the years that difference compounds into a serious sum."
+    },
+    {
+     "k": "p",
+     "text": "But the right conclusion is not that managers become unnecessary. The bot takes over the standard processes — catalog, typical questions, ordering, payment — which make up the lion's share of all inquiries. The manager moves to complex cases: unusual requests, complaints, large clients. As a result, one manager now runs the workload that used to take three people, and quality rises rather than falls, because humans work only where humans are needed. This is not replacement; it is reinforcement."
+    },
+    {
+     "k": "h2",
+     "text": "Scenario 1: an online shop bot"
+    },
+    {
+     "k": "p",
+     "text": "Take a clothing store. The bot menu shows categories: men, women, kids. The customer opens a category, scrolls products with photos and prices, picks a size and color. The bot checks stock: if available, it adds to cart; if sold out, it offers a similar item or a notify-me button. That button is a sales channel of its own — when the product arrives, the bot writes first, and a warmed-up customer comes back."
+    },
+    {
+     "k": "p",
+     "text": "At checkout the bot asks for the address, phone and preferred delivery window, takes payment via Payme or Click, and issues an order number. Then the follow-up kicks in: your order is being packed, the courier is on the way. Three days after delivery the bot asks for a rating — both a service-quality signal and material for social proof. A week later it can suggest a matching product. One bot covers the entire customer journey, from first contact to repeat purchase."
+    },
+    {
+     "k": "h2",
+     "text": "Scenario 2: restaurant delivery and service booking"
+    },
+    {
+     "k": "p",
+     "text": "In a restaurant bot the logic is different: speed decides everything. The customer opens the menu — dishes with photos and ingredients — adds to cart, picks an address (the bot remembers the previous one), pays and gets an estimated time. The order drops onto the kitchen printer or screen; no operator transcribes it over the phone. Even when dozens of orders arrive within the lunch hour, the bot keeps nobody waiting — while a phone line would simply be busy."
+    },
+    {
+     "k": "p",
+     "text": "In a service business — a salon, a clinic, a car service — the bot becomes a booking system: the customer picks a service, sees the grid of free slots, books the convenient one. The bot sends reminders a day ahead and two hours ahead, so no-shows drop sharply — a direct recovery of lost revenue. On cancellation, the freed slot is automatically offered to another client. Across all three businesses the principle is the same: instead of a queue and a phone call, a self-service action that takes one minute."
+    },
+    {
+     "k": "h2",
+     "text": "The stack: why grammY and aiogram"
+    },
+    {
+     "k": "p",
+     "text": "To an entrepreneur the choice of technology may seem secondary, but it determines the project's future. Professional bots are usually built on one of two frameworks: grammY (the JavaScript/TypeScript ecosystem) or aiogram (Python). Both support the full Telegram Bot API, have large communities and stay stable under heavy load. The choice usually follows the team's technology base: if your web projects run on JavaScript, grammY fits naturally; if there is heavy AI and data work, aiogram is convenient."
+    },
+    {
+     "k": "p",
+     "text": "Why does this matter to you? Because there is a wide gap between drag-and-drop constructor bots and professional code. A constructor is quick but limited: complex order logic, stock checks, CRM integration and custom payment flows eventually hit a wall. A framework-based bot grows with the business — a catalog today, a bonus system tomorrow, an AI assistant the day after. Ask your contractor which stack they build on; the answer reveals how seriously they take the project."
+    },
+    {
+     "k": "h2",
+     "text": "How to start: the first step and the right partner"
+    },
+    {
+     "k": "p",
+     "text": "Before ordering a bot, prepare one document: a customer journey map. Where does the customer find you, what is their first question, what path do they walk before ordering, what happens after payment — write that chain down. This map becomes the backbone of the technical brief and protects you from building a bot that looks nice but does not sell. Remember: a bot is not technology for its own sake; it is a digital mirror of your sales process."
+    },
+    {
+     "k": "p",
+     "text": "When choosing a partner, check three things: live examples of working bots, experience with CRM and payment integrations, and the support terms after launch. Innosoft Systems builds sales bots with exactly this approach: first we analyze your business process, then we propose a staged plan — from a minimal version to a fully automated system. The first consultation is free: you describe your process, and we show how the bot will earn its keep."
+    },
+    {
+     "k": "h2",
+     "text": "The practical payoff for a business owner"
+    },
+    {
+     "k": "p",
+     "text": "For a business owner, a bot's value is not in the technology but in the operational economics. A well-built bot saves or earns money in these places:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Operator costs",
+       "d": "The bot takes most orders itself — staff step in only for non-standard cases"
+      },
+      {
+       "t": "Working hours stop being a limit",
+       "d": "Orders that arrive in the evening or on weekends are no longer lost"
+      },
+      {
+       "t": "Response speed",
+       "d": "The customer gets an answer in seconds — less chance they leave for a competitor"
+      },
+      {
+       "t": "Repeat sales",
+       "d": "The bot builds your customer base itself, and promotions go out to it for free"
+      },
+      {
+       "t": "Fewer errors",
+       "d": "Orders aren't retyped by hand, so addresses and amounts don't get mixed up"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "The most common case we see in order-taking bots: the owner paid for a bot, but orders arrive as plain messages to an admin and are tracked by hand in Excel. A bot without a database and admin panel is not automation — it's an expensive chat. Our first question when scoping a project: where is the order stored, and who sees it, how?"
+    },
+    {
+     "k": "h2",
+     "text": "Steps to launch a sales bot"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Map the customer journey",
+       "d": "From inquiry to payment"
+      },
+      {
+       "t": "Split bot features into stages (MVP and extensions)"
+      },
+      {
+       "t": "Prepare the catalog structure and content"
+      },
+      {
+       "t": "Develop the bot logic on grammY or aiogram"
+      },
+      {
+       "t": "Connect and test Payme/Click payments"
+      },
+      {
+       "t": "Wire up the CRM",
+       "d": "Order → funnel → manager"
+      },
+      {
+       "t": "Run a trial with real orders in a test group"
+      },
+      {
+       "t": "Launch, set the broadcast strategy and measure results"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How the price is formed: behind the scenes"
+    },
+    {
+     "k": "p",
+     "text": "If you ask the price of a sales bot and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+    },
+    {
+     "k": "h2",
+     "text": "The technical side: what we choose and why"
+    },
+    {
+     "k": "p",
+     "text": "In bot projects we use proven, well-documented tools — this guarantees any developer can continue the project later:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bot core",
+       "d": "Node.js (grammY) or Python (aiogram) — both stable and widely supported"
+      },
+      {
+       "t": "Database",
+       "d": "PostgreSQL or MongoDB — every order and customer stored with history"
+      },
+      {
+       "t": "Payments",
+       "d": "Official Payme and Click API integration"
+      },
+      {
+       "t": "Admin panel",
+       "d": "A web interface — orders, statistics and products managed from a phone"
+      },
+      {
+       "t": "Webhook + server monitoring",
+       "d": "'the bot silently died' cases are caught immediately"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The Innosoft Systems approach"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For a sales bot, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "What you get with Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A clear specification tailored to your business"
+      },
+      {
+       "t": "A fast, secure and mobile-friendly solution"
+      },
+      {
+       "t": "An SEO-optimized structure for high Google rankings"
+      },
+      {
+       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+      },
+      {
+       "t": "Maintenance and growth after launch"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Telegram sales bot"
+    },
+    {
+     "k": "h2",
+     "text": "Common questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "What kind of business does a sales bot suit?",
+       "a": "Any business with recurring orders: a shop, restaurant, pharmacy, salon or education center. If customers already message you on Telegram, you already need a bot."
+      },
+      {
+       "q": "Can the bot accept payments via Payme and Click?",
+       "a": "Yes, both systems integrate fully. The customer pays by card without leaving the bot, the receipt is sent automatically, and the payment status appears in the CRM."
+      },
+      {
+       "q": "Will a bot completely replace managers?",
+       "a": "No. The bot takes standard requests: catalog, ordering, payment. Complex questions and negotiations stay with the manager. In practice one manager with a bot does the work of three."
+      },
+      {
+       "q": "How long does bot development take?",
+       "a": "A simple catalog-and-orders bot is ready in one to two weeks; a full system with payments and CRM integration takes three to six weeks depending on scope."
+      },
+      {
+       "q": "Why is a custom bot better than a ready-made constructor?",
+       "a": "A constructor works for simple tasks but hits limits on stock checks, custom payment flows and CRM connections. A bot built on grammY or aiogram grows with the business."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      },
+      {
+       "q": "Can I follow the progress of the work?",
+       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Final thoughts"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on a sales bot, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, a sales bot becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "create a Telegram bot",
+    "Telegram sales bot",
+    "order bot",
+    "sales automation in Telegram",
+    "Telegram bot development"
+   ]
+  }
+ }
+}

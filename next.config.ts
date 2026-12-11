@@ -51,6 +51,8 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "https", hostname: "admin.innosoft-systems.uz" },
       { protocol: "https", hostname: "innosoft-systems.uz" },
+      // Eski saytdan ko'chirilgan blog maqolalaridagi rasmlar
+      { protocol: "https", hostname: "images.pexels.com" },
     ],
   },
 };

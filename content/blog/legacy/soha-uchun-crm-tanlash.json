@@ -1,0 +1,1231 @@
+{
+ "slug": "soha-uchun-crm-tanlash",
+ "slugs": {
+  "uz": "soha-uchun-crm-tanlash",
+  "ru": "crm-dlya-restorana-kliniki-uchebnogo-centra",
+  "en": "crm-for-restaurants-clinics-schools"
+ },
+ "date": "2026-06-29",
+ "readingMinutes": 12,
+ "cover": "https://images.pexels.com/photos/3184639/pexels-photo-3184639.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "business",
+ "services": [
+  "korporativ-saytlar",
+  "telegram-botlar",
+  "internet-dukonlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Restoran, klinika, o'quv markazi va ishlab chiqarish uchun qanday CRM kerak?",
+   "excerpt": "Soha uchun CRM tanlash: restoran, klinika, o'quv markazi va ishlab chiqarishning talablari qanday farq qiladi, umumiy yadro nima va Telegram bot nega majburiy.",
+   "metaTitle": "Restoran, klinika, o'quv markazi va ishlab chiqarish uchun qanday CRM kerak?",
+   "metaDescription": "Soha uchun CRM tanlash: restoran, klinika, o'quv markazi va ishlab chiqarishning talablari qanday farq qiladi, umumiy yadro nima va Telegram bot nega majburiy.",
+   "category": "Biznes va raqamlashtirish",
+   "coverAlt": "CRM — Restoran, klinika, o'quv markazi va ishlab chiqarish uchun qanday CRM kerak?",
+   "lead": "\"Bizga CRM kerak\" degan so'rov bilan kelgan mijozdan birinchi so'raydigan savolimiz: \"Biznesingiz qanday ishlaydi?\". Chunki restoranga kerak tizim klinikaga umuman to'g'ri kelmaydi, o'quv markazining talablari esa ishlab chiqarishnikidan yer bilan osmoncha farq qiladi. Universal yechim hammaga ozgina, hech kimga to'liq mos kelmaydi. Bu maqolada to'rt sohaning har biri CRM'dan aynan nima kutishini, ularni birlashtiruvchi umumiy yadro nimaligini va O'zbekiston bozorida Telegram bot integratsiyasi nega deyarli majburiy shart ekanini ochib beramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. soha uchun CRM masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Nega universal CRM ko'pincha ishlamaydi?"
+      },
+      {
+       "t": "Restoran va yetkazib berish",
+       "d": "Tezlik hal qiladi"
+      },
+      {
+       "t": "Klinika",
+       "d": "Jadval, bemor tarixi va ishonch"
+      },
+      {
+       "t": "O'quv markazi",
+       "d": "Instagram'dan guruhgacha"
+      },
+      {
+       "t": "Ishlab chiqarish va ulgurji savdo",
+       "d": "Buyurtmadan qarzdorgacha"
+      },
+      {
+       "t": "To'rt sohaga ham kerak bo'lgan umumiy yadro"
+      },
+      {
+       "t": "Tayyor sohaviy CRM yoki individual yechim?"
+      },
+      {
+       "t": "Telegram bot",
+       "d": "O'zbekiston bozorining majburiy sharti"
+      },
+      {
+       "t": "Tanlashda tekshiriladigan mezonlar"
+      },
+      {
+       "t": "Joriy qilish yo'li",
+       "d": "Jarayondan tizimgacha"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega universal CRM ko'pincha ishlamaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Universal CRM sotuv voronkasi atrofida quriladi: lid keldi, muzokara bo'ldi, bitim yopildi. Bu mantiq savdo kompaniyasiga mos, lekin restoranga kelganda buziladi — u yerda \"muzokara\" yo'q, buyurtma bor va u o'n besh daqiqada oshxonaga yetishi kerak. Klinikada esa asosiy obyekt bitim emas, bemor va uning qabullar jadvali. O'quv markazida — guruh, davomat va oylik to'lovlar. Har bir soha o'z tilida gapiradi, universal tizim esa hammani \"lid-bitim\" tiliga majburlaydi."
+    },
+    {
+     "k": "p",
+     "text": "Natija tanish: kompaniya CRM sotib oladi, ikki oy kurashadi, keyin yana Excel'ga qaytadi. Ayb tizimda emas — u shunchaki boshqa ish uchun yaratilgan. Xuddi yuk mashinasi kerak bo'lganda yengil avtomobil olganday gap. Shuning uchun to'g'ri savol \"qaysi CRM eng yaxshi?\" emas, \"mening jarayonlarimga qaysi tizim mos?\" bo'lishi kerak. Quyida to'rt sohani birma-bir ko'ramiz. Maqolani aniq maqsad bilan o'qing: o'z sohangiz bo'limini diqqat bilan, qolganlarini taqqoslash uchun ko'rib chiqing — boshqa sohalarning yechimlaridan ham foydali g'oyalar topiladi. Har bo'limda o'sha soha egalari eng ko'p beradigan savollarga javob bor. Oxirida esa har qanday sohaga birdek tegishli umumiy mezonlar keladi."
+    },
+    {
+     "k": "quote",
+     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+    },
+    {
+     "k": "h2",
+     "text": "Restoran va yetkazib berish: tezlik hal qiladi"
+    },
+    {
+     "k": "p",
+     "text": "Restoran CRM'ining yuragi — buyurtma oqimi. Buyurtmalar Telegram botdan, saytdan, telefondan va agregatorlardan keladi; hammasi bitta ekranga tushishi, oshxonaga avtomatik uzatilishi va holati kuzatilishi kerak: qabul qilindi, tayyorlanmoqda, kuryerda, yetkazildi. Kuryer moduli alohida muhim: buyurtmani yaqin kuryerga biriktirish, marshrut, yetkazish vaqtini nazorat qilish. Bu yerda har daqiqa mijoz taassurotiga aylanadi — sovuq yetib borgan osh uchun CRM'dagi chiroyli hisobot kechirim so'ramaydi."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi qatlam — takroriy mehmonlar bilan ishlash. Tizim mijozning sevimli taomlarini, o'rtacha chekini va oxirgi buyurtma sanasini eslab qoladi: uch haftadan beri buyurtma bermagan doimiy mijozga bot orqali shaxsiy taklif ketadi. Menyu boshqaruvi, aksiyalar va Payme/Click orqali to'lov ham shu konturda. E'tibor bering: klassik \"sotuv voronkasi\" bu yerda deyarli yo'q — shuning uchun ham oddiy sotuv CRM'i restoranda ishlamaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Klinika: jadval, bemor tarixi va ishonch"
+    },
+    {
+     "k": "p",
+     "text": "Klinika CRM'ining markazida qabul jadvali turadi: har bir shifokorning bandligi, kabinetlar, qabul davomiyligi. Ro'yxatga olish uchta kanaldan ishlashi kerak — administrator orqali, sayt orqali va Telegram bot orqali, mijoz o'ziga qulay vaqtni tanlab. Avtomatik eslatmalar bu yerda shunchaki qulaylik emas, to'g'ridan-to'g'ri pul: qabuldan bir kun oldin va ikki soat oldin yuborilgan xabar kelmay qolishlarni keskin kamaytiradi. Bo'sh qolgan har bir qabul vaqti — shifokorning bekor turgan soati va yo'qotilgan daromad."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi ustun — bemor kartasi: tashriflar tarixi, tahlillar, tayinlangan muolajalar, to'lovlar. Shifokor qabuldan oldin butun manzarani ko'radi, bemor esa har safar tarixini qaytadan aytib bermaydi. Bu yerda ma'lumot maxfiyligi alohida talab: rollarga bo'lingan kirish huquqlari, harakatlar jurnali. Kurs davolanishlarda navbatdagi muolaja eslatmasi, profilaktik ko'riklarda esa yillik chaqiruv avtomatik ishlaydi — klinika bemorni \"unutmaydi\", bemor klinikani almashtirmaydi. Klinika uchun yana bir muhim ko'rsatkich — kanal analitikasi: yangi bemorlar qayerdan kelayotganini bilish reklama byudjetini to'g'ri taqsimlash imkonini beradi. Qaysi shifokorga qaysi kanaldan ko'proq yozilishayotgani ham ko'rinadi va jadval shunga qarab rejalashtiriladi."
+    },
+    {
+     "k": "links",
+     "h": "Loyihangizni bugun boshlaymizmi?",
+     "items": [
+      {
+       "label": "Bepul konsultatsiya olish",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "O'quv markazi: Instagram'dan guruhgacha"
+    },
+    {
+     "k": "p",
+     "text": "O'quv markazining lidlari asosan Instagram va Telegram'dan keladi, va bu yerda klassik voronka ishlaydi: so'rov → sinov darsi → guruhga yozilish. Lekin CRM'ning ishi ro'yxatdan o'tish bilan tugamaydi, aslida endi boshlanadi. O'quvchi guruhga biriktiriladi, guruhning jadvali, o'qituvchisi va xonasi bor. Davomat yuritiladi: kim keldi, kim kelmadi, kim uch marta ketma-ket qoldirdi — oxirgisi \"tark etish xavfi\" degani, administrator bilan bog'lanishi kerak."
+    },
+    {
+     "k": "p",
+     "text": "To'lovlar moduli oylik tsiklda ishlaydi: to'lov muddati kelganda ota-onaga avtomatik eslatma, qarzdorlar ro'yxati administrator ekranida, Payme/Click orqali onlayn to'lov. Ota-onalarga bildirishnomalar alohida qatlam: farzandi darsga kelmasa xabar, oy yakunida natijalar, yangi kurslar haqida e'lon. Sinov darsiga kelgan, lekin yozilmagan bolalar bazasi ham oltin fond — keyingi oqim ochilganda ularga birinchi navbatda taklif ketadi. Bularsiz markaz har oy o'quvchi yig'ishni noldan boshlaydi. Yaxshi tizim o'qituvchiga ham vaqt tejaydi: davomat va baholar bir necha bosishda kiritiladi, oy yakuni hisoboti avtomatik shakllanadi. O'qituvchi qog'ozbozlik o'rniga darsga tayyorgarlikka vaqt ajratadi, ta'lim sifati esa oshadi."
+    },
+    {
+     "k": "h2",
+     "text": "Ishlab chiqarish va ulgurji savdo: buyurtmadan qarzdorgacha"
+    },
+    {
+     "k": "p",
+     "text": "Ishlab chiqarish va ulgurji kompaniyada mijozlar kam, lekin har biri katta: o'nlab pozitsiyali buyurtmalar, kelishilgan individual narxlar, muddatli to'lovlar. Bu yerda CRM ombor bilan chambarchas bog'lanishi shart: menejer buyurtma qabul qilayotganda qoldiqni real vaqtda ko'rishi kerak, aks holda \"bor\" deb sotilgan tovar \"yo'q\" bo'lib chiqadi va mijoz ishonchi bir kelishuvda yo'qoladi. Buyurtma holati kuzatiladi: qabul qilindi, ishlab chiqarishda, yig'ilmoqda, yo'lda."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi og'riqli nuqta — debitorlik qarzi. Muddatli to'lov bilan ishlaydigan kompaniyada kim qancha va qachondan beri qarzligini ko'rmaslik — aylanma mablag'ni asta o'ldirish degani. CRM har mijoz bo'yicha qarz limitini, muddati o'tgan to'lovlarni va eslatmalar tarixini yuritadi: limitdan oshgan mijozga yangi jo'natma avtomatik bloklanadi. Logistika moduli yuk mashinalari, marshrutlar va yetkazish jadvalini qo'shadi. Bunday kompaniyalar odatda CRM'dan boshlab, keyin uni to'liq ERP konturigacha kengaytiradi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Ishlab chiqarish va ulgurji savdo: buyurtmadan qarzdorgacha — Restoran, klinika, o'quv markazi va ishlab chiqarish uchun qanday CRM kerak?"
+    },
+    {
+     "k": "h2",
+     "text": "To'rt sohaga ham kerak bo'lgan umumiy yadro"
+    },
+    {
+     "k": "p",
+     "text": "Farqlar qancha katta bo'lmasin, to'rttala sohada ham o'zgarmas yadro bor. Birinchisi — yagona mijozlar bazasi: kim, qachon, nima olgan, qancha to'lagan; bu ma'lumot kompaniyaniki bo'lishi va xodim bilan ketib qolmasligi kerak. Ikkinchisi — voronka yoki uning soha talqini: restoranda buyurtma holatlari, klinikada qabul bosqichlari, markazda sinov darsidan guruhgacha yo'l, zavodda buyurtma hayoti. Nomi har xil, mohiyati bir: har bir jarayon qaysi bosqichda ekani ko'rinib turishi kerak."
+    },
+    {
+     "k": "p",
+     "text": "Uchinchisi — vazifalar va eslatmalar: qo'ng'iroq qilish, eslatma yuborish, qarzni undirish — hech narsa xotiraga tayanmasligi kerak. To'rtinchisi — hisobotlar: kunlik tushum, konversiya, mijozlar oqimi, xodimlar samaradorligi. Tizim tanlashda avval shu yadroning sifatiga qarang, keyin soha modullariga: yadrosi zaif tizimni hech qanday soha moduli qutqarmaydi. Aksincha, kuchli yadro ustiga soha funksiyalarini qo'shish har doim osonroq."
+    },
+    {
+     "k": "h2",
+     "text": "Tayyor sohaviy CRM yoki individual yechim?"
+    },
+    {
+     "k": "p",
+     "text": "Har bir soha uchun bozorda tayyor yechimlar bor: restoranlar uchun kassa-dostavka tizimlari, klinikalar uchun tibbiy platformalar, o'quv markazlari uchun maxsus servislar, savdo uchun amoCRM va Bitrix24 konfiguratsiyalari. Ularning kuchli tomoni — tez start va sohada sinalgan tayyor jarayonlar. Zaif tomoni — qat'iy ramkalar: o'zingizga xos jarayon bo'lsa, tizim uni qo'llamaydi, oylik to'lov esa filiallar va xodimlar soni bilan o'sib boradi."
+    },
+    {
+     "k": "p",
+     "text": "Individual yechim teskari mantiqda: siz jarayonni belgilaysiz, tizim unga bo'ysunadi. Bir necha filial, nostandart ish oqimi, chuqur Telegram integratsiyasi yoki mahalliy to'lov tizimlari bilan maxsus bog'lanishlar kerak bo'lganda individual CRM uzoq masofada arzonroq va qulayroq chiqadi. Sog'lom tavsiya: jarayonlaringiz sohada tipik bo'lsa — tayyor sohaviy tizimdan boshlang; biznes o'sib, tizim ramkalari tor kelib qolganda individual yechimga o'ting. Ikkala yo'lda ham asosiy xato — tanlashdan oldin o'z jarayonini yozib chiqmaslik."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram bot: O'zbekiston bozorining majburiy sharti"
+    },
+    {
+     "k": "p",
+     "text": "Qaysi sohani olmang, O'zbekistonda mijozning birinchi manzili — Telegram. Mijozlar qo'ng'iroq qilishdan ko'ra yozishni afzal ko'radi, va yozganda ham saytdagi chatga emas, Telegram'ga yozadi. Shuning uchun bot bilan bog'lanmagan CRM eng katta kanaldan uzilgan bo'ladi. Restoranda bot menyu ko'rsatadi va buyurtma oladi, klinikada qabulga yozadi va eslatadi, o'quv markazida sinov darsiga ro'yxatga oladi va ota-onaga xabar beradi, ulgurji savdoda buyurtma holati va qarzdorlik haqida ma'lumot beradi."
+    },
+    {
+     "k": "p",
+     "text": "Muhimi — bot va CRM bitta organizm bo'lishi: botga yozilgan har bir so'rov avtomatik ravishda mijoz kartochkasiga tushadi, kartochkadagi o'zgarish esa mijozga bot orqali yetadi. Bunga Payme/Click to'lovini qo'shsangiz, mijoz Telegram'dan chiqmasdan tanlab, buyurtma qilib, to'lab qo'yadi. Bu bog'lam O'zbekiston bozorida shu qadar tabiiy standartga aylandiki, biz loyihalarni ko'pincha aynan botdan boshlashni tavsiya qilamiz — u eng tez ishga tushadi va CRM uchun jonli lid oqimini darhol beradi. Tajribada bot birinchi haftadanoq o'zini ko'rsatadi: tungi soatlarda kelgan so'rovlar ham yo'qolmaydi, mijoz kutmaydi, administrator esa ertalab tayyor arizalar ro'yxati bilan ishlaydi. Bot orqali to'plangan ma'lumotlar CRM'da jamlanib, keyinchalik marketing uchun ham xizmat qiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Tanlashda tekshiriladigan mezonlar"
+    },
+    {
+     "k": "p",
+     "text": "Qaysi yo'lni tanlamang, qaror oldidan quyidagilarni tekshiring. Birinchi: tizim sizning asosiy jarayoningizni \"o'z tilida\" qo'llaydimi — restoran uchun buyurtma va kuryer, klinika uchun jadval va karta, markaz uchun guruh va davomat, zavod uchun ombor va qarzdorlik. Ikkinchi: Telegram bot, Payme/Click va telefoniya bilan integratsiya qanchalik chuqur — \"bor\" degan so'z bilan real ikki tomonlama sinxronlash orasida katta farq bor. Uchinchi: hisobotlar sizga kerakli kesimlarda tuziladimi, yoki faqat standart shablonlar bormi."
+    },
+    {
+     "k": "p",
+     "text": "To'rtinchi: tizim o'sishga tayyormi — yangi filial, yangi yo'nalish, ikki barobar ko'p mijoz qo'shilganda nima bo'ladi va bu qancha turadi. Beshinchi: kim joriy qiladi va kim qo'llab-quvvatlaydi — eng yaxshi tizim ham yolg'iz qolsa o'lik kapital. Sotuvchidan real ishlab turgan mijozini so'rang, demo emas, jonli tizimni ko'ring. Bitta kun sarflangan tekshiruv keyinchalik oylab qayta joriy qilish azobidan qutqaradi. Narx masalasida yagona javob yo'q: modul soni, foydalanuvchilar soni va integratsiya chuqurligi asosiy omillardir, aniq hisob esa jarayon tahlilidan keyin qilinadi."
+    },
+    {
+     "k": "h2",
+     "text": "Joriy qilish yo'li: jarayondan tizimgacha"
+    },
+    {
+     "k": "p",
+     "text": "Sohangiz qaysi bo'lishidan qat'i nazar, joriy qilish bir xil mantiqda yuradi. Avval jarayon qog'ozga tushiriladi: mijoz qayerdan keladi, kim qabul qiladi, qanday bosqichlardan o'tadi, pul qachon va qanday keladi. Keyin shu jarayonga mos tizim tanlanadi yoki loyihalanadi — aksincha emas. Uchinchi qadam: eng muhim modul birinchi ishga tushadi (restoranda buyurtmalar, klinikada jadval, markazda lidlar va to'lovlar, zavodda ombor bilan bog'liq buyurtmalar), qolganlari bosqichma-bosqich qo'shiladi."
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems soha CRM loyihalarida aynan shu yo'ldan yuradi: jarayonni birga chizamiz, tayyor va individual variantlarni solishtirib beramiz, Telegram bot, to'lovlar va telefoniya bilan yaxlit qilib ulaymiz, jamoani o'qitamiz va birinchi natijalar chiqquncha yonda turamiz. Yakuniy fikr shu: CRM sohangizga moslashgandagina ishlaydi. To'g'ri savol bilan boshlang — \"bizning jarayonimiz qanday?\" — qolgani texnika masalasi. Bepul konsultatsiyada jarayoningizni birga ko'rib chiqamiz va qaysi yo'l — tayyor, individual yoki aralash — sizga mos kelishini ochiq aytamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Investitsiya nimaga qaytadi"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishning foydasi mavhum 'zamonaviylik' emas — u konkret ish soatlari va yo'qotilgan buyurtmalarda o'lchanadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Xodim vaqti bo'shaydi",
+       "d": "Takrorlanuvchi ishlarni (hisobot, eslatma, status yangilash) tizim o'zi bajaradi"
+      },
+      {
+       "t": "Buyurtma yo'qolmaydi",
+       "d": "Har bir so'rov CRM'da iz qoldiradi — 'unutib qo'ydik' degan holat tugaydi"
+      },
+      {
+       "t": "Rahbar rasmni ko'radi",
+       "d": "Sotuv, qarzdorlik va xodim yuklamasi bitta dashboardda, oy oxirini kutmasdan"
+      },
+      {
+       "t": "Masshtablash osonlashadi",
+       "d": "Jarayon tizimda yozilgani uchun yangi xodim haftada emas, kunda ishga kirishadi"
+      },
+      {
+       "t": "Mijoz tajribasi yaxshilanadi",
+       "d": "Status haqida avtomatik xabar mijozning 'qachon tayyor bo'ladi?' qo'ng'iroqlarini kamaytiradi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Raqamlashtirish loyihalarida birinchi qadamimiz dastur yozish emas, jarayonni qog'ozga tushirish: buyurtma kimdan kimga o'tadi, qayerda kutish bor, qayerda ma'lumot yo'qoladi. Ko'p hollarda CRM va bitta Telegram bot allaqachon muammoning katta qismini yopadi — katta tizimga pul sarflashdan oldin shu ikkisini sinash arzon va tez."
+    },
+    {
+     "k": "h2",
+     "text": "Soha uchun CRM tanlash bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Jarayonni qog'ozga tushirish",
+       "d": "Mijoz yo'li, bosqichlar, pul oqimi"
+      },
+      {
+       "t": "Sohangizning maxsus talablarini ro'yxatlash (jadval, kuryer, davomat, ombor)"
+      },
+      {
+       "t": "Bozordan tayyor sohaviy tizimlarni ko'rib chiqish va jonli misolini so'rash"
+      },
+      {
+       "t": "Tayyor yechim ramkalari bilan individual CRM afzalliklarini solishtirish"
+      },
+      {
+       "t": "Telegram bot, Payme/Click va telefoniya integratsiyasi chuqurligini tekshirish"
+      },
+      {
+       "t": "Eng muhim modulni birinchi ishga tushirish va jamoani o'qitish"
+      },
+      {
+       "t": "Birinchi oy ko'rsatkichlarini o'lchash",
+       "d": "Tezlik, konversiya, yo'qotishlar"
+      },
+      {
+       "t": "Qolgan modullarni bosqichma-bosqich ulash va jarayonni yaxshilash"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx va muddatga nima ta'sir qiladi?"
+    },
+    {
+     "k": "p",
+     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). soha uchun CRM bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+    },
+    {
+     "k": "h2",
+     "text": "Amaliyotda o'zini oqlagan yechimlar"
+    },
+    {
+     "k": "p",
+     "text": "Raqamlashtirishda biz 'katta portlash'ga qarshimiz — kichik, tez o'zini ko'rsatadigan bosqichlar bilan boramiz:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 yoki maxsus yechim) — mijozlar va bitimlar yagona bazada"
+      },
+      {
+       "t": "Telegram bot — mijoz bilan aloqa va ichki jarayonlar (arizalar, eslatmalar) uchun eng tez kanal"
+      },
+      {
+       "t": "Dashboard va hisobotlar — rahbar uchun jonli ko'rsatkichlar, oy oxiridagi Excel o'rniga"
+      },
+      {
+       "t": "Integratsiyalar",
+       "d": "To'lov tizimlari, 1C, telefoniya — ma'lumot bir marta kiritiladi"
+      },
+      {
+       "t": "Bosqichli joriy etish",
+       "d": "Avval bitta og'riqli jarayon avtomatlashtiriladi, natija o'lchanadi, keyin kengaytiriladi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu soha uchun CRM loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+    },
+    {
+     "k": "h2",
+     "text": "Hamkorlikdan nimalarni kutish mumkin"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+      },
+      {
+       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+      },
+      {
+       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+      },
+      {
+       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+      },
+      {
+       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "soha uchun CRM"
+    },
+    {
+     "k": "h2",
+     "text": "Savol-javob"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Universal CRM'ni sohaga moslab bo'lmaydimi?",
+       "a": "Qisman bo'ladi, lekin chuqur soha jarayonlari — qabul jadvali, kuryer moduli, davomat — universal tizimda yo yo'q, yo qimmat doradotka talab qiladi. Sohaviy yoki individual yechim ko'pincha samaraliroq."
+      },
+      {
+       "q": "Restoran uchun CRM'da eng muhim funksiya nima?",
+       "a": "Buyurtmalarning barcha kanaldan bitta ekranga tushishi, oshxona va kuryer bilan bog'lanish hamda takroriy mehmonlar bazasi. Klassik sotuv voronkasi bu yerda ikkinchi darajali."
+      },
+      {
+       "q": "Klinika CRM'i qanday qilib daromadni oshiradi?",
+       "a": "Avtomatik eslatmalar kelmay qolishlarni kamaytiradi, bo'sh qolgan jadval oynalari to'ladi, kurs muolajalari va yillik ko'rik chaqiruvlari bemorni qaytaradi — bularning bari to'g'ridan-to'g'ri tushumga aylanadi."
+      },
+      {
+       "q": "O'quv markazi uchun tayyor tizim yaxshimi yoki individual?",
+       "a": "Jarayonlar standart bo'lsa, tayyor servis bilan tez boshlash mumkin. Bir necha filial, o'ziga xos to'lov tartibi yoki chuqur Telegram integratsiyasi kerak bo'lsa, individual yechim uzoq muddatda qulayroq."
+      },
+      {
+       "q": "CRM'ni Telegram bot bilan bog'lash nima beradi?",
+       "a": "Mijoz Telegram'dan chiqmasdan buyurtma beradi, yoziladi va to'laydi; har bir so'rov avtomatik kartochkaga tushadi. O'zbekiston bozorida bu eng katta lid kanalini tizimga ulash degani."
+      },
+      {
+       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
+       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa o'rnida"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: soha uchun CRM bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: soha uchun CRM to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    }
+   ],
+   "keywords": [
+    "CRM",
+    "soha uchun CRM",
+    "CRM tanlash",
+    "restoran uchun CRM",
+    "klinika uchun CRM"
+   ]
+  },
+  "ru": {
+   "title": "Какая CRM нужна ресторану, клинике, учебному центру и производству?",
+   "excerpt": "Выбор CRM под отрасль: чем отличаются требования ресторана, клиники, учебного центра и производства, что у них общее и почему Telegram-бот обязателен.",
+   "metaTitle": "Какая CRM нужна ресторану, клинике, учебному центру и производству?",
+   "metaDescription": "Выбор CRM под отрасль: чем отличаются требования ресторана, клиники, учебного центра и производства, что у них общее и почему Telegram-бот обязателен.",
+   "category": "Бизнес и цифровизация",
+   "coverAlt": "CRM — Какая CRM нужна ресторану, клинике, учебному центру и производству?",
+   "lead": "Первый вопрос, который мы задаём клиенту, пришедшему со словами «нам нужна CRM»: «А как работает ваш бизнес?». Потому что система, нужная ресторану, совершенно не подходит клинике, а требования учебного центра кардинально отличаются от производственных. Универсальное решение подходит всем понемногу и никому полностью. В этой статье разберём, чего именно ждёт от CRM каждая из четырёх отраслей, какое общее ядро их объединяет и почему на рынке Узбекистана интеграция с Telegram-ботом — практически обязательное условие.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «отраслевая CRM» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Коротко: о чём пойдёт речь"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Почему универсальная CRM часто не работает"
+      },
+      {
+       "t": "Ресторан и доставка",
+       "d": "Решает скорость"
+      },
+      {
+       "t": "Клиника",
+       "d": "Расписание, история пациента и доверие"
+      },
+      {
+       "t": "Учебный центр",
+       "d": "От Instagram до группы"
+      },
+      {
+       "t": "Производство и опт",
+       "d": "От заказа до дебиторки"
+      },
+      {
+       "t": "Общее ядро, нужное всем четырём отраслям"
+      },
+      {
+       "t": "Готовая отраслевая CRM или индивидуальное решение?"
+      },
+      {
+       "t": "Telegram-бот",
+       "d": "Обязательное условие рынка Узбекистана"
+      },
+      {
+       "t": "Критерии, которые стоит проверить при выборе"
+      },
+      {
+       "t": "Путь внедрения",
+       "d": "От процесса к системе"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему универсальная CRM часто не работает"
+    },
+    {
+     "k": "p",
+     "text": "Универсальная CRM строится вокруг воронки продаж: пришёл лид, прошли переговоры, закрылась сделка. Эта логика подходит торговой компании, но ломается в ресторане — там нет «переговоров», там есть заказ, который через пятнадцать минут должен попасть на кухню. В клинике главный объект не сделка, а пациент и его расписание приёмов. В учебном центре — группа, посещаемость и ежемесячные оплаты. Каждая отрасль говорит на своём языке, а универсальная система заставляет всех говорить на языке «лид-сделка»."
+    },
+    {
+     "k": "p",
+     "text": "Результат знаком: компания покупает CRM, два месяца борется, потом возвращается в Excel. Система не виновата — она просто создана для другой работы. Это как купить легковой автомобиль, когда нужен грузовик. Поэтому правильный вопрос не «какая CRM лучшая?», а «какая система подходит моим процессам?». Ниже разберём четыре отрасли по очереди. Читайте статью с ясной целью: внимательно изучите раздел своей отрасли, а остальные просмотрите для сравнения — в чужих решениях тоже находятся полезные идеи. В конце вас ждут общие критерии, одинаково применимые к любой сфере."
+    },
+    {
+     "k": "quote",
+     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+    },
+    {
+     "k": "h2",
+     "text": "Ресторан и доставка: решает скорость"
+    },
+    {
+     "k": "p",
+     "text": "Сердце ресторанной CRM — поток заказов. Они приходят из Telegram-бота, с сайта, по телефону и из агрегаторов; всё должно падать на один экран, автоматически уходить на кухню и отслеживаться по статусам: принят, готовится, у курьера, доставлен. Отдельно важен курьерский модуль: привязка заказа к ближайшему курьеру, маршрут, контроль времени доставки. Здесь каждая минута превращается во впечатление клиента — за остывший плов красивый отчёт в CRM прощения не попросит."
+    },
+    {
+     "k": "p",
+     "text": "Второй слой — работа с постоянными гостями. Система запоминает любимые блюда клиента, средний чек и дату последнего заказа: постоянному гостю, не заказывавшему три недели, через бот уходит персональное предложение. Управление меню, акции и оплата через Payme/Click — в том же контуре. Обратите внимание: классической «воронки продаж» здесь почти нет — именно поэтому обычная продажная CRM в ресторане не приживается."
+    },
+    {
+     "k": "h2",
+     "text": "Клиника: расписание, история пациента и доверие"
+    },
+    {
+     "k": "p",
+     "text": "В центре клинической CRM — расписание приёмов: занятость каждого врача, кабинеты, длительность приёма. Запись должна работать по трём каналам — через администратора, через сайт и через Telegram-бот, где клиент сам выбирает удобное время. Автоматические напоминания здесь не просто удобство, а прямые деньги: сообщения за день и за два часа до приёма резко сокращают неявки. Каждое пустое окно в расписании — простаивающий час врача и потерянный доход."
+    },
+    {
+     "k": "p",
+     "text": "Вторая опора — карта пациента: история визитов, анализы, назначения, оплаты. Врач видит полную картину до приёма, а пациенту не приходится каждый раз пересказывать свою историю. Отдельное требование — конфиденциальность данных: разграничение прав по ролям, журнал действий. При курсовом лечении автоматически работает напоминание о следующей процедуре, при профилактике — ежегодный вызов: клиника «не забывает» пациента, и пациент не меняет клинику. Ещё один важный показатель для клиники — аналитика каналов: понимание, откуда приходят новые пациенты, позволяет правильно распределять рекламный бюджет. Видно и то, к какому врачу из какого канала записываются чаще — расписание планируется с учётом этого."
+    },
+    {
+     "k": "links",
+     "h": "Начнём ваш проект сегодня?",
+     "items": [
+      {
+       "label": "Получить бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Учебный центр: от Instagram до группы"
+    },
+    {
+     "k": "p",
+     "text": "Лиды учебного центра приходят в основном из Instagram и Telegram, и здесь работает классическая воронка: заявка → пробный урок → запись в группу. Но работа CRM не заканчивается записью — она только начинается. Ученик привязывается к группе, у группы есть расписание, преподаватель и аудитория. Ведётся посещаемость: кто пришёл, кто нет, кто пропустил три раза подряд — последнее означает «риск ухода», и администратор должен связаться."
+    },
+    {
+     "k": "p",
+     "text": "Модуль оплат работает в месячном цикле: при наступлении срока родителю уходит автоматическое напоминание, список должников на экране администратора, онлайн-оплата через Payme/Click. Уведомления родителям — отдельный слой: сообщение, если ребёнок не пришёл на урок, итоги месяца, анонсы новых курсов. База детей, пришедших на пробный урок, но не записавшихся, — золотой фонд: при открытии нового потока предложение уходит им первым. Без всего этого центр каждый месяц набирает учеников с нуля. Хорошая система экономит время и преподавателю: посещаемость и оценки вносятся в пару касаний, итоговый отчёт месяца формируется автоматически. Вместо бумажной волокиты преподаватель готовится к занятиям — и качество обучения растёт."
+    },
+    {
+     "k": "h2",
+     "text": "Производство и опт: от заказа до дебиторки"
+    },
+    {
+     "k": "p",
+     "text": "У производственной или оптовой компании клиентов немного, но каждый крупный: заказы на десятки позиций, индивидуальные согласованные цены, отсрочки платежа. Здесь CRM обязана быть тесно связана со складом: принимая заказ, менеджер должен видеть остатки в реальном времени, иначе товар, проданный как «есть», окажется «нет», и доверие клиента исчезнет за одну сделку. Статус заказа отслеживается: принят, в производстве, комплектуется, в пути."
+    },
+    {
+     "k": "p",
+     "text": "Вторая болевая точка — дебиторская задолженность. Не видеть, кто, сколько и с какого момента должен, при работе с отсрочками — значит медленно убивать оборотные средства. CRM ведёт по каждому клиенту лимит долга, просроченные платежи и историю напоминаний: клиенту, превысившему лимит, новая отгрузка блокируется автоматически. Модуль логистики добавляет машины, маршруты и график доставок. Такие компании обычно начинают с CRM, а затем расширяют её до полного ERP-контура."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Производство и опт: от заказа до дебиторки — Какая CRM нужна ресторану, клинике, учебному центру и производству?"
+    },
+    {
+     "k": "h2",
+     "text": "Общее ядро, нужное всем четырём отраслям"
+    },
+    {
+     "k": "p",
+     "text": "Как бы ни были велики различия, во всех четырёх отраслях есть неизменное ядро. Первое — единая база клиентов: кто, когда, что покупал, сколько платил; эти данные должны принадлежать компании и не уходить вместе с сотрудником. Второе — воронка или её отраслевая трактовка: статусы заказов в ресторане, этапы приёма в клинике, путь от пробного урока до группы в центре, жизненный цикл заказа на заводе. Названия разные, суть одна: должно быть видно, на каком этапе каждый процесс."
+    },
+    {
+     "k": "p",
+     "text": "Третье — задачи и напоминания: позвонить, отправить напоминание, взыскать долг — ничто не должно опираться на память. Четвёртое — отчёты: дневная выручка, конверсия, поток клиентов, эффективность сотрудников. Выбирая систему, сначала смотрите на качество этого ядра, потом на отраслевые модули: слабое ядро не спасёт никакой отраслевой модуль. И наоборот — на сильное ядро отраслевые функции добавляются всегда легче."
+    },
+    {
+     "k": "h2",
+     "text": "Готовая отраслевая CRM или индивидуальное решение?"
+    },
+    {
+     "k": "p",
+     "text": "Для каждой отрасли на рынке есть готовые решения: кассово-доставочные системы для ресторанов, медицинские платформы для клиник, специализированные сервисы для учебных центров, конфигурации amoCRM и Bitrix24 для торговли. Их сильная сторона — быстрый старт и процессы, проверенные отраслью. Слабая — жёсткие рамки: если у вас специфичный процесс, система его не поддержит, а ежемесячная плата растёт вместе с числом филиалов и сотрудников."
+    },
+    {
+     "k": "p",
+     "text": "Индивидуальное решение работает в обратной логике: вы задаёте процесс, система подчиняется ему. Когда есть несколько филиалов, нестандартный поток работы, глубокая интеграция с Telegram или особые связки с местными платёжными системами, индивидуальная CRM на длинной дистанции выходит дешевле и удобнее. Здравая рекомендация: если ваши процессы типичны для отрасли — начинайте с готовой отраслевой системы; когда бизнес вырастет и рамки станут тесны, переходите на индивидуальное решение. Главная ошибка на обоих путях — не описать свой процесс до выбора."
+    },
+    {
+     "k": "h2",
+     "text": "Telegram-бот: обязательное условие рынка Узбекистана"
+    },
+    {
+     "k": "p",
+     "text": "Какую отрасль ни возьми, первый адрес клиента в Узбекистане — Telegram. Клиенты предпочитают писать, а не звонить, и пишут не в чат на сайте, а в Telegram. Поэтому CRM без связки с ботом отрезана от самого крупного канала. В ресторане бот показывает меню и принимает заказ, в клинике записывает на приём и напоминает, в учебном центре регистрирует на пробный урок и уведомляет родителей, в опте сообщает статус заказа и задолженность."
+    },
+    {
+     "k": "p",
+     "text": "Главное — чтобы бот и CRM были одним организмом: каждое обращение в бот автоматически падает в карточку клиента, а изменение в карточке доходит до клиента через бот. Добавьте оплату Payme/Click — и клиент, не выходя из Telegram, выбирает, заказывает и оплачивает. Эта связка стала на рынке Узбекистана настолько естественным стандартом, что мы часто рекомендуем начинать проект именно с бота — он запускается быстрее всего и сразу даёт CRM живой поток лидов. На практике бот показывает себя уже в первую неделю: ночные обращения не теряются, клиент не ждёт, а администратор утром работает с готовым списком заявок."
+    },
+    {
+     "k": "h2",
+     "text": "Критерии, которые стоит проверить при выборе"
+    },
+    {
+     "k": "p",
+     "text": "Какой бы путь вы ни выбрали, перед решением проверьте следующее. Первое: поддерживает ли система ваш ключевой процесс «на его языке» — заказы и курьеры для ресторана, расписание и карта для клиники, группы и посещаемость для центра, склад и дебиторка для завода. Второе: насколько глубока интеграция с Telegram-ботом, Payme/Click и телефонией — между словом «есть» и реальной двусторонней синхронизацией огромная разница. Третье: строятся ли отчёты в нужных вам разрезах, или есть только стандартные шаблоны."
+    },
+    {
+     "k": "p",
+     "text": "Четвёртое: готова ли система к росту — что произойдёт при новом филиале, новом направлении, вдвое большем числе клиентов, и сколько это будет стоить. Пятое: кто внедряет и кто поддерживает — даже лучшая система, оставшись без сопровождения, превращается в мёртвый капитал. Попросите у поставщика реально работающего клиента, посмотрите живую систему, а не демо. День, потраченный на проверку, спасает от месяцев мучительного перевнедрения."
+    },
+    {
+     "k": "h2",
+     "text": "Путь внедрения: от процесса к системе"
+    },
+    {
+     "k": "p",
+     "text": "Какой бы ни была ваша отрасль, внедрение идёт по одной логике. Сначала процесс переносится на бумагу: откуда приходит клиент, кто его принимает, через какие этапы он идёт, когда и как приходят деньги. Затем под этот процесс выбирается или проектируется система — а не наоборот. Третий шаг: первым запускается самый важный модуль (заказы в ресторане, расписание в клинике, лиды и оплаты в центре, заказы со складом на заводе), остальные добавляются поэтапно."
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems в отраслевых CRM-проектах идёт именно этим путём: вместе рисуем процесс, сравниваем готовые и индивидуальные варианты, целостно связываем с Telegram-ботом, оплатами и телефонией, обучаем команду и остаёмся рядом до первых результатов. Финальная мысль такова: CRM работает только тогда, когда она подстроена под отрасль. Начните с правильного вопроса — «как устроен наш процесс?» — остальное дело техники."
+    },
+    {
+     "k": "h2",
+     "text": "На чём окупается инвестиция"
+    },
+    {
+     "k": "p",
+     "text": "Польза цифровизации — не абстрактная «современность», она измеряется в конкретных рабочих часах и потерянных заказах:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Освобождается время сотрудников",
+       "d": "Повторяющиеся задачи (отчёты, напоминания, обновление статусов) система делает сама"
+      },
+      {
+       "t": "Заказы не теряются",
+       "d": "Каждая заявка оставляет след в CRM — ситуация «забыли» исчезает"
+      },
+      {
+       "t": "Руководитель видит картину",
+       "d": "Продажи, задолженность и загрузка сотрудников на одном дашборде, не дожидаясь конца месяца"
+      },
+      {
+       "t": "Масштабирование упрощается",
+       "d": "Процесс записан в системе, поэтому новый сотрудник включается за день, а не за неделю"
+      },
+      {
+       "t": "Улучшается клиентский опыт",
+       "d": "Автоматические сообщения о статусе снижают число звонков «когда будет готово?»"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Первый шаг в проектах цифровизации — не писать программу, а положить процесс на бумагу: от кого к кому идёт заказ, где возникает ожидание, где теряются данные. Часто CRM и один Telegram-бот уже закрывают большую часть проблемы — проверить их дёшево и быстро, прежде чем платить за большую систему."
+    },
+    {
+     "k": "h2",
+     "text": "Этапы выбора CRM под отрасль"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Перенести процесс на бумагу",
+       "d": "Путь клиента, этапы, денежный поток"
+      },
+      {
+       "t": "Составить список отраслевых требований (расписание, курьеры, посещаемость, склад)"
+      },
+      {
+       "t": "Изучить готовые отраслевые системы и попросить живой пример"
+      },
+      {
+       "t": "Сравнить рамки готового решения с преимуществами индивидуальной CRM"
+      },
+      {
+       "t": "Проверить глубину интеграции с Telegram-ботом, Payme/Click и телефонией"
+      },
+      {
+       "t": "Запустить первым самый важный модуль и обучить команду"
+      },
+      {
+       "t": "Измерить показатели первого месяца",
+       "d": "Скорость, конверсия, потери"
+      },
+      {
+       "t": "Поэтапно подключать остальные модули и улучшать процесс"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Что влияет на цену и сроки?"
+    },
+    {
+     "k": "p",
+     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «отраслевая CRM» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Решения, проверенные практикой"
+    },
+    {
+     "k": "p",
+     "text": "В цифровизации мы против «большого взрыва» — идём маленькими этапами, которые быстро показывают результат:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 или своё решение) — клиенты и сделки в единой базе"
+      },
+      {
+       "t": "Telegram-бот — самый быстрый канал для связи с клиентом и внутренних процессов (заявки, напоминания)"
+      },
+      {
+       "t": "Дашборд и отчёты — живые показатели для руководителя вместо Excel в конце месяца"
+      },
+      {
+       "t": "Интеграции",
+       "d": "Платёжные системы, 1С, телефония — данные вводятся один раз"
+      },
+      {
+       "t": "Поэтапное внедрение",
+       "d": "Сначала автоматизируется один болезненный процесс, результат измеряется, потом расширяем"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему стоит работать с Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «отраслевая CRM» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+    },
+    {
+     "k": "h2",
+     "text": "Чего ждать от сотрудничества"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+      },
+      {
+       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+      },
+      {
+       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+      },
+      {
+       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+      },
+      {
+       "t": "Техническое обслуживание и развитие после запуска"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "отраслевая CRM"
+    },
+    {
+     "k": "h2",
+     "text": "Вопросы и ответы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Нельзя ли приспособить универсальную CRM под отрасль?",
+       "a": "Частично можно, но глубокие отраслевые процессы — расписание приёмов, курьерский модуль, посещаемость — в универсальной системе либо отсутствуют, либо требуют дорогих доработок. Отраслевое или индивидуальное решение чаще эффективнее."
+      },
+      {
+       "q": "Какая функция самая важная в CRM для ресторана?",
+       "a": "Падение заказов из всех каналов на один экран, связь с кухней и курьерами, база постоянных гостей. Классическая воронка продаж здесь вторична."
+      },
+      {
+       "q": "Как CRM клиники увеличивает доход?",
+       "a": "Автоматические напоминания сокращают неявки, пустые окна расписания заполняются, напоминания о курсах процедур и ежегодных осмотрах возвращают пациентов — всё это напрямую превращается в выручку."
+      },
+      {
+       "q": "Учебному центру лучше готовая система или индивидуальная?",
+       "a": "При стандартных процессах можно быстро стартовать с готовым сервисом. Если есть несколько филиалов, особый порядок оплат или глубокая интеграция с Telegram — индивидуальное решение удобнее в долгосрочной перспективе."
+      },
+      {
+       "q": "Что даёт связка CRM с Telegram-ботом?",
+       "a": "Клиент заказывает, записывается и платит, не выходя из Telegram; каждое обращение автоматически попадает в карточку. На рынке Узбекистана это подключение самого крупного канала лидов."
+      },
+      {
+       "q": "Сколько времени займёт проект?",
+       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Вместо заключения"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «отраслевая CRM» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «отраслевая CRM» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    }
+   ],
+   "keywords": [
+    "CRM",
+    "отраслевая CRM",
+    "выбор CRM",
+    "CRM для ресторана",
+    "CRM для клиники"
+   ]
+  },
+  "en": {
+   "title": "What kind of CRM do a restaurant, a clinic, a school and a factory need?",
+   "excerpt": "Choosing a CRM by industry: how the needs of a restaurant, clinic, learning centre and factory differ, what they share, and why a Telegram bot is a must.",
+   "metaTitle": "What kind of CRM do a restaurant, a clinic, a school and a factory need?",
+   "metaDescription": "Choosing a CRM by industry: how the needs of a restaurant, clinic, learning centre and factory differ, what they share, and why a Telegram bot is a must.",
+   "category": "Business & digital",
+   "coverAlt": "CRM — What kind of CRM do a restaurant, a clinic, a school and a factory need?",
+   "lead": "The first question we ask a client who arrives saying \"we need a CRM\" is: \"How does your business actually work?\". Because the system a restaurant needs is completely wrong for a clinic, and a learning centre's requirements differ radically from a factory's. A one-size-fits-all solution fits everyone a little and no one completely. In this article we break down what each of four industries really expects from a CRM, what common core unites them all, and why in the Uzbek market integration with a Telegram bot is practically a mandatory requirement.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around an industry-specific CRM simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+    },
+    {
+     "k": "h2",
+     "text": "In short: what we'll cover"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Why a one-size-fits-all CRM often fails"
+      },
+      {
+       "t": "Restaurant and delivery",
+       "d": "Speed decides everything"
+      },
+      {
+       "t": "Clinic",
+       "d": "Schedule, patient history and trust"
+      },
+      {
+       "t": "Learning centre",
+       "d": "From Instagram to the classroom"
+      },
+      {
+       "t": "Manufacturing and wholesale",
+       "d": "From order to receivables"
+      },
+      {
+       "t": "The common core all four industries need"
+      },
+      {
+       "t": "Ready-made industry CRM or a custom build?"
+      },
+      {
+       "t": "The Telegram bot",
+       "d": "The Uzbek market's mandatory ingredient"
+      },
+      {
+       "t": "The criteria worth checking before you choose"
+      },
+      {
+       "t": "The implementation path",
+       "d": "From process to system"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why a one-size-fits-all CRM often fails"
+    },
+    {
+     "k": "p",
+     "text": "A universal CRM is built around a sales funnel: a lead arrives, negotiations happen, a deal closes. That logic suits a trading company but breaks down in a restaurant — there are no \"negotiations\" there, only an order that must reach the kitchen within fifteen minutes. In a clinic the central object is not a deal but a patient and their appointment schedule. In a learning centre it is the group, attendance and monthly payments. Every industry speaks its own language, while a universal system forces everyone into \"lead-deal\" vocabulary."
+    },
+    {
+     "k": "p",
+     "text": "The outcome is familiar: a company buys a CRM, fights it for two months, then quietly returns to Excel. The system is not at fault — it was simply built for a different job. It is like buying a sedan when you needed a truck. So the right question is not \"which CRM is best?\" but \"which system fits my processes?\". Below we go through four industries one by one."
+    },
+    {
+     "k": "quote",
+     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+    },
+    {
+     "k": "h2",
+     "text": "Restaurant and delivery: speed decides everything"
+    },
+    {
+     "k": "p",
+     "text": "The heart of a restaurant CRM is the order stream. Orders arrive from a Telegram bot, the website, the phone and aggregators; everything must land on one screen, flow to the kitchen automatically and be tracked by status: accepted, cooking, with the courier, delivered. The courier module matters separately: assigning the order to the nearest courier, routing, controlling delivery time. Every minute here turns into customer experience — no beautiful CRM report will apologise for a plov that arrived cold."
+    },
+    {
+     "k": "p",
+     "text": "The second layer is repeat-guest work. The system remembers a customer's favourite dishes, average bill and last order date: a regular who has not ordered for three weeks gets a personal offer through the bot. Menu management, promotions and payment via Payme/Click live in the same loop. Note that the classic \"sales funnel\" barely exists here — which is exactly why a generic sales CRM never takes root in a restaurant."
+    },
+    {
+     "k": "h2",
+     "text": "Clinic: schedule, patient history and trust"
+    },
+    {
+     "k": "p",
+     "text": "At the centre of a clinic CRM sits the appointment schedule: each doctor's availability, rooms, appointment length. Booking must work through three channels — the front desk, the website and a Telegram bot where the patient picks a convenient slot themselves. Automatic reminders here are not a convenience but direct money: messages one day and two hours before the visit sharply cut no-shows. Every empty slot in the schedule is an idle doctor-hour and lost revenue."
+    },
+    {
+     "k": "p",
+     "text": "The second pillar is the patient card: visit history, test results, prescriptions, payments. The doctor sees the full picture before the appointment, and the patient never has to retell their story. Data confidentiality is a requirement of its own here: role-based access rights and an action log. For treatment courses the next-procedure reminder fires automatically; for check-ups, an annual recall — the clinic \"never forgets\" the patient, and the patient never switches clinics."
+    },
+    {
+     "k": "links",
+     "h": "Shall we start your project today?",
+     "items": [
+      {
+       "label": "Get a free consultation",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Learning centre: from Instagram to the classroom"
+    },
+    {
+     "k": "p",
+     "text": "A learning centre's leads come mostly from Instagram and Telegram, and here the classic funnel does work: enquiry → trial lesson → group enrolment. But the CRM's job does not end at enrolment — it only begins. The student is attached to a group; the group has a schedule, a teacher and a room. Attendance is tracked: who came, who did not, who missed three sessions in a row — the last one means \"churn risk\" and a call from the administrator."
+    },
+    {
+     "k": "p",
+     "text": "The payments module runs on a monthly cycle: when the due date comes, the parent gets an automatic reminder, the debtor list sits on the administrator's screen, and online payment goes through Payme/Click. Parent notifications are a layer of their own: a message if the child missed a lesson, month-end results, announcements of new courses. The base of children who attended a trial lesson but never enrolled is a gold reserve — when a new intake opens, the offer goes to them first. Without all this, the centre restarts student recruitment from zero every month."
+    },
+    {
+     "k": "h2",
+     "text": "Manufacturing and wholesale: from order to receivables"
+    },
+    {
+     "k": "p",
+     "text": "A manufacturing or wholesale company has few clients, but each is large: orders with dozens of line items, individually negotiated prices, deferred payments. Here the CRM must be tightly coupled with the warehouse: while taking an order, the salesperson needs real-time stock visibility, otherwise goods sold as \"in stock\" turn out to be missing and the client's trust dies in a single deal. Order status is tracked: accepted, in production, being assembled, in transit."
+    },
+    {
+     "k": "p",
+     "text": "The second pain point is accounts receivable. When you work with deferred payments, not seeing who owes how much and since when means slowly strangling your working capital. The CRM keeps a credit limit per client, overdue payments and a reminder history: a client over their limit gets new shipments blocked automatically. A logistics module adds trucks, routes and delivery schedules. Such companies usually start with a CRM and later expand it into a full ERP loop."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Manufacturing and wholesale: from order to receivables — What kind of CRM do a restaurant, a clinic, a school and a factory need?"
+    },
+    {
+     "k": "h2",
+     "text": "The common core all four industries need"
+    },
+    {
+     "k": "p",
+     "text": "However large the differences, all four industries share an invariable core. First — a single client base: who bought what, when, and how much they paid; this data must belong to the company and never walk out with an employee. Second — the funnel or its industry dialect: order statuses in a restaurant, appointment stages in a clinic, the trial-to-group path in a learning centre, the order life cycle in a factory. The names differ, the essence is one: you must see which stage every process is at."
+    },
+    {
+     "k": "p",
+     "text": "Third — tasks and reminders: call back, send a notice, collect a debt — nothing should rely on memory. Fourth — reports: daily revenue, conversion, client flow, staff performance. When choosing a system, judge the quality of this core first and the industry modules second: no industry module will rescue a weak core. The reverse is also true — industry features are always easier to add on top of a strong core."
+    },
+    {
+     "k": "h2",
+     "text": "Ready-made industry CRM or a custom build?"
+    },
+    {
+     "k": "p",
+     "text": "Every industry has ready-made options on the market: POS-and-delivery systems for restaurants, medical platforms for clinics, specialised services for learning centres, amoCRM and Bitrix24 configurations for trade. Their strength is a fast start and processes proven across the industry. Their weakness is rigid boundaries: if your workflow is unusual, the system will not support it, and the monthly fee grows with every branch and employee."
+    },
+    {
+     "k": "p",
+     "text": "A custom solution works on the opposite logic: you define the process, and the system obeys it. When you have several branches, a non-standard workflow, deep Telegram integration or special links to local payment systems, a custom CRM ends up cheaper and more comfortable over the long haul. A sane recommendation: if your processes are typical for the industry, start with a ready-made industry system; when the business outgrows its boundaries, move to a custom build. On both paths the main mistake is the same — failing to write down your own process before choosing."
+    },
+    {
+     "k": "h2",
+     "text": "The Telegram bot: the Uzbek market's mandatory ingredient"
+    },
+    {
+     "k": "p",
+     "text": "Whatever the industry, a customer's first address in Uzbekistan is Telegram. Customers prefer writing to calling, and when they write, it is not into a website chat but into Telegram. A CRM without a bot connection is therefore cut off from the biggest channel. In a restaurant the bot shows the menu and takes orders; in a clinic it books appointments and sends reminders; in a learning centre it registers kids for trial lessons and notifies parents; in wholesale it reports order status and outstanding debt."
+    },
+    {
+     "k": "p",
+     "text": "The key is for the bot and the CRM to act as one organism: every enquiry into the bot automatically lands in the client card, and every change in the card reaches the customer through the bot. Add Payme/Click payments, and the customer chooses, orders and pays without ever leaving Telegram. This pairing has become such a natural standard in the Uzbek market that we often recommend starting the whole project with the bot — it launches fastest and immediately feeds the CRM a live stream of leads."
+    },
+    {
+     "k": "h2",
+     "text": "The criteria worth checking before you choose"
+    },
+    {
+     "k": "p",
+     "text": "Whichever path you take, check the following before deciding. First: does the system support your core process \"in its own language\" — orders and couriers for a restaurant, schedule and patient card for a clinic, groups and attendance for a learning centre, stock and receivables for a factory. Second: how deep is the integration with a Telegram bot, Payme/Click and telephony — there is a vast gap between the word \"available\" and genuine two-way synchronisation. Third: can reports be built in the cross-sections you need, or are there only standard templates."
+    },
+    {
+     "k": "p",
+     "text": "Fourth: is the system ready to grow — what happens with a new branch, a new business line, twice the client volume, and what will that cost. Fifth: who implements it and who supports it — even the best system left unattended becomes dead capital. Ask the vendor for a client who actually runs it, and look at a live system rather than a demo. One day spent checking saves months of painful re-implementation later."
+    },
+    {
+     "k": "h2",
+     "text": "The implementation path: from process to system"
+    },
+    {
+     "k": "p",
+     "text": "Whatever your industry, implementation follows the same logic. First the process goes onto paper: where the customer comes from, who receives them, what stages they pass, when and how the money arrives. Then a system is chosen or designed to fit that process — never the other way around. Step three: the most important module launches first (orders in a restaurant, the schedule in a clinic, leads and payments in a learning centre, stock-linked orders in a factory), and the rest are added in stages."
+    },
+    {
+     "k": "p",
+     "text": "In industry CRM projects Innosoft Systems walks exactly this path: we sketch the process together, compare ready-made and custom options, wire everything into one whole with a Telegram bot, payments and telephony, train the team and stay close until the first results land. The closing thought is this: a CRM works only when it is shaped to the industry. Start with the right question — \"how does our process actually work?\" — and the rest is a matter of technique."
+    },
+    {
+     "k": "h2",
+     "text": "Where the investment pays back"
+    },
+    {
+     "k": "p",
+     "text": "The benefit of digitalization isn't abstract 'modernity' — it's measured in concrete working hours and lost orders:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Staff time is freed",
+       "d": "The system handles repetitive tasks (reports, reminders, status updates) itself"
+      },
+      {
+       "t": "Orders stop getting lost",
+       "d": "Every request leaves a trace in the CRM — the 'we forgot' situation ends"
+      },
+      {
+       "t": "The owner sees the picture",
+       "d": "Sales, receivables and staff workload on one dashboard, without waiting for month-end"
+      },
+      {
+       "t": "Scaling gets easier",
+       "d": "The process is written into the system, so a new employee is productive in a day, not a week"
+      },
+      {
+       "t": "Customer experience improves",
+       "d": "Automatic status messages cut the 'when will it be ready?' calls"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "Our first step in digitalization projects is not writing software but putting the process on paper: who passes the order to whom, where waiting occurs, where data gets lost. Often a CRM plus one Telegram bot already closes most of the problem — testing those two is cheap and fast before paying for a big system."
+    },
+    {
+     "k": "h2",
+     "text": "Steps to choose a CRM for your industry"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Put the process on paper",
+       "d": "Customer journey, stages, cash flow"
+      },
+      {
+       "t": "List your industry-specific needs (schedule, couriers, attendance, stock)"
+      },
+      {
+       "t": "Review ready-made industry systems and ask for a live example"
+      },
+      {
+       "t": "Weigh the limits of ready solutions against the benefits of a custom CRM"
+      },
+      {
+       "t": "Check the depth of Telegram bot, Payme/Click and telephony integration"
+      },
+      {
+       "t": "Launch the most important module first and train the team"
+      },
+      {
+       "t": "Measure month-one metrics",
+       "d": "Speed, conversion, losses"
+      },
+      {
+       "t": "Connect the remaining modules in stages and keep improving"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "What affects the price and timeline?"
+    },
+    {
+     "k": "p",
+     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for an industry-specific CRM usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+    },
+    {
+     "k": "h2",
+     "text": "Solutions proven in practice"
+    },
+    {
+     "k": "p",
+     "text": "In digitalization we're against the 'big bang' — we move in small stages that show results quickly:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "CRM (amoCRM, Bitrix24 or a custom solution) — customers and deals in a single base"
+      },
+      {
+       "t": "A Telegram bot — the fastest channel for customer contact and internal processes (requests, reminders)"
+      },
+      {
+       "t": "Dashboards and reports — live metrics for the owner instead of end-of-month Excel"
+      },
+      {
+       "t": "Integrations",
+       "d": "Payment systems, 1C, telephony — data is entered once"
+      },
+      {
+       "t": "Staged rollout",
+       "d": "First automate one painful process, measure the result, then expand"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why work with Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a an industry-specific CRM project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+    },
+    {
+     "k": "h2",
+     "text": "What to expect from the partnership"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A clear specification tailored to your business"
+      },
+      {
+       "t": "A fast, secure and mobile-friendly solution"
+      },
+      {
+       "t": "An SEO-optimized structure for high Google rankings"
+      },
+      {
+       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+      },
+      {
+       "t": "Maintenance and growth after launch"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "industry CRM"
+    },
+    {
+     "k": "h2",
+     "text": "Questions & answers"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Can a universal CRM be adapted to an industry?",
+       "a": "Partially, but deep industry processes — appointment schedules, courier modules, attendance — are either missing from universal systems or need costly customisation. An industry or custom solution is usually more effective."
+      },
+      {
+       "q": "What is the most important feature in a restaurant CRM?",
+       "a": "Orders from every channel landing on one screen, links to the kitchen and couriers, and a repeat-guest database. The classic sales funnel is secondary here."
+      },
+      {
+       "q": "How does a clinic CRM increase revenue?",
+       "a": "Automatic reminders cut no-shows, empty schedule slots get filled, and course and annual check-up recalls bring patients back — all of which converts directly into revenue."
+      },
+      {
+       "q": "Should a learning centre pick a ready-made or custom system?",
+       "a": "With standard processes you can start fast on a ready-made service. With several branches, a special payment flow or deep Telegram integration, a custom build is more comfortable long term."
+      },
+      {
+       "q": "What does connecting a CRM to a Telegram bot deliver?",
+       "a": "The customer orders, books and pays without leaving Telegram, and every enquiry lands in the client card automatically. In the Uzbek market this means plugging in the largest lead channel."
+      },
+      {
+       "q": "How long will the project take?",
+       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Wrapping up"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on an industry-specific CRM, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, an industry-specific CRM becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "CRM",
+    "industry CRM",
+    "choosing a CRM",
+    "CRM for restaurants",
+    "CRM for clinics"
+   ]
+  }
+ }
+}

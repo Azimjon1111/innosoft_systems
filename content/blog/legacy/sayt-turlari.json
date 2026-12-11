@@ -1,0 +1,797 @@
+{
+ "slug": "sayt-turlari",
+ "slugs": {
+  "uz": "sayt-turlari",
+  "ru": "vidy-saytov",
+  "en": "types-of-websites"
+ },
+ "date": "2026-06-20",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "websites",
+ "services": [
+  "vizitka-saytlar",
+  "lending-saytlar",
+  "korporativ-saytlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Sayt turlari: biznesingizga qaysi biri mos? To'liq qo'llanma",
+   "excerpt": "Sayt turlari nimalar? Vizitka sayt, landing, korporativ sayt, internet do'kon va portal — farqlari, narxlari va qaysi biznesga qaysi biri mosligini tushuntiramiz.",
+   "metaTitle": "Sayt turlari: biznesingizga qaysi biri mos? To'liq qo'llanma",
+   "metaDescription": "Sayt turlari nimalar? Vizitka sayt, landing, korporativ sayt, internet do'kon va portal — farqlari, narxlari va qaysi biznesga qaysi biri mosligini…",
+   "category": "Veb-saytlar",
+   "coverAlt": "sayt turlari — Sayt turlari: biznesingizga qaysi biri mos? To'liq qo'llanma",
+   "lead": "\"Menga sayt kerak\" degan qaror qabul qilingach, birinchi savol tug'iladi: qanday sayt? Vizitka sayt, landing, korporativ sayt, internet do'kon — bu atamalar chalkash tuyulishi mumkin, lekin ular orasidagi farq narxga, muddatga va eng muhimi, natijaga bevosita ta'sir qiladi. Ushbu maqolada har bir sayt turini sodda tilda tushuntiramiz va qaysi biznes uchun qaysi tur eng to'g'ri tanlov ekanini ko'rsatamiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Tajribamizda veb-sayt bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Vizitka sayt — eng tez va arzon boshlanish"
+    },
+    {
+     "k": "p",
+     "text": "Vizitka sayt — 3-7 sahifadan iborat ixcham sayt: bosh sahifa, xizmatlar, biz haqimizda va aloqa. U kompaniyangizning rasmiy onlayn manzili vazifasini bajaradi. Mijoz sizni Google'da qidirsa, professional sayt chiqishi ishonchni keskin oshiradi. Kichik biznes, mutaxassislar (advokat, shifokor) va yangi kompaniyalar uchun eng to'g'ri boshlanish — 3-7 kunda tayyor bo'ladi va eng hamyonbop narxga ega."
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Yangi saytni topshirishdan oldin biz uni PageSpeed Insights'da mobil rejimda o'lchaymiz va Google Search Console'ga ulaymiz. Bu ikki bepul vosita keyin marketing byudjetini qayerga yo'naltirishni ko'rsatib turadi — ularsiz sayt 'qorong'i xonada' ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Landing sahifa — reklama uchun sotuv quroli"
+    },
+    {
+     "k": "p",
+     "text": "Landing — bitta maqsadga (ariza, qo'ng'iroq, sotuv) yo'naltirilgan bir sahifali sayt. U Instagram, Telegram va Google reklamasidan kelgan trafikni mijozga aylantirish uchun yaratiladi. Agar aniq bir mahsulot yoki xizmatni faol reklama qilmoqchi bo'lsangiz, landing eng yuqori konversiyani beradi. Vizitka saytdan farqi: landing ma'lumot bermaydi, u sotadi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Landing sahifa — reklama uchun sotuv quroli — Sayt turlari: biznesingizga qaysi biri mos? To'liq qo'llanma"
+    },
+    {
+     "k": "h2",
+     "text": "Korporativ sayt — o'sayotgan kompaniya uchun platforma"
+    },
+    {
+     "k": "p",
+     "text": "Korporativ sayt — ko'p sahifali jiddiy platforma: xizmatlar katalogi, portfolio, yangiliklar, vakansiyalar va ko'p tillilik. U o'rta va yirik biznes, bir nechta yo'nalishda ishlaydigan kompaniyalar uchun mo'ljallangan. Korporativ sayt SEO uchun eng katta imkoniyatni beradi: har bir xizmat alohida sahifada targ'ib qilinadi va Google'dan barqaror trafik yig'adi."
+    },
+    {
+     "k": "links",
+     "h": "Loyihangizni bugun boshlaymizmi?",
+     "items": [
+      {
+       "label": "Bepul konsultatsiya olish",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Internet do'kon va veb-platformalar"
+    },
+    {
+     "k": "p",
+     "text": "Internet do'kon — mahsulot katalogi, savat va onlayn to'lov (Payme, Click) bilan to'liq savdo tizimi. Tovar sotadigan har qanday biznes uchun bu 24/7 ishlaydigan filial demakdir. Undan ham murakkab loyihalar — bron qilish tizimlari, marketpleyslari, SaaS platformalar alohida ishlab chiqishni talab qiladi. Bunday loyihalarda to'g'ri texnik poydevor keyingi yillardagi o'sishni belgilaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Tadbirkor uchun amaliy foyda"
+    },
+    {
+     "k": "p",
+     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Reklama samarasi oshadi",
+       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
+      },
+      {
+       "t": "Organik trafik jamg'ariladi",
+       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
+      },
+      {
+       "t": "Ishonch signali",
+       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
+      },
+      {
+       "t": "24/7 ma'lumot berish",
+       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
+      },
+      {
+       "t": "O'lchash imkoniyati",
+       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Qaysi saytni tanlash: 4 qadam"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Maqsadni aniqlang",
+       "d": "Ishonch (vizitka), sotuv (landing), brend (korporativ) yoki savdo (do'kon)"
+      },
+      {
+       "t": "Byudjet va muddatni belgilang — vizitka eng arzon, platforma eng qimmat"
+      },
+      {
+       "t": "Kontentingizni baholang",
+       "d": "Nechta xizmat/mahsulot ko'rsatmoqchisiz?"
+      },
+      {
+       "t": "Kelajakdagi o'sishni hisobga oling — kengaytirish mumkin bo'lgan yechim tanlang"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx qanday shakllanadi: ichki oshxona"
+    },
+    {
+     "k": "p",
+     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. veb-sayt bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik tomondan: nimani tanlaymiz va nega"
+    },
+    {
+     "k": "p",
+     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+      },
+      {
+       "t": "Core Web Vitals nazorati",
+       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+      },
+      {
+       "t": "Rasm optimizatsiyasi",
+       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
+      },
+      {
+       "t": "Xavfsizlik",
+       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems yondashuvi"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. veb-sayt bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Innosoft Systems bilan nima olasiz"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+      },
+      {
+       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+      },
+      {
+       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
+      },
+      {
+       "t": "GA4 + Search Console sozlangan holda topshirish"
+      },
+      {
+       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "sayt turlari nimalar"
+    },
+    {
+     "k": "h2",
+     "text": "Ko'p beriladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Kichik biznes uchun qaysi sayt turi eng mos?",
+       "a": "Ko'p hollarda vizitka sayt — u arzon, tez tayyor bo'ladi va rasmiy onlayn mavjudlikni ta'minlaydi. Reklama qilmoqchi bo'lsangiz, landing qo'shing."
+      },
+      {
+       "q": "Vizitka saytni keyin internet do'konga aylantirsa bo'ladimi?",
+       "a": "Ha, to'g'ri texnologiyada qurilgan vizitka saytga katalog, savat va to'lov funksiyalari bosqichma-bosqich qo'shiladi."
+      },
+      {
+       "q": "Sayt turiga qarab narx qancha farq qiladi?",
+       "a": "Vizitka sayt eng hamyonbop, landing o'rtacha, korporativ sayt va internet do'kon funksiyalar hajmiga qarab qimmatroq. Aniq narxni bepul konsultatsiyada hisoblab beramiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Yakuniy fikrlar"
+    },
+    {
+     "k": "p",
+     "text": "Tajribamizda veb-sayt bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
+    },
+    {
+     "k": "p",
+     "text": "Yuqoridagi bosqichlar veb-sayt bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+    },
+    {
+     "k": "p",
+     "text": "Xavfsizlik haqida ikki og'iz: veb-sayt ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+    },
+    {
+     "k": "p",
+     "text": "Analitikasiz loyiha — mildan mahrum kema. veb-sayt ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
+    },
+    {
+     "k": "p",
+     "text": "Ishga tushirish — marra emas, start chizig'i. veb-sayt dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+    },
+    {
+     "k": "p",
+     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular veb-sayt masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+    }
+   ],
+   "keywords": [
+    "sayt turlari",
+    "sayt turlari nimalar",
+    "qanday sayt ochish kerak",
+    "vizitka sayt",
+    "sayt tanlash"
+   ]
+  },
+  "ru": {
+   "title": "Виды сайтов: какой подходит вашему бизнесу? Полное руководство",
+   "excerpt": "Какие бывают виды сайтов? Сайт-визитка, лендинг, корпоративный сайт, интернет-магазин и портал — отличия, цены и что подходит вашему бизнесу.",
+   "metaTitle": "Виды сайтов: какой подходит вашему бизнесу? Полное руководство",
+   "metaDescription": "Какие бывают виды сайтов? Сайт-визитка, лендинг, корпоративный сайт, интернет-магазин и портал — отличия, цены и что подходит вашему бизнесу.",
+   "category": "Веб-сайты",
+   "coverAlt": "виды сайтов — Виды сайтов: какой подходит вашему бизнесу? Полное руководство",
+   "lead": "Как только принято решение «мне нужен сайт», возникает первый вопрос: какой именно? Сайт-визитка, лендинг, корпоративный сайт, интернет-магазин — эти термины могут запутать, но разница между ними напрямую влияет на цену, сроки и, главное, результат. В этой статье простым языком объясняем каждый тип сайта и показываем, какой тип — правильный выбор для какого бизнеса.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «веб-сайт», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+    },
+    {
+     "k": "h2",
+     "text": "Сайт-визитка — самый быстрый и доступный старт"
+    },
+    {
+     "k": "p",
+     "text": "Сайт-визитка — компактный сайт из 3-7 страниц: главная, услуги, о нас и контакты. Он выполняет роль официального онлайн-адреса компании. Когда клиент ищет вас в Google, профессиональный сайт резко повышает доверие. Для малого бизнеса, специалистов (адвокат, врач) и новых компаний это самый правильный старт — готов за 3-7 дней и имеет самую доступную цену."
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Перед сдачей нового сайта мы замеряем его в PageSpeed Insights в мобильном режиме и подключаем к Google Search Console. Эти два бесплатных инструмента потом показывают, куда направлять маркетинговый бюджет — без них сайт работает «в тёмной комнате»."
+    },
+    {
+     "k": "h2",
+     "text": "Лендинг — инструмент продаж для рекламы"
+    },
+    {
+     "k": "p",
+     "text": "Лендинг — одностраничный сайт, нацеленный на одно действие (заявка, звонок, продажа). Он создаётся, чтобы превращать трафик из рекламы в Instagram, Telegram и Google в клиентов. Если вы активно рекламируете конкретный товар или услугу, лендинг даёт самую высокую конверсию. Отличие от визитки: лендинг не информирует — он продаёт."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Лендинг — инструмент продаж для рекламы — Виды сайтов: какой подходит вашему бизнесу? Полное руководство"
+    },
+    {
+     "k": "h2",
+     "text": "Корпоративный сайт — платформа для растущей компании"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт — серьёзная многостраничная платформа: каталог услуг, портфолио, новости, вакансии и мультиязычность. Он предназначен для среднего и крупного бизнеса, компаний с несколькими направлениями. Корпоративный сайт даёт наибольшие возможности для SEO: каждая услуга продвигается на отдельной странице и собирает стабильный трафик из Google."
+    },
+    {
+     "k": "links",
+     "h": "Начнём ваш проект сегодня?",
+     "items": [
+      {
+       "label": "Получить бесплатную консультацию",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Интернет-магазин и веб-платформы"
+    },
+    {
+     "k": "p",
+     "text": "Интернет-магазин — полноценная торговая система с каталогом товаров, корзиной и онлайн-оплатой (Payme, Click). Для любого бизнеса, продающего товары, это филиал, работающий 24/7. Ещё более сложные проекты — системы бронирования, маркетплейсы, SaaS-платформы — требуют индивидуальной разработки. В таких проектах правильный технический фундамент определяет рост на годы вперёд."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза для предпринимателя"
+    },
+    {
+     "k": "p",
+     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Растёт отдача рекламы",
+       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+      },
+      {
+       "t": "Накапливается органический трафик",
+       "d": "Каждый клиент из Google приходит без платы за рекламу"
+      },
+      {
+       "t": "Сигнал доверия",
+       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+      },
+      {
+       "t": "Информация 24/7",
+       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+      },
+      {
+       "t": "Измеримость",
+       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Как выбрать тип сайта: 4 шага"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Определите цель",
+       "d": "Доверие (визитка), продажи (лендинг), бренд (корпоративный) или торговля (магазин)"
+      },
+      {
+       "t": "Определите бюджет и сроки — визитка самая доступная, платформа самая дорогая"
+      },
+      {
+       "t": "Оцените контент",
+       "d": "Сколько услуг/товаров хотите показать?"
+      },
+      {
+       "t": "Учитывайте будущий рост — выбирайте расширяемое решение"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Из чего складывается цена: внутренняя кухня"
+    },
+    {
+     "k": "p",
+     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «веб-сайт» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
+    },
+    {
+     "k": "h2",
+     "text": "Техническая сторона: что выбираем и почему"
+    },
+    {
+     "k": "p",
+     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
+      },
+      {
+       "t": "Контроль Core Web Vitals",
+       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
+      },
+      {
+       "t": "Оптимизация изображений",
+       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "С первого дня измеряется, какая страница приводит клиентов"
+      },
+      {
+       "t": "Безопасность",
+       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Подход Innosoft Systems"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «веб-сайт» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Что вы получаете с Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Бесплатный первичный анализ и построчная смета"
+      },
+      {
+       "t": "Решение на современных, документированных технологиях"
+      },
+      {
+       "t": "Payme, Click, CRM и другие нужные интеграции"
+      },
+      {
+       "t": "Сдача проекта с настроенными GA4 и Search Console"
+      },
+      {
+       "t": "Гарантия по договору и постоянная связь"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "типы сайтов"
+    },
+    {
+     "k": "h2",
+     "text": "Популярные вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Какой тип сайта лучше для малого бизнеса?",
+       "a": "В большинстве случаев сайт-визитка — он доступен, быстро готов и обеспечивает официальное онлайн-присутствие. Планируете рекламу — добавьте лендинг."
+      },
+      {
+       "q": "Можно ли потом превратить визитку в интернет-магазин?",
+       "a": "Да, к визитке, построенной на правильной технологии, поэтапно добавляются каталог, корзина и оплата."
+      },
+      {
+       "q": "Насколько отличается цена в зависимости от типа сайта?",
+       "a": "Визитка самая доступная, лендинг — средний уровень, корпоративный сайт и магазин дороже в зависимости от объёма функций. Точную цену рассчитаем на бесплатной консультации."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Итоги"
+    },
+    {
+     "k": "p",
+     "text": "По нашему опыту, лучших результатов в «веб-сайт» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
+    },
+    {
+     "k": "p",
+     "text": "Шаги выше показывают реальный порядок работы по теме «веб-сайт» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+    },
+    {
+     "k": "p",
+     "text": "Два слова о безопасности: после запуска «веб-сайт» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
+    },
+    {
+     "k": "p",
+     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «веб-сайт» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
+    },
+    {
+     "k": "p",
+     "text": "Запуск — не финиш, а стартовая линия. После «веб-сайт» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
+    },
+    {
+     "k": "p",
+     "text": "Выделите время на анализ конкурентов: как они решили вопрос «веб-сайт», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
+    }
+   ],
+   "keywords": [
+    "виды сайтов",
+    "типы сайтов",
+    "какой сайт выбрать",
+    "сайт визитка",
+    "какой сайт нужен бизнесу"
+   ]
+  },
+  "en": {
+   "title": "Types of websites: which one fits your business? A full guide",
+   "excerpt": "What types of websites exist? Business card sites, landing pages, corporate sites, online stores and portals — differences, prices and which fits your business.",
+   "metaTitle": "Types of websites: which one fits your business? A full guide",
+   "metaDescription": "What types of websites exist? Business card sites, landing pages, corporate sites, online stores and portals — differences, prices and which fits your business.",
+   "category": "Websites",
+   "coverAlt": "types of websites — Types of websites: which one fits your business? A full guide",
+   "lead": "Once you've decided \"I need a website,\" the first question appears: which kind? Business card site, landing page, corporate site, online store — these terms can be confusing, but the differences directly affect price, timeline and, most importantly, results. In this article we explain each website type in simple terms and show which type is the right choice for which business.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "In our experience, the biggest problem of clients who come to us about a website is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+    },
+    {
+     "k": "h2",
+     "text": "Business card website — the fastest, most affordable start"
+    },
+    {
+     "k": "p",
+     "text": "A business card website is a compact 3-7 page site: home, services, about and contact. It serves as your company's official online address. When a customer googles you, a professional site sharply raises trust. For small businesses, professionals (lawyers, doctors) and new companies it's the right start — ready in 3-7 days at the most affordable price."
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "Before handing over a new site we measure it in PageSpeed Insights in mobile mode and connect it to Google Search Console. These two free tools later show where to point the marketing budget — without them the site runs 'in a dark room'."
+    },
+    {
+     "k": "h2",
+     "text": "Landing page — a sales tool for advertising"
+    },
+    {
+     "k": "p",
+     "text": "A landing page is a one-page site aimed at a single action (lead, call, sale). It's built to turn traffic from Instagram, Telegram and Google ads into customers. If you actively advertise a specific product or service, a landing page delivers the highest conversion. Unlike a business card site, a landing page doesn't inform — it sells."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Landing page — a sales tool for advertising — Types of websites: which one fits your business? A full guide"
+    },
+    {
+     "k": "h2",
+     "text": "Corporate website — a platform for a growing company"
+    },
+    {
+     "k": "p",
+     "text": "A corporate website is a serious multi-page platform: a service catalog, portfolio, news, careers and multilingual content. It's meant for medium and large businesses and companies with several directions. A corporate site offers the biggest SEO opportunity: each service is promoted on its own page and gathers steady Google traffic."
+    },
+    {
+     "k": "links",
+     "h": "Shall we start your project today?",
+     "items": [
+      {
+       "label": "Get a free consultation",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Online stores and web platforms"
+    },
+    {
+     "k": "p",
+     "text": "An online store is a complete commerce system with a product catalog, cart and online payment (Payme, Click). For any business selling goods, it's a branch that works 24/7. Even more complex projects — booking systems, marketplaces, SaaS platforms — require custom development. In such projects, the right technical foundation determines growth for years ahead."
+    },
+    {
+     "k": "h2",
+     "text": "The practical payoff for a business owner"
+    },
+    {
+     "k": "p",
+     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ad efficiency grows",
+       "d": "The same ad budget turns into more leads on a fast, reliable site"
+      },
+      {
+       "t": "Organic traffic compounds",
+       "d": "Every customer from Google arrives without an ad fee"
+      },
+      {
+       "t": "A trust signal",
+       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
+      },
+      {
+       "t": "Information 24/7",
+       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
+      },
+      {
+       "t": "Measurability",
+       "d": "GA4 and Search Console show exactly which channel brings customers"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "How to choose a website type: 4 steps"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Define the goal",
+       "d": "Trust (business card), sales (landing), brand (corporate) or commerce (store)"
+      },
+      {
+       "t": "Set budget and timeline — a business card site is cheapest, a platform the most expensive"
+      },
+      {
+       "t": "Assess your content",
+       "d": "How many services/products will you show?"
+      },
+      {
+       "t": "Account for future growth — choose an expandable solution"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How the price is formed: behind the scenes"
+    },
+    {
+     "k": "p",
+     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for a website asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
+    },
+    {
+     "k": "h2",
+     "text": "The technical side: what we choose and why"
+    },
+    {
+     "k": "p",
+     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+      },
+      {
+       "t": "Core Web Vitals control",
+       "d": "LCP under 2.5 seconds is written into the project spec"
+      },
+      {
+       "t": "Image optimization",
+       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "From day one you measure which page brings customers"
+      },
+      {
+       "t": "Security",
+       "d": "SSL, regular backups and updates are part of maintenance"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The Innosoft Systems approach"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For a website, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "What you get with Innosoft Systems"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A free initial analysis and a line-by-line estimate"
+      },
+      {
+       "t": "A solution built on modern, well-documented technology"
+      },
+      {
+       "t": "Payme, Click, CRM and other needed integrations"
+      },
+      {
+       "t": "Delivery with GA4 and Search Console configured"
+      },
+      {
+       "t": "A contract guarantee and constant communication"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "website types"
+    },
+    {
+     "k": "h2",
+     "text": "Common questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Which website type is best for a small business?",
+       "a": "In most cases a business card website — it's affordable, ready quickly and provides an official online presence. Planning ads? Add a landing page."
+      },
+      {
+       "q": "Can a business card site later become an online store?",
+       "a": "Yes, a catalog, cart and payments can be added step by step to a site built on the right technology."
+      },
+      {
+       "q": "How much does price differ by website type?",
+       "a": "A business card site is the most affordable, a landing page mid-range, while corporate sites and stores cost more depending on feature scope. We'll calculate an exact price at a free consultation."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Final thoughts"
+    },
+    {
+     "k": "p",
+     "text": "In our experience, the best results with a website go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
+    },
+    {
+     "k": "p",
+     "text": "The steps above show the real working order for a website — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+    }
+   ],
+   "keywords": [
+    "types of websites",
+    "website types",
+    "which website to choose",
+    "business card website"
+   ]
+  }
+ }
+}

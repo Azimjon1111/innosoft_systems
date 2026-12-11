@@ -1,4 +1,9 @@
 export const SITE_URL = "https://innosoft-systems.uz";
+
+/** Lokal yo'lni to'liq URL'ga aylantiradi; tashqi (http...) manzilga tegmaydi */
+export function absUrl(src: string): string {
+  return /^https?:\/\//.test(src) ? src : `${SITE_URL}${src}`;
+}
 export const API_URL = "https://admin.innosoft-systems.uz";
 
 /** Default OG banner — o'z rasmi yo'q sahifalar uchun (1200×630) */

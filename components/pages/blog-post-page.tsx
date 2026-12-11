@@ -9,14 +9,21 @@ import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
 import { JsonLd } from "@/components/seo/json-ld";
-import { BLOG_POSTS } from "@/content/blog";
+import { FaqAccordion } from "@/components/sections/faq-accordion";
+import { getRelatedPosts, postSlug } from "@/content/blog";
 import type { BlogPost } from "@/content/blog";
-import { blogPath, blogPostPath } from "@/lib/routes";
-import { CONTACT, SITE_URL } from "@/lib/constants";
+import { blogPath, blogPostPath, servicePath, serviceRoutes } from "@/lib/routes";
+import { CONTACT, SITE_URL, absUrl } from "@/lib/constants";
 import { formatBlogDate } from "@/lib/date";
 import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
+
+const SERVICES_H: Record<Locale, string> = {
+  uz: "Mavzuga oid xizmatlar",
+  ru: "Услуги по теме",
+  en: "Related services",
+};
 
 const CTA: Record<Locale, { h: string; p: string; call: string; more: string }> = {
   uz: {
@@ -43,8 +50,17 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
   const t = await getTranslations({ locale, namespace: "blog" });
   const c = post.content[locale];
   const cta = CTA[locale];
-  const url = `${SITE_URL}${blogPostPath(locale, post.slug)}`;
-  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const tNav = await getTranslations({ locale, namespace: "nav" });
+  const url = `${SITE_URL}${blogPostPath(locale, postSlug(post, locale))}`;
+  const related = getRelatedPosts(post, 4);
+  const services = (post.services ?? []).filter((key) => key in serviceRoutes);
+  const faq = c.blocks.flatMap((block) => (block.k === "faq" ? block.items : []));
+  // Til almashtirgich to'g'ri (tarjima qilingan) slug'ga olib borsin
+  const alternates = {
+    uz: blogPostPath("uz", postSlug(post, "uz")),
+    ru: blogPostPath("ru", postSlug(post, "ru")),
+    en: blogPostPath("en", postSlug(post, "en")),
+  };
 
   const schema = [
     {
@@ -53,7 +69,7 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
       "@id": `${url}#article`,
       headline: c.title,
       description: c.excerpt,
-      image: `${SITE_URL}${post.cover}`,
+      image: absUrl(post.cover),
       datePublished: post.date,
       dateModified: post.date,
       inLanguage: locale,
@@ -83,12 +99,25 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
         { "@type": "ListItem", position: 3, name: c.title, item: url },
       ],
     },
+    ...(faq.length > 0
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faq.map((item) => ({
+              "@type": "Question",
+              name: item.q,
+              acceptedAnswer: { "@type": "Answer", text: item.a },
+            })),
+          },
+        ]
+      : []),
   ];
 
   return (
     <>
       <JsonLd data={schema} />
-      <SiteHeader locale={locale} />
+      <SiteHeader locale={locale} alternates={alternates} />
       <main id="main">
         {/* ── Hero ── */}
         <Section density="mid" labelledBy="post-title">
@@ -167,20 +196,57 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                 }
 
                 if (block.k === "list") {
+                  const ListTag = block.ordered ? "ol" : "ul";
                   return (
                     <Reveal key={i} className="mt-8">
-                      <ul className="space-y-5">
-                        {block.items.map((item) => (
-                          <li key={item.t} className="border-l-2 border-line-brand pl-5">
-                            <p className="text-[17px] font-medium leading-snug">{item.t}</p>
-                            {item.d && (
-                              <p className="mt-2 text-[16px] leading-relaxed text-secondary">
-                                {item.d}
-                              </p>
+                      <ListTag className="space-y-5">
+                        {block.items.map((item, n) => (
+                          <li
+                            key={`${n}-${item.t}`}
+                            className={
+                              block.ordered ? "flex gap-4" : "border-l-2 border-line-brand pl-5"
+                            }
+                          >
+                            {block.ordered && (
+                              <span
+                                className="grad-text shrink-0 text-[17px] font-semibold tabular-nums leading-snug"
+                                aria-hidden
+                              >
+                                {String(n + 1).padStart(2, "0")}
+                              </span>
                             )}
+                            <div>
+                              <p className="text-[17px] font-medium leading-snug">{item.t}</p>
+                              {item.d && (
+                                <p className="mt-2 text-[16px] leading-relaxed text-secondary">
+                                  {item.d}
+                                </p>
+                              )}
+                            </div>
                           </li>
                         ))}
-                      </ul>
+                      </ListTag>
+                    </Reveal>
+                  );
+                }
+
+                if (block.k === "note") {
+                  return (
+                    <Reveal key={i} className="mt-10">
+                      <aside className="border border-line border-l-2 border-l-line-brand bg-surface p-6 md:p-7">
+                        <p className="text-[13px] font-medium uppercase tracking-[0.14em] text-accent">
+                          {block.label}
+                        </p>
+                        <p className="mt-3 text-[17px] leading-relaxed">{block.text}</p>
+                      </aside>
+                    </Reveal>
+                  );
+                }
+
+                if (block.k === "faq") {
+                  return (
+                    <Reveal key={i} className="mt-8">
+                      <FaqAccordion items={block.items} />
                     </Reveal>
                   );
                 }
@@ -259,6 +325,30 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                 );
               })}
 
+              {/* ── Mavzuga oid xizmatlar ── */}
+              {services.length > 0 && (
+                <Reveal className="mt-14">
+                  <div className="border border-line bg-surface p-6">
+                    <p className="text-[13px] font-medium uppercase tracking-[0.14em] text-accent">
+                      {SERVICES_H[locale]}
+                    </p>
+                    <ul className="mt-4 flex flex-wrap gap-3">
+                      {services.map((key) => (
+                        <li key={key}>
+                          <Link
+                            href={servicePath(locale, key)}
+                            className="inline-flex items-center gap-2 border border-line-strong px-4 py-2.5 text-[14px] font-medium transition-colors hover:border-line-brand hover:text-accent"
+                          >
+                            {tNav(`svc.${key}.title`)}
+                            <ArrowUpRight className="size-3.5 text-tertiary" aria-hidden />
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              )}
+
               {/* ── CTA ── */}
               <Reveal className="mt-16 border border-line bg-surface p-8 md:p-10">
                 <h2 className="text-2xl font-semibold tracking-[-0.02em] md:text-[28px]">
@@ -287,7 +377,7 @@ export async function BlogPostPage({ locale, post }: { locale: Locale; post: Blo
                     {related.map((item) => (
                       <Link
                         key={item.slug}
-                        href={blogPostPath(locale, item.slug)}
+                        href={blogPostPath(locale, postSlug(item, locale))}
                         className="group flex items-start justify-between gap-4 border border-line bg-surface px-6 py-5 transition-colors hover:border-line-brand"
                       >
                         <span className="text-[15px] font-medium leading-snug">

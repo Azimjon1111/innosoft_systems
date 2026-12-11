@@ -1,0 +1,1096 @@
+{
+ "slug": "sayt-yaratishda-xatolar",
+ "slugs": {
+  "uz": "sayt-yaratishda-xatolar",
+  "ru": "oshibki-pri-sozdanii-sajta",
+  "en": "website-mistakes-to-avoid"
+ },
+ "date": "2026-07-03",
+ "readingMinutes": 12,
+ "cover": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "websites",
+ "services": [
+  "korporativ-saytlar",
+  "lending-saytlar",
+  "seo-xizmatlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Sayt yaratishda eng ko'p uchraydigan 20 ta xato va ularni oldini olish",
+   "excerpt": "Sayt qurishda tadbirkorlar yo'l qo'yadigan 20 ta xato: strategiya, dizayn, kontent, texnik va SEO xatolari. Har biriga amaliy yechim va tekshiruv ro'yxati.",
+   "metaTitle": "Sayt yaratishda eng ko'p uchraydigan 20 ta xato va ularni oldini olish",
+   "metaDescription": "Sayt qurishda tadbirkorlar yo'l qo'yadigan 20 ta xato: strategiya, dizayn, kontent, texnik va SEO xatolari. Har biriga amaliy yechim va tekshiruv ro'yxati.",
+   "category": "Veb-saytlar",
+   "coverAlt": "sayt yaratish — Sayt yaratishda eng ko'p uchraydigan 20 ta xato va ularni oldini olish",
+   "lead": "Sayt qurish bo'yicha yuzlab loyihani ko'rgan jamoa sifatida aytamiz: muvaffaqiyatsiz saytlarning deyarli barchasi bir xil xatolar tufayli yiqiladi. Qizig'i shundaki, bu xatolar texnologiya bilan emas, ko'proq qarorlar bilan bog'liq: maqsadsiz boshlash, noto'g'ri pudratchi tanlash, mobil foydalanuvchini unutish, analitikasiz ishga tushirish. Har bir xato pul yo'qotish demakdir — yo qayta qurishga, yo yo'qotilgan mijozlarga. Ushbu maqolada yigirmata eng ko'p uchraydigan xatoni olti guruhga bo'lib, har biri qanday zarar keltirishini va uni qanday oldini olishni ko'rsatamiz. Bu ro'yxat sizga yuz bergan xatolarni emas, oldini olsa bo'ladigan xatolarni ko'rsatadi.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. sayt yaratish masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Strategiya xatolari: maqsadsiz sayt (1–2-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi xato — \"hammada bor, bizda ham bo'lsin\" deb sayt qurish. Maqsadsiz sayt hech qanday vazifani yaxshi bajarmaydi: u ariza ham yig'maydi, ishonch ham qurmaydi, shunchaki mavjud bo'lib turadi. Ishni boshlashdan oldin bitta savolga aniq javob bering: sayt ochilgach olti oydan keyin qanday natijani muvaffaqiyat deb hisoblaysiz? Oyiga shuncha ariza, tenderda ishtirok, kadrlar oqimi — o'lchanadigan maqsad butun loyihani yo'naltiradi."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi xato — auditoriyani aniqlamaslik. \"Saytimiz hamma uchun\" degani \"hech kim uchun\" degani. Yosh onalarga mo'ljallangan mahsulot sayti bilan zavod ta'minotchilariga mo'ljallangan sayt butunlay boshqacha tilda gapirishi, boshqacha ko'rinishi kerak. Auditoriya aniq bo'lmasa, dizayner taxminga tayanadi, kopirayter umumiy gaplar yozadi, natijada sayt hech kimga tegmaydi. Yechim oddiy: asosiy mijoz portretini bir sahifada yozib chiqing va uni pudratchiga topshiriqning birinchi varag'i qiling. Portretda yosh va shahar bilan cheklanmang: mijoz qanday muammo bilan keladi, nimadan qo'rqadi, qarorni kim bilan maslahatlashib qabul qiladi — mana shu javoblar saytning tili va tuzilishini belgilaydi."
+    },
+    {
+     "k": "quote",
+     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+    },
+    {
+     "k": "h2",
+     "text": "Strategiya xatolari: raqobat va reja (3–4-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "Uchinchi xato — raqobatchilarni o'rganmaslik. Sizning mijozingiz saytingizni bo'shliqda emas, raqobatchilar saytlari bilan yonma-yon ko'radi. Ularning takliflari, narx berish usuli, kuchli sahifalari — bularni bilmasdan turib bozorda ajralib turadigan sayt qurib bo'lmaydi. Loyihadan oldin kamida beshta raqobatchi saytini ochib, nimasi yaxshi-yu nimasi yomonligini jadvalga tushiring: bu bir kunlik ish keyin katta ustunlik beradi."
+    },
+    {
+     "k": "p",
+     "text": "To'rtinchi xato — hamma narsani birdaniga qilishga urinish. Katta rejalar bilan boshlangan loyiha ko'pincha oylab cho'zilib, umuman tugamaydi: buyurtmachi charchaydi, byudjet tugaydi, jamoa motivatsiyani yo'qotadi. Professional yondashuv — MVP tamoyili: avval eng zarur sahifalar va funksiyalar bilan ishga tushiring, qolganini bosqichma-bosqich qo'shing. Ishlab turgan kichik sayt mukammal, lekin tugallanmagan loyihadan yuz baravar foydali. Birinchi bosqichga nima kirishini aniqlashning oson usuli bor: har bir funksiya uchun \"busiz ishga tushira olamizmi?\" deb so'rang — javob \"ha\" bo'lsa, u ikkinchi bosqichga o'tadi."
+    },
+    {
+     "k": "h2",
+     "text": "Dizayn xatolari: ortiqchalik va tartibsizlik (5–7-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "Beshinchi xato — sahifani ortiqcha elementlar bilan to'ldirish: aylanuvchi bannerlar, o'ynab turgan animatsiyalar, o'nta rang, beshta shrift. Buyurtmachiga \"boy\" ko'ringan dizayn mijozni charchatadi: ko'z nimaga qarashni bilmaydi, asosiy taklif shovqin ichida yo'qoladi. Yaxshi dizayn — e'tiborni boshqarish san'ati: bitta sahifa, bitta asosiy fikr, bitta aniq harakat. Oltinchi xato — vizual ierarxiyaning yo'qligi: sarlavha, matn va tugmalar bir xil og'irlikda bo'lsa, foydalanuvchi nimadan boshlashni tushunmaydi."
+    },
+    {
+     "k": "p",
+     "text": "Yettinchi xato — \"menga yoqadi\" tamoyili bilan dizayn qabul qilish. Sayt rahbarning didiga emas, mijozning odatiga mos bo'lishi kerak. Direktor qora fonni yaxshi ko'rishi mumkin, lekin auditoriya qirq beshdan oshgan bo'lsa, kichik oq matn qora fonda ularni shunchaki haydab yuboradi. Dizaynni his-tuyg'u bilan emas, maqsadli auditoriya va konversiya ma'lumotlari bilan baholang — bu bahslarni ham qisqartiradi."
+    },
+    {
+     "k": "links",
+     "h": "Savollaringiz bormi?",
+     "items": [
+      {
+       "label": "Bog'lanish",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Mobil versiya: eng qimmat e'tiborsizlik (8-xato)"
+    },
+    {
+     "k": "p",
+     "text": "Sakkizinchi xato alohida bo'limga loyiq, chunki u eng ko'p pul yo'qotadi: mobil versiyaga e'tibor bermaslik. O'zbekistonda saytlarga tashriflarning katta qismi telefon orqali amalga oshadi — ko'p sohalarda to'rtdan uch qismi. Shunga qaramay, ko'p saytlar hali ham kompyuterda loyihalanadi va telefonda \"qanday bo'lsa shunday\" ochiladi: mayda tugmalar, yon tomonga chiqib ketgan jadvallar, bosib bo'lmaydigan telefon raqami. Har bir bunday nuqson — ketgan mijoz."
+    },
+    {
+     "k": "p",
+     "text": "To'g'ri yondashuv — mobile-first: dizayn avval telefon ekrani uchun chiziladi, keyin katta ekranga kengaytiriladi. Tekshirish ham oson: saytingizni o'z telefoningizda oching va mijoz qiladigan yo'lni bosib chiqing — xizmatni toping, narx so'rang, ariza qoldiring. Qaysi qadamda qiynalsangiz, mijoz ham o'sha yerda qiynaladi, farqi — u qaytib kelmaydi, boshqa saytga ketadi. Google ham mobil versiyani asosiy deb hisoblaydi: indeksatsiya aynan mobil ko'rinish bo'yicha amalga oshadi. Sinovni bir marta emas, har katta yangilanishdan keyin takrorlang: yangi blok qo'shilganda mobil ko'rinish tez-tez buziladi va buni birinchi bo'lib mijozlar sezadi."
+    },
+    {
+     "k": "h2",
+     "text": "Tezlik: sekin sayt — yopiq eshik (9-xato)"
+    },
+    {
+     "k": "p",
+     "text": "To'qqizinchi xato — yuklanish tezligini e'tiborsiz qoldirish. Foydalanuvchi sabri qisqa: sahifa bir necha soniyada ochilmasa, u orqaga qaytadi. Bu shunchaki noqulaylik emas, o'lchanadigan yo'qotish: yuklanish har soniyaga cho'zilgani sari konversiya sezilarli tushib boradi, Google esa sekin saytlarni natijalarda pastga suradi. Ya'ni sekinlik sizga ikki tomondan zarba beradi: kelgan mijozni haydaydi va yangi mijoz kelishiga to'sqinlik qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Sekinlikning odatiy sabablari: siqilmagan katta rasmlar, keraksiz plaginlar uyumi, arzon sifatsiz hosting, keshlashtirishning yo'qligi. Tekshirish bepul va besh daqiqa oladi: saytingizni Google PageSpeed Insights orqali o'tkazing — u aniq ball va aniq tavsiyalar beradi. Yangi sayt buyurtma qilayotganda esa shartnomaga tezlik talabini yozib qo'ying: mobil qurilmada PageSpeed balli kamida qancha bo'lishi kerakligi kelishuvda tursin. Bu bitta jumla keyinchalik katta bahslardan saqlaydi. Tezlik bir martalik yutuq emas: har yangi rasm, video yoki skript saytni og'irlashtirishi mumkin, shuning uchun ko'rsatkichni chorakda bir marta qayta o'lchab turing."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Tezlik: sekin sayt — yopiq eshik (9-xato) — Sayt yaratishda eng ko'p uchraydigan 20 ta xato va ularni oldini olish"
+    },
+    {
+     "k": "h2",
+     "text": "Kontent xatolari: CTA yo'q va quruq matnlar (10–12-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "O'ninchi xato — harakatga chaqiriqning (CTA) yo'qligi. Mijoz sahifani o'qidi, mahsulot yoqdi — endi nima qilsin? Agar sahifada aniq keyingi qadam bo'lmasa — \"Narx so'rang\", \"Konsultatsiyaga yoziling\", \"Katalogni yuklab oling\" — u shunchaki yopib ketadi. Har bir sahifa bitta aniq harakatga yetaklashi shart. O'n birinchi xato — \"biz bozorda yetakchi, dinamik rivojlanayotgan kompaniyamiz\" uslubidagi quruq matnlar: ular hech narsa demaydi, hech kimni ishontirmaydi va barcha raqobatchilarda bir xil."
+    },
+    {
+     "k": "p",
+     "text": "O'n ikkinchi xato — mijoz tilida yozmaslik. Sayt kompaniya haqida emas, mijozning muammosi haqida gapirishi kerak: \"bizda zamonaviy uskunalar bor\" emas, \"buyurtmangizni uch kunda topshiramiz\". Matnni tekshirishning oddiy usuli: har bir jumlada \"biz\" so'zini \"siz\" bilan almashtirib bo'ladimi, ko'ring. Aniq raqamlar, real muddatlar, haqiqiy loyihalar — mana shular ishontiradi; sifatdoshlar emas."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik xatolar: SSL, hosting va zaxira nusxa (13–15-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "O'n uchinchi xato — SSL-sertifikatsiz ishlash. Brauzer bunday saytni \"Xavfsiz emas\" deb belgilaydi — mijoz uchun bu qochish signali, Google uchun esa pastga tushirish sababi. Bugungi kunda SSL majburiy standart, ko'pincha bepul o'rnatiladi, va uning yo'qligi pudratchining beparvoligidan darak beradi. O'n to'rtinchi xato — eng arzon hostingni tanlash: tez-tez uzilishlar, sekin javob, texnik yordam yo'qligi. Hosting oyiga bir chashka kofe narxida tejam beradi, lekin har bir uzilish soatida saytga kirmagan mijozlar pulini olib ketadi."
+    },
+    {
+     "k": "p",
+     "text": "O'n beshinchi xato — zaxira nusxalarning yo'qligi. Server qulashi, xakerlik hujumi yoki oddiy inson xatosi bir kunda yillik mehnatni yo'q qilishi mumkin. Savol \"bo'ladimi\" emas, \"qachon bo'ladi\": muntazam avtomatik backup — bu sug'urta. Saytingiz kimda saqlanayotganini, nusxalar qayerda va qanchalik tez-tez olinayotganini bugun aniqlab qo'ying — muammo yuz berganda kech bo'ladi. Yiliga bir marta tiklashni sinab ham ko'ring: tiklanmaydigan zaxira nusxa aslida yo'q nusxa bilan teng."
+    },
+    {
+     "k": "h2",
+     "text": "Analitikasiz ishga tushirish: ko'zi bog'liq biznes (16-xato)"
+    },
+    {
+     "k": "p",
+     "text": "O'n oltinchi xato shu qadar keng tarqalganki, alohida to'xtalamiz: saytni analitikasiz ishga tushirish. Google Analytics 4 va Search Console o'rnatilmagan sayt — bu ko'rsatkichlarsiz uchayotgan samolyot: qancha odam kirdi, qayerdan keldi, qaysi sahifada ketib qoldi — hech narsa noma'lum. Bu ma'lumotlarsiz reklamaga sarflangan har bir so'm taxminga tikilgan pul bo'ladi. Eng achinarlisi: analitika bepul, o'rnatish bir soat oladi, lekin o'rnatilmagan davr uchun ma'lumotlarni keyin qaytarib bo'lmaydi."
+    },
+    {
+     "k": "p",
+     "text": "O'rnatishning o'zi ham yetarli emas — asosiy voqealarni kuzatishni sozlash kerak: forma yuborilishi, telefon bosishlari, tugma bosishlari. Shundagina siz \"saytga 1000 kishi kirdi\" emas, \"saytdan 25 ta ariza keldi, ularning 18 tasi Google qidiruvidan\" deb gapira olasiz. Search Console esa boshqa savolga javob beradi: Google sizni qaysi so'rovlar bo'yicha ko'rsatyapti va qaysi sahifalar indeksda yo'q. Ikkalasi birga saytning to'liq salomatlik kartasini beradi. Oyiga bir marta o'ttiz daqiqa ajratib, asosiy raqamlarni ko'rib chiqishni odat qiling: trafik, arizalar, eng ko'p o'qilgan sahifalar — shu kichik odat marketing qarorlarini butunlay o'zgartiradi."
+    },
+    {
+     "k": "h2",
+     "text": "SEO xatolari: meta-teglar va struktura (17–18-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "O'n yettinchi xato — meta-teglarni e'tiborsiz qoldirish. Title va description — Google natijalarida ko'rinadigan sarlavha va tavsif, ya'ni saytingizning qidiruv tizimidagi \"vitrina\"si. Ular bo'sh yoki barcha sahifalarda bir xil bo'lsa, Google saytni nima haqida ekanini tushunmaydi, foydalanuvchi esa bosishga sabab topmaydi. Har bir sahifa o'z noyob title'iga ega bo'lishi — bu SEO'ning alifbosi, lekin saytlarning yarmida shu alifbo buzilgan."
+    },
+    {
+     "k": "p",
+     "text": "O'n sakkizinchi xato — mantiqsiz struktura: xizmatlar bitta uzun sahifaga uyulgan, URL manzillar tushunarsiz belgilardan iborat, sarlavhalar ierarxiyasi (H1, H2, H3) buzilgan. Google saytni strukturasi orqali o'qiydi: har bir muhim xizmat alohida sahifaga ega bo'lsa, har biri o'z so'rovi bo'yicha qidiruvga chiqadi. \"Barcha xizmatlar\" nomli bitta sahifa esa hech bir so'rov bo'yicha yaxshi o'rin olmaydi. Struktura — bu keyin o'zgartirish qimmat bo'lgan qaror, shuning uchun uni loyihaning boshida SEO mutaxassisi bilan kelishing."
+    },
+    {
+     "k": "h2",
+     "text": "Jarayon xatolari: pudratchi, shartnoma va tashlab qo'yish (19–20-xatolar)"
+    },
+    {
+     "k": "p",
+     "text": "O'n to'qqizinchi xato — pudratchini faqat narxga qarab tanlash va shartnomasiz ishlash. Portfoliosiz frilanser yarim yo'lda g'oyib bo'lsa, siz na kodga, na dizaynga, na domenga egalik qilasiz. Shartnomada nimalar bo'lishi shart: aniq ish hajmi, bosqichlar va muddatlar, tuzatishlar soni, kod va domen kimniki ekani, kafolat muddati. Bu bandlar bahs chiqqanda emas, bahs chiqmasligi uchun kerak. Pudratchining eski mijozlaridan ikki-uchtasiga qo'ng'iroq qilish ham hech qachon ortiqcha emas."
+    },
+    {
+     "k": "p",
+     "text": "Yigirmanchi xato — saytni ishga tushirib, tashlab qo'yish. Sayt mashina kabi: qaralmasa eskiradi. Yangilanmagan kontent, ishlamay qolgan formalar, eskirgan narxlar — bular ikki yil ichida saytni aktivdan passivga aylantiradi. Kichik bo'lsa ham doimiy rivojlantirish rejasi bo'lsin: oyiga bitta maqola, chorakda bitta tekshiruv. Innosoft Systems'da biz saytni topshirish bilan cheklanmaymiz — texnik xizmat, kuzatuv va rivojlantirish rejalarini taklif qilamiz, chunki sayt qurish emas, saytdan doimiy natija olish asl maqsaddir. Yigirma xatoning barchasini yodda saqlash shart emas — muhimi, har bir bosqichda bitta savolni berish: bu qaror mijozga qulaylik keltiradimi yoki faqat bizga chiroyli ko'rinadimi?"
+    },
+    {
+     "k": "h2",
+     "text": "Investitsiya nimaga qaytadi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Reklama samarasi oshadi",
+       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
+      },
+      {
+       "t": "Organik trafik jamg'ariladi",
+       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
+      },
+      {
+       "t": "Ishonch signali",
+       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
+      },
+      {
+       "t": "24/7 ma'lumot berish",
+       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
+      },
+      {
+       "t": "O'lchash imkoniyati",
+       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Sayt auditlarida eng ko'p ko'radigan muammomiz texnik emas, tijoriy: sahifada telefon raqami chiroyli ko'ringan, lekin bosilganda qo'ng'iroq ochilmaydi, forma esa 8 ta maydon so'raydi. Formani 3 maydonga tushirish va tel: havolani to'g'rilash — bir kunlik ish, lekin ko'p saytlarda aynan shu joyda lead yo'qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "Xatolarsiz sayt qurish uchun tekshiruv ro'yxati"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Saytning o'lchanadigan maqsadi va asosiy auditoriyasini yozib chiqing"
+      },
+      {
+       "t": "Kamida 5 ta raqobatchi saytini tahlil qilib, farqlanish nuqtasini toping"
+      },
+      {
+       "t": "Mobile-first dizayn va PageSpeed talabini shartnomaga kiriting"
+      },
+      {
+       "t": "Har bir sahifaga aniq CTA va mijoz tilidagi matn qo'ying"
+      },
+      {
+       "t": "SSL, sifatli hosting va avtomatik zaxira nusxalarni ta'minlang"
+      },
+      {
+       "t": "Google Analytics 4 va Search Console'ni ishga tushirish kunidan ulang"
+      },
+      {
+       "t": "Meta-teglar va sahifa strukturasini SEO mutaxassisi bilan kelishing"
+      },
+      {
+       "t": "Shartnomada kod, domen egaligi va kafolatni aniq yozib oling"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx va muddatga nima ta'sir qiladi?"
+    },
+    {
+     "k": "p",
+     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). sayt yaratish bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+    },
+    {
+     "k": "h2",
+     "text": "Amaliyotda o'zini oqlagan yechimlar"
+    },
+    {
+     "k": "p",
+     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+      },
+      {
+       "t": "Core Web Vitals nazorati",
+       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+      },
+      {
+       "t": "Rasm optimizatsiyasi",
+       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
+      },
+      {
+       "t": "Xavfsizlik",
+       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. sayt yaratish bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Hamkorlikdan nimalarni kutish mumkin"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+      },
+      {
+       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+      },
+      {
+       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+      },
+      {
+       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+      },
+      {
+       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "sayt yaratish xatolari"
+    },
+    {
+     "k": "h2",
+     "text": "Savol-javob"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Eski saytimda shu xatolar bor — qayta qurish kerakmi?",
+       "a": "Har doim emas. Avval audit qiling: ba'zi xatolar (meta-teglar, analitika, tezlik) mavjud saytda tuzatiladi. Struktura va dizayn tubdan eskirgan bo'lsa, qayta qurish tejamliroq chiqadi."
+      },
+      {
+       "q": "Eng katta zarar keltiradigan xato qaysi?",
+       "a": "Mobil versiyaga e'tibor bermaslik. Tashriflarning ko'p qismi telefondan bo'lgani uchun noqulay mobil sayt mijozlarning katta qismini har kuni yo'qotib boradi."
+      },
+      {
+       "q": "Sayt tezligini o'zim qanday tekshiraman?",
+       "a": "Google PageSpeed Insights saytiga manzilingizni kiriting — bepul, bir daqiqa oladi. Mobil ko'rsatkichga alohida e'tibor bering, chunki Google aynan shuni asosiy deb hisoblaydi."
+      },
+      {
+       "q": "Pudratchini tanlashda birinchi navbatda nimani tekshiray?",
+       "a": "Portfoliodagi tirik loyihalarni oching: tezligi, mobil ko'rinishi, dizayni qanday? Keyin shartnoma shartlarini o'qing: bosqichlar, kod egaligi, kafolat aniq yozilganmi."
+      },
+      {
+       "q": "Saytni ishga tushirgandan keyin minimal parvarish qanday?",
+       "a": "Oyiga kamida bitta kontent yangilanishi, chorakda formalar va tezlik tekshiruvi, muntazam zaxira nusxalar va xavfsizlik yangilanishlari. Bu minimal reja saytni yillar davomida ishchi holatda saqlaydi."
+      },
+      {
+       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
+       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+      },
+      {
+       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
+       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa o'rnida"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: sayt yaratish bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: sayt yaratish to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    }
+   ],
+   "keywords": [
+    "sayt yaratish",
+    "sayt yaratish xatolari",
+    "sayt qurish",
+    "saytdagi xatolar",
+    "sayt yaratishda xatolar"
+   ]
+  },
+  "ru": {
+   "title": "20 самых частых ошибок при создании сайта и как их избежать",
+   "excerpt": "20 ошибок, которые предприниматели допускают при создании сайта: стратегия, дизайн, контент, техника и SEO. Практическое решение для каждой ошибки.",
+   "metaTitle": "20 самых частых ошибок при создании сайта и как их избежать",
+   "metaDescription": "20 ошибок, которые предприниматели допускают при создании сайта: стратегия, дизайн, контент, техника и SEO. Практическое решение для каждой ошибки.",
+   "category": "Веб-сайты",
+   "coverAlt": "создание сайта — 20 самых частых ошибок при создании сайта и как их избежать",
+   "lead": "Как команда, повидавшая сотни проектов, скажем прямо: почти все неудачные сайты проваливаются из-за одних и тех же ошибок. Интересно, что эти ошибки связаны не с технологиями, а с решениями: старт без цели, неверный выбор подрядчика, забытый мобильный пользователь, запуск без аналитики. Каждая ошибка — это потерянные деньги: либо на переделку, либо на упущенных клиентов. В этой статье мы разбили двадцать самых частых ошибок на шесть групп и для каждой показали, какой вред она наносит и как её предотвратить. Этот список — не о том, что уже случилось, а о том, что ещё можно предотвратить.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «создание сайта» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки стратегии: сайт без цели (ошибки 1–2)"
+    },
+    {
+     "k": "p",
+     "text": "Первая ошибка — строить сайт по принципу «у всех есть, пусть и у нас будет». Сайт без цели не решает ни одной задачи хорошо: он не собирает заявки, не строит доверие — просто существует. Перед стартом ответьте на один вопрос: какой результат через полгода после запуска вы посчитаете успехом? Столько-то заявок в месяц, участие в тендерах, поток резюме — измеримая цель направляет весь проект."
+    },
+    {
+     "k": "p",
+     "text": "Вторая ошибка — не определить аудиторию. «Наш сайт для всех» означает «ни для кого». Сайт продукта для молодых мам и сайт для снабженцев заводов должны говорить на разных языках и выглядеть по-разному. Когда аудитория не определена, дизайнер опирается на догадки, копирайтер пишет общие слова, и в итоге сайт не цепляет никого. Решение простое: опишите портрет ключевого клиента на одной странице и сделайте его первым листом задания для подрядчика. Не ограничивайтесь возрастом и городом: с какой проблемой клиент приходит, чего боится, с кем советуется перед решением — именно эти ответы определяют язык и структуру сайта."
+    },
+    {
+     "k": "quote",
+     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки стратегии: конкуренты и план (ошибки 3–4)"
+    },
+    {
+     "k": "p",
+     "text": "Третья ошибка — не изучить конкурентов. Клиент видит ваш сайт не в вакууме, а рядом с сайтами конкурентов. Их офферы, способ подачи цен, сильные страницы — не зная этого, невозможно построить сайт, который выделится на рынке. Перед проектом откройте минимум пять сайтов конкурентов и занесите в таблицу, что у них хорошо и что плохо: один день работы даст серьёзное преимущество."
+    },
+    {
+     "k": "p",
+     "text": "Четвёртая ошибка — попытка сделать всё и сразу. Проект с грандиозными планами часто растягивается на месяцы и не завершается вовсе: заказчик устаёт, бюджет заканчивается, команда теряет мотивацию. Профессиональный подход — принцип MVP: запуститесь с самыми необходимыми страницами и функциями, остальное добавляйте поэтапно. Маленький работающий сайт в сто раз полезнее идеального, но незаконченного проекта."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки дизайна: перегруз и хаос (ошибки 5–7)"
+    },
+    {
+     "k": "p",
+     "text": "Пятая ошибка — перегрузить страницу элементами: крутящиеся баннеры, скачущие анимации, десять цветов, пять шрифтов. Дизайн, который заказчику кажется «богатым», утомляет клиента: глаз не знает, куда смотреть, главный оффер тонет в шуме. Хороший дизайн — искусство управления вниманием: одна страница, одна главная мысль, одно чёткое действие. Шестая ошибка — отсутствие визуальной иерархии: когда заголовок, текст и кнопки имеют одинаковый вес, пользователь не понимает, с чего начать."
+    },
+    {
+     "k": "p",
+     "text": "Седьмая ошибка — принимать дизайн по принципу «мне нравится». Сайт должен соответствовать привычкам клиента, а не вкусу руководителя. Директор может любить чёрный фон, но если аудитории за сорок пять, мелкий белый текст на чёрном просто прогонит её. Оценивайте дизайн не эмоциями, а данными о целевой аудитории и конверсии — это заодно сокращает споры."
+    },
+    {
+     "k": "links",
+     "h": "Остались вопросы?",
+     "items": [
+      {
+       "label": "Связаться",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Мобильная версия: самая дорогая невнимательность (ошибка 8)"
+    },
+    {
+     "k": "p",
+     "text": "Восьмая ошибка заслуживает отдельного раздела, потому что теряет больше всего денег: невнимание к мобильной версии. В Узбекистане большая часть визитов на сайты происходит с телефона — во многих нишах три четверти. Тем не менее многие сайты до сих пор проектируются на компьютере и открываются на телефоне «как получится»: мелкие кнопки, вылезающие за экран таблицы, некликабельный номер телефона. Каждый такой дефект — ушедший клиент."
+    },
+    {
+     "k": "p",
+     "text": "Правильный подход — mobile-first: дизайн сначала рисуется для экрана телефона, затем расширяется на большой экран. Проверить легко: откройте свой сайт на телефоне и пройдите путь клиента — найдите услугу, запросите цену, оставьте заявку. Где споткнётесь вы, там споткнётся и клиент, только он не вернётся, а уйдёт на другой сайт. Google тоже считает мобильную версию главной: индексация идёт именно по мобильному виду сайта. Повторяйте проверку после каждого крупного обновления: при добавлении новых блоков мобильная версия ломается чаще всего, и первыми это замечают клиенты."
+    },
+    {
+     "k": "h2",
+     "text": "Скорость: медленный сайт — закрытая дверь (ошибка 9)"
+    },
+    {
+     "k": "p",
+     "text": "Девятая ошибка — игнорировать скорость загрузки. Терпение пользователя коротко: если страница не открылась за несколько секунд, он уходит назад. Это не просто неудобство, а измеримая потеря: с каждой лишней секундой загрузки конверсия заметно падает, а Google опускает медленные сайты в выдаче. То есть медлительность бьёт с двух сторон: прогоняет пришедшего клиента и мешает прийти новому."
+    },
+    {
+     "k": "p",
+     "text": "Типичные причины медленности: несжатые огромные изображения, куча ненужных плагинов, дешёвый некачественный хостинг, отсутствие кеширования. Проверка бесплатна и занимает пять минут: прогоните сайт через Google PageSpeed Insights — он даст точный балл и конкретные рекомендации. А заказывая новый сайт, впишите требование по скорости в договор: минимальный балл PageSpeed на мобильных должен быть зафиксирован в соглашении. Одна эта строка убережёт от больших споров в будущем. Скорость — не разовое достижение: каждая новая картинка, видео или скрипт может утяжелить сайт, поэтому перемеряйте показатель хотя бы раз в квартал."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Скорость: медленный сайт — закрытая дверь (ошибка 9) — 20 самых частых ошибок при создании сайта и как их избежать"
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки контента: нет CTA и пустые тексты (ошибки 10–12)"
+    },
+    {
+     "k": "p",
+     "text": "Десятая ошибка — отсутствие призыва к действию (CTA). Клиент прочитал страницу, продукт понравился — что дальше? Если на странице нет чёткого следующего шага — «Запросить цену», «Записаться на консультацию», «Скачать каталог» — он просто закроет вкладку. Каждая страница обязана вести к одному конкретному действию. Одиннадцатая ошибка — пустые тексты в стиле «мы лидер рынка, динамично развивающаяся компания»: они ничего не говорят, никого не убеждают и одинаковы у всех конкурентов."
+    },
+    {
+     "k": "p",
+     "text": "Двенадцатая ошибка — не говорить на языке клиента. Сайт должен рассказывать не о компании, а о проблеме клиента: не «у нас современное оборудование», а «сдадим ваш заказ за три дня». Простой тест текста: посмотрите, можно ли в каждом предложении заменить «мы» на «вы». Убеждают конкретные цифры, реальные сроки и настоящие проекты — а не прилагательные."
+    },
+    {
+     "k": "h2",
+     "text": "Технические ошибки: SSL, хостинг и резервные копии (ошибки 13–15)"
+    },
+    {
+     "k": "p",
+     "text": "Тринадцатая ошибка — работать без SSL-сертификата. Браузер помечает такой сайт как «Небезопасный» — для клиента это сигнал бежать, для Google — повод понизить в выдаче. Сегодня SSL — обязательный стандарт, чаще всего он ставится бесплатно, и его отсутствие говорит о халатности подрядчика. Четырнадцатая ошибка — выбирать самый дешёвый хостинг: частые падения, медленный отклик, отсутствие поддержки. Хостинг экономит цену чашки кофе в месяц, но каждый час простоя уносит деньги клиентов, которые не смогли зайти на сайт."
+    },
+    {
+     "k": "p",
+     "text": "Пятнадцатая ошибка — отсутствие резервных копий. Падение сервера, взлом или простая человеческая ошибка могут уничтожить годы работы за один день. Вопрос не «случится ли», а «когда случится»: регулярный автоматический бэкап — это страховка. Выясните сегодня, у кого хранится ваш сайт, где лежат копии и как часто они делаются — когда проблема произойдёт, будет поздно. Раз в год проверяйте и восстановление: резервная копия, из которой нельзя восстановиться, равна её отсутствию."
+    },
+    {
+     "k": "h2",
+     "text": "Запуск без аналитики: бизнес с завязанными глазами (ошибка 16)"
+    },
+    {
+     "k": "p",
+     "text": "Шестнадцатая ошибка настолько распространена, что остановимся отдельно: запуск сайта без аналитики. Сайт без Google Analytics 4 и Search Console — самолёт без приборов: сколько людей зашло, откуда пришли, на какой странице ушли — ничего не известно. Без этих данных каждый сум, потраченный на рекламу, — ставка вслепую. Обиднее всего: аналитика бесплатна, установка занимает час, но данные за период без неё вернуть невозможно."
+    },
+    {
+     "k": "p",
+     "text": "Одной установки мало — нужно настроить отслеживание ключевых событий: отправка формы, клики по телефону, нажатия кнопок. Только тогда вы сможете говорить не «на сайт зашла тысяча человек», а «с сайта пришло 25 заявок, 18 из них — из поиска Google». Search Console отвечает на другой вопрос: по каким запросам Google вас показывает и какие страницы выпали из индекса. Вместе они дают полную карту здоровья сайта. Заведите привычку раз в месяц выделять тридцать минут на ключевые цифры: трафик, заявки, самые читаемые страницы — эта маленькая привычка полностью меняет маркетинговые решения."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки SEO: мета-теги и структура (ошибки 17–18)"
+    },
+    {
+     "k": "p",
+     "text": "Семнадцатая ошибка — игнорировать мета-теги. Title и description — заголовок и описание в результатах Google, то есть «витрина» вашего сайта в поиске. Если они пустые или одинаковые на всех страницах, Google не понимает, о чём сайт, а пользователь не находит причины кликнуть. Уникальный title у каждой страницы — азбука SEO, но на половине сайтов эта азбука нарушена."
+    },
+    {
+     "k": "p",
+     "text": "Восемнадцатая ошибка — нелогичная структура: услуги свалены на одну длинную страницу, URL состоят из непонятных символов, иерархия заголовков (H1, H2, H3) сломана. Google читает сайт через структуру: когда каждая важная услуга имеет отдельную страницу, каждая выходит в поиск по своему запросу. Одна страница «Все услуги» не займёт хорошую позицию ни по одному запросу. Структура — решение, которое дорого менять потом, поэтому согласуйте её с SEO-специалистом в начале проекта."
+    },
+    {
+     "k": "h2",
+     "text": "Ошибки процесса: подрядчик, договор и заброшенность (ошибки 19–20)"
+    },
+    {
+     "k": "p",
+     "text": "Девятнадцатая ошибка — выбирать подрядчика только по цене и работать без договора. Если фрилансер без портфолио исчезнет на полпути, вы не владеете ни кодом, ни дизайном, ни доменом. Что обязано быть в договоре: точный объём работ, этапы и сроки, количество правок, кому принадлежат код и домен, срок гарантии. Эти пункты нужны не когда возник спор, а чтобы спор не возник. Позвонить двум-трём прежним клиентам подрядчика тоже никогда не лишне."
+    },
+    {
+     "k": "p",
+     "text": "Двадцатая ошибка — запустить сайт и забросить его. Сайт как автомобиль: без ухода стареет. Необновлённый контент, сломавшиеся формы, устаревшие цены — за два года они превращают сайт из актива в пассив. Пусть будет хотя бы небольшой план развития: одна статья в месяц, одна проверка в квартал. В Innosoft Systems мы не ограничиваемся сдачей сайта — предлагаем поддержку, мониторинг и планы развития, потому что настоящая цель не построить сайт, а постоянно получать от него результат. Запоминать все двадцать ошибок не обязательно — достаточно на каждом этапе задавать один вопрос: это решение удобно клиенту или просто красиво выглядит для нас?"
+    },
+    {
+     "k": "h2",
+     "text": "На чём окупается инвестиция"
+    },
+    {
+     "k": "p",
+     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Растёт отдача рекламы",
+       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+      },
+      {
+       "t": "Накапливается органический трафик",
+       "d": "Каждый клиент из Google приходит без платы за рекламу"
+      },
+      {
+       "t": "Сигнал доверия",
+       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+      },
+      {
+       "t": "Информация 24/7",
+       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+      },
+      {
+       "t": "Измеримость",
+       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Самая частая проблема в аудитах сайтов не техническая, а коммерческая: номер телефона красиво показан, но по нажатию не открывает звонок, а форма просит 8 полей. Сократить форму до 3 полей и починить ссылку tel: — работа на один день, но именно здесь большинство сайтов теряет лиды."
+    },
+    {
+     "k": "h2",
+     "text": "Чек-лист для создания сайта без ошибок"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Запишите измеримую цель сайта и его ключевую аудиторию"
+      },
+      {
+       "t": "Проанализируйте минимум 5 сайтов конкурентов и найдите точку отличия"
+      },
+      {
+       "t": "Внесите в договор mobile-first дизайн и требование по PageSpeed"
+      },
+      {
+       "t": "Разместите на каждой странице чёткий CTA и текст на языке клиента"
+      },
+      {
+       "t": "Обеспечьте SSL, качественный хостинг и автоматические резервные копии"
+      },
+      {
+       "t": "Подключите Google Analytics 4 и Search Console со дня запуска"
+      },
+      {
+       "t": "Согласуйте мета-теги и структуру страниц с SEO-специалистом"
+      },
+      {
+       "t": "Зафиксируйте в договоре владение кодом, доменом и гарантию"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Что влияет на цену и сроки?"
+    },
+    {
+     "k": "p",
+     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «создание сайта» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Решения, проверенные практикой"
+    },
+    {
+     "k": "p",
+     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
+      },
+      {
+       "t": "Контроль Core Web Vitals",
+       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
+      },
+      {
+       "t": "Оптимизация изображений",
+       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "С первого дня измеряется, какая страница приводит клиентов"
+      },
+      {
+       "t": "Безопасность",
+       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему стоит работать с Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «создание сайта» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Чего ждать от сотрудничества"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
+      },
+      {
+       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
+      },
+      {
+       "t": "SEO-оптимизированная структура для высоких позиций в Google"
+      },
+      {
+       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
+      },
+      {
+       "t": "Техническое обслуживание и развитие после запуска"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "ошибки при создании сайта"
+    },
+    {
+     "k": "h2",
+     "text": "Вопросы и ответы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "На моём старом сайте есть эти ошибки — нужно переделывать?",
+       "a": "Не всегда. Сначала проведите аудит: часть ошибок (мета-теги, аналитика, скорость) исправляется на существующем сайте. Если структура и дизайн устарели в корне, переделка выйдет экономнее."
+      },
+      {
+       "q": "Какая ошибка наносит наибольший ущерб?",
+       "a": "Невнимание к мобильной версии. Поскольку большинство визитов идёт с телефонов, неудобный мобильный сайт ежедневно теряет значительную часть клиентов."
+      },
+      {
+       "q": "Как самому проверить скорость сайта?",
+       "a": "Введите адрес на Google PageSpeed Insights — бесплатно, занимает минуту. Особое внимание — мобильному показателю, именно его Google считает главным."
+      },
+      {
+       "q": "Что проверить в первую очередь при выборе подрядчика?",
+       "a": "Откройте живые проекты из портфолио: какова скорость, мобильный вид, дизайн? Затем читайте договор: чётко ли прописаны этапы, владение кодом и гарантия."
+      },
+      {
+       "q": "Какой минимальный уход нужен сайту после запуска?",
+       "a": "Минимум одно обновление контента в месяц, проверка форм и скорости раз в квартал, регулярные резервные копии и обновления безопасности. Этот план годами держит сайт в рабочем состоянии."
+      },
+      {
+       "q": "Сколько времени займёт проект?",
+       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+      },
+      {
+       "q": "Как связаться с Innosoft Systems?",
+       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Вместо заключения"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «создание сайта» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «создание сайта» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    }
+   ],
+   "keywords": [
+    "создание сайта",
+    "ошибки при создании сайта",
+    "разработка сайта",
+    "ошибки на сайте",
+    "как создать сайт правильно"
+   ]
+  },
+  "en": {
+   "title": "The 20 most common website mistakes and how to avoid them",
+   "excerpt": "20 mistakes business owners make when building a website: strategy, design, content, technical and SEO errors. A practical fix for each one.",
+   "metaTitle": "The 20 most common website mistakes and how to avoid them",
+   "metaDescription": "20 mistakes business owners make when building a website: strategy, design, content, technical and SEO errors. A practical fix for each one.",
+   "category": "Websites",
+   "coverAlt": "website development — The 20 most common website mistakes and how to avoid them",
+   "lead": "As a team that has seen hundreds of projects, we can say it plainly: almost all failed websites fall because of the same mistakes. Curiously, these mistakes are rarely about technology — they are about decisions: starting without a goal, choosing the wrong contractor, forgetting the mobile user, launching without analytics. Every mistake means lost money — either on rebuilding or on missed clients. In this article we group the twenty most common mistakes into six themes and show, for each one, what damage it causes and how to prevent it. This list is not about what already went wrong, but about what you can still prevent.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around website development simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+    },
+    {
+     "k": "h2",
+     "text": "Strategy mistakes: a website without a goal (mistakes 1–2)"
+    },
+    {
+     "k": "p",
+     "text": "The first mistake is building a website because \"everyone has one, so should we\". A site without a goal does no job well: it collects no leads, builds no trust — it simply exists. Before starting, answer one question precisely: six months after launch, what result will you call a success? A specific number of monthly leads, tender participation, a flow of CVs — a measurable goal steers the entire project."
+    },
+    {
+     "k": "p",
+     "text": "The second mistake is failing to define the audience. \"Our website is for everyone\" means \"for no one\". A product site aimed at young mothers and a site aimed at factory procurement managers must speak different languages and look completely different. When the audience is undefined, the designer relies on guesses, the copywriter writes generic phrases, and the site ends up touching nobody. The fix is simple: describe your key customer's profile on one page and make it the first sheet of the brief you hand to the contractor."
+    },
+    {
+     "k": "quote",
+     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+    },
+    {
+     "k": "h2",
+     "text": "Strategy mistakes: competitors and planning (mistakes 3–4)"
+    },
+    {
+     "k": "p",
+     "text": "The third mistake is skipping competitor research. Your client sees your website not in a vacuum but side by side with competitors' sites. Their offers, the way they present pricing, their strongest pages — without knowing this, you cannot build a site that stands out in the market. Before the project, open at least five competitor sites and put what works and what fails into a table: one day of work yields a serious advantage."
+    },
+    {
+     "k": "p",
+     "text": "The fourth mistake is trying to do everything at once. A project that starts with grand plans often drags on for months and never finishes: the client burns out, the budget runs dry, the team loses motivation. The professional approach is the MVP principle: launch with the most essential pages and features, then add the rest in stages. A small working website is a hundred times more useful than a perfect but unfinished project."
+    },
+    {
+     "k": "h2",
+     "text": "Design mistakes: overload and chaos (mistakes 5–7)"
+    },
+    {
+     "k": "p",
+     "text": "The fifth mistake is overloading the page with elements: rotating banners, jumping animations, ten colors, five fonts. Design that looks \"rich\" to the client exhausts the visitor: the eye does not know where to look, and the main offer drowns in noise. Good design is the art of directing attention: one page, one main idea, one clear action. The sixth mistake is missing visual hierarchy: when the headline, text and buttons all carry equal weight, the user cannot tell where to start."
+    },
+    {
+     "k": "p",
+     "text": "The seventh mistake is approving design by the \"I like it\" principle. The website must match the customer's habits, not the director's taste. The boss may love a black background, but if the audience is over forty-five, small white text on black will simply drive them away. Judge design with target-audience and conversion data, not emotions — it also cuts internal arguments short."
+    },
+    {
+     "k": "links",
+     "h": "Still have questions?",
+     "items": [
+      {
+       "label": "Get in touch",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "The mobile version: the most expensive oversight (mistake 8)"
+    },
+    {
+     "k": "p",
+     "text": "The eighth mistake deserves its own section because it loses the most money: neglecting the mobile version. In Uzbekistan the majority of website visits happen on phones — in many niches three quarters. Yet many sites are still designed on a desktop and open on a phone \"however they happen to\": tiny buttons, tables spilling off the screen, a phone number that cannot be tapped. Every such defect is a departed customer."
+    },
+    {
+     "k": "p",
+     "text": "The right approach is mobile-first: the design is drawn for the phone screen first, then expanded to the large screen. Testing is easy too: open your site on your own phone and walk the customer's path — find a service, request a price, leave an inquiry. Wherever you stumble, the customer stumbles too; the difference is they will not return — they will go to another site. Google also treats the mobile version as primary: indexing is performed on the mobile view of your site."
+    },
+    {
+     "k": "h2",
+     "text": "Speed: a slow website is a closed door (mistake 9)"
+    },
+    {
+     "k": "p",
+     "text": "The ninth mistake is ignoring loading speed. User patience is short: if a page does not open within a few seconds, they hit the back button. This is not mere inconvenience but a measurable loss: with every extra second of loading, conversion drops noticeably, and Google pushes slow sites down in the results. Slowness hits you from both sides: it drives away the visitor who came and blocks new ones from arriving."
+    },
+    {
+     "k": "p",
+     "text": "The usual causes: huge uncompressed images, a pile of unnecessary plugins, cheap low-grade hosting, no caching. Checking is free and takes five minutes: run your site through Google PageSpeed Insights — it gives an exact score and concrete recommendations. When ordering a new site, write the speed requirement into the contract: the minimum PageSpeed score on mobile should be fixed in the agreement. That single line will save you from major disputes later."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Speed: a slow website is a closed door (mistake 9) — The 20 most common website mistakes and how to avoid them"
+    },
+    {
+     "k": "h2",
+     "text": "Content mistakes: no CTA and empty texts (mistakes 10–12)"
+    },
+    {
+     "k": "p",
+     "text": "The tenth mistake is the missing call to action (CTA). The visitor read the page, liked the product — now what? If the page offers no clear next step — \"Request a quote\", \"Book a consultation\", \"Download the catalog\" — they simply close the tab. Every page must lead to one specific action. The eleventh mistake is hollow copy in the style of \"we are a market leader, a dynamically developing company\": it says nothing, convinces no one, and reads identically on every competitor's site."
+    },
+    {
+     "k": "p",
+     "text": "The twelfth mistake is not speaking the customer's language. The site should talk about the customer's problem, not about the company: not \"we have modern equipment\" but \"we deliver your order in three days\". A simple test for your copy: check whether every sentence could swap \"we\" for \"you\". Specific numbers, real deadlines and genuine projects are what convince — not adjectives."
+    },
+    {
+     "k": "h2",
+     "text": "Technical mistakes: SSL, hosting and backups (mistakes 13–15)"
+    },
+    {
+     "k": "p",
+     "text": "The thirteenth mistake is running without an SSL certificate. The browser marks such a site \"Not secure\" — for the customer that is a signal to flee, for Google a reason to demote you. Today SSL is a mandatory standard, usually installed for free, and its absence reveals a careless contractor. The fourteenth mistake is choosing the cheapest hosting: frequent outages, slow response, no support. Cheap hosting saves the price of a coffee per month, but every hour of downtime carries away the money of customers who could not reach your site."
+    },
+    {
+     "k": "p",
+     "text": "The fifteenth mistake is having no backups. A server crash, a hack or a simple human error can destroy years of work in a single day. The question is not \"if\" but \"when\": regular automatic backups are your insurance policy. Find out today who hosts your site, where the copies are stored and how often they are made — once the problem happens, it will be too late."
+    },
+    {
+     "k": "h2",
+     "text": "Launching without analytics: flying blind (mistake 16)"
+    },
+    {
+     "k": "p",
+     "text": "The sixteenth mistake is so widespread it deserves its own section: launching a site without analytics. A site without Google Analytics 4 and Search Console is a plane without instruments: how many people visited, where they came from, on which page they left — all unknown. Without this data, every sum spent on advertising is a blind bet. The most frustrating part: analytics is free and takes an hour to install, but the data for the period without it can never be recovered."
+    },
+    {
+     "k": "p",
+     "text": "Installation alone is not enough — key events must be tracked: form submissions, phone-number taps, button clicks. Only then can you say not \"a thousand people visited the site\" but \"the site produced 25 leads, 18 of them from Google search\". Search Console answers a different question: which queries Google shows you for and which pages have dropped out of the index. Together they provide a complete health map of your website."
+    },
+    {
+     "k": "h2",
+     "text": "SEO mistakes: meta tags and structure (mistakes 17–18)"
+    },
+    {
+     "k": "p",
+     "text": "The seventeenth mistake is neglecting meta tags. Title and description are the headline and summary shown in Google results — your site's shop window in search. If they are empty or identical on every page, Google cannot understand what the site is about, and the user finds no reason to click. A unique title on every page is the ABC of SEO, yet half of all websites break this rule."
+    },
+    {
+     "k": "p",
+     "text": "The eighteenth mistake is an illogical structure: services dumped onto one long page, URLs made of cryptic characters, a broken heading hierarchy (H1, H2, H3). Google reads a site through its structure: when every important service has its own page, each ranks for its own query. A single \"All services\" page will rank well for nothing. Structure is a decision that is expensive to change later, so agree on it with an SEO specialist at the start of the project."
+    },
+    {
+     "k": "h2",
+     "text": "Process mistakes: contractor, contract and abandonment (mistakes 19–20)"
+    },
+    {
+     "k": "p",
+     "text": "The nineteenth mistake is choosing a contractor by price alone and working without a contract. If a freelancer with no portfolio disappears halfway through, you own neither the code, nor the design, nor the domain. What a contract must contain: exact scope of work, stages and deadlines, the number of revision rounds, who owns the code and the domain, and the warranty period. These clauses exist not for when a dispute arises, but so that it never does. Calling two or three of the contractor's past clients is never wasted effort either."
+    },
+    {
+     "k": "p",
+     "text": "The twentieth mistake is launching the site and abandoning it. A website is like a car: without care it ages. Stale content, broken forms, outdated prices — within two years they turn the site from an asset into a liability. Keep at least a small growth plan: one article a month, one audit a quarter. At Innosoft Systems we do not stop at handing over a site — we offer maintenance, monitoring and growth plans, because the real goal is not building a website but getting continuous results from it."
+    },
+    {
+     "k": "h2",
+     "text": "Where the investment pays back"
+    },
+    {
+     "k": "p",
+     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ad efficiency grows",
+       "d": "The same ad budget turns into more leads on a fast, reliable site"
+      },
+      {
+       "t": "Organic traffic compounds",
+       "d": "Every customer from Google arrives without an ad fee"
+      },
+      {
+       "t": "A trust signal",
+       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
+      },
+      {
+       "t": "Information 24/7",
+       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
+      },
+      {
+       "t": "Measurability",
+       "d": "GA4 and Search Console show exactly which channel brings customers"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "The most frequent problem we find in site audits isn't technical, it's commercial: the phone number looks nice but doesn't trigger a call when tapped, and the form asks for 8 fields. Cutting the form to 3 fields and fixing the tel: link is a day's work — yet this is exactly where most sites lose leads."
+    },
+    {
+     "k": "h2",
+     "text": "A checklist for building a website without mistakes"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Write down the site's measurable goal and its key audience"
+      },
+      {
+       "t": "Analyze at least 5 competitor websites and find your point of difference"
+      },
+      {
+       "t": "Put mobile-first design and a PageSpeed requirement into the contract"
+      },
+      {
+       "t": "Place a clear CTA and customer-language copy on every page"
+      },
+      {
+       "t": "Ensure SSL, quality hosting and automatic backups"
+      },
+      {
+       "t": "Connect Google Analytics 4 and Search Console from launch day"
+      },
+      {
+       "t": "Agree meta tags and page structure with an SEO specialist"
+      },
+      {
+       "t": "Fix code ownership, domain ownership and warranty in the contract"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "What affects the price and timeline?"
+    },
+    {
+     "k": "p",
+     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for website development usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+    },
+    {
+     "k": "h2",
+     "text": "Solutions proven in practice"
+    },
+    {
+     "k": "p",
+     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+      },
+      {
+       "t": "Core Web Vitals control",
+       "d": "LCP under 2.5 seconds is written into the project spec"
+      },
+      {
+       "t": "Image optimization",
+       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "From day one you measure which page brings customers"
+      },
+      {
+       "t": "Security",
+       "d": "SSL, regular backups and updates are part of maintenance"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why work with Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For website development, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "What to expect from the partnership"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A clear specification tailored to your business"
+      },
+      {
+       "t": "A fast, secure and mobile-friendly solution"
+      },
+      {
+       "t": "An SEO-optimized structure for high Google rankings"
+      },
+      {
+       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+      },
+      {
+       "t": "Maintenance and growth after launch"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "website mistakes"
+    },
+    {
+     "k": "h2",
+     "text": "Questions & answers"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "My old site has these mistakes — do I need a rebuild?",
+       "a": "Not always. Run an audit first: some mistakes (meta tags, analytics, speed) can be fixed on the existing site. If the structure and design are fundamentally outdated, a rebuild is more economical."
+      },
+      {
+       "q": "Which mistake causes the biggest damage?",
+       "a": "Neglecting the mobile version. Since most visits come from phones, an awkward mobile site loses a large share of customers every single day."
+      },
+      {
+       "q": "How do I check my site's speed myself?",
+       "a": "Enter your address at Google PageSpeed Insights — free, takes a minute. Pay special attention to the mobile score, because that is what Google treats as primary."
+      },
+      {
+       "q": "What should I check first when choosing a contractor?",
+       "a": "Open the live projects in their portfolio: how is the speed, mobile view, design? Then read the contract: are stages, code ownership and warranty spelled out clearly?"
+      },
+      {
+       "q": "What minimal care does a site need after launch?",
+       "a": "At least one content update a month, a forms-and-speed check each quarter, regular backups and security updates. This minimal plan keeps the site in working shape for years."
+      },
+      {
+       "q": "How long will the project take?",
+       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+      },
+      {
+       "q": "How can I contact Innosoft Systems?",
+       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Wrapping up"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on website development, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, website development becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "website development",
+    "website mistakes",
+    "website building errors",
+    "common website mistakes",
+    "how to build a website right"
+   ]
+  }
+ }
+}

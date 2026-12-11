@@ -1,0 +1,919 @@
+{
+ "slug": "veb-sayt-qanday-yaratiladi",
+ "slugs": {
+  "uz": "veb-sayt-qanday-yaratiladi",
+  "ru": "kak-sozdat-sayt",
+  "en": "how-to-create-a-website"
+ },
+ "date": "2026-02-16",
+ "readingMinutes": 5,
+ "cover": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "websites",
+ "services": [
+  "korporativ-saytlar",
+  "lending-saytlar",
+  "seo-xizmatlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "Veb-sayt qanday yaratiladi: 2026 yil to'liq qo'llanma",
+   "excerpt": "Veb-sayt qanday yaratiladi? Domen, hosting, dizayn, dasturlash va ishga tushirishgacha barcha bosqichlar, narx va foydali maslahatlar.",
+   "metaTitle": "Veb-sayt qanday yaratiladi: 2026 yil to'liq qo'llanma",
+   "metaDescription": "Veb-sayt qanday yaratiladi? Domen, hosting, dizayn, dasturlash va ishga tushirishgacha barcha bosqichlar, narx va foydali maslahatlar.",
+   "category": "Veb-saytlar",
+   "coverAlt": "veb-sayt qanday yaratiladi — Veb-sayt qanday yaratiladi: 2026 yil to'liq qo'llanma",
+   "lead": "Veb-sayt — bu biznesingizning internetdagi ofisi va 24 soat ishlaydigan sotuvchisi. To'g'ri qurilgan sayt mijoz ishonchini oshiradi, qo'ng'iroq va buyurtmalarni ko'paytiradi. Ushbu qo'llanmada veb-sayt qanday yaratilishini — g'oyadan ishga tushirishgacha — sodda tilda bosqichma-bosqich tushuntiramiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Bu maqolani Innosoft Systems'ning amaliyotchi jamoasi yozdi — biz veb-sayt bilan bog'liq loyihalarni har oy topshiramiz va quyida yozilganlar nazariya emas, ishda sinalgan kuzatuvlar. O'quvchi sifatida biznes egasini ko'zda tutdik: texnik atamalar faqat zarur joyda, har bo'limda esa 'bu menga nima beradi' degan savolga javob bor."
+    },
+    {
+     "k": "h2",
+     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Saytning maqsadi va turini aniqlash"
+      },
+      {
+       "t": "Domen va hosting tanlash"
+      },
+      {
+       "t": "Dizayn va foydalanuvchi tajribasi (UX)"
+      },
+      {
+       "t": "Dasturlash va kontent tayyorlash"
+      },
+      {
+       "t": "Test, ishga tushirish va keyingi rivojlantirish"
+      },
+      {
+       "t": "O'zingiz yasaysizmi yoki studiyaga buyurtma berasizmi?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Saytning maqsadi va turini aniqlash"
+    },
+    {
+     "k": "p",
+     "text": "Birinchi qadam — saytning maqsadini aniqlash. Sizga bitta mahsulotni sotadigan landing kerakmi, kompaniyani tanitadigan korporativ saytmi yoki onlayn savdo uchun internet do'konmi? Maqsad to'g'ri belgilangach, sahifalar tuzilmasi, kerakli funksiyalar va byudjet ham aniq bo'ladi. Bu bosqichni o'tkazib yuborish keyinchalik qayta ishlash va ortiqcha xarajatga olib keladi."
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Yangi saytni topshirishdan oldin biz uni PageSpeed Insights'da mobil rejimda o'lchaymiz va Google Search Console'ga ulaymiz. Bu ikki bepul vosita keyin marketing byudjetini qayerga yo'naltirishni ko'rsatib turadi — ularsiz sayt 'qorong'i xonada' ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Domen va hosting tanlash"
+    },
+    {
+     "k": "p",
+     "text": "Domen — bu saytingiz manzili (masalan, brand.uz), hosting esa sayt fayllari saqlanadigan server. O'zbekistonda .uz domeni mahalliy auditoriya uchun ishonch va SEO jihatdan foydali. Hosting tez va barqaror bo'lishi kerak, chunki sekin sayt mijozni ham, Google'ni ham yo'qotadi. Professional jamoa sizga to'g'ri domen va hostingni tanlashga yordam beradi."
+    },
+    {
+     "k": "h2",
+     "text": "Dizayn va foydalanuvchi tajribasi (UX)"
+    },
+    {
+     "k": "p",
+     "text": "Yaxshi dizayn — chiroyli ko'rinish emas, balki mijozni harakatga undaydigan tuzilma. Sahifa tez yuklanishi, mobil qurilmalarda qulay bo'lishi, kerakli tugma va ma'lumot ko'rinarli joyda turishi shart. To'g'ri UX konversiyani — ya'ni tashrif buyuruvchini mijozga aylantirish nisbatini — bir necha barobar oshiradi. Shuning uchun dizaynni brendingiz va auditoriyangizga moslab ishlash muhim."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Dizayn va foydalanuvchi tajribasi (UX) — Veb-sayt qanday yaratiladi: 2026 yil to'liq qo'llanma"
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Dasturlash va kontent tayyorlash"
+    },
+    {
+     "k": "p",
+     "text": "Dizayn tayyor bo'lgach, dasturchilar uni ishlaydigan saytga aylantiradi: tez, xavfsiz va SEO'ga moslashtirilgan kod yoziladi. Shu bilan birga kontent — matnlar, rasmlar, mahsulot tavsiflari — tayyorlanadi. Sifatli kontent ham mijoz uchun, ham Google uchun muhim. Ko'p tilli (uz/ru/en) sayt esa auditoriyangizni sezilarli kengaytiradi."
+    },
+    {
+     "k": "h2",
+     "text": "Test, ishga tushirish va keyingi rivojlantirish"
+    },
+    {
+     "k": "p",
+     "text": "Saytni ishga tushirishdan oldin barcha sahifalar, formalar va to'lovlar sinovdan o'tkaziladi, tezlik va mobil moslik tekshiriladi. Ishga tushgach, Google Search Console va analitika ulanadi, SEO bo'yicha ish boshlanadi. Sayt — bir marta yaratib qo'yiladigan narsa emas: muntazam yangilanish va optimizatsiya bilan u doimo natija beradi."
+    },
+    {
+     "k": "h2",
+     "text": "O'zingiz yasaysizmi yoki studiyaga buyurtma berasizmi?"
+    },
+    {
+     "k": "p",
+     "text": "Konstruktorlar (Tilda, Wix) yordamida oddiy saytni o'zingiz yig'ishingiz mumkin — bu arzon, lekin imkoniyatlar va SEO cheklangan. Jiddiy biznes uchun professional studiya individual, kengaytiriladigan va Google'da yuqori chiqadigan sayt yaratadi. Innosoft Systems sizning biznesingizni o'rganib, aniq texnik topshiriq va shaffof narx bilan to'liq yechim taqdim etadi."
+    },
+    {
+     "k": "h2",
+     "text": "Investitsiya nimaga qaytadi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Reklama samarasi oshadi",
+       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
+      },
+      {
+       "t": "Organik trafik jamg'ariladi",
+       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
+      },
+      {
+       "t": "Ishonch signali",
+       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
+      },
+      {
+       "t": "24/7 ma'lumot berish",
+       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
+      },
+      {
+       "t": "O'lchash imkoniyati",
+       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Veb-sayt yaratish bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Saytning maqsadi va turini aniqlang"
+      },
+      {
+       "t": "Domen va ishonchli hosting tanlang"
+      },
+      {
+       "t": "Tuzilma (sahifalar) va kontent rejasini tuzing"
+      },
+      {
+       "t": "Brendga mos, konversiyaga yo'naltirilgan dizayn yarating"
+      },
+      {
+       "t": "Tez va xavfsiz kod yozdiring, kontentni joylang"
+      },
+      {
+       "t": "Sinovdan o'tkazing, ishga tushiring va SEO'ni boshlang"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Narx va muddatga nima ta'sir qiladi?"
+    },
+    {
+     "k": "p",
+     "text": "Muddat bo'yicha halol javob: oddiy yechim bir necha kun, o'rtacha loyiha bir necha hafta, murakkab tizim bir necha oy oladi. Muddatni cho'zadigan narsa ko'pincha kod emas — kontentning kechikishi, tasdiqlashlar va uchinchi tomon integratsiyalari. Shuning uchun biz texnik topshiriqda mas'uliyatni ikki tomonlama yozamiz: biz nima qачon topshiramiz, sizdan nima qachon kutiladi."
+    },
+    {
+     "k": "h2",
+     "text": "Amaliyotda o'zini oqlagan yechimlar"
+    },
+    {
+     "k": "p",
+     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+      },
+      {
+       "t": "Core Web Vitals nazorati",
+       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+      },
+      {
+       "t": "Rasm optimizatsiyasi",
+       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
+      },
+      {
+       "t": "Xavfsizlik",
+       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu veb-sayt loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
+    },
+    {
+     "k": "h2",
+     "text": "Hamkorlikdan nimalarni kutish mumkin"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
+      },
+      {
+       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
+      },
+      {
+       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
+      },
+      {
+       "t": "GA4 + Search Console sozlangan holda topshirish"
+      },
+      {
+       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "sayt yasash"
+    },
+    {
+     "k": "h2",
+     "text": "Savol-javob"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Sayt yaratish qancha vaqt oladi?",
+       "a": "Landing — 5–10 kun, korporativ sayt — 2–4 hafta, internet do'kon — 3 haftadan. Aniq muddat funksiyalarga bog'liq."
+      },
+      {
+       "q": "Saytni keyin o'zim boshqara olamanmi?",
+       "a": "Ha, biz boshqaruv paneli (admin) bilan sayt beramiz — matn va rasmlarni o'zingiz yangilaysiz."
+      },
+      {
+       "q": "Sayt Google'da chiqadimi?",
+       "a": "To'g'ri texnik SEO va kontent bilan ha. Biz saytni dastlabdan SEO'ga moslab quramiz."
+      },
+      {
+       "q": "Ish jarayonini kuzatib bora olamanmi?",
+       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+      },
+      {
+       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
+       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa o'rnida"
+    },
+    {
+     "k": "p",
+     "text": "Tajribamizda veb-sayt bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
+    },
+    {
+     "k": "p",
+     "text": "Yuqoridagi bosqichlar veb-sayt bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+    },
+    {
+     "k": "p",
+     "text": "Ishga tushirish — marra emas, start chizig'i. veb-sayt dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+    },
+    {
+     "k": "p",
+     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular veb-sayt masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
+    }
+   ],
+   "keywords": [
+    "veb-sayt qanday yaratiladi",
+    "sayt yasash",
+    "web sayt yaratish",
+    "sayt qildirish",
+    "veb sayt ochish"
+   ]
+  },
+  "ru": {
+   "title": "Как создать сайт: полное руководство 2026 года",
+   "excerpt": "Как создать сайт? Все этапы от домена и хостинга до дизайна, разработки и запуска, цена и полезные советы.",
+   "metaTitle": "Как создать сайт: полное руководство 2026 года",
+   "metaDescription": "Как создать сайт? Все этапы от домена и хостинга до дизайна, разработки и запуска, цена и полезные советы.",
+   "category": "Веб-сайты",
+   "coverAlt": "как создать сайт — Как создать сайт: полное руководство 2026 года",
+   "lead": "Сайт — это офис вашего бизнеса в интернете и продавец, работающий 24 часа. Правильно построенный сайт повышает доверие, увеличивает звонки и заказы. В этом руководстве мы пошагово и простым языком объясним, как создать сайт — от идеи до запуска.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Эту статью написала практикующая команда Innosoft Systems — проекты, связанные с «веб-сайт», мы сдаём каждый месяц, и всё написанное ниже — не теория, а проверенные в работе наблюдения. Читателем мы видим владельца бизнеса: технические термины только там, где необходимо, а в каждом разделе есть ответ на вопрос «что это даёт мне»."
+    },
+    {
+     "k": "h2",
+     "text": "Коротко: о чём пойдёт речь"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Определение цели и типа сайта"
+      },
+      {
+       "t": "Выбор домена и хостинга"
+      },
+      {
+       "t": "Дизайн и пользовательский опыт (UX)"
+      },
+      {
+       "t": "Разработка и подготовка контента"
+      },
+      {
+       "t": "Тестирование, запуск и дальнейшее развитие"
+      },
+      {
+       "t": "Сделать сайт самому или заказать в студии?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Определение цели и типа сайта"
+    },
+    {
+     "k": "p",
+     "text": "Первый шаг — определить цель сайта. Вам нужен лендинг для продажи одного продукта, корпоративный сайт для презентации компании или интернет-магазин для онлайн-продаж? Когда цель ясна, становятся понятны структура страниц, нужные функции и бюджет. Пропуск этого этапа ведёт к переделкам и лишним расходам."
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Перед сдачей нового сайта мы замеряем его в PageSpeed Insights в мобильном режиме и подключаем к Google Search Console. Эти два бесплатных инструмента потом показывают, куда направлять маркетинговый бюджет — без них сайт работает «в тёмной комнате»."
+    },
+    {
+     "k": "h2",
+     "text": "Выбор домена и хостинга"
+    },
+    {
+     "k": "p",
+     "text": "Домен — это адрес вашего сайта (например, brand.uz), а хостинг — сервер, где хранятся файлы сайта. В Узбекистане домен .uz полезен для доверия местной аудитории и SEO. Хостинг должен быть быстрым и стабильным, ведь медленный сайт теряет и клиента, и Google. Профессиональная команда поможет выбрать правильный домен и хостинг."
+    },
+    {
+     "k": "h2",
+     "text": "Дизайн и пользовательский опыт (UX)"
+    },
+    {
+     "k": "p",
+     "text": "Хороший дизайн — это не красивая картинка, а структура, побуждающая клиента к действию. Страница должна быстро загружаться, быть удобной на мобильных, а нужные кнопки и информация — на видном месте. Правильный UX в разы повышает конверсию — долю посетителей, ставших клиентами. Поэтому важно делать дизайн под ваш бренд и аудиторию."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Дизайн и пользовательский опыт (UX) — Как создать сайт: полное руководство 2026 года"
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Разработка и подготовка контента"
+    },
+    {
+     "k": "p",
+     "text": "Когда дизайн готов, разработчики превращают его в рабочий сайт: пишется быстрый, безопасный и SEO-оптимизированный код. Параллельно готовится контент — тексты, изображения, описания товаров. Качественный контент важен и для клиента, и для Google. А многоязычный (uz/ru/en) сайт заметно расширяет вашу аудиторию."
+    },
+    {
+     "k": "h2",
+     "text": "Тестирование, запуск и дальнейшее развитие"
+    },
+    {
+     "k": "p",
+     "text": "Перед запуском все страницы, формы и оплаты тестируются, проверяются скорость и мобильная адаптивность. После запуска подключаются Google Search Console и аналитика, начинается работа по SEO. Сайт — это не разовая вещь: с регулярным обновлением и оптимизацией он постоянно приносит результат."
+    },
+    {
+     "k": "h2",
+     "text": "Сделать сайт самому или заказать в студии?"
+    },
+    {
+     "k": "p",
+     "text": "С помощью конструкторов (Tilda, Wix) простой сайт можно собрать самому — это дёшево, но возможности и SEO ограничены. Для серьёзного бизнеса профессиональная студия создаёт индивидуальный, масштабируемый и высоко ранжируемый сайт. Innosoft Systems изучит ваш бизнес и предложит полное решение с чётким ТЗ и прозрачной ценой."
+    },
+    {
+     "k": "h2",
+     "text": "На чём окупается инвестиция"
+    },
+    {
+     "k": "p",
+     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Растёт отдача рекламы",
+       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+      },
+      {
+       "t": "Накапливается органический трафик",
+       "d": "Каждый клиент из Google приходит без платы за рекламу"
+      },
+      {
+       "t": "Сигнал доверия",
+       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+      },
+      {
+       "t": "Информация 24/7",
+       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+      },
+      {
+       "t": "Измеримость",
+       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Этапы создания сайта"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Определите цель и тип сайта"
+      },
+      {
+       "t": "Выберите домен и надёжный хостинг"
+      },
+      {
+       "t": "Составьте структуру (страницы) и план контента"
+      },
+      {
+       "t": "Создайте дизайн под бренд, ориентированный на конверсию"
+      },
+      {
+       "t": "Закажите быстрый и безопасный код, разместите контент"
+      },
+      {
+       "t": "Протестируйте, запустите и начните SEO"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Что влияет на цену и сроки?"
+    },
+    {
+     "k": "p",
+     "text": "Честный ответ про сроки: простое решение занимает несколько дней, средний проект — несколько недель, сложная система — несколько месяцев. Сроки чаще всего растягивает не код, а задержки контента, согласования и сторонние интеграции. Поэтому в ТЗ мы прописываем ответственность обеих сторон: что и когда сдаём мы, что и когда ожидается от вас."
+    },
+    {
+     "k": "h2",
+     "text": "Решения, проверенные практикой"
+    },
+    {
+     "k": "p",
+     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
+      },
+      {
+       "t": "Контроль Core Web Vitals",
+       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
+      },
+      {
+       "t": "Оптимизация изображений",
+       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "С первого дня измеряется, какая страница приводит клиентов"
+      },
+      {
+       "t": "Безопасность",
+       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Почему стоит работать с Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «веб-сайт» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
+    },
+    {
+     "k": "h2",
+     "text": "Чего ждать от сотрудничества"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Бесплатный первичный анализ и построчная смета"
+      },
+      {
+       "t": "Решение на современных, документированных технологиях"
+      },
+      {
+       "t": "Payme, Click, CRM и другие нужные интеграции"
+      },
+      {
+       "t": "Сдача проекта с настроенными GA4 и Search Console"
+      },
+      {
+       "t": "Гарантия по договору и постоянная связь"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "создание сайта"
+    },
+    {
+     "k": "h2",
+     "text": "Вопросы и ответы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Сколько времени занимает создание сайта?",
+       "a": "Лендинг — 5–10 дней, корпоративный сайт — 2–4 недели, интернет-магазин — от 3 недель. Точный срок зависит от функций."
+      },
+      {
+       "q": "Смогу ли я потом управлять сайтом сам?",
+       "a": "Да, мы передаём сайт с админ-панелью — вы сами обновляете тексты и изображения."
+      },
+      {
+       "q": "Будет ли сайт виден в Google?",
+       "a": "При правильном техническом SEO и контенте — да. Мы изначально строим сайт под SEO."
+      },
+      {
+       "q": "Смогу ли я следить за ходом работы?",
+       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+      },
+      {
+       "q": "Сколько времени займёт проект?",
+       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Вместо заключения"
+    },
+    {
+     "k": "p",
+     "text": "По нашему опыту, лучших результатов в «веб-сайт» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
+    },
+    {
+     "k": "p",
+     "text": "Шаги выше показывают реальный порядок работы по теме «веб-сайт» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+    },
+    {
+     "k": "p",
+     "text": "Запуск — не финиш, а стартовая линия. После «веб-сайт» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
+    }
+   ],
+   "keywords": [
+    "как создать сайт",
+    "создание сайта",
+    "разработка сайта",
+    "сделать сайт",
+    "сайт под ключ"
+   ]
+  },
+  "en": {
+   "title": "How to create a website: a complete 2026 guide",
+   "excerpt": "How to create a website? All steps from domain and hosting to design, development and launch, pricing and useful tips.",
+   "metaTitle": "How to create a website: a complete 2026 guide",
+   "metaDescription": "How to create a website? All steps from domain and hosting to design, development and launch, pricing and useful tips.",
+   "category": "Websites",
+   "coverAlt": "how to create a website — How to create a website: a complete 2026 guide",
+   "lead": "A website is your business's office on the internet and a salesperson working 24 hours. A well-built site increases trust, calls and orders. In this guide we explain step by step and in simple language how to create a website — from idea to launch.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "This article was written by the practicing team at Innosoft Systems — we deliver projects involving a website every month, and what follows is not theory but observations tested in real work. Our reader is a business owner: technical terms appear only where necessary, and every section answers the question 'what does this give me'."
+    },
+    {
+     "k": "h2",
+     "text": "In short: what we'll cover"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Defining the goal and type of site"
+      },
+      {
+       "t": "Choosing a domain and hosting"
+      },
+      {
+       "t": "Design and user experience (UX)"
+      },
+      {
+       "t": "Development and content preparation"
+      },
+      {
+       "t": "Testing, launch and further growth"
+      },
+      {
+       "t": "Build it yourself or order from a studio?"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Defining the goal and type of site"
+    },
+    {
+     "k": "p",
+     "text": "The first step is to define the site's goal. Do you need a landing page to sell one product, a corporate site to present your company, or an online store for sales? Once the goal is clear, the page structure, required features and budget become clear too. Skipping this step leads to rework and extra costs."
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "Before handing over a new site we measure it in PageSpeed Insights in mobile mode and connect it to Google Search Console. These two free tools later show where to point the marketing budget — without them the site runs 'in a dark room'."
+    },
+    {
+     "k": "h2",
+     "text": "Choosing a domain and hosting"
+    },
+    {
+     "k": "p",
+     "text": "A domain is your site's address (e.g., brand.uz), and hosting is the server where the site's files live. In Uzbekistan, a .uz domain helps with local-audience trust and SEO. Hosting must be fast and stable, because a slow site loses both the customer and Google. A professional team helps you choose the right domain and hosting."
+    },
+    {
+     "k": "h2",
+     "text": "Design and user experience (UX)"
+    },
+    {
+     "k": "p",
+     "text": "Good design isn't a pretty picture but a structure that prompts the customer to act. The page must load fast, be convenient on mobile, with key buttons and information in visible places. Good UX multiplies conversion — the share of visitors who become customers. That's why it's important to tailor design to your brand and audience."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Design and user experience (UX) — How to create a website: a complete 2026 guide"
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Development and content preparation"
+    },
+    {
+     "k": "p",
+     "text": "Once the design is ready, developers turn it into a working site: fast, secure, SEO-optimized code is written. In parallel, content — texts, images, product descriptions — is prepared. Quality content matters for both the customer and Google. And a multilingual (uz/ru/en) site significantly widens your audience."
+    },
+    {
+     "k": "h2",
+     "text": "Testing, launch and further growth"
+    },
+    {
+     "k": "p",
+     "text": "Before launch, all pages, forms and payments are tested, and speed and mobile responsiveness are checked. After launch, Google Search Console and analytics are connected, and SEO work begins. A website isn't a one-off: with regular updates and optimization it keeps delivering results."
+    },
+    {
+     "k": "h2",
+     "text": "Build it yourself or order from a studio?"
+    },
+    {
+     "k": "p",
+     "text": "With builders (Tilda, Wix) you can assemble a simple site yourself — it's cheap, but capabilities and SEO are limited. For a serious business, a professional studio creates a custom, scalable, high-ranking site. Innosoft Systems studies your business and offers a complete solution with a clear specification and transparent pricing."
+    },
+    {
+     "k": "h2",
+     "text": "Where the investment pays back"
+    },
+    {
+     "k": "p",
+     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ad efficiency grows",
+       "d": "The same ad budget turns into more leads on a fast, reliable site"
+      },
+      {
+       "t": "Organic traffic compounds",
+       "d": "Every customer from Google arrives without an ad fee"
+      },
+      {
+       "t": "A trust signal",
+       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
+      },
+      {
+       "t": "Information 24/7",
+       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
+      },
+      {
+       "t": "Measurability",
+       "d": "GA4 and Search Console show exactly which channel brings customers"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Website creation steps"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Define the site's goal and type"
+      },
+      {
+       "t": "Choose a domain and reliable hosting"
+      },
+      {
+       "t": "Plan the structure (pages) and content"
+      },
+      {
+       "t": "Create a brand-fit, conversion-focused design"
+      },
+      {
+       "t": "Get fast, secure code written and place the content"
+      },
+      {
+       "t": "Test, launch and start SEO"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "What affects the price and timeline?"
+    },
+    {
+     "k": "p",
+     "text": "An honest answer on timing: a simple solution takes days, a mid-size project weeks, a complex system months. What stretches deadlines is usually not code but content delays, approvals and third-party integrations. So in the specification we write down both sides' responsibilities: what we deliver and when, and what is expected from you and when."
+    },
+    {
+     "k": "h2",
+     "text": "Solutions proven in practice"
+    },
+    {
+     "k": "p",
+     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+      },
+      {
+       "t": "Core Web Vitals control",
+       "d": "LCP under 2.5 seconds is written into the project spec"
+      },
+      {
+       "t": "Image optimization",
+       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "From day one you measure which page brings customers"
+      },
+      {
+       "t": "Security",
+       "d": "SSL, regular backups and updates are part of maintenance"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Why work with Innosoft Systems?"
+    },
+    {
+     "k": "p",
+     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a a website project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
+    },
+    {
+     "k": "h2",
+     "text": "What to expect from the partnership"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A free initial analysis and a line-by-line estimate"
+      },
+      {
+       "t": "A solution built on modern, well-documented technology"
+      },
+      {
+       "t": "Payme, Click, CRM and other needed integrations"
+      },
+      {
+       "t": "Delivery with GA4 and Search Console configured"
+      },
+      {
+       "t": "A contract guarantee and constant communication"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "build a website"
+    },
+    {
+     "k": "h2",
+     "text": "Questions & answers"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "How long does it take to create a website?",
+       "a": "A landing page takes 5–10 days, a corporate site 2–4 weeks, an online store from 3 weeks. The exact time depends on features."
+      },
+      {
+       "q": "Will I be able to manage the site myself later?",
+       "a": "Yes, we deliver the site with an admin panel — you update texts and images yourself."
+      },
+      {
+       "q": "Will the site appear on Google?",
+       "a": "With proper technical SEO and content, yes. We build the site for SEO from the start."
+      },
+      {
+       "q": "Can I follow the progress of the work?",
+       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+      },
+      {
+       "q": "How long will the project take?",
+       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Wrapping up"
+    },
+    {
+     "k": "p",
+     "text": "In our experience, the best results with a website go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
+    },
+    {
+     "k": "p",
+     "text": "The steps above show the real working order for a website — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+    }
+   ],
+   "keywords": [
+    "how to create a website",
+    "build a website",
+    "website development",
+    "make a website",
+    "website creation"
+   ]
+  }
+ }
+}

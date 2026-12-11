@@ -1,0 +1,1228 @@
+{
+ "slug": "ux-ui-dizayn-nima",
+ "slugs": {
+  "uz": "ux-ui-dizayn-nima",
+  "ru": "chto-takoe-ux-ui-dizajn",
+  "en": "what-is-ux-ui-design"
+ },
+ "date": "2026-06-26",
+ "readingMinutes": 13,
+ "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "websites",
+ "services": [
+  "korporativ-saytlar",
+  "lending-saytlar",
+  "mobile-ilovlar"
+ ],
+ "content": {
+  "uz": {
+   "title": "UX/UI dizayn nima va nega foydalanuvchilar saytingizni tark etmoqda?",
+   "excerpt": "UX va UI farqi, mehmonlar saytni tark etishining 5 sababi, UX'ning konversiya va SEO'ga ta'siri, heatmap tahlili va redizayn vaqti kelganini bildiruvchi belgilar.",
+   "metaTitle": "UX/UI dizayn nima va nega foydalanuvchilar saytingizni tark etmoqda?",
+   "metaDescription": "UX va UI farqi, mehmonlar saytni tark etishining 5 sababi, UX'ning konversiya va SEO'ga ta'siri, heatmap tahlili va redizayn vaqti kelganini bildiruvchi…",
+   "category": "Veb-saytlar",
+   "coverAlt": "UX UI dizayn — UX/UI dizayn nima va nega foydalanuvchilar saytingizni tark etmoqda?",
+   "lead": "Saytga trafik kelyapti, lekin sotuvga aylanmayaptimi? Katta ehtimol bilan muammo dizaynda — chiroyli yoki xunuk ekanida emas, balki foydalanuvchiga qanchalik qulay ishlashida. Statistika shafqatsiz: mehmonlarning aksariyati sahifani dastlabki soniyalarda baholaydi va noqulaylik sezsa, raqobatchiga o'tib ketadi. Bu maqolada UX va UI o'rtasidagi farqni sodda tilda tushuntiramiz, odamlar saytni tashlab ketishining beshta asosiy sababini ochamiz, dizaynning konversiya va SEO'ga ta'sirini ko'rsatamiz hamda redizayn vaqti kelganini qanday aniqlashni o'rgatamiz. Har bir fikr amaliyotdan olingan. Maqsad — chiroyli sahifa emas, sotadigan sahifa qurishni o'rgatish.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, UX/UI dizayn bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+    },
+    {
+     "k": "h2",
+     "text": "Maqola rejasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "UX va UI",
+       "d": "Farqni bir marta va butunlay tushunib olamiz"
+      },
+      {
+       "t": "1-sabab. Sekin yuklanish: har soniya pulga teng"
+      },
+      {
+       "t": "2-sabab. Chalkash navigatsiya: mehmon adashib qoladi"
+      },
+      {
+       "t": "3-sabab. Mobil moslashuvning yo'qligi yoki yarim-yortiligi"
+      },
+      {
+       "t": "4–5-sabablar. Zaif CTA va formalardagi to'siqlar"
+      },
+      {
+       "t": "UX konversiyaga qanday ta'sir qiladi",
+       "d": "Raqamlar tili"
+      },
+      {
+       "t": "UX va SEO",
+       "d": "Google foydalanuvchi xulqini kuzatadi"
+      },
+      {
+       "t": "UX tadqiqot asoslari",
+       "d": "User flow va issiqlik xaritalari"
+      },
+      {
+       "t": "Yaxshi agentlikda dizayn jarayoni qanday kechadi"
+      },
+      {
+       "t": "Redizayn signallari",
+       "d": "Qachon vaqti keldi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "UX va UI: farqni bir marta va butunlay tushunib olamiz"
+    },
+    {
+     "k": "p",
+     "text": "Eng sodda qiyos — restoran. UX (User Experience, foydalanuvchi tajribasi) — bu butun tashrif taassuroti: joy topish osonmi, menyu tushunarlimi, ofitsiant tez keldimi, hisob-kitob qulaymi. UI (User Interface, foydalanuvchi interfeysi) — bu ko'rinish: menyuning bezagi, idishlarning chiroyliligi, interyer. Ikkalasi birga ishlaydi: interyer ajoyib, lekin buyurtma bir soat kutilsa — qaytmaysiz. Xizmat zo'r, lekin menyudan hech narsa tushunib bo'lmasa — ham noqulay."
+    },
+    {
+     "k": "p",
+     "text": "Saytga ko'chirsak: UX — sahifalar tuzilishi, harakatlar ketma-ketligi, forma qulayligi, ma'lumot topish tezligi. UI — ranglar, shriftlar, tugmalar ko'rinishi, rasmlar va umumiy estetika. Ko'p buyurtmachilar faqat UI haqida o'ylaydi — \"chiroyli bo'lsin\" — va bu tabiiy, chunki UI ko'zga ko'rinadi. Lekin sotuvni asosan UX belgilaydi: mehmon kerakli narsani tez topib, qiynalmasdan harakat qila olsagina xaridor bo'ladi. Ideal formula: UX asos, UI ustki qatlam — teskari emas. Buyurtma berayotganda ham shu ketma-ketlikni talab qiling: avval tuzilma va stsenariylar tasdiqlansin, vizual bezak keyin kelsin. Aks holda chiroyli, lekin sotmaydigan sahifalar to'plamiga pul to'lab qo'yish xavfi katta."
+    },
+    {
+     "k": "quote",
+     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+    },
+    {
+     "k": "h2",
+     "text": "1-sabab. Sekin yuklanish: har soniya pulga teng"
+    },
+    {
+     "k": "p",
+     "text": "Mehmonlarni yo'qotishning birinchi va eng keng tarqalgan sababi — tezlik. Mobil internetda sahifa uch-to'rt soniyadan ortiq ochilsa, tashrif buyuruvchilarning sezilarli qismi kutmasdan chiqib ketadi. Ular saytingiz yomonligini bilmaydi ham — shunchaki ko'rmaydi. Reklamadan kelgan trafik uchun bu ikki karra og'riqli: bosish uchun pul to'langan, mehmon esa sahifani ochilishini kutmay ketgan."
+    },
+    {
+     "k": "p",
+     "text": "Tezlikni tekshirish bepul: PageSpeed vositasiga manzilni kiriting va mobil ko'rsatkichga qarang. Eng ko'p uchraydigan aybdorlar: siqilmagan katta rasmlar, ortiqcha skriptlar va animatsion kutubxonalar, sekin xosting, keshlashning yo'qligi. Yaxshi yangilik shundaki, bu muammolar odatda katta redizaynsiz hal bo'ladi — rasmlarni zamonaviy formatga o'tkazish, keraksiz kodni olib tashlash va to'g'ri sozlamalar ko'p hollarda yetarli. Tezlik — eng arzon konversiya o'sishi: dizaynga tegmasdan ham natija beradi va qo'shimcha bonus sifatida Google reytingiga ijobiy ta'sir qiladi. Tezlikni bir marta tuzatib qo'yish yetarli emas: har yangi bo'lim, banner va skript uni asta-sekin pasaytiradi. Shuning uchun ko'rsatkichlarni chorakda bir marta qayta tekshirishni odatga aylantiring."
+    },
+    {
+     "k": "h2",
+     "text": "2-sabab. Chalkash navigatsiya: mehmon adashib qoladi"
+    },
+    {
+     "k": "p",
+     "text": "Foydalanuvchi saytga savol bilan keladi: \"bu kompaniya menga kerakli narsani qila oladimi va qancha turadi?\" Agar javob uch bosishda topilmasa, u qidirishni davom ettirmaydi — chiqib ketadi. Chalkash navigatsiyaning klassik belgilari: yettitadan ortiq bandli menyu, \"Xizmatlar\" ichida yana beshta daraja, tushunarsiz nomlar (\"Yechimlar\", \"Imkoniyatlar\"), qidiruvning yo'qligi, joriy sahifa qayerdaligini ko'rsatmaydigan tuzilma."
+    },
+    {
+     "k": "p",
+     "text": "Yaxshi navigatsiya o'zini sezdirmaydi — mehmon o'ylamasdan harakat qiladi. Bunga erishish uchun dizayner foydalanuvchi stsenariylaridan boshlaydi: odamlar saytga qanday maqsad bilan keladi va har bir maqsadga eng qisqa yo'l qanday? Amaliy tekshiruv usuli oddiy: saytingizni hech qachon ko'rmagan tanishingizga bering va \"narxlarni toping\" deb so'rang. Uning qayerda ikkilanganini kuzating — o'sha nuqtalar sizning yo'qotish joylaringiz. Bunday mini-test o'nlab qimmatli xulosani bepul beradi va professional UX-audit nimalarni topishini oldindan ko'rsatadi. Navigatsiyani tuzatishda kichik o'zgarishlar ham katta natija beradi: menyu bandlarini mijoz tilida nomlash, asosiy xizmatni birinchi o'ringa chiqarish va har sahifada keyingi qadamni ko'rsatish ko'pincha yetarli bo'ladi."
+    },
+    {
+     "k": "links",
+     "h": "G'oyani raqamlar bilan tekshirib beramiz",
+     "items": [
+      {
+       "label": "Narxni hisoblash",
+       "href": "/uz/aloqa"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "3-sabab. Mobil moslashuvning yo'qligi yoki yarim-yortiligi"
+    },
+    {
+     "k": "p",
+     "text": "O'zbekistonda saytlarga tashriflarning katta qismi telefonlardan keladi — bu endi istisno emas, asosiy stsenariy. Shunga qaramay, ko'p saytlar hali ham \"kompyuter uchun qilingan, telefonga qisqartirilgan\" holatda: mayda matn, bosib bo'lmaydigan yaqin joylashgan tugmalar, ekranga sig'maydigan jadvallar, telefonda ochilmaydigan menyu. Har bir shunday nuqson mehmonning bir qismini kesib tashlaydi."
+    },
+    {
+     "k": "p",
+     "text": "Zamonaviy yondashuv — mobile-first: dizayn avval telefon ekrani uchun chiziladi, keyin katta ekranlarga kengaytiriladi. Bunda asosiy savollar: barmoq bilan qulay bosiladigan tugma o'lchami, bir qo'l bilan foydalanish, formalarning qisqaligi, raqam terish o'rniga bir bosishda qo'ng'iroq qilish imkoniyati. Google ham saytlarni aynan mobil versiyasi bo'yicha baholaydi (mobile-first indexing), ya'ni telefonda yomon ishlaydigan sayt qidiruvda ham pastga tushadi. Tekshirish oson: saytingizni o'z telefoningizda oching va mijoz sifatida buyurtma berishga urinib ko'ring — qiynalgan joyingiz mijoz ham qiynaladigan joy. Tekshiruvni turli qurilmalarda takrorlang: kichik ekranli arzon telefonlar auditoriyangizning sezilarli qismini tashkil qiladi va sayt aynan ularda ko'proq buziladi. Dizayner esa odatda eng yangi qurilmada ishlaydi."
+    },
+    {
+     "k": "h2",
+     "text": "4–5-sabablar. Zaif CTA va formalardagi to'siqlar"
+    },
+    {
+     "k": "p",
+     "text": "Mehmon hamma narsani o'qidi, ishondi — endi nima qilsin? Agar sahifa bu savolga aniq javob bermasa, u shunchaki yopiladi. Zaif harakatga chaqiruv turli ko'rinishda uchraydi: umuman tugma yo'q, tugma ko'zga tashlanmaydi, matni mavhum (\"Batafsil\"), yoki bitta ekranda beshta har xil chaqiruv raqobatlashadi. Har sahifada bitta asosiy harakat bo'lishi va u vizual jihatdan ajralib turishi kerak — bu qoidaning buzilishi konversiyani sezilarsiz, lekin doimiy yeb boradi."
+    },
+    {
+     "k": "p",
+     "text": "Forma esa oxirgi to'siq. Har bir qo'shimcha maydon ariza sonini kamaytiradi: ism, telefon, elektron pochta, kompaniya, manzil, izoh... — mehmon uchdan keyin charchaydi. Ideal forma ikki-uch maydondan oshmaydi, qolganini menejer suhbatda aniqlaydi. Yana bir yashirin qotil — majburiy ro'yxatdan o'tish: xarid oldidan akkaunt yaratishga majburlash savatni tashlab ketishning asosiy sabablaridan biri. Telefon raqamini bir marta kiritish yoki Telegram'ga bir bosishda o'tish — mahalliy bozorda eng past to'siqli yechimlar shular. Formani yaxshilagandan keyin natijani albatta o'lchang: ariza soni bilan birga ularning sifatini ham kuzating. Ba'zan maydon qo'shish arizani kamaytirsa-da, kelayotgan mijozlarning tayyorlik darajasini oshiradi — muvozanatni raqamlar topadi."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "4–5-sabablar. Zaif CTA va formalardagi to'siqlar — UX/UI dizayn nima va nega foydalanuvchilar saytingizni tark etmoqda?"
+    },
+    {
+     "k": "h2",
+     "text": "UX konversiyaga qanday ta'sir qiladi: raqamlar tili"
+    },
+    {
+     "k": "p",
+     "text": "UX'ni \"his qilish\" masalasi deb o'ylash xato — u to'liq o'lchanadigan hodisa. Asosiy ko'rsatkichlar: konversiya (mehmonlarning necha foizi maqsadli harakatni bajardi), voronkadagi yo'qotishlar (qaysi bosqichda odamlar ketyapti), sahifada o'tkazilgan vaqt, qaytish darajasi. Bu raqamlar Google Analytics 4'da bepul ko'rinadi — muammo shundaki, ko'p biznes egalari ularni hech qachon ochib ko'rmaydi."
+    },
+    {
+     "k": "p",
+     "text": "Misol bilan gaplashamiz: saytga oyiga 10 000 mehmon keladi, konversiya 1% — 100 ta ariza. UX'ni yaxshilash orqali konversiya 2% ga chiqarilsa, xuddi shu trafikdan 200 ta ariza olinadi. E'tibor bering: reklama xarajati o'zgarmadi, natija ikki barobar oshdi. Aynan shu hisob UX investitsiyasining mohiyatini ochadi — u trafik sotib olishdan ko'ra arzonroq o'sish beradi. Har bir yaxshilanishni alohida o'lchash ham mumkin: formani qisqartirdik — arizalar necha foizga o'sdi, tugma matnini o'zgartirdik — bosishlar qanday o'zgardi. Shu tarzda dizayn taxminlardan boshqariladigan jarayonga aylanadi. Boshlash uchun murakkab tizim shart emas: bitta jadvalda asosiy ko'rsatkichlarni oylik kuzatib borishning o'zi ko'p biznes uchun katta sakrash bo'ladi va investitsiya qarorlarini asoslashni osonlashtiradi."
+    },
+    {
+     "k": "h2",
+     "text": "UX va SEO: Google foydalanuvchi xulqini kuzatadi"
+    },
+    {
+     "k": "p",
+     "text": "Ko'pchilik bilmaydigan haqiqat: yomon UX nafaqat konversiyani, balki qidiruvdagi o'rinlarni ham tushiradi. Google foydalanuvchi xulq-atvor signallarini hisobga oladi: mehmon qidiruvdan saytga o'tib, darhol orqaga qaytsa (pogo-sticking), bu sayt so'rovga javob bermadi degan signal. Sahifada uzoq qolish, ichki sahifalarga o'tish, qaytib kelish — bularning barchasi aksincha ijobiy signallar. Ya'ni foydalanuvchini qoniqtirmagan sayt asta-sekin raqobatchilardan pastga siljiydi."
+    },
+    {
+     "k": "p",
+     "text": "Bundan tashqari Google Core Web Vitals deb ataluvchi texnik UX ko'rsatkichlarini ochiq e'lon qilgan: yuklanish tezligi (LCP), interaktivlikka javob (INP) va vizual barqarorlik (CLS) — sahifa ochilayotganda elementlar sakramasligi. Bu ko'rsatkichlar to'g'ridan-to'g'ri reyting omillari qatoriga kiradi. Xulosa amaliy: UX'ga qilingan har bir investitsiya ikki kanalda qaytadi — mavjud trafik yaxshiroq konvertatsiya bo'ladi va organik trafikning o'zi o'sadi. SEO va dizaynni alohida loyihalar deb emas, bitta tizimning ikki qismi deb rejalashtiring. Amaliyotda bu shunday ko'rinadi: SEO mutaxassisi va dizayner loyihani birga boshlaydi, sahifa tuzilmasi kalit so'rovlarga, dizayn esa foydalanuvchi maqsadlariga mos quriladi. Alohida ishlansa, biri ikkinchisini buzishi mumkin."
+    },
+    {
+     "k": "h2",
+     "text": "UX tadqiqot asoslari: user flow va issiqlik xaritalari"
+    },
+    {
+     "k": "p",
+     "text": "Yaxshi dizayn taxminga emas, kuzatuvga asoslanadi. Birinchi vosita — user flow (foydalanuvchi yo'li): mehmonning kirishdan maqsadgacha bosib o'tadigan qadamlari xaritasi. U chizilganda ortiqcha qadamlar darrov ko'rinadi: nega buyurtma uchun beshta sahifa kerak, uchta yetmaydimi? Har bir ortiqcha qadam — yo'qotish nuqtasi, chunki har o'tishda mehmonlarning bir qismi to'kilib qoladi."
+    },
+    {
+     "k": "p",
+     "text": "Ikkinchi vosita — issiqlik xaritalari (heatmap). Hotjar kabi xizmatlar foydalanuvchilar qayerni bosayotgani, sahifani qancha pastga aylantirayotgani va sichqonchani qayerda to'xtatayotganini ko'rsatadi. Kashfiyotlar ko'pincha kutilmagan bo'ladi: odamlar bosilmaydigan rasmni tugma deb bosaveradi, muhim taklif esa hech kim yetib bormaydigan pastki qismda qolib ketgan. Sessiya yozuvlari esa alohida foydalanuvchi sayohatini videoday ko'rsatadi — mehmon formada qanday qiynalganini o'z ko'zingiz bilan ko'rasiz. Bu vositalarning aksariyati kichik trafikda bepul, ya'ni UX tadqiqotni boshlash uchun katta byudjet shart emas — bir hafta kuzatuv qarorlar uchun yetarli material beradi. Muhim qoida: topilmalarni darhol katta o'zgarishga aylantirmang. Avval eng og'riqli bitta muammoni tuzating, natijani o'lchang, keyin keyingisiga o'ting — shunda qaysi o'zgarish nima berganini aniq bilasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Yaxshi agentlikda dizayn jarayoni qanday kechadi"
+    },
+    {
+     "k": "p",
+     "text": "Professional jarayon \"chiroyli rasm chizish\"dan ancha keng. Birinchi bosqich — tadqiqot: biznes maqsadlari, auditoriya, raqobatchilar tahlili, mavjud sayt bo'lsa — uning analitikasi va og'riqli nuqtalari. Ikkinchi bosqich — arxitektura: sahifalar tuzilmasi, user flow, har sahifaning vazifasi. Uchinchi bosqich — wireframe: ranglarsiz, sodda chizmalarda joylashuv kelishiladi. Aynan shu bosqichda tuzatish eng arzon — hali hech narsa \"bo'yalmagan\"."
+    },
+    {
+     "k": "p",
+     "text": "To'rtinchi bosqich — Figma'da vizual dizayn: brend ranglari, tipografika, komponentlar tizimi, barcha holatlar (bo'sh sahifa, xato, yuklanish). Beshinchi — interaktiv prototip: sayt hali qurilmagan, lekin uni bosib ko'rish mumkin, mijoz va real foydalanuvchilar sinab ko'radi. Oltinchi — dasturchilarga topshirish va nazorat: dizayn pikselgacha emas, mantiqigacha to'g'ri amalga oshirilishi kuzatiladi. Yettinchi bosqich ko'pincha unutiladi, lekin eng qimmatlisi — chiqarilgandan keyingi o'lchash: analitika va issiqlik xaritalari asosida dizayn yana sayqallanadi. Dizayn — bir martalik hodisa emas, davomiy jarayon. Buyurtmachi sifatida sizning rolingiz ham muhim: har bosqichda fikr bildiring, lekin auditoriya o'rniga qaror qabul qilmang. \"Menga yoqadi\" degan mezon o'rniga \"mijozga qulaymi\" degan savol ishlashi kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Redizayn signallari: qachon vaqti keldi"
+    },
+    {
+     "k": "p",
+     "text": "Redizaynni \"sayt eskirib qoldi, yangilaylik\" degan his bilan emas, aniq belgilar bilan boshlash kerak. Asosiy signallar: trafik bor, lekin konversiya doimiy past; mobil foydalanuvchilar kompyuterdagilardan sezilarli yomon konvertatsiya bo'lyapti; mehmonlar kirib, birinchi soniyalarda chiqib ketyapti; saytga yangi bo'lim qo'shish har safar muammoga aylanyapti; raqobatchilar saytlari yoniga qo'yganda o'zingizniki ishonchsiz ko'rinyapti; mijozlar telefonda \"saytda topolmadim\" deb so'rayapti."
+    },
+    {
+     "k": "p",
+     "text": "Muhim ogohlantirish: redizayn har doim ham to'liq qayta qurish degani emas. Ba'zan analitika muammo ikki-uch sahifada ekanini ko'rsatadi — u holda nuqtali yaxshilash tezroq va arzonroq natija beradi. To'liq redizayn esa tuzilmaning o'zi eskirganda, texnologiya rivojlanishga yo'l bermayotganda yoki brend jiddiy yangilanganda o'rinli. Innosoft Systems'da biz redizayndan oldin doim UX-audit o'tkazamiz: analitika, issiqlik xaritalari va foydalanuvchi stsenariylarini o'rganib, qaysi yo'l — nuqtali tuzatish yoki to'liq yangilash — ko'proq foyda berishini raqamlar bilan asoslab beramiz. Bepul konsultatsiyada saytingizga birga qaraymiz. Auditdan keyin siz aniq reja olasiz: qaysi sahifalar birinchi navbatda tuzatiladi, qancha vaqt ketadi va qanday natija kutiladi — qarorni faktlar asosida qabul qilasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Bu biznesga real nima beradi"
+    },
+    {
+     "k": "p",
+     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Reklama samarasi oshadi",
+       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
+      },
+      {
+       "t": "Organik trafik jamg'ariladi",
+       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
+      },
+      {
+       "t": "Ishonch signali",
+       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
+      },
+      {
+       "t": "24/7 ma'lumot berish",
+       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
+      },
+      {
+       "t": "O'lchash imkoniyati",
+       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Amaliyotdan",
+     "text": "Sayt auditlarida eng ko'p ko'radigan muammomiz texnik emas, tijoriy: sahifada telefon raqami chiroyli ko'ringan, lekin bosilganda qo'ng'iroq ochilmaydi, forma esa 8 ta maydon so'raydi. Formani 3 maydonga tushirish va tel: havolani to'g'rilash — bir kunlik ish, lekin ko'p saytlarda aynan shu joyda lead yo'qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "Saytingiz UX'ini yaxshilashning amaliy bosqichlari"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Google Analytics 4'da konversiya va voronkani o'rganish"
+      },
+      {
+       "t": "PageSpeed orqali tezlikni tekshirish va optimallashtirish"
+      },
+      {
+       "t": "Hotjar bilan issiqlik xaritalari va sessiyalarni kuzatish"
+      },
+      {
+       "t": "Asosiy user flow'larni chizish va ortiqcha qadamlarni olib tashlash"
+      },
+      {
+       "t": "Mobil versiyada buyurtma jarayonini o'z qo'lingiz bilan sinash"
+      },
+      {
+       "t": "Formalarni 2–3 maydonga qisqartirish va CTA'ni kuchaytirish"
+      },
+      {
+       "t": "Figma'da yangilangan dizayn variantlarini tayyorlash"
+      },
+      {
+       "t": "O'zgarishlarni A/B test bilan tekshirib, natijani o'lchash"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Byudjetni qanday to'g'ri rejalashtirish kerak?"
+    },
+    {
+     "k": "p",
+     "text": "UX/UI dizayn narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Biz 2026-yilda nimalardan foydalanamiz"
+    },
+    {
+     "k": "p",
+     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+      },
+      {
+       "t": "Core Web Vitals nazorati",
+       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+      },
+      {
+       "t": "Rasm optimizatsiyasi",
+       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
+      },
+      {
+       "t": "Xavfsizlik",
+       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Bu ishda kim yordam beradi?"
+    },
+    {
+     "k": "p",
+     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. UX/UI dizayn bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
+    },
+    {
+     "k": "h2",
+     "text": "Biz bilan ishlashning amaliy foydasi"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Vazifangizga mos texnologiya tanlash bo'yicha halol maslahat"
+      },
+      {
+       "t": "Bosqichma-bosqich, kelishilgan reja asosida ish"
+      },
+      {
+       "t": "Har bosqichda ko'rib chiqish va tasdiqlash imkoniyati"
+      },
+      {
+       "t": "Ishga tushirishda o'qitish va hujjatlar"
+      },
+      {
+       "t": "Keyingi rivojlantirish uchun aniq yo'l xaritasi"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "UX dizayn"
+    },
+    {
+     "k": "h2",
+     "text": "Tez-tez so'raladigan savollar"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "UX dizayner va UI dizayner — bu ikki xil mutaxassismi?",
+       "a": "Katta jamoalarda ha: UX tadqiqot va tuzilma bilan, UI vizual qism bilan shug'ullanadi. Kichik loyihalarda bitta dizayner ikkala rolni bajaradi."
+      },
+      {
+       "q": "UX-audit nima va qancha vaqt oladi?",
+       "a": "Bu saytning analitika, tezlik, navigatsiya va formalar bo'yicha tekshiruvi. Odatda 3–7 kun ichida muammolar ro'yxati va tavsiyalar bilan hisobot tayyorlanadi."
+      },
+      {
+       "q": "Redizayndan keyin SEO pozitsiyalari tushib ketmaydimi?",
+       "a": "To'g'ri ko'chirish rejasi bilan yo'q: URL tuzilmasi, meta-teglar va yo'naltirishlar saqlansa, pozitsiyalar saqlanadi va UX yaxshilangani sari o'sadi."
+      },
+      {
+       "q": "Saytim uchun to'liq redizayn kerakmi yoki qisman yaxshilash yetadimi?",
+       "a": "Buni analitika hal qiladi: muammo 2–3 sahifada bo'lsa, nuqtali tuzatish yetarli. Tuzilma eskirgan bo'lsa, to'liq yangilash samaraliroq."
+      },
+      {
+       "q": "Dizayn qaysi dasturda qilinadi va menga nima beriladi?",
+       "a": "Biz Figma'da ishlaymiz: siz interaktiv prototip, barcha ekranlar va komponentlar tizimini olasiz — keyinchalik istalgan jamoa u bilan ishlay oladi."
+      },
+      {
+       "q": "To'lov qanday amalga oshiriladi?",
+       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+      },
+      {
+       "q": "Ish jarayonini kuzatib bora olamanmi?",
+       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Xulosa"
+    },
+    {
+     "k": "p",
+     "text": "Amaliy maslahat: UX/UI dizayn bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
+    },
+    {
+     "k": "p",
+     "text": "Yakuniy hisob oddiy: UX/UI dizayn to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
+    }
+   ],
+   "keywords": [
+    "UX UI dizayn",
+    "UX dizayn",
+    "UI dizayn",
+    "sayt dizayni",
+    "foydalanuvchi tajribasi"
+   ]
+  },
+  "ru": {
+   "title": "Что такое UX/UI-дизайн и почему пользователи уходят с вашего сайта?",
+   "excerpt": "Разница между UX и UI, 5 причин ухода посетителей, влияние UX на конверсию и SEO, анализ тепловых карт и признаки того, что пора делать редизайн.",
+   "metaTitle": "Что такое UX/UI-дизайн и почему пользователи уходят с вашего сайта?",
+   "metaDescription": "Разница между UX и UI, 5 причин ухода посетителей, влияние UX на конверсию и SEO, анализ тепловых карт и признаки того, что пора делать редизайн.",
+   "category": "Веб-сайты",
+   "coverAlt": "UX UI дизайн — Что такое UX/UI-дизайн и почему пользователи уходят с вашего сайта?",
+   "lead": "Трафик на сайт идёт, а продаж нет? С большой вероятностью проблема в дизайне — не в том, красив он или нет, а в том, насколько удобно им пользоваться. Статистика безжалостна: большинство посетителей оценивают страницу за первые секунды и, почувствовав неудобство, уходят к конкуренту. В этой статье мы простым языком объясним разницу между UX и UI, разберём пять главных причин, по которым люди покидают сайты, покажем влияние дизайна на конверсию и SEO и научим определять, что пришло время редизайна. Каждый тезис взят из практики.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «UX/UI-дизайн» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+    },
+    {
+     "k": "h2",
+     "text": "План статьи"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "UX и UI",
+       "d": "Разбираемся в разнице раз и навсегда"
+      },
+      {
+       "t": "Причина 1. Медленная загрузка: каждая секунда стоит денег"
+      },
+      {
+       "t": "Причина 2. Запутанная навигация: посетитель теряется"
+      },
+      {
+       "t": "Причина 3. Отсутствие или половинчатость мобильной адаптации"
+      },
+      {
+       "t": "Причины 4–5. Слабый CTA и барьеры в формах"
+      },
+      {
+       "t": "Как UX влияет на конверсию",
+       "d": "Язык цифр"
+      },
+      {
+       "t": "UX и SEO",
+       "d": "Google следит за поведением пользователей"
+      },
+      {
+       "t": "Основы UX-исследований",
+       "d": "User flow и тепловые карты"
+      },
+      {
+       "t": "Как устроен процесс дизайна в хорошем агентстве"
+      },
+      {
+       "t": "Сигналы к редизайну",
+       "d": "Когда пришло время"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "UX и UI: разбираемся в разнице раз и навсегда"
+    },
+    {
+     "k": "p",
+     "text": "Самое простое сравнение — ресторан. UX (User Experience, пользовательский опыт) — это впечатление от всего визита: легко ли найти место, понятно ли меню, быстро ли подошёл официант, удобно ли расплатиться. UI (User Interface, пользовательский интерфейс) — это внешний вид: оформление меню, красота блюд, интерьер. Работают они вместе: интерьер прекрасен, но заказ ждёшь час — вы не вернётесь. Сервис отличный, но в меню ничего не понять — тоже неудобно."
+    },
+    {
+     "k": "p",
+     "text": "Переносим на сайт: UX — структура страниц, последовательность действий, удобство форм, скорость поиска информации. UI — цвета, шрифты, вид кнопок, изображения и общая эстетика. Многие заказчики думают только про UI — «чтобы было красиво» — и это естественно, ведь UI виден глазу. Но продажи определяет прежде всего UX: посетитель становится покупателем, только если быстро находит нужное и действует без усилий. Идеальная формула: UX — фундамент, UI — верхний слой, и никак не наоборот. Заказывая дизайн, требуйте той же последовательности: сначала утверждается структура и сценарии, затем визуальное оформление. Иначе велик риск заплатить за набор красивых, но не продающих страниц."
+    },
+    {
+     "k": "quote",
+     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+    },
+    {
+     "k": "h2",
+     "text": "Причина 1. Медленная загрузка: каждая секунда стоит денег"
+    },
+    {
+     "k": "p",
+     "text": "Первая и самая распространённая причина потери посетителей — скорость. Если на мобильном интернете страница открывается дольше трёх-четырёх секунд, заметная часть посетителей уходит не дождавшись. Они даже не узнают, плох ли ваш сайт — они его просто не увидят. Для рекламного трафика это больно вдвойне: за клик заплачено, а посетитель ушёл, не дождавшись загрузки."
+    },
+    {
+     "k": "p",
+     "text": "Проверить скорость бесплатно: введите адрес в PageSpeed и посмотрите на мобильный показатель. Самые частые виновники: несжатые большие изображения, лишние скрипты и анимационные библиотеки, медленный хостинг, отсутствие кеширования. Хорошая новость в том, что эти проблемы обычно решаются без большого редизайна — перевод изображений в современный формат, удаление ненужного кода и правильные настройки в большинстве случаев дают результат. Скорость — самый дешёвый рост конверсии: работает даже без изменений в дизайне и бонусом положительно влияет на позиции в Google. Починить скорость один раз недостаточно: каждый новый раздел, баннер и скрипт понемногу её съедают. Поэтому возьмите за правило перепроверять показатели хотя бы раз в квартал."
+    },
+    {
+     "k": "h2",
+     "text": "Причина 2. Запутанная навигация: посетитель теряется"
+    },
+    {
+     "k": "p",
+     "text": "Пользователь приходит на сайт с вопросом: «может ли эта компания сделать то, что мне нужно, и сколько это стоит?» Если ответ не находится за три клика, он не продолжает искать — он уходит. Классические признаки запутанной навигации: меню из более чем семи пунктов, внутри «Услуг» ещё пять уровней, непонятные названия («Решения», «Возможности»), отсутствие поиска, структура, не показывающая, где находишься."
+    },
+    {
+     "k": "p",
+     "text": "Хорошая навигация незаметна — посетитель действует не задумываясь. Чтобы этого добиться, дизайнер начинает со сценариев: с какими целями люди приходят на сайт и каков кратчайший путь к каждой цели? Практический способ проверки прост: дайте сайт знакомому, который его никогда не видел, и попросите «найти цены». Наблюдайте, где он замешкался — эти точки и есть места ваших потерь. Такой мини-тест бесплатно даёт десяток ценных выводов и заранее показывает, что нашёл бы профессиональный UX-аудит. В навигации даже небольшие правки дают заметный результат: назовите пункты меню языком клиента, выведите главную услугу на первое место и покажите следующий шаг на каждой странице."
+    },
+    {
+     "k": "links",
+     "h": "Проверим идею цифрами",
+     "items": [
+      {
+       "label": "Рассчитать стоимость",
+       "href": "/ru/kontakty"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Причина 3. Отсутствие или половинчатость мобильной адаптации"
+    },
+    {
+     "k": "p",
+     "text": "В Узбекистане большая часть визитов на сайты приходит с телефонов — это уже не исключение, а основной сценарий. Тем не менее многие сайты всё ещё живут в состоянии «сделано для компьютера, ужато под телефон»: мелкий текст, слипшиеся кнопки, по которым не попасть пальцем, таблицы, не влезающие в экран, меню, не открывающееся на телефоне. Каждый такой дефект отсекает часть посетителей."
+    },
+    {
+     "k": "p",
+     "text": "Современный подход — mobile-first: дизайн сначала рисуется под экран телефона, а затем расширяется на большие экраны. Ключевые вопросы здесь: размер кнопок, удобный для пальца, использование одной рукой, краткость форм, звонок в одно касание вместо набора номера. Google тоже оценивает сайты именно по мобильной версии (mobile-first indexing), то есть сайт, плохо работающий на телефоне, опускается и в поиске. Проверить просто: откройте свой сайт на собственном телефоне и попробуйте оформить заказ как клиент — где затруднились вы, там затруднится и клиент. Повторите проверку на разных устройствах: недорогие телефоны с маленьким экраном составляют заметную часть вашей аудитории, и сайт ломается чаще именно на них."
+    },
+    {
+     "k": "h2",
+     "text": "Причины 4–5. Слабый CTA и барьеры в формах"
+    },
+    {
+     "k": "p",
+     "text": "Посетитель всё прочитал, поверил — что дальше? Если страница не отвечает на этот вопрос чётко, он просто закрывает её. Слабый призыв к действию встречается в разных видах: кнопки нет вовсе, кнопка не выделяется, текст размыт («Подробнее»), или пять разных призывов конкурируют на одном экране. На каждой странице должно быть одно главное действие, и оно должно визуально выделяться — нарушение этого правила незаметно, но постоянно съедает конверсию."
+    },
+    {
+     "k": "p",
+     "text": "Форма — последний барьер. Каждое дополнительное поле уменьшает число заявок: имя, телефон, почта, компания, адрес, комментарий... — после третьего посетитель устаёт. Идеальная форма не превышает двух-трёх полей, остальное менеджер уточнит в разговоре. Ещё один скрытый убийца — обязательная регистрация: принуждение создать аккаунт перед покупкой входит в главные причины брошенных корзин. Ввод одного номера телефона или переход в Telegram в один клик — решения с самым низким барьером на местном рынке. После улучшения формы обязательно измерьте результат: следите не только за числом заявок, но и за их качеством — баланс подскажут цифры."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Причины 4–5. Слабый CTA и барьеры в формах — Что такое UX/UI-дизайн и почему пользователи уходят с вашего сайта?"
+    },
+    {
+     "k": "h2",
+     "text": "Как UX влияет на конверсию: язык цифр"
+    },
+    {
+     "k": "p",
+     "text": "Считать UX вопросом «ощущений» — ошибка: это полностью измеримое явление. Ключевые показатели: конверсия (какой процент посетителей выполнил целевое действие), потери в воронке (на каком шаге уходят люди), время на странице, показатель возвратов. Эти цифры бесплатно видны в Google Analytics 4 — проблема в том, что многие владельцы бизнеса ни разу их не открывали."
+    },
+    {
+     "k": "p",
+     "text": "Поговорим на примере: на сайт приходит 10 000 посетителей в месяц, конверсия 1% — это 100 заявок. Если улучшением UX поднять конверсию до 2%, с того же трафика придёт 200 заявок. Обратите внимание: расходы на рекламу не изменились, результат вырос вдвое. Именно этот расчёт раскрывает суть инвестиций в UX — они дают рост дешевле, чем покупка трафика. Каждое улучшение можно измерять отдельно: сократили форму — на сколько процентов выросли заявки, поменяли текст кнопки — как изменились клики. Так дизайн превращается из догадок в управляемый процесс. Для старта не нужна сложная система: ежемесячный учёт ключевых показателей в одной таблице уже станет большим шагом для многих бизнесов."
+    },
+    {
+     "k": "h2",
+     "text": "UX и SEO: Google следит за поведением пользователей"
+    },
+    {
+     "k": "p",
+     "text": "Правда, которую знают немногие: плохой UX снижает не только конверсию, но и позиции в поиске. Google учитывает поведенческие сигналы: если посетитель перешёл из поиска на сайт и сразу вернулся назад (pogo-sticking), это сигнал, что сайт не ответил на запрос. Долгое пребывание на странице, переходы по внутренним страницам, возвращения — наоборот, положительные сигналы. То есть сайт, не удовлетворяющий пользователя, постепенно сползает ниже конкурентов."
+    },
+    {
+     "k": "p",
+     "text": "Кроме того, Google открыто объявил технические UX-метрики под названием Core Web Vitals: скорость загрузки (LCP), отклик на взаимодействие (INP) и визуальная стабильность (CLS) — чтобы элементы не прыгали при открытии страницы. Эти метрики входят в число прямых факторов ранжирования. Вывод практичен: каждая инвестиция в UX возвращается по двум каналам — существующий трафик лучше конвертируется, а органический трафик сам растёт. Планируйте SEO и дизайн не как отдельные проекты, а как две части одной системы. На практике это значит, что SEO-специалист и дизайнер начинают проект вместе: структура строится под запросы, а дизайн — под цели пользователя."
+    },
+    {
+     "k": "h2",
+     "text": "Основы UX-исследований: user flow и тепловые карты"
+    },
+    {
+     "k": "p",
+     "text": "Хороший дизайн основан не на догадках, а на наблюдении. Первый инструмент — user flow (путь пользователя): карта шагов посетителя от входа до цели. Когда она нарисована, лишние шаги видны сразу: зачем для заказа пять страниц, если хватит трёх? Каждый лишний шаг — точка потерь, потому что на каждом переходе осыпается часть посетителей."
+    },
+    {
+     "k": "p",
+     "text": "Второй инструмент — тепловые карты (heatmap). Сервисы вроде Hotjar показывают, куда кликают пользователи, насколько глубоко прокручивают страницу и где останавливают мышь. Открытия часто неожиданны: люди упорно кликают по некликабельной картинке, приняв её за кнопку, а важное предложение осталось внизу, куда никто не долистывает. Записи сессий показывают путь отдельного пользователя как видео — вы своими глазами видите, как посетитель мучается с формой. Большинство этих инструментов бесплатны при небольшом трафике, то есть для старта UX-исследований большой бюджет не нужен — неделя наблюдений даёт достаточно материала для решений. Важное правило: не превращайте находки в большие изменения сразу. Исправьте одну самую болезненную проблему, измерьте результат, затем переходите к следующей."
+    },
+    {
+     "k": "h2",
+     "text": "Как устроен процесс дизайна в хорошем агентстве"
+    },
+    {
+     "k": "p",
+     "text": "Профессиональный процесс намного шире «рисования красивой картинки». Первый этап — исследование: цели бизнеса, аудитория, анализ конкурентов, а если сайт уже есть — его аналитика и болевые точки. Второй этап — архитектура: структура страниц, user flow, задача каждой страницы. Третий — wireframe: расположение блоков согласуется на простых схемах без цвета. Именно на этом этапе правки дешевле всего — ещё ничего не «покрашено»."
+    },
+    {
+     "k": "p",
+     "text": "Четвёртый этап — визуальный дизайн в Figma: фирменные цвета, типографика, система компонентов, все состояния (пустая страница, ошибка, загрузка). Пятый — интерактивный прототип: сайт ещё не построен, но по нему уже можно кликать; его тестируют заказчик и реальные пользователи. Шестой — передача разработчикам и контроль: отслеживается, чтобы дизайн был реализован верно не до пикселя, а до логики. Седьмой этап часто забывают, хотя он самый ценный — измерение после запуска: на основе аналитики и тепловых карт дизайн шлифуется дальше. Дизайн — не разовое событие, а непрерывный процесс."
+    },
+    {
+     "k": "h2",
+     "text": "Сигналы к редизайну: когда пришло время"
+    },
+    {
+     "k": "p",
+     "text": "Редизайн нужно начинать не с ощущения «сайт устарел, давайте обновим», а с конкретных признаков. Основные сигналы: трафик есть, но конверсия стабильно низкая; мобильные пользователи конвертируются заметно хуже десктопных; посетители заходят и уходят в первые секунды; каждое добавление нового раздела превращается в проблему; рядом с сайтами конкурентов ваш выглядит несолидно; клиенты звонят со словами «не нашёл на сайте»."
+    },
+    {
+     "k": "p",
+     "text": "Важное предостережение: редизайн не всегда означает полную перестройку. Иногда аналитика показывает, что проблема в двух-трёх страницах — тогда точечные улучшения дадут результат быстрее и дешевле. Полный редизайн уместен, когда устарела сама структура, технология мешает развитию или серьёзно обновился бренд. В Innosoft Systems перед редизайном мы всегда проводим UX-аудит: изучаем аналитику, тепловые карты и пользовательские сценарии и на цифрах обосновываем, какой путь — точечные правки или полное обновление — принесёт больше пользы. На бесплатной консультации посмотрим на ваш сайт вместе. После аудита вы получаете конкретный план: какие страницы исправляются в первую очередь, сколько это займёт и какой результат ожидается, — решение принимается на основе фактов."
+    },
+    {
+     "k": "h2",
+     "text": "Что это реально даёт бизнесу"
+    },
+    {
+     "k": "p",
+     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Растёт отдача рекламы",
+       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+      },
+      {
+       "t": "Накапливается органический трафик",
+       "d": "Каждый клиент из Google приходит без платы за рекламу"
+      },
+      {
+       "t": "Сигнал доверия",
+       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+      },
+      {
+       "t": "Информация 24/7",
+       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+      },
+      {
+       "t": "Измеримость",
+       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Из практики",
+     "text": "Самая частая проблема в аудитах сайтов не техническая, а коммерческая: номер телефона красиво показан, но по нажатию не открывает звонок, а форма просит 8 полей. Сократить форму до 3 полей и починить ссылку tel: — работа на один день, но именно здесь большинство сайтов теряет лиды."
+    },
+    {
+     "k": "h2",
+     "text": "Практические этапы улучшения UX вашего сайта"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Изучить конверсию и воронку в Google Analytics 4"
+      },
+      {
+       "t": "Проверить и оптимизировать скорость через PageSpeed"
+      },
+      {
+       "t": "Понаблюдать тепловые карты и сессии в Hotjar"
+      },
+      {
+       "t": "Нарисовать ключевые user flow и убрать лишние шаги"
+      },
+      {
+       "t": "Лично протестировать оформление заказа на мобильной версии"
+      },
+      {
+       "t": "Сократить формы до 2–3 полей и усилить CTA"
+      },
+      {
+       "t": "Подготовить обновлённые варианты дизайна в Figma"
+      },
+      {
+       "t": "Проверить изменения A/B-тестами и измерить результат"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "Как правильно спланировать бюджет?"
+    },
+    {
+     "k": "p",
+     "text": "Если на вопрос о цене «UX/UI-дизайн» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
+    },
+    {
+     "k": "h2",
+     "text": "Что мы используем в 2026 году"
+    },
+    {
+     "k": "p",
+     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
+      },
+      {
+       "t": "Контроль Core Web Vitals",
+       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
+      },
+      {
+       "t": "Оптимизация изображений",
+       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "С первого дня измеряется, какая страница приводит клиентов"
+      },
+      {
+       "t": "Безопасность",
+       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Кто поможет в этом деле?"
+    },
+    {
+     "k": "p",
+     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «UX/UI-дизайн» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
+    },
+    {
+     "k": "h2",
+     "text": "Практическая польза работы с нами"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Честный совет по выбору технологии под вашу задачу"
+      },
+      {
+       "t": "Работа поэтапно, по согласованному плану"
+      },
+      {
+       "t": "Возможность проверки и утверждения на каждом этапе"
+      },
+      {
+       "t": "Обучение и документация при запуске"
+      },
+      {
+       "t": "Чёткая дорожная карта дальнейшего развития"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "UX дизайн"
+    },
+    {
+     "k": "h2",
+     "text": "Часто задаваемые вопросы"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "UX-дизайнер и UI-дизайнер — это разные специалисты?",
+       "a": "В больших командах да: UX занимается исследованиями и структурой, UI — визуальной частью. В небольших проектах обе роли выполняет один дизайнер."
+      },
+      {
+       "q": "Что такое UX-аудит и сколько он занимает?",
+       "a": "Это проверка сайта по аналитике, скорости, навигации и формам. Обычно за 3–7 дней готовится отчёт со списком проблем и рекомендациями."
+      },
+      {
+       "q": "Не упадут ли позиции в SEO после редизайна?",
+       "a": "С правильным планом переезда нет: если сохранить структуру URL, мета-теги и настроить редиректы, позиции сохраняются и растут по мере улучшения UX."
+      },
+      {
+       "q": "Моему сайту нужен полный редизайн или хватит частичных улучшений?",
+       "a": "Это решает аналитика: если проблема в 2–3 страницах, достаточно точечных правок. Если устарела структура — эффективнее полное обновление."
+      },
+      {
+       "q": "В какой программе делается дизайн и что я получу?",
+       "a": "Мы работаем в Figma: вы получаете интерактивный прототип, все экраны и систему компонентов — дальше с ними сможет работать любая команда."
+      },
+      {
+       "q": "Как происходит оплата?",
+       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+      },
+      {
+       "q": "Смогу ли я следить за ходом работы?",
+       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Заключение"
+    },
+    {
+     "k": "p",
+     "text": "Практический совет: перед началом работ по теме «UX/UI-дизайн» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
+    },
+    {
+     "k": "p",
+     "text": "Итоговый расчёт прост: правильно построенное «UX/UI-дизайн» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
+    }
+   ],
+   "keywords": [
+    "UX UI дизайн",
+    "UX дизайн",
+    "UI дизайн",
+    "дизайн сайта",
+    "пользовательский опыт"
+   ]
+  },
+  "en": {
+   "title": "What is UX/UI design and why are users leaving your website?",
+   "excerpt": "The difference between UX and UI, 5 reasons visitors leave, how UX affects conversion and SEO, heatmap analysis and the signs it is time for a redesign.",
+   "metaTitle": "What is UX/UI design and why are users leaving your website?",
+   "metaDescription": "The difference between UX and UI, 5 reasons visitors leave, how UX affects conversion and SEO, heatmap analysis and the signs it is time for a redesign.",
+   "category": "Websites",
+   "coverAlt": "UX UI design — What is UX/UI design and why are users leaving your website?",
+   "lead": "Traffic is coming to your site but sales are not? The problem is most likely the design — not whether it is pretty, but how comfortable it is to use. The statistics are merciless: most visitors judge a page within the first seconds, and at the first sign of friction they move on to a competitor. In this article we explain the difference between UX and UI in plain language, break down the five main reasons people abandon websites, show how design affects conversion and SEO, and teach you to recognize when it is time for a redesign. Every point here comes from real practice.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, UX/UI design built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+    },
+    {
+     "k": "h2",
+     "text": "Article outline"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "UX vs UI",
+       "d": "Understanding the difference once and for all"
+      },
+      {
+       "t": "Reason 1. Slow loading: every second costs money"
+      },
+      {
+       "t": "Reason 2. Confusing navigation: the visitor gets lost"
+      },
+      {
+       "t": "Reason 3. Missing or half-hearted mobile adaptation"
+      },
+      {
+       "t": "Reasons 4–5. Weak CTAs and form friction"
+      },
+      {
+       "t": "How UX affects conversion",
+       "d": "The language of numbers"
+      },
+      {
+       "t": "UX and SEO",
+       "d": "Google watches user behavior"
+      },
+      {
+       "t": "UX research basics",
+       "d": "User flows and heatmaps"
+      },
+      {
+       "t": "What the design process looks like at a good agency"
+      },
+      {
+       "t": "Redesign signals",
+       "d": "When the time has come"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "UX vs UI: understanding the difference once and for all"
+    },
+    {
+     "k": "p",
+     "text": "The simplest analogy is a restaurant. UX (User Experience) is the impression of the entire visit: is it easy to find a table, is the menu clear, did the waiter come quickly, is paying convenient. UI (User Interface) is the appearance: the menu's styling, how the dishes look, the interior. They work together: if the interior is gorgeous but the order takes an hour, you will not come back. If the service is great but the menu is indecipherable, that is friction too."
+    },
+    {
+     "k": "p",
+     "text": "Translated to a website: UX is the page structure, the sequence of actions, form usability, how fast information is found. UI is the colors, fonts, button styles, imagery and overall aesthetics. Many clients think only about UI — \"make it beautiful\" — which is natural, because UI is what the eye sees. But sales are determined primarily by UX: a visitor becomes a buyer only when they find what they need quickly and act without effort. The ideal formula: UX is the foundation, UI is the top layer — never the other way around."
+    },
+    {
+     "k": "quote",
+     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+    },
+    {
+     "k": "h2",
+     "text": "Reason 1. Slow loading: every second costs money"
+    },
+    {
+     "k": "p",
+     "text": "The first and most common reason for losing visitors is speed. If a page takes more than three or four seconds to open on mobile internet, a noticeable share of visitors leaves without waiting. They never even learn whether your site is good — they simply never see it. For paid traffic this hurts twice: the click was paid for, and the visitor left before the page loaded."
+    },
+    {
+     "k": "p",
+     "text": "Checking speed is free: enter your address into PageSpeed and look at the mobile score. The usual culprits: large uncompressed images, excess scripts and animation libraries, slow hosting, missing caching. The good news is these problems are usually fixable without a full redesign — converting images to modern formats, removing dead code and applying correct settings is enough in most cases. Speed is the cheapest conversion win available: it delivers results without touching the design, and as a bonus it improves your Google rankings."
+    },
+    {
+     "k": "h2",
+     "text": "Reason 2. Confusing navigation: the visitor gets lost"
+    },
+    {
+     "k": "p",
+     "text": "A user arrives at a website with a question: \"can this company do what I need, and what does it cost?\" If the answer is not found within three clicks, they do not keep searching — they leave. The classic signs of confusing navigation: a menu with more than seven items, five more levels inside \"Services\", vague labels (\"Solutions\", \"Capabilities\"), no search, and a structure that never shows where you are."
+    },
+    {
+     "k": "p",
+     "text": "Good navigation is invisible — the visitor acts without thinking. To achieve it, a designer starts from user scenarios: what goals bring people to the site, and what is the shortest path to each goal? A practical test is simple: hand your site to a friend who has never seen it and ask them to \"find the prices\". Watch where they hesitate — those points are exactly where you lose customers. This mini-test yields a dozen valuable insights for free and previews what a professional UX audit would uncover."
+    },
+    {
+     "k": "links",
+     "h": "Let's validate the idea with numbers",
+     "items": [
+      {
+       "label": "Get a quote",
+       "href": "/en/contact"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Reason 3. Missing or half-hearted mobile adaptation"
+    },
+    {
+     "k": "p",
+     "text": "In Uzbekistan the majority of website visits come from phones — that is no longer the exception but the primary scenario. Yet many sites still live in a \"made for desktop, squeezed onto a phone\" state: tiny text, buttons too close together to tap, tables that overflow the screen, menus that will not open on mobile. Each of these defects cuts off a slice of your visitors."
+    },
+    {
+     "k": "p",
+     "text": "The modern approach is mobile-first: the design is drawn for the phone screen first, then expanded to larger displays. The key questions: button sizes comfortable for a thumb, one-handed use, short forms, tap-to-call instead of dialing a number. Google also evaluates sites by their mobile version (mobile-first indexing), meaning a site that works poorly on a phone sinks in search results too. Testing is easy: open your site on your own phone and try to place an order as a customer would — wherever you struggle, your customer struggles too."
+    },
+    {
+     "k": "h2",
+     "text": "Reasons 4–5. Weak CTAs and form friction"
+    },
+    {
+     "k": "p",
+     "text": "The visitor has read everything and believes you — now what? If the page does not answer that question clearly, they simply close it. A weak call to action comes in many forms: no button at all, a button that does not stand out, vague copy (\"Learn more\"), or five competing calls on one screen. Every page should have one primary action, visually distinct — breaking this rule quietly but constantly eats away at conversion."
+    },
+    {
+     "k": "p",
+     "text": "The form is the final barrier. Every extra field reduces submissions: name, phone, email, company, address, comment... — after the third field the visitor tires. An ideal form has no more than two or three fields; the manager clarifies the rest in conversation. Another hidden killer is mandatory registration: forcing account creation before purchase is one of the top reasons for abandoned carts. Entering a single phone number, or switching to Telegram in one tap — these are the lowest-barrier solutions in the local market."
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "Reasons 4–5. Weak CTAs and form friction — What is UX/UI design and why are users leaving your website?"
+    },
+    {
+     "k": "h2",
+     "text": "How UX affects conversion: the language of numbers"
+    },
+    {
+     "k": "p",
+     "text": "Thinking of UX as a matter of \"feel\" is a mistake — it is an entirely measurable phenomenon. The key metrics: conversion rate (what percentage of visitors completed the target action), funnel drop-off (at which step people leave), time on page, return rate. These numbers are visible for free in Google Analytics 4 — the problem is that many business owners have never opened them."
+    },
+    {
+     "k": "p",
+     "text": "Let's talk through an example: a site gets 10,000 visitors a month at 1% conversion — that is 100 requests. If UX improvements lift conversion to 2%, the same traffic yields 200 requests. Note: ad spend did not change, yet the result doubled. This exact calculation reveals the essence of investing in UX — it delivers growth cheaper than buying more traffic. Each improvement can be measured individually too: we shortened the form — by what percentage did submissions grow; we changed the button copy — how did clicks respond. This is how design turns from guesswork into a managed process."
+    },
+    {
+     "k": "h2",
+     "text": "UX and SEO: Google watches user behavior"
+    },
+    {
+     "k": "p",
+     "text": "A truth few people know: poor UX lowers not only conversion but also search rankings. Google factors in behavioral signals: if a visitor clicks through from search and immediately bounces back (pogo-sticking), that signals the site did not answer the query. Long time on page, visits to internal pages, returning visitors — these are positive signals. In other words, a site that fails to satisfy users gradually slides below its competitors."
+    },
+    {
+     "k": "p",
+     "text": "Moreover, Google has openly published technical UX metrics called Core Web Vitals: loading speed (LCP), interaction responsiveness (INP) and visual stability (CLS) — so elements do not jump around while the page opens. These metrics are direct ranking factors. The practical conclusion: every investment in UX pays back through two channels — existing traffic converts better, and organic traffic itself grows. Plan SEO and design not as separate projects but as two parts of one system."
+    },
+    {
+     "k": "h2",
+     "text": "UX research basics: user flows and heatmaps"
+    },
+    {
+     "k": "p",
+     "text": "Good design is based on observation, not guesses. The first tool is the user flow: a map of the steps a visitor takes from entry to goal. Once drawn, redundant steps become obvious: why does an order take five pages when three would do? Every extra step is a leak point, because a share of visitors falls away at each transition."
+    },
+    {
+     "k": "p",
+     "text": "The second tool is heatmaps. Services like Hotjar show where users click, how far they scroll and where their mouse lingers. The discoveries are often unexpected: people persistently click a non-clickable image they mistake for a button, while the key offer sits at the bottom where nobody ever scrolls. Session recordings replay an individual user's journey like a video — you watch with your own eyes as a visitor wrestles with your form. Most of these tools are free at low traffic volumes, so starting UX research requires no big budget — a week of observation yields enough material for decisions."
+    },
+    {
+     "k": "h2",
+     "text": "What the design process looks like at a good agency"
+    },
+    {
+     "k": "p",
+     "text": "A professional process is far broader than \"drawing a pretty picture\". Stage one is research: business goals, the audience, competitor analysis, and if a site already exists — its analytics and pain points. Stage two is architecture: page structure, user flows, the job of every page. Stage three is wireframes: layouts agreed on simple colorless schematics. This is where changes are cheapest — nothing has been \"painted\" yet."
+    },
+    {
+     "k": "p",
+     "text": "Stage four is visual design in Figma: brand colors, typography, a component system, all states covered (empty page, error, loading). Stage five is an interactive prototype: the site is not built yet, but it can already be clicked through; the client and real users test it. Stage six is developer handoff and oversight: making sure the design is implemented faithfully — not just to the pixel, but to the logic. Stage seven is often forgotten yet most valuable — post-launch measurement: the design keeps being refined based on analytics and heatmaps. Design is not a one-time event but a continuous process."
+    },
+    {
+     "k": "h2",
+     "text": "Redesign signals: when the time has come"
+    },
+    {
+     "k": "p",
+     "text": "A redesign should start not from a feeling that \"the site looks dated, let's refresh it\" but from concrete signs. The main signals: traffic exists but conversion stays persistently low; mobile users convert noticeably worse than desktop users; visitors arrive and leave within seconds; adding a new section to the site turns into a struggle every time; next to competitors' sites yours looks untrustworthy; customers call saying \"I couldn't find it on the website\"."
+    },
+    {
+     "k": "p",
+     "text": "An important caveat: a redesign does not always mean rebuilding everything. Sometimes analytics show the problem lives on two or three pages — then targeted improvements deliver results faster and cheaper. A full redesign is justified when the structure itself is outdated, the technology blocks growth, or the brand has seriously changed. At Innosoft Systems we always run a UX audit before any redesign: we study the analytics, heatmaps and user scenarios, then justify with numbers which path — targeted fixes or a full overhaul — will bring more value. At a free consultation we will look at your site together."
+    },
+    {
+     "k": "h2",
+     "text": "What this really gives your business"
+    },
+    {
+     "k": "p",
+     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ad efficiency grows",
+       "d": "The same ad budget turns into more leads on a fast, reliable site"
+      },
+      {
+       "t": "Organic traffic compounds",
+       "d": "Every customer from Google arrives without an ad fee"
+      },
+      {
+       "t": "A trust signal",
+       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
+      },
+      {
+       "t": "Information 24/7",
+       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
+      },
+      {
+       "t": "Measurability",
+       "d": "GA4 and Search Console show exactly which channel brings customers"
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "From our practice",
+     "text": "The most frequent problem we find in site audits isn't technical, it's commercial: the phone number looks nice but doesn't trigger a call when tapped, and the form asks for 8 fields. Cutting the form to 3 fields and fixing the tel: link is a day's work — yet this is exactly where most sites lose leads."
+    },
+    {
+     "k": "h2",
+     "text": "Practical steps to improve your website's UX"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Study conversion and the funnel in Google Analytics 4"
+      },
+      {
+       "t": "Check and optimize speed with PageSpeed"
+      },
+      {
+       "t": "Observe heatmaps and session recordings in Hotjar"
+      },
+      {
+       "t": "Map the key user flows and remove redundant steps"
+      },
+      {
+       "t": "Personally test the checkout flow on the mobile version"
+      },
+      {
+       "t": "Cut forms down to 2–3 fields and strengthen the CTA"
+      },
+      {
+       "t": "Prepare updated design options in Figma"
+      },
+      {
+       "t": "Validate changes with A/B tests and measure the outcome"
+      }
+     ],
+     "ordered": true
+    },
+    {
+     "k": "h2",
+     "text": "How to plan the budget properly?"
+    },
+    {
+     "k": "p",
+     "text": "If you ask the price of UX/UI design and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
+    },
+    {
+     "k": "h2",
+     "text": "What we use in 2026"
+    },
+    {
+     "k": "p",
+     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+      },
+      {
+       "t": "Core Web Vitals control",
+       "d": "LCP under 2.5 seconds is written into the project spec"
+      },
+      {
+       "t": "Image optimization",
+       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
+      },
+      {
+       "t": "Google Analytics 4 + Search Console",
+       "d": "From day one you measure which page brings customers"
+      },
+      {
+       "t": "Security",
+       "d": "SSL, regular backups and updates are part of maintenance"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Who can help with this?"
+    },
+    {
+     "k": "p",
+     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For UX/UI design, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
+    },
+    {
+     "k": "h2",
+     "text": "The practical value of working with us"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Honest advice on choosing the right technology for your task"
+      },
+      {
+       "t": "Work in stages, following an agreed plan"
+      },
+      {
+       "t": "Review and approval at every stage"
+      },
+      {
+       "t": "Training and documentation at launch"
+      },
+      {
+       "t": "A clear roadmap for further growth"
+      }
+     ]
+    },
+    {
+     "k": "img",
+     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+     "alt": "UX design"
+    },
+    {
+     "k": "h2",
+     "text": "Frequently asked questions"
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Are a UX designer and a UI designer different specialists?",
+       "a": "In large teams, yes: UX handles research and structure, UI handles the visual layer. On smaller projects one designer covers both roles."
+      },
+      {
+       "q": "What is a UX audit and how long does it take?",
+       "a": "It is a review of the site's analytics, speed, navigation and forms. A report with a list of problems and recommendations is usually ready in 3–7 days."
+      },
+      {
+       "q": "Will SEO rankings drop after a redesign?",
+       "a": "Not with a proper migration plan: keep the URL structure and meta tags, set up redirects, and rankings hold — then grow as UX improves."
+      },
+      {
+       "q": "Does my site need a full redesign or just partial improvements?",
+       "a": "Analytics decides: if the problem lives on 2–3 pages, targeted fixes are enough. If the structure itself is outdated, a full overhaul is more effective."
+      },
+      {
+       "q": "What tool is the design made in and what do I receive?",
+       "a": "We work in Figma: you get an interactive prototype, every screen and a component system — any team can continue working with them later."
+      },
+      {
+       "q": "How does payment work?",
+       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+      },
+      {
+       "q": "Can I follow the progress of the work?",
+       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Conclusion"
+    },
+    {
+     "k": "p",
+     "text": "A practical tip: before starting work on UX/UI design, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
+    },
+    {
+     "k": "p",
+     "text": "The final math is simple: built right, UX/UI design becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+    }
+   ],
+   "keywords": [
+    "UX UI design",
+    "UX design",
+    "UI design",
+    "website design",
+    "user experience"
+   ]
+  }
+ }
+}
