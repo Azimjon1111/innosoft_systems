@@ -71,7 +71,7 @@ export const ABOUT: Record<Locale, AboutContent> = {
       h: "Nega bizga ishonishadi",
       items: [
         { t: "IT Park rezidenti", d: "O'zbekiston IT Park'ining rasmiy rezidenti — bu soliq imtiyozlari va davlat tenderlariga yo'l degani." },
-        { t: "Ochiq portfolio", d: "200+ loyihaning 49 tasi saytda skrinshotlari bilan ochiq turibdi — har va'dani ish bilan ko'rsatamiz." },
+        { t: "Ochiq portfolio", d: "200+ loyihaning 56 tasi saytda skrinshotlari bilan ochiq turibdi — har va'dani ish bilan ko'rsatamiz." },
         { t: "Rasmiy shartnoma", d: "Yuridik shaxs sifatida ishlaymiz: shartnoma, hisob-faktura, akt — buxgalteriyangiz uchun hammasi tartibli." },
         { t: "Uch tilda xizmat", d: "Loyihalar va muloqot — o'zbek, rus va ingliz tillarida." },
       ],
@@ -134,7 +134,7 @@ export const ABOUT: Record<Locale, AboutContent> = {
       h: "Почему нам доверяют",
       items: [
         { t: "Резидент IT Park", d: "Официальный резидент IT Park Узбекистана — это налоговые льготы и допуск к госзакупкам." },
-        { t: "Открытое портфолио", d: "49 из 200+ проектов открыто показаны на сайте со скриншотами — каждое обещание подтверждаем работой." },
+        { t: "Открытое портфолио", d: "56 из 200+ проектов открыто показаны на сайте со скриншотами — каждое обещание подтверждаем работой." },
         { t: "Официальный договор", d: "Работаем как юридическое лицо: договор, счета, акты — всё в порядке для вашей бухгалтерии." },
         { t: "Сервис на трёх языках", d: "Проекты и коммуникация — на узбекском, русском и английском." },
       ],
@@ -197,7 +197,7 @@ export const ABOUT: Record<Locale, AboutContent> = {
       h: "Why clients trust us",
       items: [
         { t: "IT Park resident", d: "An official resident of IT Park Uzbekistan — tax benefits and eligibility for public procurement." },
-        { t: "An open portfolio", d: "49 of our 200+ projects are shown openly on the site with screenshots — we back every promise with work." },
+        { t: "An open portfolio", d: "56 of our 200+ projects are shown openly on the site with screenshots — we back every promise with work." },
         { t: "A formal contract", d: "We operate as a legal entity: contract, invoices, acts — everything in order for your accounting." },
         { t: "Service in three languages", d: "Projects and communication in Uzbek, Russian and English." },
       ],
