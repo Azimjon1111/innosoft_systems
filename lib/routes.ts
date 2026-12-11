@@ -29,6 +29,34 @@ export const serviceRoutes: Record<string, Record<Locale, string>> = {
   "it-konsalting": { uz: "it-konsalting", ru: "it-konsalting", en: "it-consulting" },
 };
 
+/**
+ * Qurilgan xizmat sahifalari — sitemap, llms.txt va schema uchun yagona manba.
+ * Yangi xizmat sahifasi qo'shilganda kalitini shu ro'yxatga (va lib/catalog.ts'ga) qo'shing.
+ */
+export const BUILT_SERVICES = [
+  "lending-saytlar",
+  "vizitka-saytlar",
+  "korporativ-saytlar",
+  "internet-dukonlar",
+  "startap-saytlar",
+  "crm-tizimlar",
+  "erp-tizimlar",
+  "biznes-avtomatlashtirish",
+  "dasturiy-taminot",
+  "veb-ilovalar",
+  "it-autsorsing",
+  "ai-chatbotlar",
+  "telegram-botlar",
+  "mobile-ilovlar",
+  "ux-ui-dizayn",
+  "seo-xizmatlar",
+  "kontekst-reklama",
+  "sayt-texnik-xizmat",
+  "it-konsalting",
+  "sayt-buyurtma",
+] as const;
+export type BuiltServiceKey = (typeof BUILT_SERVICES)[number];
+
 export const categoryRoutes: Record<string, Record<Locale, string>> = {
   xizmatlar: { uz: "xizmatlar", ru: "uslugi", en: "services" },
   sohalar: { uz: "sohalar", ru: "otrasli", en: "industries" },
@@ -46,6 +74,20 @@ export const industryRoutes: Record<string, Record<Locale, string>> = {
   moliya: { uz: "moliya", ru: "finansy", en: "finance" },
   "kochmas-mulk": { uz: "kochmas-mulk", ru: "nedvizhimost", en: "real-estate" },
 };
+
+/** Qurilgan soha sahifalari — sitemap va llms.txt uchun yagona manba */
+export const BUILT_INDUSTRIES = [
+  "restoranlar",
+  "klinikalar",
+  "ishlab-chiqarish",
+  "savdo",
+  "talim",
+  "logistika",
+  "qurilish",
+  "moliya",
+  "kochmas-mulk",
+] as const;
+export type BuiltIndustryKey = (typeof BUILT_INDUSTRIES)[number];
 
 export function industryPath(locale: Locale, key: keyof typeof industryRoutes): string {
   const category = categoryRoutes.sohalar[locale];

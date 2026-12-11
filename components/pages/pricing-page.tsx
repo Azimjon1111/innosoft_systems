@@ -10,23 +10,19 @@ import { Button } from "@/components/ui/button";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { LeadForm } from "@/components/sections/lead-form";
 import { JsonLd } from "@/components/seo/json-ld";
-import { faqSchema } from "@/components/seo/schemas";
+import { faqSchema, pricingCatalogSchema } from "@/components/seo/schemas";
 import { PRICING } from "@/content/pricing";
 import { servicePath, pricingPath } from "@/lib/routes";
+import { PRICING_TH } from "@/lib/pricing";
 import { CONTACT, SITE_URL } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
-const TH: Record<Locale, { svc: string; price: string; time: string }> = {
-  uz: { svc: "Xizmat", price: "Narx (dan)", time: "Muddat" },
-  ru: { svc: "Услуга", price: "Цена (от)", time: "Срок" },
-  en: { svc: "Service", price: "Price (from)", time: "Timeline" },
-};
 
 /** Jamlovchi narxlar sahifasi — barcha xizmatlarga ichki hub */
 export function PricingPage({ locale }: { locale: Locale }) {
   const c = PRICING[locale];
-  const th = TH[locale];
+  const th = PRICING_TH[locale];
   const url = `${SITE_URL}${pricingPath(locale)}`;
 
   const schema: object[] = [
@@ -39,6 +35,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
       url,
       inLanguage: locale,
       isPartOf: { "@id": `${SITE_URL}/#website` },
+      mainEntity: { "@id": `${url}#offers` },
     },
     {
       "@context": "https://schema.org",
@@ -49,6 +46,8 @@ export function PricingPage({ locale }: { locale: Locale }) {
       ],
     },
     faqSchema(c.faq.items),
+    // Narxlar jadvali — Offer'lar; summalar sahifadagi matndan ajratib olinadi
+    pricingCatalogSchema(locale, c, url),
   ];
 
   return (

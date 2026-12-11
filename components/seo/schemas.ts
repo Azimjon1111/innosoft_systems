@@ -1,7 +1,14 @@
-import { SITE_URL, CONTACT } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
+import type { PricingContent } from "@/content/pricing";
+import { servicePath } from "@/lib/routes";
+import { parsePrice } from "@/lib/pricing";
 
-export function organizationSchema(locale: Locale) {
+/**
+ * @param knowsAbout — kompaniya ixtisosligi: xizmatlar ro'yxatidagi nomlar
+ *   (sahifa tilida). Layout ularni nav.svc tarjimalaridan yig'ib beradi.
+ */
+export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[] } = {}) {
   return {
     "@context": "https://schema.org",
     "@type": ["Organization", "ProfessionalService"],
@@ -19,7 +26,14 @@ export function organizationSchema(locale: Locale) {
       postalCode: "700093",
       addressCountry: "UZ",
     },
-    areaServed: "UZ",
+    // Ish boshlangan yil — «Biz haqimizda» sahifasidagi yo'l xaritasi bilan bir xil.
+    // founder qo'shilmagan: saytda asoschi haqida ochiq ma'lumot yo'q.
+    foundingDate: FOUNDING_YEAR,
+    areaServed: [
+      { "@type": "Country", name: "Uzbekistan", sameAs: "https://en.wikipedia.org/wiki/Uzbekistan" },
+      { "@type": "City", name: "Tashkent", sameAs: "https://en.wikipedia.org/wiki/Tashkent" },
+    ],
+    ...(opts.knowsAbout?.length ? { knowsAbout: opts.knowsAbout } : {}),
     priceRange: "$$",
     // Google Business Profile bilan bog'lash
     hasMap: "https://maps.app.goo.gl/ChX199cr3tXeJJcQ8",
@@ -97,5 +111,105 @@ export function servicesSchema(
         areaServed: "UZ",
       },
     })),
+  };
+}
+
+/**
+ * Narxlar sahifasi — jadvaldagi har bir tarif uchun Offer.
+ *
+ * Summalar alohida yozilmaydi: sahifada ko'rinadigan matndan ("4 mln so'm",
+ * "$200") parsePrice orqali ajratiladi — schema va ko'rinadigan narx farq qila
+ * olmaydi. Jadval narxlari boshlang'ich («dan»), shuning uchun price bilan birga
+ * priceSpecification.minPrice beriladi. Summasi yo'q qatorlar («Kelishuv asosida»)
+ * narxsiz Offer bo'lib chiqadi.
+ */
+export function pricingCatalogSchema(locale: Locale, c: PricingContent, pageUrl: string) {
+  const org = { "@id": `${SITE_URL}/#organization` };
+  const area = { "@type": "Country", name: "Uzbekistan" };
+
+  const offer = (o: {
+    name: string;
+    description: string;
+    serviceName: string;
+    serviceDescription?: string;
+    url: string;
+    priceText: string;
+    startingPrice: boolean;
+  }) => {
+    const p = parsePrice(o.priceText);
+    return {
+      "@type": "Offer",
+      name: o.name,
+      description: o.description,
+      url: o.url,
+      ...(p
+        ? {
+            price: p.amount,
+            priceCurrency: p.currency,
+            ...(o.startingPrice
+              ? {
+                  priceSpecification: {
+                    "@type": "PriceSpecification",
+                    minPrice: p.amount,
+                    priceCurrency: p.currency,
+                  },
+                }
+              : {}),
+          }
+        : {}),
+      offeredBy: org,
+      areaServed: area,
+      itemOffered: {
+        "@type": "Service",
+        name: o.serviceName,
+        ...(o.serviceDescription ? { description: o.serviceDescription } : {}),
+        url: o.url,
+        provider: org,
+        areaServed: area,
+      },
+    };
+  };
+
+  const consultingUrl = `${SITE_URL}${servicePath(locale, "it-konsalting")}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "OfferCatalog",
+    "@id": `${pageUrl}#offers`,
+    name: c.hero.h1,
+    description: c.note,
+    url: pageUrl,
+    itemListElement: [
+      ...c.groups.map((group) => ({
+        "@type": "OfferCatalog",
+        name: group.h,
+        itemListElement: group.rows.map((row) =>
+          offer({
+            name: row.name,
+            description: `${row.from} · ${row.time}. ${row.d}`,
+            serviceName: row.name,
+            serviceDescription: row.d,
+            url: `${SITE_URL}${servicePath(locale, row.key)}`,
+            priceText: row.from,
+            startingPrice: true,
+          })
+        ),
+      })),
+      {
+        "@type": "OfferCatalog",
+        name: c.consulting.h,
+        description: c.consulting.p,
+        itemListElement: c.consulting.items.map((item) =>
+          offer({
+            name: `${c.consulting.h} — ${item.t}`,
+            description: `${item.v}. ${c.consulting.p}`,
+            serviceName: c.consulting.h,
+            url: consultingUrl,
+            priceText: item.v,
+            startingPrice: false,
+          })
+        ),
+      },
+    ],
   };
 }

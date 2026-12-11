@@ -21,6 +21,13 @@ export const OG_LOCALE = {
   en: "en_US",
 } as const;
 
+/**
+ * Kompaniya ish boshlagan yil — «Biz haqimizda» sahifasidagi yo'l xaritasining
+ * birinchi yili (content/company.ts → timeline) bilan bir xil bo'lishi shart.
+ * Schema'dagi foundingDate va llms.txt shu qiymatdan olinadi.
+ */
+export const FOUNDING_YEAR = "2021";
+
 /** NAP — butun sayt va schema bo'ylab bir xil bo'lishi shart */
 export const CONTACT = {
   phoneDisplay: "+998 91 055 55 11",

@@ -12,6 +12,8 @@ import {
   blogPostPath,
   industryPath,
   LEGAL_KEYS,
+  BUILT_SERVICES,
+  BUILT_INDUSTRIES,
 } from "@/lib/routes";
 import { BLOG_POSTS, postSlug } from "@/content/blog";
 
@@ -42,31 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   }));
 
-  // Qurilgan xizmat sahifalari — eski saytdagi SEO manzillari saqlangan holda.
-  // Yangi xizmat sahifasi qo'shilganda kalitini shu ro'yxatga qo'shing.
-  const BUILT_SERVICES = [
-    "lending-saytlar",
-    "vizitka-saytlar",
-    "korporativ-saytlar",
-    "internet-dukonlar",
-    "startap-saytlar",
-    "crm-tizimlar",
-    "erp-tizimlar",
-    "biznes-avtomatlashtirish",
-    "dasturiy-taminot",
-    "veb-ilovalar",
-    "it-autsorsing",
-    "ai-chatbotlar",
-    "telegram-botlar",
-    "mobile-ilovlar",
-    "ux-ui-dizayn",
-    "seo-xizmatlar",
-    "kontekst-reklama",
-    "sayt-texnik-xizmat",
-    "it-konsalting",
-    "sayt-buyurtma",
-  ] as const;
-
+  // Qurilgan xizmat sahifalari — ro'yxat lib/routes.ts'da (BUILT_SERVICES)
   const services = BUILT_SERVICES.flatMap((key) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${servicePath(locale, key)}`,
@@ -95,17 +73,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   // Soha sahifalari
-  const BUILT_INDUSTRIES = [
-    "restoranlar",
-    "klinikalar",
-    "ishlab-chiqarish",
-    "savdo",
-    "talim",
-    "logistika",
-    "qurilish",
-    "moliya",
-    "kochmas-mulk",
-  ] as const;
   const industries = BUILT_INDUSTRIES.flatMap((key) =>
     routing.locales.map((locale) => ({
       url: `${SITE_URL}${industryPath(locale, key)}`,

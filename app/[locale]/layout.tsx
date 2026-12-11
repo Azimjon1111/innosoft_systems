@@ -6,6 +6,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { Send } from "lucide-react";
 import { SITE_URL, CONTACT, OG_IMAGE, OG_LOCALE } from "@/lib/constants";
+import { BUILT_SERVICES } from "@/lib/routes";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Analytics } from "@/components/seo/analytics";
 import { ClickTracker } from "@/components/seo/click-tracker";
@@ -97,6 +98,13 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
+  // Organization schema'dagi knowsAbout — qurilgan xizmat sahifalari nomlari
+  // ("Sayt buyurtma" konversiya sahifasi, ixtisoslik emas — kirmaydi)
+  const tSvc = await getTranslations({ locale, namespace: "nav.svc" });
+  const knowsAbout = BUILT_SERVICES.filter((key) => key !== "sayt-buyurtma").map((key) =>
+    tSvc(`${key}.title`)
+  );
+
   return (
     <html
       lang={locale}
@@ -129,7 +137,7 @@ export default async function LocaleLayout({
           <Send className="size-5" aria-hidden />
         </a>
         <JsonLd
-          data={[organizationSchema(locale as Locale), webSiteSchema(locale as Locale)]}
+          data={[organizationSchema(locale as Locale, { knowsAbout }), webSiteSchema(locale as Locale)]}
         />
         <Analytics />
         <ClickTracker />
