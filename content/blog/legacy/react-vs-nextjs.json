@@ -6,860 +6,644 @@
   "en": "react-vs-nextjs"
  },
  "date": "2026-05-16",
- "readingMinutes": 5,
+ "updated": "2026-12-12",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "websites",
  "services": [
+  "veb-ilovalar",
   "korporativ-saytlar",
-  "startap-saytlar",
-  "seo-xizmatlar"
+  "startap-saytlar"
  ],
  "content": {
   "uz": {
-   "title": "React vs Next.js: qaysi biri sizning loyihangizga mos?",
-   "excerpt": "React va Next.js farqi nima? SEO, tezlik, SSR va qaysi holatda qaysi biri yaxshi — biznes egasi tili bilan sodda tushuntirish.",
-   "metaTitle": "React vs Next.js: qaysi biri sizning loyihangizga mos?",
-   "metaDescription": "React va Next.js farqi nima? SEO, tezlik, SSR va qaysi holatda qaysi biri yaxshi — biznes egasi tili bilan sodda tushuntirish.",
+   "title": "React yoki Next.js: loyihangiz uchun qaysi biri to'g'ri keladi?",
+   "excerpt": "React va Next.js farqi oddiy tilda: kompaniya sayti, internet-do'kon va veb-ilova uchun qaysi biri mos, qidiruvda ko'rinishga ta'siri va dasturchiga beriladigan savollar.",
+   "metaTitle": "React yoki Next.js: qaysi biri loyihangizga mos?",
+   "metaDescription": "React va Next.js nima, farqi nimada va sayt, do'kon yoki veb-ilova uchun qaysi biri kerak. Egasi uchun tushunarli tushuntirish va dasturchiga savollar.",
    "category": "Veb-saytlar",
-   "coverAlt": "React vs Next.js — React vs Next.js: qaysi biri sizning loyihangizga mos?",
-   "lead": "Sayt yoki ilova buyurtma qilayotganda \"React\" va \"Next.js\" so'zlarini eshitgan bo'lishingiz mumkin. Ular raqobatchi emas — Next.js aslida React'ning kuchaytirilgan ustki qatlami. Ushbu maqolada ularning farqini, SEO va tezlikka ta'sirini biznes nuqtai nazaridan sodda tushuntiramiz.",
+   "coverAlt": "Maqola muqovasi: React yoki Next.js: loyihangiz uchun qaysi biri to'g'ri keladi",
+   "lead": "Dasturchi «saytni Next.js bilan qilamiz» yoki «oddiy React yetadi» desa, egasi ko'pincha bosh irg'ab qo'yadi, lekin nima tanlanganini bilmaydi. Holbuki bu tanlov narxga, saytning qidiruvda ko'rinishiga va keyinchalik dasturchini almashtirish qulayligiga ta'sir qiladi. Farqni oddiy tilda, amaliy misollar bilan tushuntiramiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "O'zbekiston bozorida mijozning yo'li o'zgardi: u avval Google yoki Telegram'da qidiradi, taqqoslaydi va keyin bog'lanadi. veb-sayt masalasida raqamli ishtiroki yo'q biznes bu taqqoslashda qatnashmaydi — mijoz uni shunchaki ko'rmaydi. Quyida masalani tadbirkor nuqtai nazaridan, amaliy qadamlar va real xarajat-mantiq bilan ko'rib chiqamiz."
+     "text": "React — foydalanuvchi interfeysini, ya'ni tugma, shakl va jadval kabi ekran qismlarini yig'ish uchun kutubxona. Next.js esa React asosida qurilgan tayyor tayanch (freymvork): u sahifa manzillarini, sahifani serverda tayyorlashni va uni tashrifchiga yetkazishni ham o'z zimmasiga oladi. Kompaniya sayti va internet-do'kon uchun odatda Next.js qulayroq, chunki sahifa qidiruv robotiga tayyor holda yetib boradi. Mijoz kabineti yoki buyurtmalar paneli kabi [murakkab veb-ilova](/uz/xizmatlar/veb-ilovalar) uchun ikkala yo'l ham ishlaydi, tanlov esa qidiruvga emas, ilova hajmiga va jamoaga bog'liq bo'ladi. Narxga texnologiya nomi emas, sahifa va funksiyalar hajmi ta'sir qiladi: Innosoft Systems'da korporativ sayt 8 mln so'mdan (boshqaruv panelli varianti 18 mln so'mdan), veb-ilova esa kelishuv asosida baholanadi. Texnologiyani egasi o'zi tanlashi shart emas, lekin dasturchiga qaysi savollarni berishni bilishi kerak."
     },
     {
      "k": "h2",
-     "text": "React nima?"
+     "text": "React va Next.js oddiy tilda: farq nimada?"
     },
     {
      "k": "p",
-     "text": "React — Facebook yaratgan, foydalanuvchi interfeyslarini qurish uchun eng mashhur JavaScript kutubxonasi. U tez, interaktiv va zamonaviy interfeyslar yaratishga imkon beradi. Lekin \"toza\" React ilovasi brauzerda yuklanadi, ya'ni qidiruv tizimlari va tezlik uchun qo'shimcha ishlov talab qilishi mumkin."
+     "text": "Konstruktor bilan taqqoslash mumkin. React — qismlar to'plami: undan istalgan interfeysni yig'ish mumkin, lekin sahifalar tartibini, manzillarni va yuklash yo'llarini jamoa o'zi hal qiladi. Next.js — shu qismlardan qurilgan yarim tayyor karkas: sahifalar tizimi, manzil bo'yicha yo'naltirish va tezlashtirishning odatiy yo'llari unga allaqachon kiritilgan."
     },
     {
-     "k": "quote",
-     "text": "O'zbekistonda trafikning katta qismi telefondan keladi — shuning uchun biz har qanday yechimni avval arzon Android telefonda, sekin 4G'da sinaymiz. Ofisdagi Wi-Fi'da tez ishlagan sayt hali natija degani emas."
+     "k": "p",
+     "text": "Eng muhim farq — sahifaning qayerda yig'ilishida. Faqat React bilan qurilgan sayt odatda brauzerga kod yuboradi va sahifa tashrifchining telefonida yig'iladi. Next.js sahifani serverda oldindan tayyorlab, brauzerga tayyor holda yuborishi mumkin. Next.js ichida ham React ishlaydi, shuning uchun ular raqib emas: biri ikkinchisining ustiga qurilgan."
     },
     {
      "k": "h2",
-     "text": "Next.js nima?"
+     "text": "Kompaniya sayti uchun qaysi biri mos?"
     },
     {
      "k": "p",
-     "text": "Next.js — React ustiga qurilgan freymvork bo'lib, unga SEO va tezlik uchun muhim imkoniyatlar qo'shadi: server tomonida render (SSR), statik generatsiya (SSG), avtomatik optimizatsiya. Oddiy tilda: Next.js React'ni Google uchun ham, foydalanuvchi uchun ham \"tayyor\" holatga keltiradi."
+     "text": "Kompaniya saytining vazifasi aniq: mijoz uni Google yoki Yandex qidiruvida topsin, sahifa tez ochilsin, tashrifchi esa ariza qoldirsin. Bunday sayt asosan o'qiladigan sahifalardan iborat: xizmatlar, narxlar, loyihalar, aloqa. Shu sababli [kompaniya uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) odatda sahifani serverda tayyorlaydigan yechim, ya'ni Next.js bilan qulayroq quriladi. Uch tilli sayt (o'zbek, rus, ingliz) kerak bo'lsa, tayyor sahifa manzillari tizimi ishni yengillashtirishi mumkin."
+    },
+    {
+     "k": "p",
+     "text": "«Faqat React yaramaydi» deb o'ylash ham xato. Qidiruvdan mijoz kutilmaydigan kichik sahifa yoki ichki vosita uchun u yetarli bo'lishi mumkin. Lekin kompaniya saytini faqat React bilan yig'ib, keyin qidiruvda ko'rinmayotganini payqash holatlari uchrab turadi, shuning uchun bu savolni boshidayoq bering."
     },
     {
      "k": "h2",
-     "text": "SEO uchun qaysi biri yaxshi?"
+     "text": "Internet-do'kon va katalog: nimasi muhim?"
     },
     {
      "k": "p",
-     "text": "Agar sizga Google'dan trafik kerak bo'lsa (korporativ sayt, blog, internet do'kon), Next.js aniq afzal — u sahifani serverda tayyor HTML ko'rinishida beradi, Google buni oson o'qiydi. Toza React esa ko'proq ichki tizim yoki panel (dashboard) uchun mos, u yerda SEO muhim emas."
+     "text": "Do'konda tovar va toifa sahifalari qidiruvda topilishi kerak: odamlar mahsulot nomini yozib qidiradi. Shu sababli ularni odatda serverda tayyorlangan holda berish ma'qul. Savat, buyurtmalar tarixi va to'lov (Payme, Click, Uzum) esa tashrifchi bilan jonli ishlaydigan qism; ikkala yondashuv ham buni uddalaydi. Amalda ko'p do'konlarda ikki qism birga ishlaydi: katalog oldindan tayyor, savat esa jonli."
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "SEO uchun qaysi biri yaxshi? — React vs Next.js: qaysi biri sizning loyihangizga mos?"
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "k": "p",
+     "text": "Dasturchidan so'rang: narx yoki ombor qoldig'i o'zgarganda sahifa qancha vaqtda yangilanadi? Qoldiq 1C bilan sinxronlanadigan do'konda bu savol muhim, aks holda mijoz tugab qolgan tovarni ko'rib turishi mumkin."
     },
     {
      "k": "h2",
-     "text": "Tezlik va foydalanuvchi tajribasi"
+     "text": "Mijoz kabineti va panel: bu yerda tanlov boshqacha"
     },
     {
      "k": "p",
-     "text": "Next.js sahifalarni oldindan tayyorlab, tez ochilishini ta'minlaydi va rasm, shrift, kodni avtomatik optimallashtiradi. Bu Core Web Vitals ko'rsatkichlarini yaxshilaydi — bu esa ham Google reytingi, ham konversiya uchun muhim. Tez sayt mijozni ushlab qoladi, sekin sayt esa yo'qotadi."
-    },
-    {
-     "k": "h2",
-     "text": "Qaysi holatda qaysi biri?"
-    },
-    {
-     "k": "p",
-     "text": "SEO va tezlik muhim ommaviy sayt — Next.js. Faqat ichki foydalanuvchilar uchun panel yoki murakkab interaktiv ilova — toza React (yoki React Native mobil uchun) yetarli bo'lishi mumkin. Aksariyat biznes saytlari uchun bugun Next.js standart va eng to'g'ri tanlov."
-    },
-    {
-     "k": "h2",
-     "text": "Innosoft Systems yondashuvi"
-    },
-    {
-     "k": "p",
-     "text": "Biz aynan Next.js'da tez, SEO'ga moslashgan va kengaytiriladigan saytlar quramiz — bu sayt Google'da yuqori chiqishini va tez ishlashini ta'minlaydi. Loyihangiz uchun qaysi texnologiya to'g'ri kelishini bepul konsultatsiyada aniqlab, sizga ochiq tushuntiramiz."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
+     "text": "Kirish talab qiladigan ekranlar, ya'ni mijoz kabineti, buyurtmalar paneli va hisobot jadvallari qidiruv uchun kerak emas, chunki robot ularga kira olmaydi. Shu sababli bu yerda qidiruvdagi ko'rinish ahamiyatsiz, asosiy mezonlar boshqa: qulaylik, ishonchlilik va ma'lumot xavfsizligi. React asosidagi interfeys bunday ish uchun yaxshi mos keladi, Next.js esa interfeys va server qismini bitta loyihada yig'ishga yordam beradi. Quyidagi belgilar sizga oddiy sayt emas, veb-ilova kerakligini ko'rsatadi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Reklama samarasi oshadi",
-       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
+       "t": "Har kim o'z ma'lumotini ko'radi",
+       "d": "Mijoz faqat o'z buyurtmalarini, xodim esa o'z vazifalarini ko'rishi kerak."
       },
       {
-       "t": "Organik trafik jamg'ariladi",
-       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
+       "t": "Ma'lumot tez-tez o'zgaradi",
+       "d": "Buyurtma holati, qoldiq yoki hisob-kitob doimiy yangilanib turadi."
       },
       {
-       "t": "Ishonch signali",
-       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
+       "t": "Rollar va huquqlar bor",
+       "d": "Menejer, buxgalter va mijozga turli imkoniyatlar beriladi."
       },
       {
-       "t": "24/7 ma'lumot berish",
-       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
+       "t": "Boshqa tizimlar bilan ulanish kerak",
+       "d": "1C, to'lov tizimlari, CRM yoki Telegram bot bilan ma'lumot almashinuvi."
       },
       {
-       "t": "O'lchash imkoniyati",
-       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
+       "t": "Hisobot va jadvallar kerak",
+       "d": "Ma'lumotni saralash, filtrlash va yuklab olish talab etiladi."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Qidiruvdagi ko'rinish va yuklanish: amalda nima o'zgaradi?"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv robotlari sahifa matnini o'qiydi. Google JavaScript bilan yig'ilgan sahifalarni ham qayta ishlay oladi, lekin amalda matn tayyor holda kelsa, ish odatda ishonchliroq bo'ladi; boshqa qidiruv tizimlari va botlar JavaScript'ni yomonroq bajarishi mumkin. Shu sababli qidiruvdan mijoz kutiladigan sayt uchun serverda tayyorlanadigan yechim ma'qulroq. Bu kafolat emas: qidiruvdagi o'rin matn sifati, tuzilma, havolalar va vaqtga bog'liq, natijani va'da qilib bo'lmaydi. Bu ish alohida, [SEO xizmatlari](/uz/xizmatlar/seo-xizmatlar) doirasida olib boriladi."
+    },
+    {
+     "k": "p",
+     "text": "Yuklanish ham shunga o'xshash. Brauzer avval katta JavaScript faylini yuklab, keyin sahifani yig'sa, sekin telefonda va zaif internetda kutish uzayishi mumkin; serverda tayyorlangan sahifa esa matnni odatda oldinroq ko'rsatadi. Lekin og'ir rasmlar, ko'p skriptlar va reklama kodlari saytni har ikki yondashuvda ham sekinlashtiradi. Tekshirishning eng oddiy yo'li — saytni telefonda mobil internet orqali ochib ko'rish."
+    },
+    {
+     "k": "h2",
+     "text": "Jamoa, xarajat va keyingi parvarish"
+    },
+    {
+     "k": "p",
+     "text": "React ham, Next.js ham keng tarqalgan, shuning uchun dasturchi topish odatda qiyin emas. Muhimi boshqa narsa: loyiha kimning qo'lida qoladi? Kod faqat bitta frilanserning kompyuterida bo'lsa, u ketgach, eng mashhur texnologiya ham yordam bermaydi."
+    },
+    {
+     "k": "p",
+     "text": "Next.js ko'proq tayyor qoida va yechimlarni o'zida saqlaydi, shuning uchun yangi dasturchi loyihaga odatda tezroq kiradi. Faqat React bilan qurilganda tuzilmani jamoa o'zi tanlaydi: bu moslashuvchan, lekin qoida bo'lmasa kod tartibsiz bo'lib qolishi mumkin. Texnologiyalar yangilanib turadi, shuning uchun yangilash ishlari va byudjetini oldindan rejalashtiring."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Sayt auditlarida eng ko'p ko'radigan muammomiz texnik emas, tijoriy: sahifada telefon raqami chiroyli ko'ringan, lekin bosilganda qo'ng'iroq ochilmaydi, forma esa 8 ta maydon so'raydi. Formani 3 maydonga tushirish va tel: havolani to'g'rilash — bir kunlik ish, lekin ko'p saytlarda aynan shu joyda lead yo'qoladi."
+     "label": "Maslahat",
+     "text": "Kod ombori, domen va hosting hisobi sizning nomingizga rasmiylashtirilsin. Ish tugagach, kirish ma'lumotlari sizda bo'lishi kerak, shunda dasturchini almashtirish oson bo'ladi."
     },
     {
      "k": "h2",
-     "text": "To'g'ri texnologiyani tanlash bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Loyiha turini aniqlash (ommaviy sayt yoki ichki panel)"
-      },
-      {
-       "t": "SEO kerakligini baholash"
-      },
-      {
-       "t": "Tezlik va yuklama talablarini aniqlash"
-      },
-      {
-       "t": "Texnologiyani tanlash (Next.js/React)"
-      },
-      {
-       "t": "Prototip va ishlab chiqish"
-      },
-      {
-       "t": "Optimizatsiya va ishga tushirish"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
+     "text": "Narx texnologiyadan emas, hajmdan kelib chiqadi"
     },
     {
      "k": "p",
-     "text": "Byudjetda ikki xil xarajatni ajratib hisoblang: bir martalik (ishlab chiqish, dizayn, kontent) va davriy (domen, hosting, texnik xizmat). veb-sayt bo'yicha shubhali arzon taklif odatda ikkinchi qismni yashiradi yoki sifatdan (test, xavfsizlik, hujjat) kesadi — keyin farqni baribir to'laysiz, faqat qimmatroq. Shartnomada ikkala xarajat ham ochiq yozilishini talab qiling."
+     "text": "Egasi uchun narx sahifalar, funksiyalar va tillar soniga bog'liq, texnologiya nomi esa ikkinchi darajali. Innosoft Systems'ning narxlar jadvalida korporativ sayt 8 mln so'mdan boshlanadi va 2–3 haftada tayyor bo'ladi; matnni o'zingiz o'zgartirishingiz uchun boshqaruv paneli kerak bo'lsa, 18 mln so'mdan. Startap sayti, ya'ni MVP (mahsulotning birinchi ishlaydigan varianti) yoki investorga taqdim etiladigan sayt, 25 mln so'mdan boshlanadi. Veb-ilova narxi kelishuv asosida belgilanadi: unga rollar, ulanishlar, ma'lumot hajmi va kerakli hisobotlar ta'sir qiladi. Bepul konsultatsiyadan keyin bir kun ichida aniq taklif beramiz."
     },
     {
      "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
+     "text": "Dasturchiga qanday savollar berish kerak?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+       "t": "Nega aynan shu texnologiya?",
+       "d": "Javob umumiy maqtov emas, sizning loyihangiz haqida bo'lishi kerak."
       },
       {
-       "t": "Core Web Vitals nazorati",
-       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+       "t": "Sahifalar serverda tayyorlanadimi?",
+       "d": "Saytdan qidiruv orqali mijoz kutilsa, bu savol muhim."
       },
       {
-       "t": "Rasm optimizatsiyasi",
-       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
+       "t": "Matnni kim va qanday o'zgartiradi?",
+       "d": "Boshqaruv panelida o'zingiz yoki faqat dasturchi orqali."
       },
       {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
+       "t": "Kod, domen va hosting kimning nomida?",
+       "d": "Barcha kirish ma'lumotlari sizda bo'lishi kerak."
       },
       {
-       "t": "Xavfsizlik",
-       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+       "t": "Hujjatlar va topshirish tartibi bormi?",
+       "d": "Loyiha qanday ishga tushiriladi, yangilanadi va yangi dasturchiga o'tkaziladi."
+      },
+      {
+       "t": "Yangilanish va qo'llab-quvvatlash qanday?",
+       "d": "Kim yangilanishlarni kuzatadi va nosozlikda javob beradi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
      "k": "p",
-     "text": "Bizning yondashuv oddiy: avval vazifani biznes tilida kelishamiz, keyin texnik yechimni taklif qilamiz — teskari emas. veb-sayt bo'yicha sizga tez yuklanadigan, xavfsiz va Google talablariga mos yechim topshiramiz, ishga tushgach esa texnik xizmat va rivojlantirishda yoningizda qolamiz. Yarim yo'lda tashlab ketilgan loyiha bizning portfolioda yo'q va bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Next.js nima"
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Egasi React va Next.js orasidan o'zi tanlashi shart emas. Vazifa boshqacha: tanlov sababini tushunarli tilda eshitish. Agar dasturchi savollarga aniq javob bera olmasa yoki javobi faqat texnik atamalardan iborat bo'lsa, boshqa mutaxassisning fikrini so'rash arziydi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Next.js React'dan qimmatroqmi?",
-       "a": "Har doim emas. Next.js React'ning imkoniyatlarini kengaytiradi va ko'p ishni avtomatlashtiradi — ko'pincha uzoq muddatda tejaydi."
+       "q": "React va Next.js bir-biriga raqibmi?",
+       "a": "Yo'q. Next.js React asosida ishlaydi: React interfeys qismlarini yig'adi, Next.js esa unga sahifalar tizimini, serverda tayyorlashni va yetkazib berishni qo'shadi. Shuning uchun asl savol «React yoki Next.js» emas, «loyihaga server qismi kerakmi» ko'rinishida qo'yiladi."
       },
       {
-       "q": "Mavjud React saytimni Next.js'ga o'tkazsa bo'ladimi?",
-       "a": "Ha, ko'p hollarda bosqichma-bosqich ko'chirish mumkin. Biz avval tahlil qilamiz."
+       "q": "Kompaniya sayti uchun nima tanlash kerak va u qancha turadi?",
+       "a": "Texnologiyani dasturchi taklif qiladi, siz esa sababini so'rang. Qidiruvdan mijoz kutilsa, odatda serverda sahifa tayyorlaydigan yechim qulay. Innosoft Systems'da korporativ sayt 8 mln so'mdan, boshqaruv panelli varianti 18 mln so'mdan; narx texnologiyaga emas, sahifalar va funksiyalar hajmiga bog'liq."
       },
       {
-       "q": "SEO uchun aniq qaysi biri kerak?",
-       "a": "Ommaviy, Google'dan trafik kutadigan sayt uchun Next.js afzal."
+       "q": "Next.js sayt Google'da birinchi o'ringa chiqishini kafolatlaydimi?",
+       "a": "Yo'q. Texnologiya sahifani robotga qulay shaklda yetkazishga yordam beradi, xolos. Qidiruvdagi o'rin matn sifati, tuzilma, havolalar va vaqtga bog'liq bo'lib, natijani hech kim kafolatlay olmaydi. SEO ishlari esa vazifalaringizdan kelib chiqib, alohida rejalashtiriladi."
       },
       {
-       "q": "Loyiha qancha vaqtda tayyor bo'ladi?",
-       "a": "Muddati hajmga bog'liq: oddiy yechim 1-2 hafta, o'rta loyiha 3-6 hafta, murakkab tizim 2 oydan oshishi mumkin. Aniq muddatni bepul tahlildan so'ng, bosqichlari bilan yozib beramiz."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
+       "q": "Keyinroq texnologiyani almashtirish mumkinmi?",
+       "a": "Mumkin, lekin bu odatda sezilarli qayta ishlashni talab qiladi: dizayn va ma'lumotlar ko'pincha saqlanadi, kod qismi esa tez-tez qayta yoziladi. Shuning uchun boshidanoq loyiha hajmiga va kelgusi rejalaringizga mos yechimni tanlash ma'qul."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: veb-sayt bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: veb-sayt to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular veb-sayt masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: veb-sayt ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. veb-sayt ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. veb-sayt dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Veb-ilovalar",
+       "href": "/uz/xizmatlar/veb-ilovalar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Internet-do'konlar",
+       "href": "/uz/xizmatlar/internet-dukonlar"
+      },
+      {
+       "label": "Narxlar jadvali",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
-    "React vs Next.js",
-    "Next.js nima",
-    "React nima",
-    "SSR SEO",
-    "zamonaviy sayt texnologiyasi"
+    "react va next.js farqi",
+    "next.js nima",
+    "react nima",
+    "sayt uchun qaysi texnologiya",
+    "next.js yoki react",
+    "veb-ilova yaratish"
    ]
   },
   "ru": {
-   "title": "React vs Next.js: что подходит вашему проекту?",
-   "excerpt": "В чём разница React и Next.js? SEO, скорость, SSR и что когда лучше — простое объяснение языком владельца бизнеса.",
-   "metaTitle": "React vs Next.js: что подходит вашему проекту?",
-   "metaDescription": "В чём разница React и Next.js? SEO, скорость, SSR и что когда лучше — простое объяснение языком владельца бизнеса.",
+   "title": "React или Next.js: что подойдёт вашему проекту?",
+   "excerpt": "Чем React отличается от Next.js простыми словами: что подходит для сайта компании, интернет-магазина и веб-приложения, как это влияет на поиск и что спросить у разработчика.",
+   "metaTitle": "React или Next.js: что выбрать для проекта?",
+   "metaDescription": "Что такое React и Next.js, чем они отличаются и что выбрать для сайта, магазина или веб-приложения. Простое объяснение для владельца и вопросы разработчику.",
    "category": "Веб-сайты",
-   "coverAlt": "React vs Next.js — React vs Next.js: что подходит вашему проекту?",
-   "lead": "Заказывая сайт или приложение, вы могли слышать слова «React» и «Next.js». Они не конкуренты — Next.js на самом деле надстройка над React. В статье просто, с точки зрения бизнеса, объясняем их разницу и влияние на SEO и скорость.",
+   "coverAlt": "Обложка статьи: React или Next.js: что подойдёт вашему проекту",
+   "lead": "Разработчик говорит: «Сделаем на Next.js» или «обычного React хватит», и владелец кивает, не зная, что именно выбрали. Между тем от этого зависят цена, видимость сайта в поиске и то, насколько легко потом сменить исполнителя. Объясним разницу простыми словами и на примерах.",
    "blocks": [
     {
      "k": "p",
-     "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «веб-сайт» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+     "text": "React — это библиотека для сборки интерфейса: кнопок, форм, таблиц и других частей экрана. Next.js — готовая основа (фреймворк) на базе React: она дополнительно берёт на себя адреса страниц, подготовку страниц на сервере и их доставку посетителю. Для сайта компании и интернет-магазина обычно удобнее Next.js, потому что страница приходит поисковому роботу уже готовой. Для [сложного веб-приложения](/ru/uslugi/veb-prilojeniya) вроде кабинета клиента или панели заказов подходят оба пути, и выбор зависит не от поиска, а от размера приложения и команды. На цену влияет объём страниц и функций, а не название технологии: в Innosoft Systems корпоративный сайт стоит от 8 млн сум (с панелью управления — от 18 млн сум), а веб-приложение оценивается по договорённости. Выбирать технологию самому владельцу не обязательно, но нужно знать, какие вопросы задать разработчику."
     },
     {
      "k": "h2",
-     "text": "Что такое React?"
+     "text": "React и Next.js простыми словами: в чём разница?"
     },
     {
      "k": "p",
-     "text": "React — самая популярная JavaScript-библиотека для построения интерфейсов, созданная Facebook. Она позволяет создавать быстрые, интерактивные и современные интерфейсы. Но «чистое» React-приложение загружается в браузере, а значит может требовать доработки для поисковиков и скорости."
+     "text": "Можно сравнить с конструктором. React — набор деталей: из него можно собрать любой интерфейс, но порядок страниц, адреса и способы загрузки команда решает сама. Next.js — полуготовый каркас из этих деталей: система страниц, переходы по адресам и привычные способы ускорения в нём уже встроены."
     },
     {
-     "k": "quote",
-     "text": "Большая часть трафика в Узбекистане идёт с телефонов — поэтому любое решение мы сначала проверяем на недорогом Android и медленном 4G. Сайт, быстрый на офисном Wi-Fi, ещё не результат."
+     "k": "p",
+     "text": "Главное отличие — где собирается страница. Сайт на одном React обычно отправляет браузеру код, и страница собирается уже на устройстве посетителя. Next.js может заранее подготовить страницу на сервере и отправить браузеру готовой. Внутри Next.js тоже работает React, поэтому это не конкуренты: одно построено на другом."
     },
     {
      "k": "h2",
-     "text": "Что такое Next.js?"
+     "text": "Что подходит для сайта компании?"
     },
     {
      "k": "p",
-     "text": "Next.js — фреймворк поверх React, добавляющий важные для SEO и скорости возможности: серверный рендеринг (SSR), статическую генерацию (SSG), автоматическую оптимизацию. Простыми словами: Next.js делает React «готовым» и для Google, и для пользователя."
+     "text": "У сайта компании понятная задача: клиент находит его в Google или Яндексе, страница быстро открывается, посетитель оставляет заявку. Такой сайт состоит в основном из страниц для чтения: услуги, цены, проекты, контакты. Поэтому [корпоративный сайт для компании](/ru/uslugi/korporativnye-sayty) обычно удобнее строить на решении, которое готовит страницы на сервере, то есть на Next.js. Если нужен сайт на трёх языках (узбекском, русском, английском), готовая система адресов может упростить работу."
+    },
+    {
+     "k": "p",
+     "text": "Это не значит, что одного React недостаточно. Для небольшой страницы или внутреннего инструмента, от которых не ждут клиентов из поиска, его может хватить с запасом. Но случаи, когда корпоративный сайт собрали на одном React и потом обнаружили, что его не видно в поиске, встречаются, поэтому задайте этот вопрос в самом начале."
     },
     {
      "k": "h2",
-     "text": "Что лучше для SEO?"
+     "text": "Интернет-магазин и каталог: на что смотреть?"
     },
     {
      "k": "p",
-     "text": "Если вам нужен трафик из Google (корпоративный сайт, блог, интернет-магазин), Next.js однозначно предпочтительнее — он отдаёт готовый HTML с сервера, и Google легко его читает. Чистый React больше подходит для внутренних систем или панелей, где SEO не важно."
+     "text": "В магазине страницы товаров и категорий должны приводить посетителей из поиска: люди вводят название товара. Поэтому их обычно лучше отдавать уже подготовленными на сервере. Корзина, история заказов и оплата (Payme, Click, Uzum) — «живая» часть, которая меняется вместе с действиями посетителя; оба подхода с ней справляются. На практике во многих магазинах эти части сочетаются: каталог подготовлен заранее, а корзина живая."
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Что лучше для SEO? — React vs Next.js: что подходит вашему проекту?"
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "k": "p",
+     "text": "Спросите у разработчика, через какое время страница обновится, когда изменится цена или остаток. Если остатки синхронизируются с 1С, вопрос важен: иначе покупатель может видеть товар, которого уже нет."
     },
     {
      "k": "h2",
-     "text": "Скорость и UX"
+     "text": "Кабинет клиента и панель управления: выбор другой"
     },
     {
      "k": "p",
-     "text": "Next.js заранее готовит страницы для быстрого открытия и автоматически оптимизирует изображения, шрифты и код. Это улучшает показатели Core Web Vitals — важные и для рейтинга Google, и для конверсии. Быстрый сайт удерживает клиента, медленный — теряет."
-    },
-    {
-     "k": "h2",
-     "text": "Что и когда выбрать?"
-    },
-    {
-     "k": "p",
-     "text": "Публичный сайт, где важны SEO и скорость — Next.js. Панель только для внутренних пользователей или сложное интерактивное приложение — может хватить чистого React (или React Native для мобильных). Для большинства бизнес-сайтов сегодня Next.js — стандарт и лучший выбор."
-    },
-    {
-     "k": "h2",
-     "text": "Подход Innosoft Systems"
-    },
-    {
-     "k": "p",
-     "text": "Мы строим быстрые, SEO-оптимизированные и масштабируемые сайты именно на Next.js — это обеспечивает высокие позиции в Google и быструю работу. Какая технология подходит вашему проекту, определим на бесплатной консультации и честно объясним."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+     "text": "Экраны, куда нужно входить по логину, — кабинет клиента, панель заказов, таблицы отчётов — для поиска не нужны, потому что робот в них не попадает. Поэтому видимость в поиске здесь не важна, а главные критерии другие: удобство, надёжность и безопасность данных. Интерфейс на React хорошо подходит для такой работы, а Next.js помогает собрать интерфейс и серверную часть в одном проекте. Следующие признаки подскажут, что вам нужен не обычный сайт, а веб-приложение."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Растёт отдача рекламы",
-       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+       "t": "Каждый видит свои данные",
+       "d": "Клиент должен видеть только свои заказы, а сотрудник — только свои задачи."
       },
       {
-       "t": "Накапливается органический трафик",
-       "d": "Каждый клиент из Google приходит без платы за рекламу"
+       "t": "Данные часто меняются",
+       "d": "Статус заказа, остаток или расчёт обновляются постоянно."
       },
       {
-       "t": "Сигнал доверия",
-       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+       "t": "Есть роли и права",
+       "d": "Менеджеру, бухгалтеру и клиенту доступны разные возможности."
       },
       {
-       "t": "Информация 24/7",
-       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+       "t": "Нужна связь с другими системами",
+       "d": "Обмен данными с 1С, платёжными системами, CRM или Telegram-ботом."
       },
       {
-       "t": "Измеримость",
-       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+       "t": "Нужны отчёты и таблицы",
+       "d": "Данные нужно сортировать, фильтровать и выгружать."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Видимость в поиске и загрузка: что меняется на практике?"
+    },
+    {
+     "k": "p",
+     "text": "Поисковые роботы читают текст страницы. Google умеет обрабатывать и страницы, собранные с помощью JavaScript, но на практике обычно надёжнее, когда текст приходит уже готовым; другие поисковые системы и боты могут выполнять JavaScript хуже. Поэтому сайт, от которого ждут клиентов из поиска, лучше строить на решении с подготовкой страниц на сервере. Это не гарантия: место в поиске зависит от качества текста, структуры, ссылок и времени, и результат пообещать нельзя. Эта работа ведётся отдельно, в рамках [услуг по SEO](/ru/uslugi/seo-uslugi)."
+    },
+    {
+     "k": "p",
+     "text": "С загрузкой похоже. Если браузер сначала скачивает большой файл JavaScript и только потом собирает страницу, на медленном телефоне и слабом интернете ожидание может затянуться; страница, подготовленная на сервере, обычно показывает текст раньше. Но тяжёлые изображения, множество скриптов и рекламных кодов замедляют сайт при любом подходе. Проще всего проверить так: откройте сайт на телефоне через мобильный интернет."
+    },
+    {
+     "k": "h2",
+     "text": "Команда, расходы и дальнейшая поддержка"
+    },
+    {
+     "k": "p",
+     "text": "И React, и Next.js широко распространены, поэтому найти разработчика обычно несложно. Важнее другое: в чьих руках остаётся проект? Если код хранится только на компьютере одного фрилансера, то после его ухода не поможет и самая популярная технология."
+    },
+    {
+     "k": "p",
+     "text": "Next.js содержит больше готовых правил и решений, поэтому новый разработчик обычно быстрее входит в проект. При работе на одном React структуру выбирает сама команда: это гибко, но без правил код может стать беспорядочным. Технологии обновляются, поэтому заранее заложите время и бюджет на периодические обновления."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Самая частая проблема в аудитах сайтов не техническая, а коммерческая: номер телефона красиво показан, но по нажатию не открывает звонок, а форма просит 8 полей. Сократить форму до 3 полей и починить ссылку tel: — работа на один день, но именно здесь большинство сайтов теряет лиды."
+     "label": "Совет",
+     "text": "Репозиторий с кодом, домен и аккаунт хостинга должны быть оформлены на вас. После завершения работ доступы должны остаться у вас, тогда сменить разработчика будет проще."
     },
     {
      "k": "h2",
-     "text": "Этапы выбора правильной технологии"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определение типа проекта (публичный сайт или панель)"
-      },
-      {
-       "t": "Оценка необходимости SEO"
-      },
-      {
-       "t": "Определение требований к скорости и нагрузке"
-      },
-      {
-       "t": "Выбор технологии (Next.js/React)"
-      },
-      {
-       "t": "Прототип и разработка"
-      },
-      {
-       "t": "Оптимизация и запуск"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "Цена зависит не от технологии, а от объёма"
     },
     {
      "k": "p",
-     "text": "В бюджете разделяйте два вида затрат: разовые (разработка, дизайн, контент) и периодические (домен, хостинг, поддержка). Подозрительно дешёвое предложение по «веб-сайт» обычно прячет вторую часть или режет качество (тесты, безопасность, документация) — разницу вы всё равно заплатите, только дороже. Требуйте, чтобы в договоре были прописаны оба вида затрат."
+     "text": "Для владельца цена определяется числом страниц, функций и языков, а название технологии вторично. В прайсе Innosoft Systems корпоративный сайт стоит от 8 млн сум и делается за 2–3 недели; если нужна панель управления, чтобы вы сами меняли тексты, — от 18 млн сум. Сайт для стартапа, то есть для MVP (первой рабочей версии продукта) или презентации инвесторам, начинается от 25 млн сум. Цена веб-приложения определяется по договорённости: на неё влияют роли, интеграции, объём данных и нужные отчёты. После бесплатной консультации мы в течение одного дня даём конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
+     "text": "Какие вопросы задать разработчику?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
+       "t": "Почему именно эта технология?",
+       "d": "Ответ должен касаться вашего проекта, а не быть общей похвалой."
       },
       {
-       "t": "Контроль Core Web Vitals",
-       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
+       "t": "Страницы готовятся на сервере?",
+       "d": "Если от сайта ждут клиентов из поиска, этот вопрос важен."
       },
       {
-       "t": "Оптимизация изображений",
-       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
+       "t": "Кто и как будет менять тексты?",
+       "d": "Самостоятельно через панель управления или только через разработчика."
       },
       {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "С первого дня измеряется, какая страница приводит клиентов"
+       "t": "На кого оформлены код, домен и хостинг?",
+       "d": "Все доступы должны быть у вас."
       },
       {
-       "t": "Безопасность",
-       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
+       "t": "Есть ли документация и порядок передачи проекта?",
+       "d": "Как проект запускают, обновляют и передают новому разработчику."
+      },
+      {
+       "t": "Как устроены обновления и поддержка?",
+       "d": "Кто следит за обновлениями и отвечает при сбое."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
      "k": "p",
-     "text": "Наш подход прост: сначала договариваемся о задаче на языке бизнеса, потом предлагаем техническое решение — не наоборот. По теме «веб-сайт» вы получаете быстрое, безопасное и соответствующее требованиям Google решение, а после запуска мы остаёмся рядом с поддержкой и развитием. Брошенных на полпути проектов в нашем портфолио нет и не будет."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "что такое Next.js"
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Владельцу не нужно самому выбирать между React и Next.js. Задача другая: услышать объяснение выбора понятным языком. Если разработчик не может ответить на вопросы или отвечает одними терминами, стоит спросить мнение другого специалиста."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Next.js дороже React?",
-       "a": "Не всегда. Next.js расширяет возможности React и автоматизирует многое — часто экономит в долгосрочной перспективе."
+       "q": "React и Next.js — это конкуренты?",
+       "a": "Нет. Next.js работает на основе React: React собирает части интерфейса, а Next.js добавляет систему страниц, подготовку на сервере и доставку. Поэтому вопрос обычно звучит не «React или Next.js», а «нужна ли проекту серверная часть»."
       },
       {
-       "q": "Можно перевести мой React-сайт на Next.js?",
-       "a": "Да, во многих случаях возможна поэтапная миграция. Сначала мы проводим анализ."
+       "q": "Что выбрать для сайта компании и сколько он стоит?",
+       "a": "Технологию предлагает разработчик, а вы просите объяснить причину. Если от сайта ждут клиентов из поиска, обычно удобнее решение с подготовкой страниц на сервере. В Innosoft Systems корпоративный сайт стоит от 8 млн сум, вариант с панелью управления — от 18 млн сум; цена зависит от числа страниц и функций, а не от названия технологии."
       },
       {
-       "q": "Что именно нужно для SEO?",
-       "a": "Для публичного сайта, ожидающего трафик из Google, предпочтителен Next.js."
+       "q": "Next.js гарантирует первое место в Google?",
+       "a": "Нет. Технология лишь помогает доставить страницу роботу в удобном виде. Место в поиске зависит от качества текста, структуры, ссылок и времени, и результат никто не может гарантировать. Работы по SEO планируют отдельно, исходя из ваших задач."
       },
       {
-       "q": "Сколько времени займёт проект?",
-       "a": "Срок зависит от объёма: простое решение — 1-2 недели, средний проект — 3-6 недель, сложная система — от 2 месяцев. Точный срок с разбивкой по этапам дадим после бесплатного анализа."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Можно ли потом сменить технологию?",
+       "a": "Можно, но обычно это означает серьёзную переработку: дизайн и данные нередко сохраняются, а код чаще пишется заново. Поэтому лучше сразу выбирать решение под объём проекта и ваши дальнейшие планы."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «веб-сайт» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «веб-сайт» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
-    },
-    {
-     "k": "p",
-     "text": "Выделите время на анализ конкурентов: как они решили вопрос «веб-сайт», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «веб-сайт» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
-    },
-    {
-     "k": "p",
-     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «веб-сайт» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Веб-приложения",
+       "href": "/ru/uslugi/veb-prilojeniya"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Интернет-магазины",
+       "href": "/ru/uslugi/internet-magazini"
+      },
+      {
+       "label": "Цены на услуги",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
-    "React vs Next.js",
-    "что такое Next.js",
-    "что такое React",
-    "SSR SEO",
-    "современные технологии сайта"
+    "react или next.js",
+    "чем отличается react от next.js",
+    "что такое next.js",
+    "на чём делать сайт компании",
+    "разработка веб-приложения",
+    "next.js для сайта"
    ]
   },
   "en": {
-   "title": "React vs Next.js: which fits your project?",
-   "excerpt": "What's the difference between React and Next.js? SEO, speed, SSR and when to use which — explained in plain business language.",
+   "title": "React vs Next.js: which one fits your project?",
+   "excerpt": "The difference between React and Next.js in plain words: what suits a company website, an online store or a web application, how it affects search and what to ask a developer.",
    "metaTitle": "React vs Next.js: which fits your project?",
-   "metaDescription": "What's the difference between React and Next.js? SEO, speed, SSR and when to use which — explained in plain business language.",
+   "metaDescription": "What React and Next.js are, how they differ and which fits a website, store or web application. A plain guide for owners, plus questions for a developer.",
    "category": "Websites",
-   "coverAlt": "React vs Next.js — React vs Next.js: which fits your project?",
-   "lead": "When ordering a website or app, you may have heard the words \"React\" and \"Next.js.\" They aren't competitors — Next.js is actually a powerful layer on top of React. In this article we explain their difference and impact on SEO and speed from a business perspective.",
+   "coverAlt": "Article cover: React vs Next.js: which one fits your project",
+   "lead": "A developer says 'we will build it on Next.js' or 'plain React is enough', and the owner nods without knowing what was chosen. Yet the choice affects the price, how visible the site is in search and how easily you can change contractors later. Here is the difference in plain words.",
    "blocks": [
     {
      "k": "p",
-     "text": "The customer journey in Uzbekistan has changed: people first search on Google or Telegram, compare, and only then reach out. A business with no digital presence around a website simply isn't part of that comparison — the customer never sees it. Below we examine the question from an entrepreneur's viewpoint: practical steps and the real logic of costs."
+     "text": "React is a library for building an interface: the buttons, forms, tables and other parts of a screen. Next.js is a ready-made foundation (a framework) built on React that also handles page addresses, preparing pages on the server and delivering them to the visitor. For a company website or an online store Next.js is usually more convenient, because the page reaches the search robot already complete. For a [complex web application](/en/services/web-applications) such as a client account or an orders panel, both routes work, and the choice depends on the size of the application and the team rather than on search. The price depends on the number of pages and functions, not on the name of the technology: at Innosoft Systems a corporate website starts from 8 million UZS (from 18 million UZS with an admin panel), while a web application is priced individually. You do not have to choose the technology yourself, but you should know which questions to ask the developer."
     },
     {
      "k": "h2",
-     "text": "What is React?"
+     "text": "React and Next.js in plain words: what is the difference?"
     },
     {
      "k": "p",
-     "text": "React is the most popular JavaScript library for building user interfaces, created by Facebook. It lets you build fast, interactive, modern interfaces. But a \"pure\" React app loads in the browser, which can require extra work for search engines and speed."
+     "text": "Think of a construction set. React is the set of parts: you can assemble any interface from it, but the order of pages, the addresses and the way things load are for the team to decide. Next.js is a half-built frame made from those parts: a page system, routing by address and the usual ways of speeding things up are already built in."
     },
     {
-     "k": "quote",
-     "text": "Most traffic in Uzbekistan comes from phones — so we test every solution first on an inexpensive Android over slow 4G. A site that feels fast on office Wi-Fi is not yet a result."
+     "k": "p",
+     "text": "The main difference is where the page is assembled. A site built on plain React usually sends code to the browser, and the page is put together on the visitor's phone. Next.js can prepare the page on the server in advance and send it to the browser ready-made. React also runs inside Next.js, so they are not rivals: one is built on top of the other."
     },
     {
      "k": "h2",
-     "text": "What is Next.js?"
+     "text": "What suits a company website?"
     },
     {
      "k": "p",
-     "text": "Next.js is a framework on top of React that adds capabilities important for SEO and speed: server-side rendering (SSR), static generation (SSG), automatic optimization. In simple terms: Next.js makes React \"ready\" for both Google and the user."
+     "text": "A company website has a clear job: the customer finds it on Google or Yandex, the page opens quickly and the visitor leaves an enquiry. Such a site is mostly pages to read: services, prices, projects, contact details. That is why [a corporate website](/en/services/corporate-websites) is usually easier to build on a solution that prepares pages on the server, that is, on Next.js. If you need the site in three languages (Uzbek, Russian and English), a ready-made address system can make the work simpler."
+    },
+    {
+     "k": "p",
+     "text": "This does not mean plain React is not enough. For a small page or an internal tool that does not expect customers from search, it can be adequate. But corporate sites built on plain React sometimes turn out to be poorly visible in search, so ask this question at the very start."
     },
     {
      "k": "h2",
-     "text": "Which is better for SEO?"
+     "text": "Online store and catalogue: what to look at"
     },
     {
      "k": "p",
-     "text": "If you need Google traffic (corporate site, blog, online store), Next.js is clearly preferable — it delivers ready HTML from the server, which Google reads easily. Pure React suits internal systems or dashboards better, where SEO doesn't matter."
+     "text": "In a store the product and category pages should bring visitors from search, because people type the name of a product. They are therefore usually better delivered already prepared on the server. The basket, order history and payment (Payme, Click, Uzum) are the live part that works with the visitor, and both approaches can handle it. In practice many stores combine the two: the catalogue is prepared in advance and the basket is live."
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Which is better for SEO? — React vs Next.js: which fits your project?"
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "k": "p",
+     "text": "Ask the developer how soon a page updates when a price or a stock level changes. If stock is synchronised with 1C, the question matters: otherwise a customer may see a product that is already sold out."
     },
     {
      "k": "h2",
-     "text": "Speed and user experience"
+     "text": "Client account and admin panel: a different choice"
     },
     {
      "k": "p",
-     "text": "Next.js pre-renders pages for fast loading and automatically optimizes images, fonts and code. This improves Core Web Vitals — important for both Google ranking and conversion. A fast site retains the customer; a slow one loses them."
-    },
-    {
-     "k": "h2",
-     "text": "Which to choose and when?"
-    },
-    {
-     "k": "p",
-     "text": "A public site where SEO and speed matter — Next.js. A panel for internal users only or a complex interactive app — pure React (or React Native for mobile) may be enough. For most business sites today, Next.js is the standard and the best choice."
-    },
-    {
-     "k": "h2",
-     "text": "The Innosoft Systems approach"
-    },
-    {
-     "k": "p",
-     "text": "We build fast, SEO-optimized, scalable sites specifically on Next.js — ensuring high Google rankings and fast performance. We determine which technology fits your project in a free consultation and explain it to you honestly."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
+     "text": "Screens that require a login, such as a client account, an orders panel or report tables, do not need search, because a robot cannot get into them. Visibility in search is therefore irrelevant here; the main criteria are convenience, reliability and data security. An interface built on React suits such work well, and Next.js can help assemble the interface and the server part in one project. The signs below suggest that you need a web application rather than an ordinary site."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Ad efficiency grows",
-       "d": "The same ad budget turns into more leads on a fast, reliable site"
+       "t": "Everyone sees their own data",
+       "d": "A customer should see only their own orders and an employee only their own tasks."
       },
       {
-       "t": "Organic traffic compounds",
-       "d": "Every customer from Google arrives without an ad fee"
+       "t": "Data changes often",
+       "d": "Order status, stock or calculations are updated all the time."
       },
       {
-       "t": "A trust signal",
-       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
+       "t": "Roles and permissions exist",
+       "d": "A manager, an accountant and a customer get different options."
       },
       {
-       "t": "Information 24/7",
-       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
+       "t": "Connections to other systems are needed",
+       "d": "Data exchange with 1C, payment systems, a CRM or a Telegram bot."
       },
       {
-       "t": "Measurability",
-       "d": "GA4 and Search Console show exactly which channel brings customers"
+       "t": "Reports and tables are needed",
+       "d": "Data has to be sorted, filtered and exported."
       }
      ]
+    },
+    {
+     "k": "h2",
+     "text": "Search visibility and loading: what changes in practice?"
+    },
+    {
+     "k": "p",
+     "text": "Search robots read the text of a page. Google can process pages assembled with JavaScript, but in practice things are usually more reliable when the text arrives ready-made, and other search engines and bots may run JavaScript less well. A site that is expected to bring in customers from search is therefore better built on a solution that prepares pages on the server. This is not a guarantee: a position in search depends on the quality of the text, the structure, links and time, and no result can be promised. That work is done separately, as part of [SEO services](/en/services/seo-services)."
+    },
+    {
+     "k": "p",
+     "text": "Loading is similar. If the browser first downloads a large JavaScript file and only then builds the page, the wait can grow on a slow phone with a weak connection, while a page prepared on the server usually shows its text sooner. Heavy images and many scripts slow a site down with either approach. The simplest check is to open the site on a phone over mobile internet."
+    },
+    {
+     "k": "h2",
+     "text": "Team, costs and later maintenance"
+    },
+    {
+     "k": "p",
+     "text": "Both React and Next.js are widely used, so finding a developer is usually not hard. Something else matters more: whose hands does the project stay in? If the code sits only on one freelancer's computer, even the most popular technology will not help once that person leaves."
+    },
+    {
+     "k": "p",
+     "text": "Next.js contains more ready-made rules and solutions, so a new developer usually gets into the project faster. With plain React the team chooses the structure itself: that is flexible, but without rules the code can become messy. Technologies keep being updated, so set aside time and budget for updates."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "The most frequent problem we find in site audits isn't technical, it's commercial: the phone number looks nice but doesn't trigger a call when tapped, and the form asks for 8 fields. Cutting the form to 3 fields and fixing the tel: link is a day's work — yet this is exactly where most sites lose leads."
+     "label": "Tip",
+     "text": "The code repository, the domain and the hosting account should be registered in your name. When the work is finished you should hold the access details, which makes it easier to change developer."
     },
     {
      "k": "h2",
-     "text": "Steps to choose the right technology"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the project type (public site or panel)"
-      },
-      {
-       "t": "Assess the need for SEO"
-      },
-      {
-       "t": "Define speed and load requirements"
-      },
-      {
-       "t": "Choose technology (Next.js/React)"
-      },
-      {
-       "t": "Prototype and development"
-      },
-      {
-       "t": "Optimization and launch"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
+     "text": "The price depends on scope, not on technology"
     },
     {
      "k": "p",
-     "text": "In the budget, separate two kinds of costs: one-time (development, design, content) and recurring (domain, hosting, maintenance). A suspiciously cheap offer for a website usually hides the second part or cuts quality (testing, security, documentation) — you'll pay the difference anyway, just at a higher rate. Insist that both cost types are written into the contract."
+     "text": "For an owner the price depends on the number of pages, functions and languages; the name of the technology is secondary. In the Innosoft Systems price table a corporate website starts from 8 million UZS and is ready in 2–3 weeks, or from 18 million UZS with an admin panel so that you can change the texts yourself. A startup website, meaning a site for an MVP (the first working version of a product) or an investor presentation, starts from 25 million UZS. A web application is priced individually: it depends on roles, integrations, the volume of data and the reports needed. After a free consultation we give a specific quote within one day."
     },
     {
      "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
+     "text": "Which questions should you ask the developer?"
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+       "t": "Why this particular technology?",
+       "d": "The answer should be about your project, not general praise."
       },
       {
-       "t": "Core Web Vitals control",
-       "d": "LCP under 2.5 seconds is written into the project spec"
+       "t": "Are pages prepared on the server?",
+       "d": "If the site is expected to bring in customers from search, this question matters."
       },
       {
-       "t": "Image optimization",
-       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
+       "t": "Who changes the texts, and how?",
+       "d": "Yourself through an admin panel, or only through the developer."
       },
       {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "From day one you measure which page brings customers"
+       "t": "Whose name are the code, domain and hosting in?",
+       "d": "All access details should be with you."
       },
       {
-       "t": "Security",
-       "d": "SSL, regular backups and updates are part of maintenance"
+       "t": "Is there documentation and a handover procedure?",
+       "d": "How the project is launched, updated and passed to a new developer."
+      },
+      {
+       "t": "How do updates and support work?",
+       "d": "Who follows the updates and responds when something breaks."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
      "k": "p",
-     "text": "Our approach is simple: first we agree on the task in business terms, then propose the technical solution — not the other way around. For a website, you get a fast, secure solution that meets Google's requirements, and after launch we stay with you for maintenance and growth. There are no half-abandoned projects in our portfolio, and there won't be."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "what is Next.js"
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "An owner does not have to choose between React and Next.js personally. The task is to hear the reason for the choice in plain language. If the developer cannot answer these questions, or answers only in technical terms, ask another specialist for an opinion."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Is Next.js more expensive than React?",
-       "a": "Not always. Next.js extends React's capabilities and automates a lot — often saving money long term."
+       "q": "Are React and Next.js rivals?",
+       "a": "No. Next.js runs on top of React: React assembles the parts of the interface, while Next.js adds a page system, preparation on the server and delivery. So the real question is usually not 'React or Next.js' but 'does the project need a server part'."
       },
       {
-       "q": "Can I migrate my React site to Next.js?",
-       "a": "Yes, in many cases a phased migration is possible. We analyze first."
+       "q": "What should a company website use, and what does it cost?",
+       "a": "The developer proposes the technology and you ask for the reason. If the site is expected to bring in customers from search, a solution that prepares pages on the server is usually more convenient. At Innosoft Systems a corporate website starts from 8 million UZS, or from 18 million UZS with an admin panel; the price depends on pages and functions, not on the technology's name."
       },
       {
-       "q": "Which exactly do I need for SEO?",
-       "a": "For a public site expecting Google traffic, Next.js is preferable."
+       "q": "Does Next.js guarantee first place on Google?",
+       "a": "No. The technology only helps deliver the page to the robot in a convenient form. Position in search depends on the quality of the text, the structure, links and time, and nobody can guarantee a result. SEO work is planned separately, based on your goals."
       },
       {
-       "q": "How long will the project take?",
-       "a": "It depends on scope: a simple solution takes 1-2 weeks, a mid-size project 3-6 weeks, a complex system 2+ months. We'll give an exact timeline, broken into stages, after a free analysis."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
+       "q": "Can the technology be changed later?",
+       "a": "It can, but this usually means a substantial rework: the design and the data are often kept, while the code is more often rewritten. It is therefore better to choose a solution that fits the scale of the project and your future plans from the start."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on a website, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, a website becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Web applications",
+       "href": "/en/services/web-applications"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Online stores",
+       "href": "/en/services/e-commerce"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
-    "React vs Next.js",
-    "what is Next.js",
-    "what is React",
-    "SSR SEO",
-    "modern website technology"
+    "react vs next.js",
+    "difference between react and next.js",
+    "what is next.js",
+    "which technology for a company website",
+    "web application development",
+    "next.js for business website"
    ]
   }
  }

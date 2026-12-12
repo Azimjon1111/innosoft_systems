@@ -6,7 +6,8 @@
   "en": "seo-practical-guide"
  },
  "date": "2026-07-09",
- "readingMinutes": 12,
+ "updated": "2026-12-12",
+ "readingMinutes": 9,
  "cover": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "seo-marketing",
  "services": [
@@ -16,1197 +17,720 @@
  ],
  "content": {
   "uz": {
-   "title": "SEO nima? Google'da birinchi o'ringa chiqish bo'yicha amaliy qo'llanma",
-   "excerpt": "SEO qilishning amaliy rejasi: kalit so'zlar tahlili, on-page, texnik SEO, lokal SEO va havolalar. Google'da yuqoriga chiqish uchun qadamma-qadam qo'llanma.",
-   "metaTitle": "SEO nima? Google'da birinchi o'ringa chiqish qo'llanmasi",
-   "metaDescription": "SEO qilishning amaliy rejasi: kalit so'zlar tahlili, on-page, texnik SEO, lokal SEO va havolalar. Google'da yuqoriga chiqish uchun qadamma-qadam qo'llanma.",
+   "title": "SEO nima va kompaniya sayti Google va Yandexda ko'rinishi uchun nima qilinadi: amaliy qo'llanma",
+   "excerpt": "SEO qanday ishlashi, saytda nimani avval tekshirish kerakligi, matn, havolalar va xaritadagi ro'yxatlar bilan nima qilinishi hamda natijani qanday o'lchash mumkinligi haqida amaliy qo'llanma.",
+   "metaTitle": "SEO amaliy qo'llanma: kompaniya sayti uchun",
+   "metaDescription": "SEO nima, qidiruv tizimlari saytni qanday ko'radi: texnik asos, matn, havolalar, Google Maps va 2GIS, natijani o'lchash. Amaliy qo'llanma.",
    "category": "SEO va marketing",
-   "coverAlt": "SEO xizmatlari — SEO nima? Google'da birinchi o'ringa chiqish bo'yicha amaliy qo'llanma",
-   "lead": "SEO haqida nazariy maqolalar ko'p, lekin tadbirkorga aniq harakatlar rejasi kerak: nimadan boshlash, qaysi ishlarni qaysi tartibda qilish va natijani qanday o'lchash. Ushbu qo'llanma aynan shu savollarga javob beradi. Biz Google saytlarni qanday baholashini, O'zbekiston bozorida kalit so'zlarni qanday tanlashni, on-page va texnik ishlarni, lokal SEO hamda havolalar strategiyasini bosqichma-bosqich ko'rib chiqamiz. Har bir bo'lim amaliyotga yo'naltirilgan: o'qib bo'lgach, saytingiz uchun konkret vazifalar ro'yxati paydo bo'ladi. Maqola yangi boshlovchilar uchun ham, allaqachon sayti bor, lekin trafik ko'rmayotgan kompaniyalar uchun ham foydali bo'ladi.",
+   "coverAlt": "Maqola muqovasi: SEO nima va kompaniya sayti Google va Yandexda ko'rinishi uchun nima qilinadi: amaliy qo'llanma",
+   "lead": "Ko'p kompaniyalarning sayti bor, lekin mijoz qidiruvga savol yozganda u chiqmaydi yoki savolga javob bermaydi. SEO shu bo'shliqni to'ldiradi. Qo'llanmada qidiruv tizimlari saytni qanday ko'rishi, avval nimani tekshirish kerakligi, matn, havolalar va xaritadagi kartalar bilan nima qilinishi hamda natijani qanday o'lchashingiz tushuntiriladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda SEO bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "SEO — saytingiz Google va Yandexda mijozlaringiz yozadigan so'rovlar bo'yicha ko'rinishi uchun bajariladigan ishlar majmuasi. U to'rt qismdan iborat: sayt qidiruv tizimi uchun texnik jihatdan ochiq bo'ladi, har bir sahifa bitta aniq so'rovga javob beradi, boshqa ishonchli saytlar sizga havola qo'yadi, Google Maps, Yandex Maps va 2GISda kompaniya ma'lumotlari to'g'ri turadi. Natijani Google Search Console va Yandex Webmaster orqali kuzatasiz. SEO bir martalik sozlash emas: natija odatda bir necha oy davomida asta-sekin to'planadi va hech bir agentlik aniq o'rin yoki muddatni halol va'da qila olmaydi. Xizmat narxi har bir sayt uchun alohida belgilanadi va oyma-oy to'lanadi; u sayt holatiga, sahifalar soniga, sohadagi raqobatga va ish hajmiga bog'liq. Quyida har bir qismni oddiy tilda tushuntiramiz va qaysi ishni o'zingiz qila olishingizni ko'rsatamiz."
+    },
+    {
+     "k": "p",
+     "text": "Ishning bir qismini kompaniyaning o'zi bajaradi: xizmatlar tavsifi, narxlar, manzil, ish vaqti va mijozlar savollariga javoblar sizdan olinadi. Texnik qism va uzoq muddatli reja uchun esa [kompaniya uchun SEO xizmati](/uz/xizmatlar/seo-xizmatlar) kerak bo'ladi. Innosoft Systems'da dizayn, dasturlash va SEO bilan bitta jamoa shug'ullanadi, shuning uchun sayt tuzilmasini qidiruv talablariga moslash osonroq bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Google va Yandex sahifani qanday topadi va ko'rsatadi?"
+    },
+    {
+     "k": "p",
+     "text": "Qidiruv tizimi saytni inson kabi ochib ko'rmaydi. Uning maxsus dasturi — qidiruv roboti — havolalar bo'ylab yurib sahifalarni topadi, matnni o'qiydi va o'z bazasiga yozadi. Bazaga yozish indekslash deyiladi. Foydalanuvchi so'rov kiritganda tizim shu bazadan eng mos deb hisoblagan sahifalarni tanlab, ro'yxat tuzadi. Tartibni aynan nima belgilashini faqat qidiruv tizimlarining o'zi biladi: omillarning aniq ro'yxati va og'irligi ochiq emas, shuning uchun «bitta sirli sozlama» mavjud emas."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Google saytlarni aslida qanday saralaydi?"
+       "t": "Topish",
+       "d": "Robot sahifaga boshqa sahifadagi havola yoki sayt xaritasi orqali yetib keladi."
       },
       {
-       "t": "Kalit so'zlar tahlili",
-       "d": "O'zbekiston bozorining o'ziga xosligi"
+       "t": "Indekslash",
+       "d": "Sahifa bazaga tushadi. Robotlardan yopilgan yoki xato beradigan sahifa odatda bazaga tushmaydi."
       },
       {
-       "t": "On-page SEO",
-       "d": "Sarlavhalar, meta va sahifa tuzilishi"
-      },
-      {
-       "t": "Ichki havolalar va sayt arxitekturasi"
-      },
-      {
-       "t": "G'olib kontent strategiyasi",
-       "d": "Qidiruv niyatiga javob bering"
-      },
-      {
-       "t": "Texnik SEO",
-       "d": "Tezlik, mobil va indeksatsiya"
-      },
-      {
-       "t": "Lokal SEO",
-       "d": "Google xaritada ko'rinish"
-      },
-      {
-       "t": "Havolalar",
-       "d": "Spamsiz obro' orttirish"
-      },
-      {
-       "t": "Real muddatlar va natijani o'lchash"
-      },
-      {
-       "t": "Agentlik yollash yoki o'zi qilish",
-       "d": "Qachon nima to'g'ri?"
+       "t": "Tartiblash",
+       "d": "Tizim so'rovga moslik, sahifaning foydaliligi va saytga bo'lgan ishonchni odatda birgalikda baholaydi."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Google saytlarni aslida qanday saralaydi?"
+     "text": "Texnik asos: indekslash, tezlik, mobil versiya va tuzilma"
     },
     {
      "k": "p",
-     "text": "Google har bir so'rov uchun millionlab sahifani uchta katta mezon bo'yicha taqqoslaydi. Birinchisi — moslik: sahifa foydalanuvchi savoliga to'g'ridan-to'g'ri javob beradimi, matnda so'rovga aloqador so'zlar va mavzular bormi. Ikkinchisi — obro': boshqa ishonchli saytlar sizga havola beradimi, brendingiz internetda qanchalik tilga olinadi. Uchinchisi — foydalanuvchi tajribasi: sahifa tez ochiladimi, mobil qurilmada qulaymi, odam kirib darhol chiqib ketmayaptimi."
+     "text": "Matn qanchalik yaxshi bo'lmasin, robot sahifaga kira olmasa, u qidiruvda chiqmaydi. Shuning uchun SEO texnik tekshiruvdan boshlanadi. Quyidagi ro'yxatni dasturchiga bering yoki Google Search Console va Yandex Webmasterda o'zingiz ko'rib chiqing."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Muhim sahifalar ochiq",
+       "d": "Qidiruvga «bu sahifani ko'rsatma» deydigan noindex belgisi yoki robotlarni kiritmaydigan robots.txt fayli muhim sahifani tasodifan yopib qo'ymagan bo'lsin."
+      },
+      {
+       "t": "Sayt xaritasi bor",
+       "d": "sitemap.xml — barcha muhim sahifalar ro'yxati; uni Search Console va Yandex Webmasterga yuborish robotga yordam beradi."
+      },
+      {
+       "t": "Mobil versiya qulay",
+       "d": "Mijoz saytni telefondan ham ochadi, shuning uchun matn, tugma va shakl kichik ekranda ham qulay bo'lishi kerak."
+      },
+      {
+       "t": "Sahifa tez ochiladi",
+       "d": "Og'ir rasmlar va ortiqcha skriptlar sahifani sekinlashtiradi, sekin sahifani esa mijoz odatda yopib qo'yadi."
+      },
+      {
+       "t": "Tushunarli tuzilma",
+       "d": "Sahifalar mantiqiy bo'limlarga ajratilgan, manzillar (URL) tushunarli, sayt ichida ishlamaydigan havolalar yo'q."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Sahifa matni va kalit so'zlar: bitta sahifa — bitta maqsad"
     },
     {
      "k": "p",
-     "text": "Amaliy xulosa shuki, SEO bitta sehrli tugma emas, balki shu uch yo'nalishdagi doimiy ish. Faqat matn yozish yetmaydi, faqat texnik optimizatsiya ham yetmaydi. Kuchli raqobatchilaringizni oching va tahlil qiling: ularning sahifalari qanday tuzilgan, qancha maqolasi bor, qaysi saytlar ularga havola bergan. Google algoritmlari yiliga bir necha marta yangilanadi, lekin bu uch tamoyil o'n yildan beri o'zgargani yo'q. Shularga tayangan strategiya har qanday yangilanishdan omon qoladi. Shuning uchun vaqtni algoritm mish-mishlariga emas, foydalanuvchiga real qiymat beradigan ishlarga sarflang — Google ham aynan shuni mukofotlaydi va bunday saytlar har bir yangilanishdan keyin yanada mustahkamlanadi."
+     "text": "Kalit so'z — mijoz qidiruvga yozadigan so'z yoki ibora, masalan, «Toshkentda buxgalteriya xizmati narxi». Har bir muhim sahifaga bitta asosiy so'rov biriktiriladi va sahifa shu savolga to'liq javob beradi: nima taklif qilinadi, kimga, qancha turadi, qanday buyurtma beriladi. So'rovlarni topishda qidiruvdagi tayyor takliflar, Search Console'dagi so'rovlar ro'yxati, Yandex Wordstat va mijozlar bilan suhbat yordam beradi. Hamma narsani bitta sahifaga sig'dirish yoki bitta so'rov uchun ikkita sahifa yozish ikkalasini ham kuchsizlantiradi."
+    },
+    {
+     "k": "p",
+     "text": "Tuzilma ham muhim: kompaniya sayti odatda bosh sahifa, har bir xizmat uchun alohida sahifa, narxlar, loyihalar va aloqa bo'limidan iborat bo'ladi. Barcha xizmatlar bitta uzun sahifaga yig'ilgan bo'lsa, qidiruv tizimiga ularni turli so'rovlarga bog'lash qiyinlashadi. Yangi sayt buyurtma qilayotgan bo'lsangiz, [xizmatlar uchun alohida sahifali korporativ sayt](/uz/xizmatlar/korporativ-saytlar) tuzilmasini dizayndan oldin rejalashtiring, keyin qayta qurishga hojat qolmaydi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Tadbirkorlarga doim aytamiz: SEO'da eng xavfli va'da — 'bir oyda TOP-1'. Qidiruv pozitsiyalari 3-6 oyda jamg'ariladi, lekin buning evaziga to'xtaganda ham ishlashda davom etadi — reklamadan farqli o'laroq, o'chirgan kuningiz trafik nolga tushmaydi. Bu kanalning asl qiymati ana shunda."
+     "label": "Maslahat",
+     "text": "Sahifaning sarlavhasi (title), qisqa tavsifi (description) va asosiy H1 sarlavhasi bitta so'rovga mos bo'lsin, lekin ularni odam o'qishi uchun yozing. Kalit iborani har gapga qistirish matnni buzadi va foyda bermaydi."
     },
     {
      "k": "h2",
-     "text": "Kalit so'zlar tahlili: O'zbekiston bozorining o'ziga xosligi"
+     "text": "Ichki va tashqi havolalar: sahifalar bir-biri bilan qanday bog'lanadi?"
     },
     {
      "k": "p",
-     "text": "O'zbekiston bozorida bitta muhim xususiyat bor: odamlar Google'da ham o'zbekcha, ham ruscha qidiradi, va bu so'rovlar hajmi jiddiy farq qiladi. Masalan, xizmatingizni birov \"sayt yasash\" deb qidirsa, boshqasi \"создание сайта Ташкент\" deb yozadi. Faqat bitta tilga optimizatsiya qilsangiz, bozorning katta qismini raqobatchilarga berib qo'yasiz. Shuning uchun kalit so'zlar ro'yxatini ikki tilda alohida tuzish kerak."
+     "text": "Ichki havola — saytingizdagi bir sahifadan boshqasiga yo'l. Xizmat sahifasidan narxlarga, maqoladan tegishli xizmatga havola qo'ysangiz, mijoz ham, robot ham keyingi qadamni ko'radi. Havola matni sahifa nima haqida ekanini aytsin: «bu yerda» emas, «sayt narxlari jadvali»."
     },
     {
      "k": "p",
-     "text": "Amalda buni shunday qilasiz: xizmatlaringizni ro'yxatlab, har biri uchun mijoz ishlatishi mumkin bo'lgan iboralarni yozing. Keyin Google'ning o'zida tekshiring — qidiruv maslahatlarini, \"odamlar yana so'raydi\" blokini va pastdagi tegishli so'rovlarni ko'ring. Search Console allaqachon ishlayotgan sayt uchun eng qimmatli manba: qaysi so'rovlarda ko'rinayotganingizni bepul ko'rsatadi. So'rovlarni uch guruhga bo'ling: sotib olishga tayyor (xizmat + narx), taqqoslash bosqichida va shunchaki ma'lumot izlayotganlar. Har bir guruhga alohida sahifa turi kerak bo'ladi. Dastlab raqobati pastroq, aniq yo'naltirilgan iboralardan boshlang: ular tezroq natija beradi, saytga birinchi organik trafikni olib keladi va keyinchalik kengroq so'rovlar uchun mustahkam poydevor yaratadi."
+     "text": "Tashqi havola — boshqa saytlardan sizga keladigan havola. Qidiruv tizimlari odatda ishonchli va mavzusi yaqin saytlardan kelgan havolalarni qadrlaydi. Yaxshi manbalar: soha kataloglari va uyushmalar, hamkorlar, mahalliy nashrlar, o'zingiz taqdim etgan foydali material. Havolalarni paket qilib ommaviy sotib olish xavfli: bunday paketlar odatda foyda bermaydi va saytga zarar yetkazishi mumkin."
     },
     {
      "k": "h2",
-     "text": "On-page SEO: sarlavhalar, meta va sahifa tuzilishi"
+     "text": "Mahalliy qidiruv: Google Maps, Yandex Maps va 2GIS"
     },
     {
      "k": "p",
-     "text": "On-page — bu sahifaning o'zida qilinadigan ishlar va u eng tez natija beradigan qism. Har bir sahifa uchun title tegi asosiy kalit so'z bilan boshlanishi, 60 belgidan oshmasligi va odamni bosishga undashi kerak. Meta description reytingga to'g'ridan-to'g'ri ta'sir qilmaydi, lekin bosish foizini oshiradi — bu esa bilvosita reytingni ko'taradi. H1 sahifada bitta bo'lsin va title'ni aynan takrorlamasin, H2 sarlavhalar esa mavzuni mantiqiy bo'laklarga ajratsin."
+     "text": "Xizmatni shahar nomi bilan yoki «yaqin atrofda» deb qidirgan odam ko'pincha xaritadagi ro'yxatni ochadi. Shu sababli kompaniyaning Google Maps, Yandex Maps va 2GISda alohida kartasi bo'lishi kerak. Har bir kartada nomi, manzili, telefoni, ish vaqti, toifasi va sayt manzili to'liq va hamma joyda bir xil yozilsin: nom yoki telefon har xil bo'lsa, tizimlar ularni turli kompaniya deb hisoblashi mumkin."
     },
     {
      "k": "p",
-     "text": "Ko'p uchraydigan xatolar: barcha sahifalarda bir xil title, bo'sh description, rasmlarda alt matn yo'qligi va URL'larda tushunarsiz belgilar. Bularni tuzatish bir-ikki kunlik ish, lekin samarasi haftalar ichida seziladi. Yana bir muhim qoida — har bir sahifa bitta asosiy so'rovga xizmat qilsin. Bitta sahifaga o'nta kalit so'zni tiqishtirish o'rniga, har bir muhim so'rov uchun alohida, chuqur sahifa yarating. Google aynan aniq yo'naltirilgan sahifalarni yuqori ko'taradi. Tekshiruvni asosiy xizmat sahifalaridan boshlang, chunki ular biznesga eng ko'p ariza keltiradi; blog sahifalari esa keyingi bosqichda tartibga solinadi va umumiy natijani kuchaytiradi."
-    },
-    {
-     "k": "links",
-     "h": "Savollaringiz bormi?",
-     "items": [
-      {
-       "label": "Bog'lanish",
-       "href": "/uz/aloqa"
-      }
-     ]
+     "text": "Mijozlar sharhlari ham kartaning bir qismi. Ularga o'z vaqtida va xushmuomalalik bilan javob bering, sharhlarni sotib olmang va o'zingiz yozmang. Bir nechta filial bo'lsa, har biriga alohida karta va saytda alohida sahifa kerak bo'ladi."
     },
     {
      "k": "h2",
-     "text": "Ichki havolalar va sayt arxitekturasi"
+     "text": "Natijani qanday o'lchaysiz: Search Console va Yandex Webmaster"
     },
     {
      "k": "p",
-     "text": "Ichki havolalar — SEO'ning eng kam baholanadigan quroli. Ular Google robotiga saytingiz tuzilishini tushuntiradi va qaysi sahifalar muhimligini ko'rsatadi. Qoida oddiy: har bir muhim sahifaga bosh sahifadan ko'pi bilan uch bosishda yetib borish mumkin bo'lsin. Blog maqolalaringizdan xizmat sahifalariga, xizmat sahifalaridan tegishli maqolalarga havola bering — shunda \"obro'\" sayt ichida to'g'ri taqsimlanadi."
-    },
-    {
-     "k": "p",
-     "text": "Havola matni ham ahamiyatli: \"bu yerni bosing\" o'rniga sahifa mavzusini aks ettiruvchi ibora ishlating, masalan \"korporativ sayt yaratish xizmati\". Sayt kengaygani sari kategoriyalar mantig'ini saqlang: xizmatlar alohida bo'limda, maqolalar mavzular bo'yicha guruhlarda. Yetim sahifalar — hech qayerdan havola olmagan sahifalar — Google nazarida deyarli mavjud emas, ularni topib bog'lang. Yaxshi arxitektura foydalanuvchiga ham qulay: odam kerakli sahifani tez topsa, saytda uzoqroq qoladi va bu xulq-atvor signali reytingga ijobiy ta'sir qiladi. Har yangi maqola chiqqanda unga eski sahifalardan kamida ikki-uchta havola qo'shishni odat qiling — bu kichik odat bir yilda saytning ichki tarmog'ini sezilarli mustahkamlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "G'olib kontent strategiyasi: qidiruv niyatiga javob bering"
-    },
-    {
-     "k": "p",
-     "text": "Kontent yozishdan oldin bitta savolga javob bering: bu so'rovni yozgan odam aslida nimani xohlaydi? Google'da so'rovni kiriting va birinchi o'nlikni ko'ring — agar u yerda qo'llanmalar chiqsa, sizga ham qo'llanma kerak; agar xizmat sahifalari chiqsa, maqola bilan topga chiqolmaysiz. Qidiruv niyatiga mos kelmagan kontent hech qachon yuqoriga ko'tarilmaydi, qanchalik sifatli yozilmasin."
-    },
-    {
-     "k": "p",
-     "text": "Eng samarali format — mijozlaringiz haqiqatda beradigan savollarga to'liq javob beruvchi maqolalar: \"qancha vaqt oladi\", \"qanday tanlash kerak\", \"nimadan boshlanadi\". Har bir maqola bitta savolni to'liq yopsin, yuzaki o'nta mavzuga sakramasin. Muntazamlik hajmdan muhim: oyiga ikki-uch chuqur maqola yiliga o'ttizta yuzaki postdan ko'proq trafik keltiradi. Eski maqolalarni yangilashni unutmang — sanalar, misollar va faktlarni yangilash Google uchun yangi maqola yozishdek qimmatli signal. Mavzularni mijozlar bilan suhbatlardan, sotuv bo'limiga kelayotgan savollardan va Search Console'dagi so'rovlardan oling — bu manbalar qaysi mavzu haqiqiy talabga ega ekanini aniq ko'rsatadi."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "G'olib kontent strategiyasi: qidiruv niyatiga javob bering — SEO nima? Google'da birinchi o'ringa chiqish bo'yicha amaliy qo'llanma"
-    },
-    {
-     "k": "h2",
-     "text": "Texnik SEO: tezlik, mobil va indeksatsiya"
-    },
-    {
-     "k": "p",
-     "text": "Texnik SEO — bu Google robotiga saytni to'siqsiz o'qish imkonini berish. Birinchi tekshiruv — tezlik: PageSpeed Insights'da saytingizni sinang, mobil ko'rsatkich ayniqsa muhim, chunki O'zbekistonda qidiruvlarning aksariyati telefondan qilinadi. Sekundlar sotuvga aylanadi: sekin sahifadan foydalanuvchi ketadi, Google buni ko'radi va reytingni tushiradi. Zamonaviy freymvorklar, masalan Next.js, sahifalarni oldindan tayyorlab, yuqori tezlikni kafolatlaydi."
-    },
-    {
-     "k": "p",
-     "text": "Ikkinchi blok — indeksatsiya: sitemap.xml mavjudligini va Search Console'ga yuklanganini tekshiring, robots.txt kerakli sahifalarni yopib qo'ymaganiga ishonch hosil qiling. Search Console'ning qamrov hisobotida qaysi sahifalar indeksga kirgani va qaysilari xatolik bilan chiqib qolgani ko'rinadi — bu hisobotni oyiga kamida bir marta ko'rib turing. HTTPS, ishlaydigan 404 sahifa, dublikat sahifalarga canonical teglar va tartibli URL tuzilishi — shu ro'yxat yopilsa, texnik baza tayyor. Texnik muammolar odatda bir marta tuzatiladi va keyin faqat nazorat qilinadi, shuning uchun bu ishlarni loyihaning boshida bajarib olish keyingi barcha harakatlarning samarasini oshiradi."
-    },
-    {
-     "k": "h2",
-     "text": "Lokal SEO: Google xaritada ko'rinish"
-    },
-    {
-     "k": "p",
-     "text": "Agar mijozlaringiz Toshkentda yoki boshqa shaharda bo'lsa, lokal SEO tezkor g'alaba beradi. Asosiy vosita — Google Business Profile: bepul profil oching, kompaniya nomi, manzil, telefon, ish vaqti va xizmatlarni to'ldiring. \"Yonimdagi\" yoki \"Toshkent\" qo'shilgan qidiruvlarda aynan shu profillar xaritada birinchi ko'rinadi — ko'pincha oddiy sayt natijalaridan ham yuqorida."
-    },
-    {
-     "k": "p",
-     "text": "Profilni jonli saqlang: haqiqiy ofis va ishlaringiz suratlarini yuklang, yangiliklarni e'lon qiling, mijozlardan sharh so'rang va har bir sharhga javob bering — Google faol profillarni yuqori ko'taradi. Sharhlar soni va sifati mahalliy reytingda alohida vazn kasb etadi, shu bois har bir yakunlangan buyurtmadan keyin mijozdan qisqa sharh so'rashni jarayonga aylantiring. Saytdagi kontakt sahifada kompaniya nomi, manzili va telefoni profildagi bilan aynan bir xil yozilishi muhim: mos kelmaslik ishonchni pasaytiradi. Xizmat sahifalarida shahar nomini tabiiy ishlating. Kichik biznes uchun lokal SEO ba'zan butun boshli kontent strategiyasidan tezroq mijoz olib keladi — natija haftalar ichida ko'rinadi. Filiallaringiz bo'lsa, har biri uchun alohida profil oching, manzillarni aniq belgilang va sharhlarni filiallar kesimida kuzatib boring — bu mahalliy raqobatda ustunlik beradi."
-    },
-    {
-     "k": "h2",
-     "text": "Havolalar: spamsiz obro' orttirish"
-    },
-    {
-     "k": "p",
-     "text": "Tashqi havolalar Google uchun ovoz kabi: ishonchli sayt sizga havola bersa, bu tavsiyanoma. Lekin sotib olingan yuzlab sifatsiz havolalar foyda o'rniga jarima keltiradi — Google sun'iy havola sxemalarini yaxshi taniydi. Maqsad son emas, sifat: o'z sohangizga aloqador o'nta yaxshi havola mingta spam havoladan qimmatroq."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsiz usullar yetarli. Mahalliy biznes kataloglari va kasbiy uyushmalarga ro'yxatdan o'ting. Hamkorlaringiz bilan o'zaro foydali kontent qiling: ular uchun ekspert maqola yozing, ular sizga havola bersin. Boshqa saytlar iqtibos keltiradigan foydali material yarating — bozor tahlili, so'rovnoma natijalari, amaliy kalkulyator. Mahalliy OAV bilan ishlang: yangilik yoki ekspert sharhi ko'pincha havola bilan chiqadi. Sekin, lekin barqaror o'sish to'g'ri belgidir; bir kechada paydo bo'lgan yuz havola esa xavf signali. Har chorakda havola profilingizni ko'rib chiqing: yangi havolalar qayerdan kelayotganini tekshiring va shubhali manbalarni vaqtida aniqlang, shunda profil sog'lom qoladi."
-    },
-    {
-     "k": "h2",
-     "text": "Real muddatlar va natijani o'lchash"
-    },
-    {
-     "k": "p",
-     "text": "Halol javob: SEO natijasi odatda 3–6 oyda ko'rina boshlaydi, raqobati past so'rovlarda ertaroq, qizg'in mavzularda kechroq. Birinchi oyda texnik baza va on-page tuzatiladi, ikkinchi-uchinchi oylarda kontent nashr etiladi, to'rtinchi oydan pozitsiyalar qimirlaydi. Kim \"bir haftada birinchi o'rin\" va'da qilsa, undan uzoqroq yuring — bu yo aldov, yo jarima olib keladigan usullar."
-    },
-    {
-     "k": "p",
-     "text": "O'lchash uchun ikki bepul vosita yetarli. Search Console qidiruvdagi ko'rinishni beradi: qaysi so'rovlarda chiqyapsiz, qancha bosishlar bo'ldi, o'rtacha pozitsiya qanday o'zgaryapti. Google Analytics 4 esa saytdagi xatti-harakatni ko'rsatadi: organik trafik qancha, foydalanuvchilar qaysi sahifada ariza qoldiryapti. Asosiy ko'rsatkich pozitsiya emas, biznes natija bo'lsin: organik trafikdan kelgan arizalar soni. Oylik hisobot qiling: trafik, yetakchi so'rovlar, arizalar. O'sish barqaror bo'lsa, strategiya ishlayapti. Pasayish ko'rinsa, sabab ko'pincha texnik xato yoki raqobatchining yangi kontenti bo'ladi — ikkalasini ham tekshirib, choralarni keyingi oy rejasiga kiriting."
-    },
-    {
-     "k": "h2",
-     "text": "Agentlik yollash yoki o'zi qilish: qachon nima to'g'ri?"
-    },
-    {
-     "k": "p",
-     "text": "O'zingiz boshlashingiz mumkin bo'lgan ishlar bor: Google Business Profile ochish, title va description'larni tartibga solish, mijoz savollariga javob beruvchi maqolalar yozish. Bu bepul va biznesingizni sizdan yaxshi biladigan odam yo'q. Kichik shaharda yoki tor sohada shu ishlarning o'zi topga olib chiqishi mumkin. Kamchiligi — vaqt: SEO doimiy e'tibor talab qiladi, asosiy biznes esa kutmaydi."
-    },
-    {
-     "k": "p",
-     "text": "Agentlik quyidagi holatlarda o'zini oqlaydi: raqobat kuchli bo'lsa, natija tez kerak bo'lsa yoki texnik muammolar chuqur bo'lsa. Yaxshi pudratchini savollar orqali tanlang: qanday hisobot beradi, qaysi vositalar bilan ishlaydi, muddatlar haqida halol gapiryaptimi. Kafolatlangan pozitsiya va'da qilganlardan qoching. Innosoft Systems SEO'ni sayt yaratish bilan birga olib boradi — texnik baza boshidan to'g'ri quriladi va keyin qimmatga tushadigan qayta ishlash kerak bo'lmaydi. Qaysi yo'l sizga mosligini bepul konsultatsiyada aniqlab beramiz. Qaysi yo'lni tanlamang, asosiysi — bugun boshlash: qidiruvdagi har bir kun raqobatchilar foydasiga ishlashda davom etaveradi, birinchi qadam esa hech qachon hozirgidan oson bo'lmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "SEO'ning biznes-mantig'i oddiy: reklama — ijaraga olingan trafik, organika — o'z mulkingiz. Amaliy foyda quyidagicha:"
+     "text": "Ikkala xizmat ham bepul, ularga sayt egasi sifatida ulanasiz: Google Search Console saytning Google'dagi, Yandex Webmaster esa Yandexdagi holatini ko'rsatadi. Mijoz saytga kirgandan keyin nima qilishini Google Analytics yoki Yandex Metrika ko'rsatadi. Har oy quyidagilarni ko'rib chiqing."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Lead narxi vaqt o'tishi bilan pasayadi",
-       "d": "Pozitsiya mustahkamlangach, har yangi mijoz reklama to'lovisiz keladi"
+       "t": "Ko'rsatuvlar va bosishlar",
+       "d": "Sayt natijalarda necha marta chiqqani va necha marta ochilgani."
       },
       {
-       "t": "Trafik jamg'ariladi",
-       "d": "To'g'ri yozilgan maqola yillar davomida mijoz olib keladi"
+       "t": "So'rovlar ro'yxati",
+       "d": "Mijozlar sizni qaysi so'zlar bilan topayotgani; ba'zan kutilmagan iboralar chiqadi, ular uchun alohida sahifa yozish mumkin."
       },
       {
-       "t": "Sotuvga tayyor auditoriya",
-       "d": "Qidiruvdan kelgan odam allaqachon ehtiyojini biladi — konversiya sovuq reklamadan yuqori"
+       "t": "Indeks holati",
+       "d": "Qaysi sahifalar bazada va qaysilari qanday sabab bilan chiqarib tashlangani."
       },
       {
-       "t": "Ishonch",
-       "d": "Google'ning birinchi sahifasida turish o'zi brend uchun ishonch signali"
-      },
-      {
-       "t": "Reklamaga qaramlik kamayadi",
-       "d": "Byudjet qisqarganda ham sotuv kanali ishlashda davom etadi"
+       "t": "Murojaatlar",
+       "d": "Qo'ng'iroqlar, yuborilgan shakllar va Telegram tugmasi bosilishi. Asl maqsad kirishlar emas, murojaatlardir."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "SEO'ni boshlash bo'yicha harakatlar rejasi"
+     "text": "Eng ko'p uchraydigan SEO xatolari"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Search Console va Google Analytics 4 ni ulang"
+       "t": "Sayt yangilanganda yo'naltirishlar qo'yilmagan",
+       "d": "Sahifa manzillari o'zgarsa, eski havolalar va to'plangan ko'rinish yo'qoladi; eski manzil yangisiga yo'naltirilishi kerak."
       },
       {
-       "t": "O'zbek va rus tillarida kalit so'zlar ro'yxatini tuzing"
+       "t": "Ishlab chiqish davridagi taqiq qolib ketgan",
+       "d": "Sinov vaqtida qo'yilgan qidiruvda ko'rsatishni taqiqlovchi belgi sayt ishga tushgandan keyin ham olib tashlanmaydi."
       },
       {
-       "t": "Har bir sahifaning title, H1 va description'ini tartibga soling"
+       "t": "Hamma sahifada bir xil sarlavha va tavsif",
+       "d": "Qidiruv tizimi farqni ko'rmaydi, odam esa natijalarda sahifalarni ajrata olmaydi."
       },
       {
-       "t": "PageSpeed orqali tezlikni tekshirib, mobil versiyani optimallashtiring"
+       "t": "Bitta so'rov uchun bir nechta sahifa",
+       "d": "Sahifalar bir-biri bilan raqobatlashadi va birortasi ham kuchli bo'lmaydi."
       },
       {
-       "t": "Google Business Profile oching va to'ldiring"
-      },
-      {
-       "t": "Oyiga 2–3 ta qidiruv niyatiga mos maqola nashr eting"
-      },
-      {
-       "t": "Ichki havolalar bilan xizmat sahifalarini kuchaytiring"
-      },
-      {
-       "t": "Oylik hisobot yuritib, 3–6 oylik dinamikani kuzating"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. SEO bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "SEO'da sehrli vositalar yo'q — bor-yo'g'i to'g'ri o'lchash va tartibli ish. Bizning ish stolimiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — qaysi so'rovlar allaqachon pozitsiyaga ega ekanini ko'rsatadi (ishni shundan boshlaymiz)"
-      },
-      {
-       "t": "Google Analytics 4 — trafik emas, konversiya o'lchanadi",
-       "d": "Qo'ng'iroq, ariza, buyurtma"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — texnik SEO'ning poydevori"
-      },
-      {
-       "t": "Semantik yadro va kontent-reja — har maqola bitta aniq so'rovlar guruhiga yoziladi"
-      },
-      {
-       "t": "Schema.org strukturalangan ma'lumotlar — qidiruv natijasida boy ko'rinish (yulduz, FAQ, breadcrumb)"
+       "t": "Mijoz tilida emas",
+       "d": "Mijozlar o'zbek va rus tilida qidiradi; har til uchun alohida manzilli sahifalar kerak."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "SEO nimani va'da qila olmaydi va nimani kutish mumkin?"
     },
     {
      "k": "p",
-     "text": "SEO bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Hech bir mutaxassis Google yoki Yandexda aniq o'rinni va uning muddatini kafolatlay olmaydi: qidiruv algoritmlari o'zgaradi, raqobatchilar ham ish olib boradi. Halol pudratchi qaysi ishni bajarishini, qanday hisobot berishini va nima uning qo'lida emasligini aytadi. Tez mijoz oqimi kerak bo'lsa, SEO bilan birga [kontekst reklama](/uz/xizmatlar/kontekst-reklama) ishlatish mumkin: reklama siz to'laganingizcha ishlaydi, SEO ishlari esa saytda qoladi."
     },
     {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "SEO qilish"
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "k": "p",
+     "text": "Boshlashdan oldin ikki narsani aniqlang. Birinchisi — saytning o'zi joyida: sahifalar ochilmasa, narxlar eskirgan bo'lsa yoki ariza shakli ishlamasa, kelgan trafik foyda bermaydi. Ikkinchisi — kim nima uchun javob beradi: kontent, texnik tuzatishlar, hisobot. Innosoft Systems'da xizmat narxi sayt holati ko'rib chiqilgandan keyin aytiladi: maslahat bepul, aniq taklif esa undan keyin bir kun ichida beriladi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "SEO natijasi qancha vaqtda ko'rinadi?",
-       "a": "Odatda 3–6 oyda. Raqobati past so'rovlarda birinchi siljishlar 4–8 haftada seziladi, qizg'in mavzularda esa olti oygacha sabr kerak bo'ladi."
+       "q": "SEO natijasi qancha vaqtdan keyin ko'rinadi?",
+       "a": "Aniq muddatni aytib bo'lmaydi. O'zgarishlardan keyin qidiruv tizimi sahifalarni qayta o'qishi uchun vaqt kerak, raqobat kuchli so'rovlarda jarayon uzoqroq davom etadi. Dastlabki o'zgarishlarni Search Console'da ko'rsatuvlar va so'rovlar ro'yxatida kuzatish mumkin. Kimdir aniq o'rin va sanani va'da qilsa, bu ehtiyot bo'lish uchun sabab."
       },
       {
-       "q": "O'zbekcha va ruscha sahifalar alohida kerakmi?",
-       "a": "Ha. O'zbekistonda foydalanuvchilar ikki tilda qidiradi, shuning uchun har bir til uchun alohida optimallashtirilgan sahifa ikki barobar ko'proq trafik olib keladi."
+       "q": "SEO'ni o'zim qila olamanmi?",
+       "a": "Boshlang'ich ishlarni qila olasiz: Search Console va Yandex Webmasterni ulash, xaritadagi kartalarni to'ldirish, xizmat sahifalarida mijoz savollariga javob yozish. Texnik tuzatishlar, tuzilma va havolalar bilan ishlash tajriba talab qiladi. Ko'p egalar mazmunni o'zi beradi, texnik qismni esa mutaxassisga topshiradi."
       },
       {
-       "q": "SEO uchun qaysi bepul vositalar yetarli?",
-       "a": "Boshlash uchun Search Console, Google Analytics 4, PageSpeed Insights va Google Business Profile to'liq yetadi — barchasi bepul va Google'ning o'zidan."
+       "q": "SEO qancha turadi?",
+       "a": "Yagona narx yo'q: u sayt holatiga, sahifalar soniga, sohadagi raqobat darajasiga va oylik ish hajmiga bog'liq, to'lov esa oyma-oy amalga oshiriladi. Innosoft Systems'da bepul maslahatdan keyin aniq taklif bir kun ichida beriladi."
       },
       {
-       "q": "Havola sotib olsam bo'ladimi?",
-       "a": "Tavsiya etmaymiz. Google sun'iy havolalarni aniqlaydi va jarima beradi. Kataloglar, hamkorlar va sifatli kontent orqali tabiiy havola yig'ish xavfsizroq va barqaror."
-      },
-      {
-       "q": "Sayt yangi bo'lsa, SEO'ni qachon boshlash kerak?",
-       "a": "Loyihalash bosqichidayoq. Tuzilma, tezlik va meta ma'lumotlar boshidan to'g'ri qurilsa, keyin qimmatga tushadigan qayta ishlashlarga hojat qolmaydi."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Instagram va Telegram bor bo'lsa, SEO kerakmi?",
+       "a": "Ijtimoiy tarmoq asosan sizga obuna bo'lganlar bilan ishlaydi, qidiruv esa kompaniyani hali bilmaydigan odamga ko'rsatadi. Ular bir-birini to'ldiradi: tarmoqda mijoz bilan muloqot qilasiz, qidiruv orqali kelgan odam esa saytda xizmatlar, narxlar va ariza shaklini topadi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda SEO bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar SEO bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Saytga texnik xizmat ko'rsatish",
+       "href": "/uz/xizmatlar/sayt-texnik-xizmat"
+      },
+      {
+       "label": "Narxlar jadvali",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Blog",
+       "href": "/uz/blog"
+      }
+     ]
     }
    ],
    "keywords": [
-    "SEO xizmatlari",
-    "SEO qilish",
-    "Google top",
-    "saytni SEO qilish",
-    "SEO qo'llanma"
+    "seo nima",
+    "seo qanday qilinadi",
+    "sayt seo optimallashtirish",
+    "Google'da sayt chiqishi uchun nima qilish kerak",
+    "Toshkentda seo xizmati"
    ]
   },
   "ru": {
-   "title": "SEO на практике: пошаговое руководство по выходу в топ Google",
-   "excerpt": "Практический план SEO: подбор ключевых слов, on-page, техническое SEO, локальное SEO и ссылки. Пошаговое руководство по выходу в топ Google.",
-   "metaTitle": "SEO на практике: как выйти в топ Google",
-   "metaDescription": "Практический план SEO: подбор ключевых слов, on-page, техническое SEO, локальное SEO и ссылки. Пошаговое руководство по выходу в топ Google.",
+   "title": "SEO на практике: что нужно сделать, чтобы сайт компании находили в Google и Яндексе",
+   "excerpt": "Практическое руководство по SEO: как поисковики видят сайт, что проверить в первую очередь, что делать с текстами, ссылками и карточками на картах и как измерять результат.",
+   "metaTitle": "SEO на практике: руководство для компании",
+   "metaDescription": "Что такое SEO и как поисковики видят сайт: технический фундамент, тексты, ссылки, Google Maps и 2GIS, измерение результата. Практическое руководство.",
    "category": "SEO и маркетинг",
-   "coverAlt": "SEO услуги — SEO на практике: пошаговое руководство по выходу в топ Google",
-   "lead": "Теоретических статей о поисковой оптимизации много, но предпринимателю нужен конкретный план действий: с чего начать, в каком порядке работать и как измерять результат. Это руководство отвечает именно на эти вопросы. Мы разберём, как Google оценивает сайты, как подбирать ключевые слова для рынка Узбекистана, что делать с on-page и технической частью, как работает локальное SEO и стратегия ссылок. Каждый раздел ориентирован на практику: после прочтения у вас появится конкретный список задач для сайта. Материал будет полезен и новичкам, и компаниям, у которых сайт есть, но трафика из поиска нет.",
+   "coverAlt": "Обложка статьи: SEO на практике: что нужно сделать, чтобы сайт компании находили в Google и Яндексе",
+   "lead": "У многих компаний есть сайт, но на запрос клиента в поиске он не появляется или не отвечает на вопрос. Задача SEO — закрыть этот разрыв. В руководстве разобрано, как поисковые системы видят сайт, что проверить в первую очередь, что делать с текстами, ссылками и карточками на картах и как измерять результат.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «SEO-продвижение», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "SEO — это набор работ, благодаря которым сайт появляется в Google и Яндексе по запросам ваших клиентов. Он состоит из четырёх частей: сайт технически открыт для поисковых систем, каждая страница отвечает на один конкретный запрос, на вас ссылаются надёжные ресурсы, а данные компании в Google Maps, Яндекс Картах и 2GIS указаны верно. Результат вы отслеживаете в Google Search Console и Яндекс Вебмастере. SEO — не разовая настройка: эффект, как правило, накапливается несколько месяцев, и ни одно агентство не может честно пообещать конкретную позицию или дату. Стоимость определяется индивидуально и оплачивается помесячно; она зависит от состояния сайта, числа страниц, конкуренции в вашей нише и объёма работ."
+    },
+    {
+     "k": "p",
+     "text": "Часть работ делает сама компания: описания услуг, цены, адрес, часы работы и ответы на вопросы клиентов предоставляете вы. Техническую часть и долгосрочный план лучше доверить команде, которая оказывает [услуги SEO для компаний](/ru/uslugi/seo-uslugi). В Innosoft Systems дизайном, разработкой и SEO занимается одна команда, поэтому структуру сайта проще согласовать с требованиями поиска."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Как Google и Яндекс находят страницу и решают, что показать?"
+    },
+    {
+     "k": "p",
+     "text": "Поисковая система не открывает сайт глазами человека. Специальная программа — поисковый робот — переходит по ссылкам, находит страницы, читает текст и записывает его в свою базу. Запись в базу называется индексацией. Когда человек вводит запрос, система выбирает из базы страницы, которые считает наиболее подходящими, и выстраивает их в список. Точный перечень факторов и их вес не раскрываются, поэтому единой «секретной настройки» не существует."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "Как Google на самом деле ранжирует сайты"
+       "t": "Поиск страницы",
+       "d": "Робот попадает на страницу по ссылке с другой страницы или через карту сайта."
       },
       {
-       "t": "Подбор ключевых слов",
-       "d": "Специфика рынка Узбекистана"
+       "t": "Индексация",
+       "d": "Страница попадает в базу. Закрытая от роботов или отдающая ошибку страница в базу не попадает."
       },
       {
-       "t": "On-page SEO",
-       "d": "Заголовки, мета-теги и структура страницы"
-      },
-      {
-       "t": "Внутренние ссылки и архитектура сайта"
-      },
-      {
-       "t": "Контент-стратегия, которая выигрывает",
-       "d": "Отвечайте на интент"
-      },
-      {
-       "t": "Техническое SEO",
-       "d": "Скорость, мобильная версия и индексация"
-      },
-      {
-       "t": "Локальное SEO",
-       "d": "Как попасть на карту Google"
-      },
-      {
-       "t": "Ссылки",
-       "d": "Наращивание авторитета без спама"
-      },
-      {
-       "t": "Реальные сроки и измерение результата"
-      },
-      {
-       "t": "Агентство или своими силами",
-       "d": "Когда что выбрать"
+       "t": "Ранжирование",
+       "d": "Порядок в выдаче, как правило, зависит от соответствия запросу, полезности страницы и доверия к сайту."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Как Google на самом деле ранжирует сайты"
+     "text": "Технический фундамент: индексация, скорость, мобильная версия и структура"
     },
     {
      "k": "p",
-     "text": "Для каждого запроса Google сравнивает миллионы страниц по трём большим критериям. Первый — релевантность: отвечает ли страница на вопрос пользователя напрямую, есть ли в тексте связанные с запросом слова и темы. Второй — авторитетность: ссылаются ли на вас другие надёжные сайты, насколько бренд упоминается в интернете. Третий — пользовательский опыт: быстро ли открывается страница, удобна ли она на телефоне, не уходит ли посетитель сразу обратно в поиск."
+     "text": "Каким бы хорошим ни был текст, страница не появится в поиске, если робот не может её открыть. Поэтому SEO начинают с технической проверки. Передайте список ниже разработчику или посмотрите сами в Google Search Console и Яндекс Вебмастере."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Важные страницы открыты",
+       "d": "Тег noindex (он просит не показывать страницу в поиске) или файл robots.txt (он указывает роботам, куда не заходить) не должны случайно закрывать нужные страницы."
+      },
+      {
+       "t": "Есть карта сайта",
+       "d": "Файл sitemap.xml — список всех важных страниц; его отправляют в Search Console и Яндекс Вебмастер, чтобы роботу было проще."
+      },
+      {
+       "t": "Удобная мобильная версия",
+       "d": "Клиент открывает сайт и с телефона, поэтому текст, кнопки и формы должны быть удобны на маленьком экране."
+      },
+      {
+       "t": "Страницы открываются быстро",
+       "d": "Тяжёлые картинки и лишние скрипты замедляют страницу, а медленную страницу посетитель, как правило, закрывает."
+      },
+      {
+       "t": "Понятная структура",
+       "d": "Страницы разложены по логичным разделам, адреса (URL) читаются, на сайте нет нерабочих ссылок."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Тексты и ключевые слова: одна страница — одна задача"
     },
     {
      "k": "p",
-     "text": "Практический вывод: SEO — это не волшебная кнопка, а постоянная работа по всем трём направлениям сразу. Одних текстов недостаточно, одной технической оптимизации тоже. Откройте сильных конкурентов и разберите их: как устроены их страницы, сколько у них статей, какие сайты на них ссылаются. Алгоритмы Google обновляются несколько раз в год, но эти три принципа не меняются уже десятилетие. Стратегия, построенная на них, переживает любое обновление. Поэтому тратьте время не на слухи об алгоритмах, а на реальную пользу для посетителя — именно её Google вознаграждает стабильнее всего."
+     "text": "Ключевое слово — слово или фраза, которую клиент вводит в поиск, например «бухгалтерские услуги Ташкент цена». Каждой важной странице назначают один главный запрос, и страница полностью на него отвечает: что предлагается, кому, сколько стоит, как заказать. Подобрать запросы помогают подсказки поиска, список запросов в Search Console, Яндекс Вордстат и разговоры с клиентами. Если уместить всё на одной странице или написать две страницы под один запрос, результат будет хуже."
+    },
+    {
+     "k": "p",
+     "text": "Важна и структура: сайт компании обычно состоит из главной, отдельных страниц под каждую услугу, цен, проектов и контактов. Когда все услуги собраны на одной длинной странице, поисковой системе труднее связать их с разными запросами. Если вы заказываете новый сайт, продумайте [корпоративный сайт с отдельными страницами услуг](/ru/uslugi/korporativnye-sayty) до начала дизайна, чтобы потом не переделывать."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Предпринимателям мы всегда говорим: самое опасное обещание в SEO — «ТОП-1 за месяц». Позиции в поиске накапливаются за 3-6 месяцев, зато продолжают работать и после остановки работ — в отличие от рекламы, где трафик обнуляется в день отключения. В этом настоящая ценность канала."
+     "label": "Совет",
+     "text": "Заголовок страницы (title), краткое описание (description) и главный заголовок H1 должны соответствовать одному запросу, но писать их нужно для людей. Ключевая фраза в каждом предложении ухудшает текст и не помогает."
     },
     {
      "k": "h2",
-     "text": "Подбор ключевых слов: специфика рынка Узбекистана"
+     "text": "Внутренние и внешние ссылки: как страницы связаны между собой"
     },
     {
      "k": "p",
-     "text": "У рынка Узбекистана есть важная особенность: люди ищут в Google и на узбекском, и на русском, и объёмы этих запросов серьёзно различаются. Один человек напишет \"sayt yasash\", другой — \"создание сайта Ташкент\". Оптимизируясь только под один язык, вы отдаёте конкурентам заметную часть рынка. Поэтому список ключевых слов нужно собирать отдельно для каждого языка, а не переводить механически."
+     "text": "Внутренняя ссылка ведёт с одной страницы вашего сайта на другую. Если со страницы услуги есть переход к ценам, а из статьи — к нужной услуге, и клиент, и робот видят следующий шаг. Текст ссылки должен говорить, что за ней находится: не «здесь», а «таблица цен на сайты»."
     },
     {
      "k": "p",
-     "text": "На практике это выглядит так: выпишите свои услуги и для каждой — фразы, которыми её может искать клиент. Затем проверьте прямо в Google: подсказки поиска, блок \"похожие запросы\" и связанные вопросы внизу страницы. Для работающего сайта самый ценный источник — Search Console: он бесплатно показывает, по каким запросам вас уже видят. Разделите запросы на три группы: готовые купить (услуга + цена), сравнивающие варианты и просто ищущие информацию. Под каждую группу понадобится свой тип страницы. Начинайте с точных низкоконкурентных фраз: они быстрее дают результат, приводят первый органический трафик и создают фундамент для более широких запросов."
+     "text": "Внешние ссылки — это ссылки на ваш сайт с других ресурсов. Поисковые системы, как правило, ценят ссылки с надёжных сайтов близкой тематики. Хорошие источники: отраслевые каталоги и ассоциации, партнёры, местные издания, полезные материалы, которыми вы делитесь сами. Массовая покупка ссылок пакетами рискованна: такие пакеты обычно не приносят пользы и могут навредить сайту."
     },
     {
      "k": "h2",
-     "text": "On-page SEO: заголовки, мета-теги и структура страницы"
+     "text": "Локальный поиск: Google Maps, Яндекс Карты и 2GIS"
     },
     {
      "k": "p",
-     "text": "On-page — это работа внутри самой страницы, и именно она даёт самый быстрый результат. Тег title каждой страницы должен начинаться с основного ключа, укладываться примерно в 60 символов и мотивировать кликнуть. Meta description напрямую на позиции не влияет, но повышает кликабельность в выдаче — а это косвенно поднимает и позиции. H1 на странице должен быть один и не дублировать title слово в слово, а подзаголовки H2 — логично делить материал на смысловые блоки."
+     "text": "Человек, который ищет услугу с названием города или «рядом со мной», часто открывает список на карте. Поэтому у компании должна быть отдельная карточка в Google Maps, Яндекс Картах и 2GIS. В каждой карточке название, адрес, телефон, часы работы, категория и адрес сайта должны быть заполнены полностью и везде одинаково: если название или телефон отличаются, системы могут принять их за разные компании."
     },
     {
      "k": "p",
-     "text": "Типичные ошибки: одинаковый title на всех страницах, пустой description, картинки без alt-текста и нечитаемые URL. Исправить всё это — работа на день-два, а эффект заметен уже через несколько недель. Ещё одно важное правило: одна страница — один основной запрос. Вместо того чтобы запихивать десять ключей на одну страницу, создайте отдельную глубокую страницу под каждый важный запрос. Google поднимает именно точно сфокусированные страницы. Начните проверку с главных страниц услуг — именно они приносят бизнесу больше всего заявок, а блог можно привести в порядок вторым этапом."
-    },
-    {
-     "k": "links",
-     "h": "Остались вопросы?",
-     "items": [
-      {
-       "label": "Связаться",
-       "href": "/ru/kontakty"
-      }
-     ]
+     "text": "Отзывы клиентов — тоже часть карточки. Отвечайте на них вовремя и вежливо, не покупайте отзывы и не пишите их сами. Если у компании несколько филиалов, для каждого нужны своя карточка и отдельная страница на сайте."
     },
     {
      "k": "h2",
-     "text": "Внутренние ссылки и архитектура сайта"
+     "text": "Как измерить результат: Search Console и Яндекс Вебмастер"
     },
     {
      "k": "p",
-     "text": "Внутренние ссылки — самый недооценённый инструмент SEO. Они объясняют роботу Google структуру сайта и показывают, какие страницы важнее. Правило простое: до любой значимой страницы должно быть не больше трёх кликов с главной. Ссылайтесь из статей блога на страницы услуг, а со страниц услуг — на связанные статьи, тогда \"вес\" правильно распределится внутри сайта."
-    },
-    {
-     "k": "p",
-     "text": "Важен и текст ссылки: вместо \"нажмите сюда\" используйте фразу, отражающую тему целевой страницы, например \"разработка корпоративного сайта\". По мере роста сайта сохраняйте логику разделов: услуги в своём каталоге, статьи в тематических группах. Страницы-сироты — те, на которые не ведёт ни одна ссылка, — для Google почти не существуют, найдите их и свяжите с остальными. Хорошая архитектура удобна и людям: посетитель быстрее находит нужное, дольше остаётся на сайте, а этот поведенческий сигнал положительно влияет на позиции. Публикуя новую статью, сразу добавляйте на неё две-три ссылки со старых страниц — за год эта привычка заметно укрепит внутреннюю сеть сайта."
-    },
-    {
-     "k": "h2",
-     "text": "Контент-стратегия, которая выигрывает: отвечайте на интент"
-    },
-    {
-     "k": "p",
-     "text": "Прежде чем писать контент, ответьте на один вопрос: чего на самом деле хочет человек, вводящий этот запрос? Введите запрос в Google и посмотрите первую десятку: если там руководства — вам тоже нужно руководство; если страницы услуг — статьёй в топ не пробиться. Контент, не совпадающий с интентом, никогда не поднимется высоко, как бы качественно он ни был написан."
-    },
-    {
-     "k": "p",
-     "text": "Самый эффективный формат — статьи, полностью отвечающие на реальные вопросы ваших клиентов: \"сколько времени занимает\", \"как выбрать\", \"с чего начать\". Пусть каждая статья закрывает один вопрос целиком, а не скачет по десяти темам поверхностно. Регулярность важнее объёма: две-три глубокие статьи в месяц приносят больше трафика, чем тридцать поверхностных постов в год. Не забывайте обновлять старые материалы — освежение дат, примеров и фактов для Google почти так же ценно, как новая статья. Берите темы из разговоров с клиентами, вопросов отделу продаж и запросов в Search Console — эти источники точно показывают реальный спрос."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Контент-стратегия, которая выигрывает: отвечайте на интент — SEO на практике: пошаговое руководство по выходу в топ Google"
-    },
-    {
-     "k": "h2",
-     "text": "Техническое SEO: скорость, мобильная версия и индексация"
-    },
-    {
-     "k": "p",
-     "text": "Техническое SEO — это обеспечение роботу Google беспрепятственного доступа к сайту. Первая проверка — скорость: прогоните сайт через PageSpeed Insights, мобильный показатель особенно важен, ведь большинство поисков в Узбекистане делается с телефона. Секунды превращаются в продажи: с медленной страницы пользователь уходит, Google это видит и понижает позиции. Современные фреймворки вроде Next.js генерируют страницы заранее и гарантируют высокую скорость."
-    },
-    {
-     "k": "p",
-     "text": "Второй блок — индексация: проверьте наличие sitemap.xml и его загрузку в Search Console, убедитесь, что robots.txt не закрывает нужные страницы. Отчёт о покрытии в Search Console показывает, какие страницы попали в индекс, а какие выпали с ошибками — просматривайте его минимум раз в месяц. HTTPS, рабочая страница 404, canonical-теги на дублях и аккуратная структура URL — когда этот список закрыт, техническая база готова. Технические проблемы обычно исправляются один раз и дальше только контролируются, поэтому выгоднее закрыть их в самом начале проекта."
-    },
-    {
-     "k": "h2",
-     "text": "Локальное SEO: как попасть на карту Google"
-    },
-    {
-     "k": "p",
-     "text": "Если ваши клиенты находятся в Ташкенте или другом городе, локальное SEO даёт быструю победу. Главный инструмент — Google Business Profile: создайте бесплатный профиль, заполните название, адрес, телефон, часы работы и услуги. По запросам с добавкой \"рядом\" или \"Ташкент\" именно эти профили показываются на карте первыми — часто выше обычных результатов поиска."
-    },
-    {
-     "k": "p",
-     "text": "Держите профиль живым: загружайте реальные фото офиса и работ, публикуйте новости, просите клиентов оставлять отзывы и отвечайте на каждый — Google поднимает активные профили. Важно, чтобы название компании, адрес и телефон на сайте совпадали с профилем символ в символ: расхождения снижают доверие. Естественно используйте название города на страницах услуг. Для малого бизнеса локальное SEO порой приводит клиентов быстрее, чем целая контент-стратегия, — результат виден уже через несколько недель. Если у вас несколько филиалов, заведите отдельный профиль для каждого и следите за отзывами по каждой точке отдельно."
-    },
-    {
-     "k": "h2",
-     "text": "Ссылки: наращивание авторитета без спама"
-    },
-    {
-     "k": "p",
-     "text": "Внешние ссылки для Google — как голоса: когда надёжный сайт ссылается на вас, это рекомендация. Но сотни купленных низкокачественных ссылок приносят не пользу, а санкции — Google хорошо распознаёт искусственные схемы. Цель не количество, а качество: десять хороших ссылок из вашей тематики ценнее тысячи спамных."
-    },
-    {
-     "k": "p",
-     "text": "Безопасных методов достаточно. Зарегистрируйтесь в местных бизнес-каталогах и отраслевых объединениях. Делайте взаимополезный контент с партнёрами: напишите для них экспертную статью, а они сошлются на вас. Создавайте материалы, которые другие сайты цитируют сами, — анализ рынка, результаты опроса, практичный калькулятор. Работайте с местными СМИ: новость или экспертный комментарий часто выходит со ссылкой. Медленный, но стабильный рост — правильный признак; сто ссылок, появившихся за одну ночь, — сигнал риска. Раз в квартал просматривайте ссылочный профиль: проверяйте, откуда приходят новые ссылки, и вовремя выявляйте сомнительные источники."
-    },
-    {
-     "k": "h2",
-     "text": "Реальные сроки и измерение результата"
-    },
-    {
-     "k": "p",
-     "text": "Честный ответ: результаты SEO обычно становятся видны через 3–6 месяцев — раньше по низкоконкурентным запросам, позже по горячим темам. В первый месяц исправляется техническая база и on-page, во второй-третий публикуется контент, с четвёртого позиции начинают двигаться. От тех, кто обещает \"первое место за неделю\", держитесь подальше — это либо обман, либо методы, ведущие к санкциям."
-    },
-    {
-     "k": "p",
-     "text": "Для измерения хватает двух бесплатных инструментов. Search Console показывает видимость в поиске: по каким запросам вы выходите, сколько кликов получили, как меняется средняя позиция. Google Analytics 4 показывает поведение на сайте: сколько органического трафика, на каких страницах пользователи оставляют заявки. Главной метрикой должна быть не позиция, а бизнес-результат: число заявок из органического трафика. Делайте месячный отчёт: трафик, ведущие запросы, заявки. Если рост стабилен — стратегия работает. При просадке причина чаще всего в технической ошибке или новом контенте конкурента — проверьте обе версии и внесите меры в план следующего месяца."
-    },
-    {
-     "k": "h2",
-     "text": "Агентство или своими силами: когда что выбрать"
-    },
-    {
-     "k": "p",
-     "text": "Есть работы, которые можно начать самостоятельно: завести Google Business Profile, привести в порядок title и description, писать статьи, отвечающие на вопросы клиентов. Это бесплатно, и никто не знает ваш бизнес лучше вас. В небольшом городе или узкой нише этих действий порой хватает для топа. Минус — время: SEO требует постоянного внимания, а основной бизнес ждать не будет."
-    },
-    {
-     "k": "p",
-     "text": "Агентство оправдывает себя, когда конкуренция сильная, результат нужен быстрее или технические проблемы глубоки. Выбирайте подрядчика вопросами: какие отчёты предоставляет, какими инструментами работает, честно ли говорит о сроках. Избегайте тех, кто обещает гарантированные позиции. Innosoft Systems ведёт SEO вместе с разработкой сайта — техническая база строится правильно с самого начала, и дорогостоящих переделок потом не требуется. Какой путь подходит вам, определим на бесплатной консультации. Какой бы вариант вы ни выбрали, главное — начать сегодня: каждый день промедления в поиске работает на конкурентов."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Бизнес-логика SEO проста: реклама — арендованный трафик, органика — ваша собственность. Практическая польза такова:"
+     "text": "Оба сервиса бесплатны, а подключить их может владелец сайта: Google Search Console показывает состояние сайта в Google, Яндекс Вебмастер — в Яндексе. Что клиент делает после перехода на сайт, показывают Google Analytics и Яндекс Метрика. Каждый месяц просматривайте следующее."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Цена лида со временем падает",
-       "d": "Когда позиции закреплены, каждый новый клиент приходит без платы за рекламу"
+       "t": "Показы и клики",
+       "d": "Сколько раз сайт появился в результатах и сколько раз по нему перешли."
       },
       {
-       "t": "Трафик накапливается",
-       "d": "Правильно написанная статья приводит клиентов годами"
+       "t": "Список запросов",
+       "d": "По каким словам клиенты вас находят; иногда встречаются неожиданные формулировки, под которые можно написать отдельную страницу."
       },
       {
-       "t": "Готовая к покупке аудитория",
-       "d": "Человек из поиска уже знает свою потребность — конверсия выше, чем с холодной рекламы"
+       "t": "Состояние индекса",
+       "d": "Какие страницы находятся в базе, а какие исключены и по какой причине."
       },
       {
-       "t": "Доверие",
-       "d": "Само присутствие на первой странице Google — сигнал доверия к бренду"
-      },
-      {
-       "t": "Снижается зависимость от рекламы",
-       "d": "Канал продаж продолжает работать даже при урезанном бюджете"
+       "t": "Обращения",
+       "d": "Звонки, отправленные формы и нажатия на кнопку Telegram. Настоящая цель — не посещения, а обращения."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "План действий для старта SEO"
+     "text": "Самые частые ошибки в SEO"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Подключите Search Console и Google Analytics 4"
+       "t": "Нет перенаправлений при смене сайта",
+       "d": "Если адреса страниц изменились, старые ссылки и накопленная видимость могут пропасть; старый адрес должен вести на новый."
       },
       {
-       "t": "Соберите список ключевых слов на узбекском и русском"
+       "t": "Запрет индексации остался с этапа разработки",
+       "d": "Запрет показа сайта в поиске, поставленный на время тестов, после запуска никто не снимает."
       },
       {
-       "t": "Приведите в порядок title, H1 и description каждой страницы"
+       "t": "У всех страниц одинаковые заголовки и описания",
+       "d": "Поисковая система не видит различий, а человек в выдаче не может отличить страницы друг от друга."
       },
       {
-       "t": "Проверьте скорость через PageSpeed и оптимизируйте мобильную версию"
+       "t": "Несколько страниц под один запрос",
+       "d": "Страницы конкурируют между собой, и ни одна не становится сильной."
       },
       {
-       "t": "Создайте и заполните Google Business Profile"
-      },
-      {
-       "t": "Публикуйте 2–3 статьи в месяц под поисковый интент"
-      },
-      {
-       "t": "Усильте страницы услуг внутренними ссылками"
-      },
-      {
-       "t": "Ведите месячный отчёт и следите за динамикой 3–6 месяцев"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
-     "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «SEO-продвижение» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В SEO нет волшебных инструментов — есть только правильные замеры и системная работа. Наш рабочий стол:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — показывает, какие запросы уже имеют позиции (с этого начинаем работу)"
-      },
-      {
-       "t": "Google Analytics 4 — измеряется не трафик, а конверсия",
-       "d": "Звонок, заявка, заказ"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — фундамент технического SEO"
-      },
-      {
-       "t": "Семантическое ядро и контент-план — каждая статья пишется под одну чёткую группу запросов"
-      },
-      {
-       "t": "Структурированные данные Schema.org — расширенный вид в выдаче (звёзды, FAQ, хлебные крошки)"
+       "t": "Сайт не на языке клиента",
+       "d": "Клиенты ищут на узбекском и русском; для каждого языка нужны отдельные страницы со своими адресами."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Что SEO обещать не может и чего ждать?"
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «SEO-продвижение», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
+     "text": "Ни один специалист не может гарантировать точную позицию в Google или Яндексе и срок её достижения: алгоритмы меняются, а конкуренты тоже работают. Честный подрядчик объясняет, какие работы выполняет, как отчитывается и что от него не зависит. Если нужен быстрый приток клиентов, SEO можно сочетать с [контекстной рекламой](/ru/uslugi/kontekstnaya-reklama): реклама работает, пока вы за неё платите, а проделанные SEO-работы остаются на сайте."
     },
     {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "SEO продвижение"
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "k": "p",
+     "text": "Перед стартом выясните две вещи. Первая — в порядке ли сам сайт: если страницы не открываются, цены устарели, а форма заявки не работает, привлечённый трафик не принесёт пользы. Вторая — кто за что отвечает: за содержание, технические правки и отчёты. В Innosoft Systems стоимость называют после разбора сайта: консультация бесплатная, а конкретное предложение мы присылаем в течение одного дня после неё."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Через сколько времени виден результат SEO?",
-       "a": "Обычно через 3–6 месяцев. По низкоконкурентным запросам первые сдвиги заметны через 4–8 недель, по горячим темам придётся подождать до полугода."
+       "q": "Через какое время будет виден результат SEO?",
+       "a": "Точный срок назвать нельзя. После правок поисковой системе нужно время, чтобы заново прочитать страницы, а по конкурентным запросам процесс идёт дольше. Первые изменения можно заметить в Search Console: в показах и списке запросов. Если вам обещают конкретную позицию и дату, это повод насторожиться."
       },
       {
-       "q": "Нужны ли отдельные страницы на узбекском и русском?",
-       "a": "Да. В Узбекистане пользователи ищут на двух языках, поэтому отдельно оптимизированные страницы под каждый язык приносят вдвое больше трафика."
+       "q": "Можно ли заниматься SEO самостоятельно?",
+       "a": "Начальные шаги доступны владельцу: подключить Search Console и Яндекс Вебмастер, заполнить карточки на картах, написать на страницах услуг ответы на вопросы клиентов. Технические исправления, структура и работа со ссылками требуют опыта. Часто владелец даёт содержание, а техническую часть передаёт специалисту."
       },
       {
-       "q": "Каких бесплатных инструментов достаточно для SEO?",
-       "a": "Для старта полностью хватает Search Console, Google Analytics 4, PageSpeed Insights и Google Business Profile — всё бесплатно и от самого Google."
+       "q": "Сколько стоит SEO?",
+       "a": "Единой цены нет: она зависит от состояния сайта, числа страниц, уровня конкуренции в нише и ежемесячного объёма работ, а оплата идёт помесячно. В Innosoft Systems после бесплатной консультации конкретное предложение приходит в течение одного дня."
       },
       {
-       "q": "Можно ли покупать ссылки?",
-       "a": "Не рекомендуем. Google распознаёт искусственные ссылки и накладывает санкции. Каталоги, партнёры и качественный контент дают естественные ссылки — это безопаснее и стабильнее."
-      },
-      {
-       "q": "Когда начинать SEO, если сайт новый?",
-       "a": "Ещё на этапе проектирования. Если структура, скорость и мета-данные построены правильно с начала, дорогостоящие переделки потом не понадобятся."
-      },
-      {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Если есть Instagram и Telegram, нужно ли SEO?",
+       "a": "Соцсети в основном работают с теми, кто уже подписан, а поиск показывает компанию тем, кто о ней ещё не знает. Они дополняют друг друга: в соцсетях вы общаетесь с клиентами, а человек, пришедший из поиска, находит на сайте услуги, цены и форму заявки."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «SEO-продвижение» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «SEO-продвижение» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Услуги SEO",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Поддержка сайтов",
+       "href": "/ru/uslugi/podderjka-saytov"
+      },
+      {
+       "label": "Цены на услуги",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Блог",
+       "href": "/ru/blog"
+      }
+     ]
     }
    ],
    "keywords": [
-    "SEO услуги",
-    "SEO продвижение",
-    "топ Google",
-    "продвижение сайта",
-    "SEO руководство"
+    "что такое seo",
+    "как сделать seo сайта",
+    "seo продвижение сайта компании",
+    "как попасть в топ google",
+    "seo услуги Ташкент"
    ]
   },
   "en": {
-   "title": "SEO in practice: a step-by-step playbook for reaching the top of Google",
-   "excerpt": "A practical SEO plan: keyword research, on-page work, technical SEO, local SEO and links. A step-by-step guide to climbing Google's results.",
-   "metaTitle": "SEO in practice: how to reach the top of Google",
-   "metaDescription": "A practical SEO plan: keyword research, on-page work, technical SEO, local SEO and links. A step-by-step guide to climbing Google's results.",
+   "title": "SEO in practice: what a company in Uzbekistan needs to do to be found on Google and Yandex",
+   "excerpt": "A practical SEO guide: how search engines see a site, what to check first, what to do with page text, links and map listings, and how to measure whether the work is paying off.",
+   "metaTitle": "SEO in practice: a guide for company websites",
+   "metaDescription": "What SEO is and how search engines see a site: technical basics, page text, links, Google Maps and 2GIS, and how to measure results. A practical guide.",
    "category": "SEO & marketing",
-   "coverAlt": "SEO services — SEO in practice: a step-by-step playbook for reaching the top of Google",
-   "lead": "There are plenty of theoretical articles about search optimization, but a business owner needs a concrete action plan: where to start, what order to work in, and how to measure results. This guide answers exactly those questions. We will walk through how Google evaluates websites, how to research keywords for the Uzbek market, what to do with on-page and technical work, how local SEO operates, and how to build links safely. Every section is practice-oriented: by the end, you will have a concrete task list for your own site. It is useful both for beginners and for companies whose site exists but attracts no search traffic.",
+   "coverAlt": "Article cover: SEO in practice: what a company in Uzbekistan needs to do to be found on Google and Yandex",
+   "lead": "Many companies have a website that does not appear when a customer searches, or does not answer the question they typed. SEO closes that gap. This guide explains how search engines see a site, what to check first, what to do about page text, links and map listings, and how to measure whether the work is paying off.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about SEO is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "SEO (search engine optimisation) is the set of work that makes your site appear on Google and Yandex for the queries your customers type. It has four parts: the site is technically open to search engines, each page answers one specific query, trustworthy sites link to yours, and your company details on Google Maps, Yandex Maps and 2GIS are correct. You follow the results in Google Search Console and Yandex Webmaster. SEO is not a one-off setup: the effect usually builds up over several months, and no agency can honestly promise a particular position or date. The price is set individually and paid monthly; it depends on the state of the site, the number of pages, the competition in your niche and the amount of work."
+    },
+    {
+     "k": "p",
+     "text": "Part of the work belongs to the company: service descriptions, prices, address, opening hours and answers to customers' questions come from you. For the technical side and the long-term plan, it is better to rely on a team that provides [SEO services for companies](/en/services/seo-services). At Innosoft Systems, one team handles design, development and SEO, so the structure of the site does not clash with what search engines need."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "How do Google and Yandex find a page and decide what to show?"
+    },
+    {
+     "k": "p",
+     "text": "A search engine does not open a site the way a person does. A special piece of software, the search robot, follows links, finds pages, reads the text and records it in its database. Recording a page in that database is called indexing. When someone types a query, the engine picks the pages it considers the best match and puts them in a list. The full list of ranking factors and their weight is not public, so there is no single secret setting."
     },
     {
      "k": "list",
+     "ordered": true,
      "items": [
       {
-       "t": "How Google actually ranks websites"
+       "t": "Discovery",
+       "d": "The robot reaches a page through a link on another page or through the sitemap."
       },
       {
-       "t": "Keyword research",
-       "d": "The specifics of the Uzbek market"
+       "t": "Indexing",
+       "d": "The page is added to the database. A page that is blocked for robots or returns an error is not added."
       },
       {
-       "t": "On-page SEO",
-       "d": "Titles, meta tags, and page structure"
-      },
-      {
-       "t": "Internal links and site architecture"
-      },
-      {
-       "t": "A content strategy that wins",
-       "d": "Answer the search intent"
-      },
-      {
-       "t": "Technical SEO",
-       "d": "Speed, mobile, and indexing"
-      },
-      {
-       "t": "Local SEO",
-       "d": "Getting visible on Google Maps"
-      },
-      {
-       "t": "Links",
-       "d": "Building authority without spam"
-      },
-      {
-       "t": "Realistic timelines and measuring results"
-      },
-      {
-       "t": "Hiring an agency vs doing it yourself",
-       "d": "When each is right"
+       "t": "Ranking",
+       "d": "The order in the results usually depends on how well the page matches the query, how useful it is and how far the site is trusted."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "How Google actually ranks websites"
+     "text": "The technical basics: indexing, speed, mobile version and structure"
     },
     {
      "k": "p",
-     "text": "For every query, Google compares millions of pages against three broad criteria. The first is relevance: does the page answer the user's question directly, and does the text cover the words and topics connected to the query. The second is authority: do other trusted websites link to you, and how often is your brand mentioned across the web. The third is user experience: does the page load quickly, does it work well on a phone, and do visitors stay rather than bounce straight back to the results."
+     "text": "However good the text is, a page will not appear in search if the robot cannot open it. That is why SEO starts with a technical check. Give the list below to your developer or check it yourself in Search Console and Yandex Webmaster."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Important pages are open",
+       "d": "The noindex tag (it asks search engines not to show a page) or the robots.txt file (it tells robots where not to go) must not block a needed page by accident."
+      },
+      {
+       "t": "A sitemap exists",
+       "d": "The sitemap.xml file is a list of all important pages; sending it to Search Console and Yandex Webmaster makes the robot's job easier."
+      },
+      {
+       "t": "The mobile version is comfortable",
+       "d": "Customers also open your site on a phone, so text, buttons and forms must suit a small screen."
+      },
+      {
+       "t": "Pages open quickly",
+       "d": "Heavy images and unnecessary scripts slow a page down, and visitors usually close a slow page."
+      },
+      {
+       "t": "The structure is clear",
+       "d": "Pages are grouped into logical sections, addresses (URLs) are readable and the site has no broken links."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Page text and keywords: one page, one job"
     },
     {
      "k": "p",
-     "text": "The practical takeaway is that SEO is not a magic button but continuous work across all three directions at once. Writing texts alone is not enough, and neither is technical optimization alone. Open your strongest competitors and study them: how their pages are structured, how many articles they publish, which sites link to them. Google updates its algorithms several times a year, yet these three principles have not changed in a decade. A strategy built on them survives every update."
+     "text": "A keyword is a word or phrase a customer types into a search box, for example 'buxgalteriya xizmati narxi' (accounting services price). Each important page is assigned one main query, and the page answers it fully: what is offered, for whom, how much it costs and how to order. Search suggestions, Search Console queries, Yandex Wordstat and conversations with customers help to find such queries. Fitting several queries onto one page, or writing two pages for one query, weakens both."
+    },
+    {
+     "k": "p",
+     "text": "Structure matters too: a company site usually consists of a home page, a separate page for each service, prices, projects and contact details. When every service is squeezed onto one long page, it is harder for a search engine to match them to different queries. If you are ordering a new site, plan a [corporate website with separate service pages](/en/services/corporate-websites) before the design begins, so that nothing has to be rebuilt later."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "We always tell business owners: the most dangerous promise in SEO is 'TOP-1 in a month'. Search positions build up over 3-6 months — but in return they keep working even when you pause, unlike ads where traffic drops to zero the day you switch off. That's the real value of the channel."
+     "label": "Tip",
+     "text": "The page title, the short description and the main H1 heading should match one query, but write them for people. Forcing the key phrase into every sentence makes the text harder to read and does not help."
     },
     {
      "k": "h2",
-     "text": "Keyword research: the specifics of the Uzbek market"
+     "text": "Internal and external links: how pages connect to each other"
     },
     {
      "k": "p",
-     "text": "The Uzbek market has one crucial trait: people search Google in both Uzbek and Russian, and the volumes of these queries differ significantly. One person types \"sayt yasash\" while another writes \"website development Tashkent\" in Russian. If you optimize for only one language, you hand a large share of the market to competitors. That is why the keyword list must be built separately for each language rather than translated mechanically."
+     "text": "An internal link leads from one page of your site to another. If a service page links to the prices, and an article links to the relevant service, both the customer and the robot can see the next step. The link text should say what is behind it: not 'here', but 'website price list'."
     },
     {
      "k": "p",
-     "text": "In practice it works like this: list your services and, for each one, write down the phrases a client might use to find it. Then verify directly in Google — check the autocomplete suggestions, the \"people also ask\" block, and the related searches at the bottom. For a site that is already live, Search Console is the most valuable source: it shows for free which queries you already appear for. Split queries into three groups: ready to buy (service plus price), comparing options, and simply researching. Each group needs its own type of page."
+     "text": "External links are links to your site from other websites. Search engines usually value links from trustworthy sites on a similar topic. Good sources are industry directories and associations, partners, local publications and useful material that you share yourself. Buying links in bulk is risky: such packages usually bring no benefit and may harm the site."
     },
     {
      "k": "h2",
-     "text": "On-page SEO: titles, meta tags, and page structure"
+     "text": "Local search: Google Maps, Yandex Maps and 2GIS"
     },
     {
      "k": "p",
-     "text": "On-page work happens inside the page itself, and it delivers the fastest results. Each page's title tag should start with the main keyword, stay within roughly 60 characters, and make people want to click. The meta description does not directly affect rankings, but it raises the click-through rate in the results — which indirectly lifts positions too. Keep exactly one H1 per page that does not copy the title word for word, and use H2 subheadings to split the material into logical blocks."
+     "text": "People who search for a service with a city name or 'near me' often open the list on the map. That is why a company needs its own listing on Google Maps, Yandex Maps and 2GIS. In each listing, the name, address, phone number, opening hours, category and website address should be complete and identical everywhere: if the name or phone number differs, the systems may treat them as different companies."
     },
     {
      "k": "p",
-     "text": "Common mistakes include identical titles across all pages, empty descriptions, images without alt text, and unreadable URLs. Fixing all of this takes a day or two, yet the effect shows within weeks. Another essential rule: one page serves one primary query. Instead of stuffing ten keywords into a single page, create a separate, in-depth page for each important query. Google consistently rewards tightly focused pages over diluted ones."
-    },
-    {
-     "k": "links",
-     "h": "Still have questions?",
-     "items": [
-      {
-       "label": "Get in touch",
-       "href": "/en/contact"
-      }
-     ]
+     "text": "Customer reviews are part of the listing. Reply to them promptly and politely, and never buy or write reviews yourself. Each branch needs its own listing and its own page on the site."
     },
     {
      "k": "h2",
-     "text": "Internal links and site architecture"
+     "text": "How to measure the result: Search Console and Yandex Webmaster"
     },
     {
      "k": "p",
-     "text": "Internal links are the most underrated tool in SEO. They explain your site's structure to Google's crawler and signal which pages matter most. The rule is simple: every important page should be reachable within three clicks from the homepage. Link from blog articles to service pages and from service pages back to related articles — this distributes authority correctly across the site."
-    },
-    {
-     "k": "p",
-     "text": "The link text matters too: instead of \"click here\", use a phrase that reflects the target page's topic, such as \"corporate website development service\". As the site grows, keep the section logic clean: services in their own catalog, articles grouped by theme. Orphan pages — pages that receive no links at all — barely exist in Google's eyes, so find and connect them. Good architecture also helps humans: when a visitor finds what they need quickly, they stay longer, and that behavioral signal feeds back positively into rankings."
-    },
-    {
-     "k": "h2",
-     "text": "A content strategy that wins: answer the search intent"
-    },
-    {
-     "k": "p",
-     "text": "Before writing any content, answer one question: what does the person typing this query actually want? Enter the query into Google and study the top ten results — if guides dominate, you need a guide too; if service pages rank, an article will not break through. Content that mismatches the search intent never climbs high, no matter how well it is written."
-    },
-    {
-     "k": "p",
-     "text": "The most effective format is articles that fully answer the real questions your clients ask: \"how long does it take\", \"how do I choose\", \"where do I start\". Let each article close one question completely instead of skimming ten topics. Consistency beats volume: two or three deep articles per month bring more traffic than thirty shallow posts per year. And keep refreshing older material — updating dates, examples, and facts sends Google a signal almost as valuable as publishing something new."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "A content strategy that wins: answer the search intent — SEO in practice: a step-by-step playbook for reaching the top of Google"
-    },
-    {
-     "k": "h2",
-     "text": "Technical SEO: speed, mobile, and indexing"
-    },
-    {
-     "k": "p",
-     "text": "Technical SEO means giving Google's crawler unobstructed access to your site. The first check is speed: run your site through PageSpeed Insights, paying special attention to the mobile score, since most searches in Uzbekistan happen on phones. Seconds turn into sales — users abandon a slow page, Google notices, and rankings drop. Modern frameworks such as Next.js pre-render pages and guarantee high speed out of the box."
-    },
-    {
-     "k": "p",
-     "text": "The second block is indexing: confirm that sitemap.xml exists and is submitted to Search Console, and make sure robots.txt is not blocking pages you need ranked. The coverage report in Search Console shows which pages entered the index and which dropped out with errors — review it at least monthly. Add HTTPS, a working 404 page, canonical tags on duplicates, and a tidy URL structure, and once this checklist is complete, your technical foundation is solid."
-    },
-    {
-     "k": "h2",
-     "text": "Local SEO: getting visible on Google Maps"
-    },
-    {
-     "k": "p",
-     "text": "If your customers are in Tashkent or another specific city, local SEO delivers a quick win. The main tool is Google Business Profile: create the free listing and fill in your company name, address, phone, working hours, and services. For searches with \"near me\" or a city name attached, these profiles appear first on the map — often above the regular organic results."
-    },
-    {
-     "k": "p",
-     "text": "Keep the profile alive: upload real photos of your office and work, post updates, ask clients for reviews, and reply to every single one — Google promotes active profiles. Make sure the company name, address, and phone number on your website match the profile exactly, character for character: inconsistencies erode trust. Use the city name naturally on your service pages. For a small business, local SEO sometimes brings customers faster than an entire content strategy — results become visible within weeks rather than months."
-    },
-    {
-     "k": "h2",
-     "text": "Links: building authority without spam"
-    },
-    {
-     "k": "p",
-     "text": "External links act like votes for Google: when a trusted site links to you, it is a recommendation. But hundreds of purchased low-quality links bring penalties instead of benefits — Google recognizes artificial link schemes very well. The goal is quality, not quantity: ten good links from your own industry are worth more than a thousand spammy ones."
-    },
-    {
-     "k": "p",
-     "text": "There are plenty of safe methods. Register in local business directories and professional associations. Create mutually useful content with partners: write an expert article for their site, and they link back to you. Produce material other sites cite on their own — market analysis, survey results, a practical calculator. Work with local media: a news item or expert comment often ships with a link. Slow but steady growth is the healthy pattern; a hundred links appearing overnight is a risk signal."
-    },
-    {
-     "k": "h2",
-     "text": "Realistic timelines and measuring results"
-    },
-    {
-     "k": "p",
-     "text": "The honest answer: SEO results usually become visible within three to six months — earlier for low-competition queries, later for hot topics. The first month goes to fixing the technical base and on-page issues, months two and three to publishing content, and from month four positions start to move. Anyone promising \"first place in a week\" should be avoided — it is either deception or methods that lead to penalties."
-    },
-    {
-     "k": "p",
-     "text": "Two free tools are enough for measurement. Search Console shows your search visibility: which queries you appear for, how many clicks you receive, how the average position changes. Google Analytics 4 reveals on-site behavior: how much organic traffic arrives and which pages convert visitors into inquiries. Make the core metric a business outcome rather than a position: the number of leads from organic traffic. Build a monthly report — traffic, leading queries, inquiries. If growth is steady, the strategy is working."
-    },
-    {
-     "k": "h2",
-     "text": "Hiring an agency vs doing it yourself: when each is right"
-    },
-    {
-     "k": "p",
-     "text": "Some work you can genuinely start yourself: set up Google Business Profile, clean up your titles and descriptions, write articles answering real client questions. It costs nothing, and nobody knows your business better than you. In a small city or a narrow niche, these steps alone can reach the top. The downside is time: SEO demands constant attention, and your core business will not wait."
-    },
-    {
-     "k": "p",
-     "text": "An agency pays off when competition is fierce, results are needed sooner, or technical problems run deep. Choose a contractor with questions: what reports do they deliver, which tools do they use, are they honest about timelines. Avoid anyone promising guaranteed positions. Innosoft Systems runs SEO together with website development — the technical foundation is built correctly from day one, so expensive rework is never needed later. A free consultation will show which path fits your situation."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The business logic of SEO is simple: ads are rented traffic, organic is property you own. The practical payoff:"
+     "text": "Both services are free, and you connect to them as the site owner: Google Search Console shows the state of the site on Google, and Yandex Webmaster shows it on Yandex. What visitors do after they arrive is shown by Google Analytics or Yandex Metrica. Look at the following every month."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Cost per lead falls over time",
-       "d": "Once positions are established, each new customer arrives without an ad fee"
+       "t": "Impressions and clicks",
+       "d": "How many times the site appeared in the results and how many times it was opened."
       },
       {
-       "t": "Traffic compounds",
-       "d": "A well-written article keeps bringing customers for years"
+       "t": "The list of queries",
+       "d": "Which words customers use to find you; an unexpected phrase can be a reason to write a new page."
       },
       {
-       "t": "A purchase-ready audience",
-       "d": "Someone from search already knows their need — conversion is higher than from cold ads"
+       "t": "Index status",
+       "d": "Which pages are in the database and which were left out, and why."
       },
       {
-       "t": "Trust",
-       "d": "Simply being on Google's first page is a trust signal for the brand"
-      },
-      {
-       "t": "Less dependence on ads",
-       "d": "The sales channel keeps working even when the budget is cut"
+       "t": "Enquiries",
+       "d": "Calls, submitted forms and clicks on the Telegram button. The real goal is not visits but enquiries."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Action plan to start your SEO"
+     "text": "The most common SEO mistakes"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Connect Search Console and Google Analytics 4"
+       "t": "No redirects when the site is replaced",
+       "d": "If page addresses change, old links and visibility can be lost; each old address must lead to the new one."
       },
       {
-       "t": "Build keyword lists in both Uzbek and Russian"
+       "t": "A development-stage block left in place",
+       "d": "A ban on showing the site in search, set during testing, is sometimes never removed."
       },
       {
-       "t": "Fix the title, H1, and description on every page"
+       "t": "Identical titles and descriptions on every page",
+       "d": "Search engines struggle to tell the pages apart, and so do people."
       },
       {
-       "t": "Check speed with PageSpeed and optimize the mobile version"
+       "t": "Several pages for one query",
+       "d": "The pages compete with each other, and none of them may become strong."
       },
       {
-       "t": "Create and complete your Google Business Profile"
-      },
-      {
-       "t": "Publish 2–3 intent-matched articles per month"
-      },
-      {
-       "t": "Strengthen service pages with internal links"
-      },
-      {
-       "t": "Keep a monthly report and track the 3–6 month trend"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for SEO asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "There are no magic tools in SEO — only correct measurement and systematic work. Our desk:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — shows which queries already have positions (we start work from there)"
-      },
-      {
-       "t": "Google Analytics 4 — we measure conversion, not traffic",
-       "d": "Calls, requests, orders"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — the foundation of technical SEO"
-      },
-      {
-       "t": "A keyword core and content plan — each article targets one clear query group"
-      },
-      {
-       "t": "Schema.org structured data — rich appearance in results (stars, FAQ, breadcrumbs)"
+       "t": "The site is not in the customer's language",
+       "d": "Customers search in Uzbek and Russian; each language needs its own pages with their own addresses."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "What SEO cannot promise, and what to expect"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for SEO, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "No specialist can guarantee an exact position on Google or Yandex, or a date for reaching it: algorithms change, and competitors work too. An honest contractor explains what they will do, how they will report and what is outside their control. If you need customers quickly, SEO can be combined with [paid search advertising](/en/services/google-ads): advertising works while you pay for it, whereas SEO work stays on the site."
     },
     {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "how to do SEO"
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "k": "p",
+     "text": "Before you start, settle two things. First, the site itself must be in order: if pages do not open, prices are out of date or the enquiry form does not work, the traffic that arrives will not help. Second, who is responsible for what: content, technical fixes and reports. At Innosoft Systems, the price is given after the site has been reviewed: the consultation is free, and we send a specific proposal within one day after it."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How long until SEO shows results?",
-       "a": "Usually three to six months. Low-competition queries show first movement within 4–8 weeks, while hot topics can require up to half a year of patience."
+       "q": "How long does it take to see results from SEO?",
+       "a": "No exact period can be given. After changes, a search engine needs time to read the pages again, and competitive queries take longer. The first signs usually appear in Search Console, in impressions and the query list. If someone promises a specific position and date, treat it as a warning sign."
       },
       {
-       "q": "Do I need separate Uzbek and Russian pages?",
-       "a": "Yes. Users in Uzbekistan search in two languages, so separately optimized pages for each language bring roughly twice the traffic of a single-language site."
+       "q": "Can I do SEO myself?",
+       "a": "An owner can handle the first steps: connecting Search Console and Yandex Webmaster, completing map listings and answering customers' questions on service pages. Technical fixes, structure and links take experience, so owners often supply the content and hand the technical side to a specialist."
       },
       {
-       "q": "Which free tools are enough for SEO?",
-       "a": "To start, Search Console, Google Analytics 4, PageSpeed Insights, and Google Business Profile are fully sufficient — all free and provided by Google itself."
+       "q": "How much does SEO cost?",
+       "a": "There is no single price: it depends on the state of the site, the number of pages, the level of competition in your niche and the monthly amount of work, and it is paid monthly. At Innosoft Systems, a specific proposal arrives within one day after the free consultation."
       },
       {
-       "q": "Is it okay to buy links?",
-       "a": "We advise against it. Google detects artificial links and issues penalties. Directories, partners, and quality content earn natural links — safer and far more durable."
-      },
-      {
-       "q": "When should SEO start if the site is new?",
-       "a": "At the design stage. When structure, speed, and metadata are built correctly from the beginning, expensive rework is never needed later on."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "I already have Instagram and Telegram. Do I still need SEO?",
+       "a": "Social networks mostly work with people who already follow you, while search shows the company to people who do not know it yet. They complement each other: on social networks you talk to customers, and a visitor who arrives from search finds services, prices and an enquiry form on the site."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with SEO go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for SEO — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Website maintenance",
+       "href": "/en/services/website-maintenance"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Blog",
+       "href": "/en/blog"
+      }
+     ]
     }
    ],
    "keywords": [
-    "SEO services",
-    "how to do SEO",
-    "rank on Google",
-    "website promotion",
-    "SEO playbook"
+    "what is seo",
+    "how to do seo for a company website",
+    "how to appear on google and yandex",
+    "local seo google maps 2gis",
+    "seo services in Tashkent"
    ]
   }
  }

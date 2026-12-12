@@ -6,7 +6,8 @@
   "en": "corporate-website-cost"
  },
  "date": "2026-05-02",
- "readingMinutes": 5,
+ "updated": "2026-12-12",
+ "readingMinutes": 9,
  "cover": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "websites",
  "services": [
@@ -16,934 +17,876 @@
  ],
  "content": {
   "uz": {
-   "title": "Korporativ sayt qancha turadi? Narxga ta'sir qiluvchi omillar",
-   "excerpt": "Korporativ sayt narxi nimaga bog'liq? Sahifalar soni, dizayn, ko'p tillilik, integratsiya va SEO — byudjetni to'g'ri rejalashtirish bo'yicha qo'llanma.",
-   "metaTitle": "Korporativ sayt qancha turadi?",
-   "metaDescription": "Korporativ sayt narxi nimaga bog'liq? Sahifalar soni, dizayn, ko'p tillilik, integratsiya va SEO — byudjetni to'g'ri rejalashtirish bo'yicha qo'llanma.",
+   "title": "Korporativ sayt qancha turadi va narx nimalarga bog'liq?",
+   "excerpt": "Korporativ sayt narxi sahifalar soni, dizayn, boshqaruv paneli, tillar va integratsiyalarga bog'liq. Takliflarni qanday solishtirish va hajmni qanday baholashni ko'rsatamiz.",
+   "metaTitle": "Korporativ sayt narxi: nimalarga bog'liq va qanday baholash",
+   "metaDescription": "Korporativ sayt 8 mln so'mdan boshlanadi. Narx nimalardan shakllanishi, takliflarda nimani tekshirish va loyiha hajmini o'zingiz qanday baholashingiz mumkin.",
    "category": "Veb-saytlar",
-   "coverAlt": "korporativ sayt narxi — Korporativ sayt qancha turadi? Narxga ta'sir qiluvchi omillar",
-   "lead": "Korporativ sayt — kompaniyangizning internetdagi yuzi va ishonch ramzi. Uning narxi \"tayyor raqam\" emas, balki sizning vazifalaringizga bog'liq. Ushbu maqolada korporativ sayt narxiga nima ta'sir qilishini va byudjetni oqilona rejalashtirishni tushuntiramiz.",
+   "coverAlt": "Maqola muqovasi: Korporativ sayt qancha turadi va narx nimalarga bog'liq",
+   "lead": "Kompaniya uchun sayt buyurtma qilmoqchisiz, uchta-to'rtta ijrochidan taklif oldingiz, summalar esa bir-biridan keskin farq qiladi. Qaysi biri o'rinli? Bu maqolada narx nimalardan shakllanishini, unga odatda nima kirishini va loyiha hajmini suhbatdan oldin o'zingiz qanday baholashingiz mumkinligini ko'rib chiqamiz.",
    "blocks": [
     {
      "k": "p",
-     "text": "Kichik va o'rta biznes uchun raqamli kanal bugun eng arzon o'sish yo'li: ijara va ish haqidan farqli, veb-sayt bir marta to'g'ri qurilsa, yillar davomida ishlaydi va har mijoz sayin arzonlashib boradi. Quyida jarayonni boshidan oxirigacha — qaror qabul qilishdan ishga tushirishgacha — tartib bilan tahlil qilamiz."
+     "text": "Korporativ sayt narxi uning hajmiga va boshqarish qulayligiga bog'liq. Innosoft Systems'da [kompaniya uchun korporativ sayt](/uz/xizmatlar/korporativ-saytlar) 8 mln so'mdan boshlanadi va odatda 2–3 haftada tayyor bo'ladi. Matn va rasmlarni o'zingiz almashtira oladigan boshqaruv paneli bilan sayt 18 mln so'mdan turadi. Individual dizayn alohida kelishiladi. Yakuniy summani asosan sahifalar soni, dizayn turi, boshqaruv paneli, tillar va integratsiyalar belgilaydi. Kontentni kim tayyorlashi, qidiruv uchun poydevor va keyingi qo'llab-quvvatlash ham ta'sir qiladi. Shu sababli ikki taklifni faqat umumiy summa bo'yicha solishtirib bo'lmaydi: bir xil pul ortida turli hajmdagi ish turishi mumkin. Quyida narx qanday tuzilishini, unga odatda nima kirishini va taklifni qanday tekshirishni ko'rasiz."
     },
     {
      "k": "h2",
-     "text": "Qisqacha: maqola nimalarni qamrab oladi"
+     "text": "Korporativ sayt narxi nimalardan shakllanadi?"
+    },
+    {
+     "k": "p",
+     "text": "Sayt narxi asosan mutaxassislar vaqtidan iborat: hajmni aniqlash, dizayn, dasturlash, kontentni joylash va sinov. Ish qancha ko'p bo'lsa, summa shuncha yuqori bo'ladi. Narxga eng kuchli ta'sir qiladigan omillar quyidagilar."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Sahifalar soni va tuzilma"
+       "t": "Sahifalar soni va turi",
+       "d": "Oddiy sahifa (kompaniya haqida, aloqa) bilan katalog yoki xizmat kartochkalari bor sahifa bir xil ish emas."
       },
       {
-       "t": "Dizayn",
-       "d": "Shablon yoki individual"
+       "t": "Dizayn turi",
+       "d": "Tayyor tuzilma bilan ish tezroq bitadi, individual dizayn esa ko'proq vaqt talab qiladi."
       },
       {
-       "t": "Ko'p tillilik va kontent"
+       "t": "Boshqaruv paneli",
+       "d": "Matnni o'zingiz o'zgartirish imkoniyati ish hajmini ancha oshiradi."
       },
       {
-       "t": "Integratsiya va funksiyalar"
+       "t": "Tillar",
+       "d": "Har bir qo'shimcha til — tarjima, joylashtirish va tekshiruv."
       },
       {
-       "t": "SEO va tezlik boshidanoq"
+       "t": "Integratsiyalar",
+       "d": "Telegram, CRM, to'lov tizimlari, xarita yoki 1C bilan ulanish alohida ish hisoblanadi."
       },
       {
-       "t": "Aniq narxni qanday olish mumkin?"
+       "t": "Kontent",
+       "d": "Matn, foto va tarjimani kim tayyorlashi yakuniy summani o'zgartiradi."
+      },
+      {
+       "t": "Qidiruv uchun poydevor",
+       "d": "Sahifalar tuzilmasi, sarlavhalar, sayt xaritasi va telefonda to'g'ri ishlash."
+      },
+      {
+       "t": "Qo'llab-quvvatlash",
+       "d": "Ishga tushgandan keyingi yangilanishlar, zaxira nusxa va tuzatishlar."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Sahifalar soni va tuzilma"
+     "text": "Tayyor tuzilma yoki individual dizayn: farq nimada?"
     },
     {
      "k": "p",
-     "text": "Bosh sahifa, xizmatlar, portfel, biz haqimizda, blog, kontakt — sahifalar qancha ko'p va murakkab bo'lsa, ish hajmi shuncha katta. Aniq tuzilma avval belgilansa, byudjet ham aniq bo'ladi. Ko'pincha oddiy, lekin professional saytdan boshlab, keyin kengaytirish maqsadga muvofiq."
-    },
-    {
-     "k": "quote",
-     "text": "Raqamli kanalda ishonch va qidiruv pozitsiyalari jamg'ariladi: bugungi kichik qadam bir yildan keyin raqobatchi yetib ololmaydigan ustunlikka aylanadi. Kechikish esa har oy real mijozlarga to'lanadi."
+     "text": "Tayyor tuzilmada sahifa turlari oldindan o'ylab qo'yilgan: bosh sahifa, xizmatlar, kompaniya haqida, aloqa. Sizning logotipingiz, ranglaringiz va matningiz shu tuzilmaga joylashtiriladi. Bu yo'l odatda tezroq va arzonroq bo'ladi. Individual dizayn esa sizning mijozingiz va xizmatingiz uchun noldan chiziladi. Unga ko'proq vaqt ketadi, shu sababli narx alohida kelishiladi. Xizmatlari tushunarli kompaniyaga ko'pincha tayyor tuzilma yetarli. Murakkab mahsulotni tushuntirish yoki brendni ajratib ko'rsatish kerak bo'lsa, individual dizayn o'zini oqlashi mumkin. Boshlang'ich narxlarning to'liq ro'yxati [narxlar jadvalida](/uz/narxlar) berilgan."
     },
     {
      "k": "h2",
-     "text": "Dizayn: shablon yoki individual"
+     "text": "Boshqaruv paneli: nega 8 va 18 mln so'm o'rtasida farq bor?"
     },
     {
      "k": "p",
-     "text": "Shablon dizayn tez va arzon, lekin sizni raqobatchilardan ajratmaydi. Individual dizayn brendingizga mos, noyob va konversiyaga yo'naltirilgan bo'ladi. Jiddiy kompaniya uchun individual dizayn ishonch va professionallikni ko'rsatadi, shuning uchun ko'pincha o'zini oqlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Ko'p tillilik va kontent"
-    },
-    {
-     "k": "p",
-     "text": "O'zbekistonda uz/ru, ko'pincha en tillari kerak — har bir til qo'shimcha kontent va ishlov. Ko'p tilli sayt auditoriyani kengaytiradi va xalqaro mijozlarga eshik ochadi. Sifatli matn va rasmlar tayyorlash ham narxga kiradi, lekin saytning natijasini belgilaydi."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Ko'p tillilik va kontent — Korporativ sayt qancha turadi? Narxga ta'sir qiluvchi omillar"
-    },
-    {
-     "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
-     "items": [
-      {
-       "label": "Bepul konsultatsiya olish",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Integratsiya va funksiyalar"
-    },
-    {
-     "k": "p",
-     "text": "Onlayn ariza, to'lov, CRM, Telegram bot, xarita, ko'p tilli katalog — qo'shimcha funksiyalar narxni oshiradi, lekin saytni real biznes vositasiga aylantiradi. Nima kerakligini aniq belgilash ortiqcha xarajatning oldini oladi. Biz faqat biznesingizga zarur funksiyalarni tavsiya qilamiz."
-    },
-    {
-     "k": "h2",
-     "text": "SEO va tezlik boshidanoq"
-    },
-    {
-     "k": "p",
-     "text": "Sayt chiroyli bo'lishi kam — u Google'da topilishi va tez yuklanishi kerak. SEO'ga moslashtirilgan tuzilma, to'g'ri sarlavhalar, schema va tezlik boshidanoq qo'yilsa, sayt mijoz keltiradi. Keyin qayta qurishdan ko'ra, boshidan to'g'ri qilish arzonroq."
-    },
-    {
-     "k": "h2",
-     "text": "Aniq narxni qanday olish mumkin?"
-    },
-    {
-     "k": "p",
-     "text": "Eng to'g'ri yo'l — bepul konsultatsiya. Biz vazifangizni, kerakli sahifa va funksiyalarni aniqlab, aniq narx va muddatni beramiz. Shunda \"yashirin to'lovlar\" bo'lmaydi va byudjetni nazoratda saqlaysiz. Innosoft Systems shaffof narx va bosqichli reja bilan ishlaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Sayt — vitrina emas, sotuv kanalining poydevori. Biznes uchun u quyidagi o'lchanadigan natijalarni beradi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Reklama samarasi oshadi",
-       "d": "Bir xil reklama byudjeti tez va ishonchli saytda ko'proq lead'ga aylanadi"
-      },
-      {
-       "t": "Organik trafik jamg'ariladi",
-       "d": "Google'dan keladigan har bir mijoz reklama to'lovisiz keladi"
-      },
-      {
-       "t": "Ishonch signali",
-       "d": "Mijoz katta xariddan oldin kompaniyani qidiradi — professional sayt shartnomagacha bo'lgan yo'lni qisqartiradi"
-      },
-      {
-       "t": "24/7 ma'lumot berish",
-       "d": "Narx, manzil, xizmatlar haqidagi savollar saytda javob topadi — telefon bandligi kamayadi"
-      },
-      {
-       "t": "O'lchash imkoniyati",
-       "d": "GA4 va Search Console qaysi kanal mijoz olib kelayotganini aniq ko'rsatadi"
-      }
-     ]
+     "text": "Boshqaruv paneli — saytning ichki ish xonasi. Parol bilan kirasiz, yangilik qo'shasiz, narxni o'zgartirasiz, xodim suratini almashtirasiz va buning uchun dasturchini chaqirmaysiz. Panelsiz saytda har bir tuzatishni ijrochiga topshirishga to'g'ri keladi. Panel qurish uchun tahrirlanadigan har bir bo'lim bo'yicha forma, saqlash qoidalari, foydalanuvchi huquqlari va sinov kerak. Narx farqi shundan kelib chiqadi. Ma'lumotlar yiliga bir-ikki marta o'zgarsa, panelsiz sayt ham mantiqli. Yangiliklar, loyihalar yoki bo'sh ish o'rinlari muntazam qo'shilsa, panel odatda ancha qulay bo'ladi."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Sayt auditlarida eng ko'p ko'radigan muammomiz texnik emas, tijoriy: sahifada telefon raqami chiroyli ko'ringan, lekin bosilganda qo'ng'iroq ochilmaydi, forma esa 8 ta maydon so'raydi. Formani 3 maydonga tushirish va tel: havolani to'g'rilash — bir kunlik ish, lekin ko'p saytlarda aynan shu joyda lead yo'qoladi."
+     "label": "Maslahat",
+     "text": "Panel haqida kelishganda qaysi bo'limlarni o'zingiz tahrirlamoqchi ekaningizni yozib bering. «Hammasini» deyish yetarli emas: har bir bo'lim alohida ish, shuning uchun taklifda ular nomma-nom sanalgan bo'lsin."
     },
     {
      "k": "h2",
-     "text": "Korporativ sayt yaratish bosqichlari"
+     "text": "Narxga odatda nima kiradi va nima kirmaydi?"
+    },
+    {
+     "k": "p",
+     "text": "Taklifga odatda quyidagilar kiradi, lekin ro'yxat har bir ijrochida o'zgacha bo'lishi mumkin."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Maqsad, sahifalar va funksiyalarni aniqlash"
+       "t": "Dizayn",
+       "d": "Telefon, planshet va kompyuter ekraniga moslashgan ko'rinish."
       },
       {
-       "t": "Dizayn (shablon yoki individual)"
+       "t": "Dasturlash va ishga tushirish",
+       "d": "Saytni tayyorlash va internetga joylash."
       },
       {
-       "t": "Kontent tayyorlash (uz/ru/en)"
+       "t": "Kontentni joylash",
+       "d": "Siz bergan matn va suratlarni sahifalarga joylashtirish."
       },
       {
-       "t": "Dasturlash va integratsiya"
+       "t": "Kelishilgan tillar",
+       "d": "Sayt ikki yoki uch tilda ishlashi."
       },
       {
-       "t": "SEO, tezlik va test"
+       "t": "Boshlang'ich SEO sozlamalari",
+       "d": "Sarlavhalar, tavsiflar va sayt xaritasi."
       },
       {
-       "t": "Ishga tushirish va qo'llab-quvvatlash"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "veb-sayt narxini so'raganingizda savol bilan javob qaytsa — bu yaxshi belgi. Narxni funksiyalar ro'yxati belgilaydi: integratsiyalar (to'lov, CRM, 1C), til soni, dizayn talabi va yuklama. Biz smetani bo'lib beramiz: har funksiya alohida qatorda, o'z narxi bilan — shunda nima uchun to'layotganingizni ko'rasiz va keraksiz qismini boshlang'ich bosqichdan chiqarib, keyinga qoldira olasiz."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Sayt loyihalarida tanlovimiz tezlik va SEO'ga bo'ysunadi — chiroyli, lekin sekin sayt biznesga ishlamaydi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Next.js (React) — sahifalar serverda tayyorlanadi, Google ularni to'liq o'qiydi va tez indekslaydi"
+       "t": "Ariza shakli",
+       "d": "Mijoz ariza qoldirganda sizga xabar kelishi."
       },
       {
-       "t": "Core Web Vitals nazorati",
-       "d": "LCP 2,5 soniyadan past bo'lishi loyiha topshirig'iga yoziladi"
+       "t": "Sinov",
+       "d": "Turli qurilma va brauzerlarda tekshiruv."
       },
       {
-       "t": "Rasm optimizatsiyasi",
-       "d": "WebP/AVIF formatlar va lazy-loading — mobil trafikda ham tez ochiladi"
-      },
-      {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "Qaysi sahifa mijoz keltirayotgani birinchi kundan o'lchanadi"
-      },
-      {
-       "t": "Xavfsizlik",
-       "d": "SSL, muntazam backup va yangilanishlar texnik xizmatga kiradi"
+       "t": "Panel bilan ishlashni o'rgatish",
+       "d": "Panelli variantda."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Alohida kelishiladigan narsalar: matn yozish, professional suratga olish, tarjima, domen va hosting, reklama, doimiy SEO va ishga tushgandan keyingi tuzatishlar. Ayrimlari narxga kirishi mumkin, ayrimlari kirmaydi, shuning uchun taklifda har bir band ochiq yozilgan bo'lishi kerak. Ayniqsa qidiruv masalasida: sayt poydevor beradi, lekin Google va Yandexda mijoz topishi uchun [doimiy SEO ishlari](/uz/xizmatlar/seo-xizmatlar) kerak bo'ladi. Bu oylik, individual narxdagi xizmat, natijaga esa vaqt kerak va uni oldindan va'da qilib bo'lmaydi."
+    },
+    {
      "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
+     "text": "Qachon korporativ sayt emas, boshqa turdagi sayt kerak?"
     },
     {
      "k": "p",
-     "text": "veb-sayt bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
+     "text": "Korporativ sayt kompaniya, uning xizmatlari, jamoasi va loyihalari haqida ma'lumot beradi. Maqsadingiz boshqacha bo'lsa, boshqa yechim ko'pincha to'g'riroq bo'ladi. Bitta xizmat uchun ariza yig'moqchi bo'lsangiz, landing yoki vizitka sayt 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Katalog, savat va onlayn to'lov kerak bo'lsa, internet-do'kon 15 mln so'mdan boshlanadi. G'oyangizni investorga ko'rsatish uchun startap sayt 25 mln so'mdan turadi. Mijozlar va buyurtmalar hisobini yuritish uchun esa sayt emas, CRM tizimi kerak, u ham 25 mln so'mdan boshlanadi. Ko'pincha kompaniya korporativ saytdan boshlaydi, keyin zarurat bo'lsa do'kon yoki bot qo'shadi."
     },
     {
      "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
+     "text": "Takliflarni qanday solishtirish kerak?"
+    },
+    {
+     "k": "p",
+     "text": "Ikki-uch taklif olgan bo'lsangiz, ularni bitta jadvalga yozib, quyidagi bandlar bo'yicha taqqoslang."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Sahifalar ro'yxati",
+       "d": "Aniq nechta va qaysi sahifalar bo'lishi, har birida nima turishi."
+      },
+      {
+       "t": "Dizayn",
+       "d": "Tayyor tuzilma yoki individual dizayn, necha marta tuzatish kiritish mumkinligi."
+      },
+      {
+       "t": "Boshqaruv paneli",
+       "d": "Bor-yo'qligi va aynan qaysi bo'limlarni tahrirlash mumkinligi."
+      },
+      {
+       "t": "Tillar va kontent",
+       "d": "Nechta til va matn hamda tarjimani kim tayyorlashi."
+      },
+      {
+       "t": "Integratsiyalar",
+       "d": "Nima ulanishi va qaysi tizimlar bilan."
+      },
+      {
+       "t": "Muddat va to'lov bosqichlari",
+       "d": "Qaysi bosqichda qancha to'lanishi va har bosqich nima bilan yakunlanishi."
+      },
+      {
+       "t": "Ishga tushgandan keyin",
+       "d": "Kafolat, qo'llab-quvvatlash va sayt hamda domenga egalik kimda qolishi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Eng arzon taklif ko'pincha eng kam narsa kiritilgan taklif bo'ladi. Eng qimmati esa hozir sizga kerak bo'lmagan narsalarni ham o'z ichiga olishi mumkin. Shuning uchun summaga emas, ro'yxatga qarang. Domen va sayt kodi kimning nomida qolishini oldindan so'rang: bu keyinchalik ijrochini almashtirish imkonini saqlab qoladi."
+    },
+    {
+     "k": "h2",
+     "text": "Loyiha hajmini o'zingiz qanday baholay olasiz?"
+    },
+    {
+     "k": "p",
+     "text": "Taklif so'rashdan oldin bir varaqqa quyidagilarni yozib chiqing. Shunda har bir ijrochi bir xil topshiriq bo'yicha narx beradi va javoblarni solishtirish osonlashadi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
+       "t": "Sahifalar",
+       "d": "Kompaniya haqida, xizmatlar, jamoa, loyihalar, yangiliklar, aloqa: qaysilari kerak?"
       },
       {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
+       "t": "Xizmatlar soni",
+       "d": "Har bir xizmatga alohida sahifa kerakmi yoki bitta umumiy sahifa yetadimi?"
       },
       {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
+       "t": "Tillar",
+       "d": "O'zbek, rus, ingliz: mijozlaringiz qaysi tilda o'qiydi?"
       },
       {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
+       "t": "Tahrirlash",
+       "d": "Nimani o'zingiz o'zgartirasiz va qanchalik tez-tez?"
       },
       {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
+       "t": "Ulanishlar",
+       "d": "Ariza qayerga tushishi kerak: telefon, elektron pochta, Telegram yoki CRM?"
+      },
+      {
+       "t": "Kontent",
+       "d": "Matn, surat va logotip tayyormi?"
       }
      ]
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "sayt qancha turadi"
+     "k": "p",
+     "text": "Javoblaringiz qanchalik aniq bo'lsa, taklif shunchalik ishonchli chiqadi. Innosoft Systems'da konsultatsiya bepul, undan keyin bir kun ichida aniq taklif beramiz."
     },
     {
      "k": "h2",
-     "text": "Savol-javob"
+     "text": "Arzon sayt nega keyinroq qimmatga tushishi mumkin?"
+    },
+    {
+     "k": "p",
+     "text": "Past narx o'z-o'zidan yomon emas. Muammo narx ortida nima yo'qligida. Amalda quyidagi holatlar uchrab turadi: sayt telefonda noqulay ochiladi, matnni o'zgartirish uchun har safar ijrochini kutasiz, domen va hosting ijrochining nomida qoladi, ikkinchi til qo'shish uchun saytni qayta qurish kerak bo'ladi, sarlavhalar va sahifa tuzilmasi qidiruv uchun o'ylanmagan. Ularning har birini keyin tuzatish, boshida to'g'ri qilishdan ko'ra ko'proq ish va xarajat talab qilishi mumkin. Shuning uchun tillar, boshqaruv paneli va egalik masalasini boshidanoq so'rang."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Korporativ sayt narxi qanchadan boshlanadi?",
-       "a": "Oddiy, professional korporativ sayt nisbatan arzon boshlanadi; aniq narxni sahifalar va funksiyalar aniqlangach beramiz."
+       "q": "Eng arzon korporativ sayt qancha turadi?",
+       "a": "Innosoft Systems'da korporativ sayt 8 mln so'mdan boshlanadi va odatda 2–3 haftada tayyor bo'ladi. Boshqaruv paneli bilan variant 18 mln so'mdan turadi. Yakuniy narx sahifalar soni, tillar va integratsiyalarga qarab o'zgaradi, individual dizayn esa alohida kelishiladi."
       },
       {
-       "q": "Narxga SEO va ko'p tillilik kiradimi?",
-       "a": "Ular narxga ta'sir qiladi, lekin natijani belgilaydi. Biz nima kerakligini ochiq tushuntiramiz."
+       "q": "Boshqaruv paneli albatta kerakmi?",
+       "a": "Shart emas. Ma'lumotlar kamdan-kam o'zgarsa, panelsiz sayt ham ishlaydi, faqat har bir tuzatishni ijrochiga topshirasiz. Yangilik, narx yoki loyihalarni muntazam yangilasangiz, panel qulay bo'ladi. Qaror qilish uchun bir yilda nimani necha marta o'zgartirishingizni sanab ko'ring."
       },
       {
-       "q": "Sayt qancha vaqtda tayyor bo'ladi?",
-       "a": "Odatda 2–4 hafta; murakkab, integratsiyali sayt uzoqroq oladi."
+       "q": "Narxga domen va hosting kiradimi?",
+       "a": "Bu har bir ijrochida har xil. Taklifda domen va hosting kiritilgani yoki yo'qligi, ular kimning nomiga ro'yxatdan o'tishi va keyingi yillarda kim to'lashi aniq yozilishini so'rang. Domen sizning nomingizda bo'lgani ma'qul."
       },
       {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Sayt tayyor bo'lgach, qo'shimcha xarajatlar bo'ladimi?",
+       "a": "Ko'pincha ha: domen va hosting uchun muntazam to'lov, matnlarni yangilash, texnik xizmat va, agar mijozlar qidiruvdan kelishini istasangiz, SEO. Bularni boshidan rejalashtirsangiz, kutilmagan xarajat chiqmaydi. Texnik xizmat va SEO odatda oylik, individual narxda hisoblanadi."
       },
       {
-       "q": "Ish jarayonini kuzatib bora olamanmi?",
-       "a": "Ha, har bosqichda oraliq natijani ko'rsatamiz va fikringizni olamiz. Katta loyihalarda haftalik qisqa hisobot yuboriladi — nima qilindi, nima navbatda, savollar bormi."
+       "q": "Korporativ sayt narxiga SEO kiradimi?",
+       "a": "Boshlang'ich sozlamalar, ya'ni sarlavhalar, tavsiflar va sayt xaritasi, odatda saytga kiradi, lekin buni taklifda tekshiring. Doimiy SEO, ya'ni matnlar, havolalar va tahlil ustidagi ish, alohida xizmat. U oylik, individual narxda bajariladi va natijani oldindan va'da qilib bo'lmaydi."
+      },
+      {
+       "q": "Narxni qanday pasaytirish mumkin?",
+       "a": "Hajmni qisqartiring: sahifalar sonini kamaytiring, tayyor tuzilmani tanlang, matn va suratlarni o'zingiz tayyorlang, ikkinchi tilni keyinga qoldiring. Lekin mijozga kerakli ma'lumotni, masalan xizmatlar va aloqa sahifalarini, kesib tashlamang: sayt shu uchun kerak."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Amaliy maslahat: veb-sayt bo'yicha ishni boshlashdan oldin bitta raqamni yozib qo'ying — hozir bitta mijoz sizga qanchaga tushyapti (reklama xarajati / kelgan mijozlar soni). Olti oydan keyin shu raqamni qayta hisoblang. Loyiha ishlayaptimi-yo'qmi degan bahsni his-tuyg'u emas, ana shu ikki raqam hal qiladi."
-    },
-    {
-     "k": "p",
-     "text": "Yakuniy hisob oddiy: veb-sayt to'g'ri qurilsa, u xarajat emas, aktivga aylanadi — mijozlar oqimi, tejalgan ish soatlari va o'lchanadigan natija beradi. Noto'g'ri qurilsa, ikki marta to'laysiz: avval ishlamaydigan yechimga, keyin uni qayta qurishga. Shuning uchun boshlashdan oldin maqsad va o'lchovni aniq belgilab oling — qolganini tajribali jamoa bilan bosqichma-bosqich qilish mumkin."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. veb-sayt ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. veb-sayt dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
-    },
-    {
-     "k": "p",
-     "text": "Raqobatchilarni tahlil qilishga vaqt ajrating: ular veb-sayt masalasini qanday yechgan, qaysi kanallardan mijoz olyapti, narx va taklifni qanday ko'rsatyapti. Maqsad nusxalash emas — ularning zaif joyini topib, o'z yechimingizda ustunlikка aylantirish. Bunday tahlil bepul, foydasi esa strategiya darajasida."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: veb-sayt ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Korporativ saytlar xizmati",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Narxlar jadvali",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Vizitka saytlar",
+       "href": "/uz/xizmatlar/vizitka-saytlar"
+      },
+      {
+       "label": "Saytga texnik xizmat ko'rsatish",
+       "href": "/uz/xizmatlar/sayt-texnik-xizmat"
+      }
+     ]
     }
    ],
    "keywords": [
     "korporativ sayt narxi",
-    "sayt qancha turadi",
+    "korporativ sayt qancha turadi",
     "kompaniya sayti narxi",
-    "web sayt narxi",
-    "sayt yasash narxi Toshkent"
+    "sayt yaratish narxi O'zbekiston",
+    "korporativ sayt taklifini solishtirish"
    ]
   },
   "ru": {
-   "title": "Сколько стоит корпоративный сайт? Факторы, влияющие на цену",
-   "excerpt": "От чего зависит цена корпоративного сайта? Число страниц, дизайн, многоязычность, интеграции и SEO — как правильно спланировать бюджет.",
-   "metaTitle": "Сколько стоит корпоративный сайт? Факторы, влияющие на цену",
-   "metaDescription": "От чего зависит цена корпоративного сайта? Число страниц, дизайн, многоязычность, интеграции и SEO — как правильно спланировать бюджет.",
+   "title": "Сколько стоит корпоративный сайт и от чего зависит цена?",
+   "excerpt": "Цена корпоративного сайта зависит от числа страниц, дизайна, панели управления, языков и интеграций. Разбираем, как сравнивать предложения и оценить объём работ.",
+   "metaTitle": "Цена корпоративного сайта: от чего зависит и как оценить",
+   "metaDescription": "Корпоративный сайт от 8 млн сум. Из чего складывается цена, что проверить в предложении и как самостоятельно оценить объём проекта до разговора с разработчиком.",
    "category": "Веб-сайты",
-   "coverAlt": "цена корпоративного сайта — Сколько стоит корпоративный сайт? Факторы, влияющие на цену",
-   "lead": "Корпоративный сайт — лицо компании в интернете и символ доверия. Его цена — не «готовая цифра», а зависит от ваших задач. В статье объясняем, что влияет на цену корпоративного сайта и как разумно спланировать бюджет.",
+   "coverAlt": "Обложка статьи: Сколько стоит корпоративный сайт и от чего зависит цена",
+   "lead": "Вы решили заказать сайт для компании, получили три-четыре предложения, и суммы в них заметно расходятся. Какое из них разумное? В статье разберём, из чего складывается цена, что в неё обычно входит и как оценить объём проекта самостоятельно, ещё до разговора с исполнителем.",
    "blocks": [
     {
      "k": "p",
-     "text": "Для малого и среднего бизнеса цифровой канал сегодня — самый дешёвый путь роста: в отличие от аренды и зарплат, правильно построенное «веб-сайт» работает годами и с каждым клиентом обходится дешевле. Ниже разбираем процесс от начала до конца — от решения до запуска."
+     "text": "Цена корпоративного сайта зависит от объёма работы и от того, насколько удобно вам будет им управлять. В Innosoft Systems [корпоративный сайт для компании](/ru/uslugi/korporativnye-sayty) стоит от 8 млн сум и обычно делается за 2–3 недели. Сайт с панелью управления, где вы сами меняете тексты и фотографии, обойдётся от 18 млн сум. Индивидуальный дизайн согласуется отдельно. Итоговая сумма в основном зависит от числа страниц, типа дизайна, панели управления, количества языков и интеграций. Влияют также подготовка контента, основа для поиска и дальнейшая поддержка. Поэтому сравнивать два предложения только по итоговой цифре нельзя: за одни и те же деньги могут стоять разные объёмы работы. Ниже разберём, как складывается цена, что в неё обычно входит и как проверить предложение."
     },
     {
      "k": "h2",
-     "text": "Коротко: о чём пойдёт речь"
+     "text": "Из чего складывается цена корпоративного сайта?"
+    },
+    {
+     "k": "p",
+     "text": "Цена сайта — это время специалистов: определение объёма, дизайн, программирование, наполнение и проверка. Чем больше работы, тем выше сумма. Сильнее всего на цену влияют следующие факторы."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Число страниц и структура"
+       "t": "Количество и тип страниц",
+       "d": "Простая страница (о компании, контакты) и страница с каталогом или карточками услуг — это разный объём работы."
+      },
+      {
+       "t": "Тип дизайна",
+       "d": "Готовая структура делается быстрее, индивидуальный дизайн требует больше времени."
+      },
+      {
+       "t": "Панель управления",
+       "d": "Возможность самим менять тексты и фотографии заметно добавляет работы."
+      },
+      {
+       "t": "Языки",
+       "d": "Каждый дополнительный язык — это перевод, размещение и проверка."
+      },
+      {
+       "t": "Интеграции",
+       "d": "Связь с Telegram, CRM, платёжными системами, картами или 1С — отдельная задача."
+      },
+      {
+       "t": "Контент",
+       "d": "От того, кто готовит тексты, фото и переводы, зависит итоговая сумма."
+      },
+      {
+       "t": "Основа для поиска",
+       "d": "Структура страниц, заголовки, карта сайта и корректная работа на телефоне."
+      },
+      {
+       "t": "Поддержка",
+       "d": "Обновления после запуска, резервные копии и правки."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Готовая структура или индивидуальный дизайн: в чём разница?"
+    },
+    {
+     "k": "p",
+     "text": "В готовой структуре типы страниц продуманы заранее: главная, услуги, о компании, контакты. Ваш логотип, цвета и тексты размещаются внутри этой структуры. Такой путь, как правило, быстрее и дешевле. Индивидуальный дизайн рисуется с нуля под ваших клиентов и ваши услуги. На него уходит больше времени, поэтому цена согласуется отдельно. Для компании с понятными услугами часто хватает готовой структуры. Если нужно объяснить сложный продукт или выделить бренд, индивидуальный дизайн может оправдать себя. Стартовые цены на все типы сайтов собраны в [таблице цен](/ru/tseny)."
+    },
+    {
+     "k": "h2",
+     "text": "Панель управления: почему между 8 и 18 млн сум такая разница?"
+    },
+    {
+     "k": "p",
+     "text": "Панель управления — это внутренний кабинет сайта. Вы заходите по паролю, добавляете новость, меняете цену, заменяете фото сотрудника и не вызываете для этого программиста. На сайте без панели каждую правку приходится заказывать у исполнителя. Чтобы сделать панель, для каждого редактируемого раздела нужны форма, правила сохранения, права пользователей и проверка. Отсюда и разница в цене. Если ваши данные меняются раз-два в год, сайт без панели тоже имеет смысл. Если новости, проекты или вакансии добавляются регулярно, панель, как правило, заметно удобнее."
+    },
+    {
+     "k": "note",
+     "label": "Совет",
+     "text": "Договариваясь о панели, запишите, какие именно разделы вы хотите редактировать сами. Одного слова «всё» недостаточно: каждый раздел — это отдельная работа, и в предложении они должны быть перечислены по названиям."
+    },
+    {
+     "k": "h2",
+     "text": "Что обычно входит в цену, а что нет?"
+    },
+    {
+     "k": "p",
+     "text": "Как правило, в предложение входит следующее, но у каждого исполнителя список свой."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Дизайн",
+       "d": "Вид, адаптированный под экраны телефона, планшета и компьютера."
+      },
+      {
+       "t": "Программирование и запуск",
+       "d": "Создание сайта и размещение его в интернете."
+      },
+      {
+       "t": "Размещение контента",
+       "d": "Расстановка предоставленных вами текстов и фотографий по страницам."
+      },
+      {
+       "t": "Согласованные языки",
+       "d": "Работа сайта на двух или трёх языках."
+      },
+      {
+       "t": "Базовые SEO-настройки",
+       "d": "Заголовки, описания и карта сайта."
+      },
+      {
+       "t": "Форма заявки",
+       "d": "Уведомление вам, когда клиент оставляет заявку."
+      },
+      {
+       "t": "Проверка",
+       "d": "Тестирование на разных устройствах и в разных браузерах."
+      },
+      {
+       "t": "Обучение работе с панелью",
+       "d": "В варианте с панелью управления."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Отдельно обычно обсуждаются написание текстов, профессиональная съёмка, переводы, домен и хостинг, реклама, постоянное SEO и правки после запуска. Что-то из этого может входить в цену, что-то нет, поэтому в предложении каждый пункт должен быть назван прямо. Особенно это касается поиска. Сайт даёт основу, но чтобы клиенты находили вас в Google и Яндексе, нужны [постоянные работы по SEO](/ru/uslugi/seo-uslugi). Это ежемесячная услуга с индивидуальной ценой, результат требует времени, и обещать его заранее нельзя."
+    },
+    {
+     "k": "h2",
+     "text": "Когда нужен не корпоративный сайт, а другой тип?"
+    },
+    {
+     "k": "p",
+     "text": "Корпоративный сайт рассказывает о компании, её услугах, команде и проектах. Если цель другая, подойдёт иное решение, и оно часто окажется точнее. Чтобы собирать заявки на одну услугу, достаточно лендинга или сайта-визитки: от 4 млн сум и 1–2 недели. Если нужны каталог, корзина и онлайн-оплата, потребуется интернет-магазин от 15 млн сум. Показать идею инвестору поможет сайт для стартапа от 25 млн сум. А для учёта клиентов и заказов нужен уже не сайт, а CRM-система, тоже от 25 млн сум. Нередко компания начинает с корпоративного сайта, а потом при необходимости добавляет магазин или бота."
+    },
+    {
+     "k": "h2",
+     "text": "Как сравнивать предложения?"
+    },
+    {
+     "k": "p",
+     "text": "Если у вас два-три предложения, запишите их в одну таблицу и сравните по следующим пунктам."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Список страниц",
+       "d": "Сколько именно страниц и какие, что будет на каждой."
       },
       {
        "t": "Дизайн",
-       "d": "Шаблон или индивидуальный"
+       "d": "Готовая структура или индивидуальный дизайн, сколько кругов правок предусмотрено."
       },
       {
-       "t": "Многоязычность и контент"
+       "t": "Панель управления",
+       "d": "Есть ли она и какие разделы можно редактировать."
       },
       {
-       "t": "Интеграции и функции"
+       "t": "Языки и контент",
+       "d": "Сколько языков и кто готовит тексты и переводы."
       },
       {
-       "t": "SEO и скорость с самого начала"
+       "t": "Интеграции",
+       "d": "Что подключается и с какими системами."
       },
       {
-       "t": "Как получить точную цену?"
+       "t": "Сроки и этапы оплаты",
+       "d": "Сколько и на каком этапе платится, чем завершается каждый этап."
+      },
+      {
+       "t": "После запуска",
+       "d": "Гарантия, поддержка и у кого остаются права на сайт и домен."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Число страниц и структура"
-    },
-    {
      "k": "p",
-     "text": "Главная, услуги, портфолио, о нас, блог, контакты — чем больше и сложнее страницы, тем больше объём работ. Если структура определена заранее, бюджет тоже становится ясным. Часто разумно начать с простого, но профессионального сайта, а затем расширять."
-    },
-    {
-     "k": "quote",
-     "text": "В цифровом канале доверие и позиции в поиске накапливаются: маленький шаг сегодня через год превращается в преимущество, которое конкурент уже не догонит. А за промедление вы платите реальными клиентами каждый месяц."
+     "text": "Самое дешёвое предложение нередко оказывается тем, в которое вошло меньше всего. Самое дорогое может включать то, что вам сейчас не нужно. Поэтому смотрите не на сумму, а на перечень. Заранее спросите, на чьё имя будут оформлены домен и код сайта: это сохранит за вами возможность сменить исполнителя."
     },
     {
      "k": "h2",
-     "text": "Дизайн: шаблон или индивидуальный"
+     "text": "Как самостоятельно оценить объём проекта?"
     },
     {
      "k": "p",
-     "text": "Шаблонный дизайн быстрый и дешёвый, но не выделяет вас среди конкурентов. Индивидуальный дизайн — под ваш бренд, уникальный и ориентированный на конверсию. Для серьёзной компании индивидуальный дизайн показывает доверие и профессионализм, поэтому часто окупается."
-    },
-    {
-     "k": "h2",
-     "text": "Многоязычность и контент"
-    },
-    {
-     "k": "p",
-     "text": "В Узбекистане нужны uz/ru, часто en — каждый язык это дополнительный контент и работа. Многоязычный сайт расширяет аудиторию и открывает дверь к международным клиентам. Подготовка качественных текстов и изображений тоже входит в цену, но определяет результат сайта."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Многоязычность и контент — Сколько стоит корпоративный сайт? Факторы, влияющие на цену"
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Интеграции и функции"
-    },
-    {
-     "k": "p",
-     "text": "Онлайн-заявка, оплата, CRM, Telegram-бот, карта, многоязычный каталог — дополнительные функции повышают цену, но превращают сайт в реальный бизнес-инструмент. Чёткое определение нужного предотвращает лишние расходы. Мы рекомендуем только необходимые вашему бизнесу функции."
-    },
-    {
-     "k": "h2",
-     "text": "SEO и скорость с самого начала"
-    },
-    {
-     "k": "p",
-     "text": "Мало, чтобы сайт был красивым — он должен находиться в Google и быстро грузиться. Если SEO-структура, правильные заголовки, schema и скорость заложены с самого начала, сайт приводит клиентов. Сделать правильно сразу дешевле, чем переделывать."
-    },
-    {
-     "k": "h2",
-     "text": "Как получить точную цену?"
-    },
-    {
-     "k": "p",
-     "text": "Самый верный путь — бесплатная консультация. Мы определяем задачу, нужные страницы и функции и даём точную цену и срок. Тогда нет «скрытых платежей», и вы держите бюджет под контролем. Innosoft Systems работает с прозрачной ценой и поэтапным планом."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Сайт — не витрина, а фундамент канала продаж. Бизнесу он даёт следующие измеримые результаты:"
+     "text": "Перед запросом предложения запишите на одном листе следующее. Тогда каждый исполнитель оценит одно и то же задание, а ответы будет проще сравнивать."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Растёт отдача рекламы",
-       "d": "Тот же рекламный бюджет на быстром и надёжном сайте превращается в больше лидов"
+       "t": "Страницы",
+       "d": "О компании, услуги, команда, проекты, новости, контакты: какие нужны?"
       },
       {
-       "t": "Накапливается органический трафик",
-       "d": "Каждый клиент из Google приходит без платы за рекламу"
+       "t": "Число услуг",
+       "d": "Нужна ли каждой услуге отдельная страница или хватит одной общей?"
       },
       {
-       "t": "Сигнал доверия",
-       "d": "Перед крупной покупкой клиент ищет компанию — профессиональный сайт сокращает путь до договора"
+       "t": "Языки",
+       "d": "Узбекский, русский, английский: на каком читают ваши клиенты?"
       },
       {
-       "t": "Информация 24/7",
-       "d": "Вопросы о цене, адресе и услугах находят ответ на сайте — телефон разгружается"
+       "t": "Редактирование",
+       "d": "Что вы будете менять сами и как часто?"
       },
       {
-       "t": "Измеримость",
-       "d": "GA4 и Search Console точно показывают, какой канал приводит клиентов"
+       "t": "Подключения",
+       "d": "Куда должна приходить заявка: на телефон, электронную почту, в Telegram или в CRM?"
+      },
+      {
+       "t": "Контент",
+       "d": "Готовы ли тексты, фотографии и логотип?"
       }
      ]
     },
     {
-     "k": "note",
-     "label": "Из практики",
-     "text": "Самая частая проблема в аудитах сайтов не техническая, а коммерческая: номер телефона красиво показан, но по нажатию не открывает звонок, а форма просит 8 полей. Сократить форму до 3 полей и починить ссылку tel: — работа на один день, но именно здесь большинство сайтов теряет лиды."
+     "k": "p",
+     "text": "Чем точнее ваши ответы, тем надёжнее будет предложение. В Innosoft Systems консультация бесплатная, а после неё мы в течение одного дня присылаем конкретное предложение."
     },
     {
      "k": "h2",
-     "text": "Этапы создания корпоративного сайта"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определение цели, страниц и функций"
-      },
-      {
-       "t": "Дизайн (шаблон или индивидуальный)"
-      },
-      {
-       "t": "Подготовка контента (uz/ru/en)"
-      },
-      {
-       "t": "Разработка и интеграции"
-      },
-      {
-       "t": "SEO, скорость и тестирование"
-      },
-      {
-       "t": "Запуск и поддержка"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "Почему дешёвый сайт может обойтись дороже?"
     },
     {
      "k": "p",
-     "text": "Если на вопрос о цене «веб-сайт» вам отвечают вопросами — это хороший знак. Цену определяет список функций: интеграции (оплата, CRM, 1С), число языков, требования к дизайну и нагрузка. Мы разбиваем смету построчно: каждая функция отдельной строкой со своей ценой — вы видите, за что платите, и можете вынести необязательное из первого этапа на потом."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "В сайтовых проектах наш выбор подчинён скорости и SEO — красивый, но медленный сайт на бизнес не работает:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Next.js (React) — страницы готовятся на сервере, Google читает их полностью и быстро индексирует"
-      },
-      {
-       "t": "Контроль Core Web Vitals",
-       "d": "LCP ниже 2,5 секунды прописывается в задании проекта"
-      },
-      {
-       "t": "Оптимизация изображений",
-       "d": "Форматы WebP/AVIF и lazy-loading — быстро открывается даже на мобильном трафике"
-      },
-      {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "С первого дня измеряется, какая страница приводит клиентов"
-      },
-      {
-       "t": "Безопасность",
-       "d": "SSL, регулярные бэкапы и обновления входят в техподдержку"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "Выбирая партнёра по теме «веб-сайт», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "сколько стоит сайт"
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Низкая цена сама по себе не порок. Проблема в том, чего за ней нет. На практике встречается следующее: сайт неудобно открывается на телефоне, ради каждой правки текста приходится ждать исполнителя, домен и хостинг оформлены на исполнителя, для второго языка сайт нужно перестраивать, заголовки и структура страниц не продуманы для поиска. Исправлять каждый из этих пунктов потом может быть дольше и дороже, чем сделать всё правильно в начале. Поэтому вопросы о языках, панели управления и правах на сайт лучше задать сразу."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "От какой цены начинается корпоративный сайт?",
-       "a": "Простой профессиональный сайт стартует относительно недорого; точную цену дадим после уточнения страниц и функций."
+       "q": "Сколько стоит самый недорогой корпоративный сайт?",
+       "a": "В Innosoft Systems корпоративный сайт стоит от 8 млн сум и обычно делается за 2–3 недели. Вариант с панелью управления стоит от 18 млн сум. Итоговая цена зависит от числа страниц, языков и интеграций, а индивидуальный дизайн согласуется отдельно."
       },
       {
-       "q": "Входят ли SEO и многоязычность в цену?",
-       "a": "Они влияют на цену, но определяют результат. Мы честно объясняем, что нужно."
+       "q": "Обязательна ли панель управления?",
+       "a": "Нет. Если данные меняются редко, сайт без панели тоже работает, просто каждую правку вы заказываете у исполнителя. Если вы регулярно обновляете новости, цены или проекты, панель удобнее. Чтобы решить, прикиньте, что и сколько раз в год вы будете менять."
       },
       {
-       "q": "За сколько будет готов сайт?",
-       "a": "Обычно 2–4 недели; сложный сайт с интеграциями — дольше."
+       "q": "Входят ли в цену домен и хостинг?",
+       "a": "У разных исполнителей по-разному. Попросите указать в предложении, включены ли домен и хостинг, на чьё имя они оформляются и кто платит за них в следующие годы. Домен лучше оформлять на вашу компанию."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Будут ли расходы после запуска сайта?",
+       "a": "Чаще всего да: регулярная оплата домена и хостинга, обновление текстов, техническая поддержка и, если вы хотите привлекать клиентов из поиска, SEO. Если заложить это в бюджет заранее, неожиданностей не будет. Поддержка и SEO обычно оплачиваются ежемесячно по индивидуальной цене."
       },
       {
-       "q": "Смогу ли я следить за ходом работы?",
-       "a": "Да, на каждом этапе мы показываем промежуточный результат и учитываем ваши замечания. По крупным проектам отправляем короткий еженедельный отчёт: что сделано, что дальше, есть ли вопросы."
+       "q": "Входит ли SEO в цену корпоративного сайта?",
+       "a": "Базовые настройки, то есть заголовки, описания и карта сайта, обычно входят, но проверьте это в предложении. Постоянное SEO, то есть работа над текстами, ссылками и аналитикой, — отдельная услуга. Она оплачивается ежемесячно по индивидуальной цене, а результат заранее обещать нельзя."
+      },
+      {
+       "q": "Как уменьшить стоимость сайта?",
+       "a": "Сократите объём: уменьшите число страниц, выберите готовую структуру, подготовьте тексты и фотографии сами, отложите второй язык. Но не убирайте то, что нужно клиенту, например страницы услуг и контактов: ради них сайт и создаётся."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "Практический совет: перед началом работ по теме «веб-сайт» запишите одну цифру — во сколько вам сейчас обходится один клиент (расходы на рекламу / число пришедших клиентов). Через полгода пересчитайте её. Спор «работает проект или нет» решают не ощущения, а эти два числа."
-    },
-    {
-     "k": "p",
-     "text": "Итоговый расчёт прост: правильно построенное «веб-сайт» превращается не в расход, а в актив — даёт поток клиентов, сэкономленные рабочие часы и измеримый результат. Построенное неправильно — заставляет платить дважды: сначала за нерабочее решение, потом за его переделку. Поэтому до старта чётко зафиксируйте цель и метрику — остальное можно делать поэтапно с опытной командой."
-    },
-    {
-     "k": "p",
-     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «веб-сайт» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
-    },
-    {
-     "k": "p",
-     "text": "Запуск — не финиш, а стартовая линия. После «веб-сайт» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
-    },
-    {
-     "k": "p",
-     "text": "Выделите время на анализ конкурентов: как они решили вопрос «веб-сайт», из каких каналов берут клиентов, как показывают цену и предложение. Цель не копировать, а найти их слабое место и превратить его в преимущество своего решения. Такой анализ бесплатен, а польза — на уровне стратегии."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Услуга: корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Таблица цен",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Сайт-визитка",
+       "href": "/ru/uslugi/sayt-vizitka"
+      },
+      {
+       "label": "Техническая поддержка сайтов",
+       "href": "/ru/uslugi/podderjka-saytov"
+      }
+     ]
     }
    ],
    "keywords": [
+    "сколько стоит корпоративный сайт",
     "цена корпоративного сайта",
-    "сколько стоит сайт",
-    "стоимость сайта компании",
-    "цена веб сайта",
-    "создание сайта цена Ташкент"
+    "стоимость сайта для компании",
+    "корпоративный сайт цена Узбекистан",
+    "как сравнить предложения на сайт"
    ]
   },
   "en": {
-   "title": "How much does a corporate website cost? Factors that affect the price",
-   "excerpt": "What does a corporate website price depend on? Number of pages, design, multilingual, integrations and SEO — a guide to planning your budget.",
-   "metaTitle": "How much does a corporate website cost?",
-   "metaDescription": "What does a corporate website price depend on? Number of pages, design, multilingual, integrations and SEO — a guide to planning your budget.",
+   "title": "How much does a corporate website cost, and what drives the price?",
+   "excerpt": "The price of a corporate website depends on pages, design, an admin panel, languages and integrations. Here is how to compare quotes and estimate your own scope.",
+   "metaTitle": "Corporate website cost: what drives it and how to estimate",
+   "metaDescription": "A corporate website starts from 8 million UZS. What the price is made of, what to check in a quote and how to estimate your own scope before you ask.",
    "category": "Websites",
-   "coverAlt": "corporate website cost — How much does a corporate website cost? Factors that affect the price",
-   "lead": "A corporate website is your company's face online and a symbol of trust. Its price isn't a \"ready number\" but depends on your tasks. In this article we explain what affects a corporate website's price and how to plan the budget wisely.",
+   "coverAlt": "Article cover: How much does a corporate website cost, and what drives the price",
+   "lead": "You want a website for your company, you have collected three or four quotes, and the amounts differ sharply. Which one is reasonable? This article explains what the price is made of, what it usually includes and how you can estimate the scope of your project yourself before talking to a developer.",
    "blocks": [
     {
      "k": "p",
-     "text": "For small and medium businesses, the digital channel is today's cheapest growth path: unlike rent and salaries, a website built right once works for years and gets cheaper with every customer. Below we break the process down from start to finish — from decision to launch."
+     "text": "The price of a corporate website depends on how much work it involves and how easy it is for you to manage. At Innosoft Systems, [a corporate website](/en/services/corporate-websites) starts from 8 million UZS and is usually ready in 2–3 weeks. A site with an admin panel, where you change texts and photos yourself, starts from 18 million UZS. Individual design is agreed separately. The final amount mostly depends on the number of pages, the type of design, the admin panel, the languages and the integrations. That is why two quotes cannot be compared by the total alone: the same money can cover very different amounts of work. Below we look at how the price is built, what it usually includes and how to check a quote."
     },
     {
      "k": "h2",
-     "text": "In short: what we'll cover"
+     "text": "What is the price of a corporate website made of?"
+    },
+    {
+     "k": "p",
+     "text": "The price of a site is the time of specialists: defining the scope, design, programming, filling in the content and testing. These factors affect it most."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Number of pages and structure"
+       "t": "Number and type of pages",
+       "d": "A simple page and a page with a catalogue or service cards are not the same amount of work."
       },
       {
-       "t": "Design",
-       "d": "Template or custom"
+       "t": "Type of design",
+       "d": "A ready structure is quicker to deliver; individual design takes more time."
       },
       {
-       "t": "Multilingual and content"
+       "t": "Admin panel",
+       "d": "Being able to change texts yourself adds a noticeable share of the work."
       },
       {
-       "t": "Integrations and features"
+       "t": "Languages",
+       "d": "Every extra language means translation, placement and checking."
       },
       {
-       "t": "SEO and speed from the start"
+       "t": "Integrations",
+       "d": "Connecting Telegram, a CRM, payment systems, maps or 1C is a separate task."
       },
       {
-       "t": "How to get an exact price?"
+       "t": "Content",
+       "d": "Who prepares the texts, photos and translations changes the amount."
+      },
+      {
+       "t": "Groundwork for search",
+       "d": "Page structure, headings, a sitemap and correct behaviour on a phone."
+      },
+      {
+       "t": "Support",
+       "d": "Updates after launch, backups and corrections."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Number of pages and structure"
+     "text": "A ready structure or individual design: what is the difference?"
     },
     {
      "k": "p",
-     "text": "Home, services, portfolio, about, blog, contact — the more and more complex the pages, the greater the scope. If the structure is defined upfront, the budget becomes clear too. It's often wise to start with a simple but professional site, then expand."
-    },
-    {
-     "k": "quote",
-     "text": "In a digital channel, trust and search positions compound: a small step today becomes an advantage a competitor can't catch up with a year later. Delay, meanwhile, is paid for in real customers every month."
+     "text": "In a ready structure the page types are thought out in advance: home, services, about the company, contacts. Your logo, colours and texts are placed inside it. As a rule this route is quicker and cheaper. Individual design is drawn from scratch for your customers and services. It takes more time, so the price is agreed separately. For a company with clear services a ready structure is often enough. If you need to explain a complex product or make the brand stand out, individual design may be worth it. The starting prices of all site types are collected in the [pricing table](/en/pricing)."
     },
     {
      "k": "h2",
-     "text": "Design: template or custom"
+     "text": "Admin panel: why is there a gap between 8 and 18 million UZS?"
     },
     {
      "k": "p",
-     "text": "A template design is fast and cheap but doesn't set you apart from competitors. A custom design is on-brand, unique and conversion-focused. For a serious company, custom design conveys trust and professionalism, so it often pays off."
-    },
-    {
-     "k": "h2",
-     "text": "Multilingual and content"
-    },
-    {
-     "k": "p",
-     "text": "In Uzbekistan you need uz/ru, often en — each language means extra content and work. A multilingual site widens your audience and opens the door to international clients. Preparing quality texts and images is also part of the price but determines the site's results."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Multilingual and content — How much does a corporate website cost? Factors that affect the price"
-    },
-    {
-     "k": "links",
-     "h": "Shall we start your project today?",
-     "items": [
-      {
-       "label": "Get a free consultation",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Integrations and features"
-    },
-    {
-     "k": "p",
-     "text": "Online request, payments, CRM, Telegram bot, maps, multilingual catalog — extra features raise the price but turn the site into a real business tool. Clearly defining what's needed prevents unnecessary costs. We recommend only the features your business actually needs."
-    },
-    {
-     "k": "h2",
-     "text": "SEO and speed from the start"
-    },
-    {
-     "k": "p",
-     "text": "It's not enough for a site to be pretty — it must be found on Google and load fast. If an SEO structure, correct headings, schema and speed are built in from the start, the site brings customers. Doing it right from the start is cheaper than rebuilding later."
-    },
-    {
-     "k": "h2",
-     "text": "How to get an exact price?"
-    },
-    {
-     "k": "p",
-     "text": "The best path is a free consultation. We define the task, required pages and features, and give an exact price and timeline. Then there are no \"hidden fees\" and you keep the budget under control. Innosoft Systems works with transparent pricing and a phased plan."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "A website is not a showcase — it's the foundation of a sales channel. For a business it delivers these measurable results:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Ad efficiency grows",
-       "d": "The same ad budget turns into more leads on a fast, reliable site"
-      },
-      {
-       "t": "Organic traffic compounds",
-       "d": "Every customer from Google arrives without an ad fee"
-      },
-      {
-       "t": "A trust signal",
-       "d": "Before a big purchase, customers research the company — a professional site shortens the path to a contract"
-      },
-      {
-       "t": "Information 24/7",
-       "d": "Questions about price, address and services get answered on the site — the phone line frees up"
-      },
-      {
-       "t": "Measurability",
-       "d": "GA4 and Search Console show exactly which channel brings customers"
-      }
-     ]
+     "text": "An admin panel is the back office of the site. You log in with a password, add a news item, change a price or replace an employee's photo, and you do not need a programmer for any of it. On a site without a panel, every correction has to be ordered from the developer. Each editable section needs a form, saving rules, user permissions and testing, and that is where the price difference comes from. If your information changes once or twice a year, a site without a panel can still make sense. If news, projects or vacancies are added regularly, a panel is usually much more convenient."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "The most frequent problem we find in site audits isn't technical, it's commercial: the phone number looks nice but doesn't trigger a call when tapped, and the form asks for 8 fields. Cutting the form to 3 fields and fixing the tel: link is a day's work — yet this is exactly where most sites lose leads."
+     "label": "Tip",
+     "text": "When you agree on a panel, write down which sections you want to edit yourself. Saying 'everything' is not enough: each section is a separate piece of work, so the quote should list them by name."
     },
     {
      "k": "h2",
-     "text": "Corporate website creation steps"
+     "text": "What does the price usually include, and what does it not?"
+    },
+    {
+     "k": "p",
+     "text": "A quote usually covers the following, although every developer's list differs a little."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Define goal, pages and features"
+       "t": "Design",
+       "d": "A layout adapted to phone, tablet and computer screens."
       },
       {
-       "t": "Design (template or custom)"
+       "t": "Programming and launch",
+       "d": "Building the site and putting it online."
       },
       {
-       "t": "Prepare content (uz/ru/en)"
+       "t": "Placing the content",
+       "d": "Arranging the texts and photos you provide."
       },
       {
-       "t": "Development and integrations"
+       "t": "Agreed languages",
+       "d": "The site working in two or three languages."
       },
       {
-       "t": "SEO, speed and testing"
+       "t": "Basic SEO settings",
+       "d": "Titles, descriptions and a sitemap."
       },
       {
-       "t": "Launch and support"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "If you ask the price of a website and get questions back — that's a good sign. The price is set by the feature list: integrations (payments, CRM, 1C), number of languages, design requirements and load. We break the estimate down line by line: each feature with its own price — you see what you're paying for and can move non-essentials out of the first stage."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "In website projects our choices serve speed and SEO — a beautiful but slow site doesn't work for business:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Next.js (React) — pages are rendered on the server, so Google reads them fully and indexes them fast"
+       "t": "Request form",
+       "d": "A notification to you when a customer leaves a request."
       },
       {
-       "t": "Core Web Vitals control",
-       "d": "LCP under 2.5 seconds is written into the project spec"
+       "t": "Testing",
+       "d": "Checks on different devices and browsers."
       },
       {
-       "t": "Image optimization",
-       "d": "WebP/AVIF formats and lazy-loading — fast even on mobile traffic"
-      },
-      {
-       "t": "Google Analytics 4 + Search Console",
-       "d": "From day one you measure which page brings customers"
-      },
-      {
-       "t": "Security",
-       "d": "SSL, regular backups and updates are part of maintenance"
+       "t": "Training on the panel",
+       "d": "In the version with an admin panel."
       }
      ]
     },
     {
+     "k": "p",
+     "text": "Usually priced separately are copywriting, professional photography, translation, the domain and hosting, advertising, ongoing SEO and corrections after launch. Some may be included and some not, so every item should be named openly in the quote. Search is a special case. A site provides the groundwork, but for customers to find you on Google and Yandex you need [ongoing SEO work](/en/services/seo-services). It is a monthly service with an individual price; results take time and cannot be promised in advance."
+    },
+    {
      "k": "h2",
-     "text": "Why work with Innosoft Systems?"
+     "text": "When do you need a different type of site, not a corporate one?"
     },
     {
      "k": "p",
-     "text": "When choosing a partner for a website, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
+     "text": "A corporate website tells people about the company, its services, team and projects. If your goal is different, another solution is often a better fit. To collect enquiries for a single service, a landing page or a business-card site is enough: from 4 million UZS and 1–2 weeks. If you need a catalogue, a cart and online payment, an online store starts from 15 million UZS. A startup site, from 25 million UZS, helps present an idea to investors. To keep track of customers and orders you need a CRM system rather than a site, also from 25 million UZS."
     },
     {
      "k": "h2",
-     "text": "What to expect from the partnership"
+     "text": "How do you compare quotes?"
+    },
+    {
+     "k": "p",
+     "text": "If you have two or three quotes, put them in one table and compare them point by point."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "List of pages",
+       "d": "How many pages, which ones, and what each will contain."
+      },
+      {
+       "t": "Design",
+       "d": "A ready structure or individual design, and how many rounds of corrections."
+      },
+      {
+       "t": "Admin panel",
+       "d": "Whether there is one and which sections can be edited."
+      },
+      {
+       "t": "Languages and content",
+       "d": "How many languages, and who prepares texts and translations."
+      },
+      {
+       "t": "Integrations",
+       "d": "What is connected and to which systems."
+      },
+      {
+       "t": "Timeline and payment stages",
+       "d": "How much is paid at which stage."
+      },
+      {
+       "t": "After launch",
+       "d": "Warranty, support and who owns the site and the domain."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "The cheapest quote is often the one that includes the least. The most expensive may include things you do not need right now. So look at the list rather than the total. Ask in advance in whose name the domain and the site code will be registered: this keeps the option of changing the developer later."
+    },
+    {
+     "k": "h2",
+     "text": "How can you estimate the scope of your project yourself?"
+    },
+    {
+     "k": "p",
+     "text": "Before you ask for a quote, write the following on one sheet. Every developer then prices the same brief, and the answers are easier to compare."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "A clear specification tailored to your business"
+       "t": "Pages",
+       "d": "About us, services, team, projects, news, contacts: which do you need?"
       },
       {
-       "t": "A fast, secure and mobile-friendly solution"
+       "t": "Number of services",
+       "d": "Does each service need its own page, or is one shared page enough?"
       },
       {
-       "t": "An SEO-optimized structure for high Google rankings"
+       "t": "Languages",
+       "d": "Uzbek, Russian, English: which do your customers read?"
       },
       {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
+       "t": "Editing",
+       "d": "What will you change yourself, and how often?"
       },
       {
-       "t": "Maintenance and growth after launch"
+       "t": "Connections",
+       "d": "Where should a request go: phone, email, Telegram or a CRM?"
+      },
+      {
+       "t": "Content",
+       "d": "Are the texts, photos and logo ready?"
       }
      ]
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "how much does a website cost"
+     "k": "p",
+     "text": "The more precise your answers, the more reliable the quote will be. At Innosoft Systems the consultation is free, and within one day after it we send a specific quote."
     },
     {
      "k": "h2",
-     "text": "Questions & answers"
+     "text": "Why can a cheap website end up costing more?"
+    },
+    {
+     "k": "p",
+     "text": "A low price is not bad in itself. The problem is what is missing behind it. In practice you may come across the following: the site is awkward on a phone, you wait for the developer every time a text changes, the domain and hosting stay in the developer's name, a second language means rebuilding the site, and the headings and page structure were not thought through for search. Fixing each of these later can take more work and money than doing it properly at the start."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "What's the starting price of a corporate site?",
-       "a": "A simple professional site starts relatively low; we'll give an exact price after clarifying pages and features."
+       "q": "How much does the cheapest corporate website cost?",
+       "a": "At Innosoft Systems a corporate website starts from 8 million UZS and is usually ready in 2–3 weeks. A version with an admin panel starts from 18 million UZS. The final price depends on pages, languages and integrations; individual design is agreed separately."
       },
       {
-       "q": "Do SEO and multilingual come in the price?",
-       "a": "They affect the price but determine the result. We honestly explain what's needed."
+       "q": "Is an admin panel essential?",
+       "a": "No. If your information rarely changes, a site without a panel works too, but every correction goes through the developer. If you update news, prices or projects regularly, a panel is more convenient. Estimate what you would change, and how often, to decide."
       },
       {
-       "q": "How long until the site is ready?",
-       "a": "Usually 2–4 weeks; a complex site with integrations takes longer."
+       "q": "Are the domain and hosting included in the price?",
+       "a": "It differs from one developer to another. Ask the quote to state whether they are included, in whose name they are registered and who pays in the following years. It is better for the domain to be registered in your company's name."
       },
       {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Will there be costs after the site is launched?",
+       "a": "Most often yes: regular payment for the domain and hosting, updating texts, technical support and, if you want customers to arrive from search, SEO. Plan for these from the start. Support and SEO are usually paid monthly at an individual price."
       },
       {
-       "q": "Can I follow the progress of the work?",
-       "a": "Yes, at every stage we show intermediate results and take your feedback. For larger projects we send a short weekly report: what's done, what's next, any questions."
+       "q": "Is SEO included in the price of a corporate website?",
+       "a": "Basic settings, meaning titles, descriptions and a sitemap, are usually included, but check this in the quote. Ongoing SEO, meaning work on texts, links and analytics, is a separate monthly service at an individual price, and its result cannot be promised in advance."
+      },
+      {
+       "q": "How can the price be reduced?",
+       "a": "Reduce the scope: fewer pages, a ready structure, texts and photos prepared by you, a second language added later. Do not remove what the customer needs, such as the services and contacts pages, because that is what the site is for."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "A practical tip: before starting work on a website, write down one number — what one customer costs you today (ad spend / number of customers acquired). Recalculate it in six months. The argument about whether the project works is settled not by feelings but by those two numbers."
-    },
-    {
-     "k": "p",
-     "text": "The final math is simple: built right, a website becomes an asset, not an expense — it delivers customer flow, saved working hours and a measurable result. Built wrong, you pay twice: first for a solution that doesn't work, then for rebuilding it. So before starting, fix the goal and the metric — the rest can be done in stages with an experienced team."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Corporate websites service",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Pricing table",
+       "href": "/en/pricing"
+      },
+      {
+       "label": "Business-card websites",
+       "href": "/en/services/business-card-websites"
+      },
+      {
+       "label": "Website maintenance",
+       "href": "/en/services/website-maintenance"
+      }
+     ]
     }
    ],
    "keywords": [
     "corporate website cost",
-    "how much does a website cost",
-    "company website price",
-    "website price",
-    "website development cost Tashkent"
+    "how much does a corporate website cost",
+    "corporate website price Uzbekistan",
+    "website quote comparison",
+    "cost of a company website"
    ]
   }
  }

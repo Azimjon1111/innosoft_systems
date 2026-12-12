@@ -6,7 +6,8 @@
   "en": "how-to-create-a-mobile-app"
  },
  "date": "2026-02-22",
- "readingMinutes": 5,
+ "updated": "2026-12-12",
+ "readingMinutes": 9,
  "cover": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "mobile-apps",
  "services": [
@@ -15,834 +16,804 @@
  ],
  "content": {
   "uz": {
-   "title": "Mobil ilova qanday yaratiladi: g'oyadan App Store'gacha",
-   "excerpt": "Mobil ilova qanday yaratiladi? G'oya, dizayn, dasturlash, test va do'konga joylashgacha barcha bosqichlar, narx va platformani tanlash.",
-   "metaTitle": "Mobil ilova qanday yaratiladi: g'oyadan App Store'gacha",
-   "metaDescription": "Mobil ilova qanday yaratiladi? G'oya, dizayn, dasturlash, test va do'konga joylashgacha barcha bosqichlar, narx va platformani tanlash.",
+   "title": "Mobil ilova qanday yaratiladi: g'oyadan App Store va Google Play'gacha",
+   "excerpt": "G'oya, texnik topshiriq, dizayn, dasturlash, sinov va do'konda nashr: mobil ilova qanday yaratiladi, qachon ilova kerak emas va narx nimaga bog'liq.",
+   "metaTitle": "Mobil ilova qanday yaratiladi: g'oyadan nashrgacha",
+   "metaDescription": "Mobil ilova yaratish bosqichlari: g'oya, topshiriq, dizayn, dasturlash, sinov, App Store va Google Play'da nashr. Qachon ilova kerak emasligi.",
    "category": "Mobil ilovalar",
-   "coverAlt": "mobil ilova qanday yaratiladi — Mobil ilova qanday yaratiladi: g'oyadan App Store'gacha",
-   "lead": "Mobil ilova — bu mijoz bilan har doim aloqada bo'lishning eng kuchli vositasi: u telefon ekranida turadi, bildirishnoma yuboradi va xizmatingizni bir tugma masofasiga keltiradi. Ushbu qo'llanmada mobil ilova qanday yaratilishini — g'oyadan App Store va Google Play'ga chiqishgacha — bosqichma-bosqich tushuntiramiz.",
+   "coverAlt": "Maqola muqovasi: Mobil ilova qanday yaratiladi: g'oyadan App Store va Google Play'gacha",
+   "lead": "Ko'p tadbirkorlar ilovani «telefon uchun sayt» deb tasavvur qiladi, keyin muddat va narxga hayron qoladi. Aslida ilova alohida mahsulot: uning o'z bosqichlari, do'konlar qoidalari va nashrdan keyingi ishi bor. Quyida jarayon boshidan oxirigacha, har bosqichda buyurtmachi nimani hal qilishi bilan ko'rib chiqiladi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda mobil ilova bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Mobil ilova bosqichma-bosqich yaratiladi: g'oya va auditoriyani aniqlash, texnik topshiriq, dizayn, dasturlash, sinov, App Store va Google Play'da nashr, so'ng yangilash va qo'llab-quvvatlash. Har bosqich natijasi keyingisiga asos bo'ladi, shuning uchun topshiriq va dizayn tayyor bo'lmay turib dasturlashni boshlash odatda qimmatga tushadi. Muddat va narx ekranlar soniga, funksiyalar murakkabligiga, server qismi va boshqaruv paneli kerak-kerakmasligiga, shuningdek bir yoki ikki platformaga bog'liq. Shu sababli ochiq narx yo'q: loyiha [mobil ilovalar xizmati](/uz/xizmatlar/mobile-ilovlar) doirasida topshiriq asosida baholanadi va narx kelishuv bilan belgilanadi. Ammo avval boshqa savolga javob bering: sizga ilova haqiqatan kerakmi? Ayrim vazifalarni Telegram bot, mobil qurilmaga moslangan sayt yoki veb-ilova arzonroq va tezroq hal qiladi."
     },
     {
      "k": "h2",
-     "text": "G'oya va talablarni aniqlash"
+     "text": "Ilova kerakmi yoki boshqa yechim yetadimi?"
     },
     {
      "k": "p",
-     "text": "Har bir muvaffaqiyatli ilova aniq muammoni hal qiladi. Avval ilova kim uchun, qaysi muammoni qanday hal qilishini aniqlang. So'ng asosiy funksiyalar ro'yxatini tuzing va ularni muhimlik bo'yicha saralang. Bu bosqich keyingi barcha qarorlar — dizayn, byudjet va muddat — uchun poydevor bo'ladi."
+     "text": "Ilova — telefonga o'rnatiladigan alohida dastur. Foydalanuvchi uni do'kondan yuklab oladi va ekranida saqlaydi, shuning uchun ilova mijoz tez-tez qaytadigan yoki telefonning imkoniyatlari (kamera, joylashuv, bildirishnoma, oflayn ishlash) haqiqatan kerak bo'lgan holatda o'zini oqlaydi. Kamdan-kam murojaat qiladigan mijoz ilova yuklashga erinishi mumkin. Variantlarni solishtirib ko'ring."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Mobil qurilmaga moslangan sayt",
+       "d": "Brauzerda ochiladi, yuklab olish shart emas; tanishtirish, narx va ariza uchun odatda yetarli."
+      },
+      {
+       "t": "Telegram bot",
+       "d": "Mijoz allaqachon Telegramda bo'ladi; buyurtma qabul qilish, eslatma va oddiy so'rovlar uchun mos."
+      },
+      {
+       "t": "Veb-ilova",
+       "d": "Brauzerda ishlaydigan, lekin oddiy saytdan ko'ra dasturga o'xshash tizim: shaxsiy kabinet, hisobotlar, xodimlar paneli."
+      },
+      {
+       "t": "Mobil ilova",
+       "d": "Bildirishnoma, kamera, joylashuv, oflayn rejim va kundalik foydalanish kerak bo'lganda mantiqli."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Ko'p loyihalarda yengilroq variantdan boshlash mantiqiy. Masalan, buyurtma qabul qilish va eslatmalar uchun [Telegram bot](/uz/xizmatlar/telegram-botlar) nisbatan tez ishga tushadi va mijozlaringiz bu kanaldan qanchalik foydalanishini ilovadan oldin ko'rsatadi."
+    },
+    {
+     "k": "h2",
+     "text": "G'oya va auditoriya: kim ilovani yuklaydi va nima uchun?"
+    },
+    {
+     "k": "p",
+     "text": "Ishni ekranlardan emas, bitta jumladan boshlang: kim, qaysi muammoni, qaysi vaziyatda ilova orqali hal qiladi. Masalan, «kuryer buyurtmani yo'lda ko'radi va holatini belgilaydi» yoki «mijoz xizmatga yoziladi va bonuslarini ko'radi». Jumla noaniq bo'lsa, topshiriq ham noaniq chiqadi. Keyin quyidagi savollarga yozma javob bering."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Foydalanuvchi kim?",
+       "d": "Mijozmi, xodimmi yoki hamkormi: ularning telefoni va odatlari har xil bo'ladi."
+      },
+      {
+       "t": "Qaysi platforma kerak?",
+       "d": "Android, iPhone yoki ikkalasi; auditoriyangiz qaysi telefondan foydalanishini mijozlardan so'rab aniqlang."
+      },
+      {
+       "t": "Ilova nima uchun qaytarib olib keladi?",
+       "d": "Bildirishnoma, bonus, buyurtmalar tarixi: sababsiz ilova tezda o'chirib tashlanadi."
+      },
+      {
+       "t": "Birinchi versiyada nimadan voz kechish mumkin?",
+       "d": "Eng kerakli ikki-uch funksiya yetadi, qolganini ishga tushgandan keyin qo'shasiz."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Katta xarajatdan oldin g'oyani sinash uchun [landing sahifa](/uz/xizmatlar/lending-saytlar) ham yetadi: unda ilova nima qilishini yozib, ariza yoki kutish ro'yxatini yig'asiz. Landing 4 mln so'mdan boshlanadi va 1–2 haftada tayyor bo'ladi. Ariza kelmasa, ilovaga ketadigan mablag'ni tejab qolasiz."
+    },
+    {
+     "k": "h2",
+     "text": "Texnik topshiriq: dasturchiga nima beriladi"
+    },
+    {
+     "k": "p",
+     "text": "Texnik topshiriq — ilova nima qilishi yozilgan hujjat. Uni yozish dasturlashdan arzon, xatoni dasturlash vaqtida tuzatish esa qimmat. Yaxshi topshiriq buyurtmachi va dasturchi bir narsani tasavvur qilishini ta'minlaydi va narxni baholashga imkon beradi. Unda odatda quyidagilar bo'ladi."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Foydalanuvchi rollari",
+       "d": "Mijoz, xodim, administrator: kim nimani ko'radi va nima qila oladi."
+      },
+      {
+       "t": "Ekranlar va ular orasidagi o'tishlar",
+       "d": "Ro'yxatdan o'tishdan buyurtmagacha bo'lgan yo'l qadamma-qadam."
+      },
+      {
+       "t": "Server qismi va boshqaruv paneli",
+       "d": "Narxlar, mahsulotlar, yangiliklar qayerdan olinadi va kim o'zgartiradi; panel bo'lmasa, har o'zgarish uchun dasturchiga murojaat qilasiz."
+      },
+      {
+       "t": "Integratsiyalar",
+       "d": "Payme, Click yoki Uzum orqali to'lov, xarita, bildirishnomalar, 1C yoki CRM bilan ma'lumot almashinuvi."
+      },
+      {
+       "t": "Hozircha qilinmaydigan ishlar",
+       "d": "Ro'yxatni yozib qo'yish keyingi bahslarni kamaytiradi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Topshiriqni o'zingiz yozolmasangiz, dasturchi yoki tahlilchi savollar orqali sizga yordam beradi. Innosoft Systems'da ham ish topshiriq va ekranlar ro'yxatini kelishishdan boshlanadi."
+    },
+    {
+     "k": "h2",
+     "text": "Dizayn: ekranlar kod yozilmasdan oldin"
+    },
+    {
+     "k": "p",
+     "text": "Dizayn — ilovaning qanday ko'rinishi va qanday ishlashi. Avval ekranlar sxemasi chiziladi (qaysi tugma qayerga olib boradi), keyin yakuniy ko'rinish ishlab chiqiladi. Shu bosqichda odatda telefonda bosib ko'rish mumkin bo'lgan namuna beriladi: dasturlashdan oldin o'zgartirish ancha oson. Tugmalar barmoq uchun yetarli katta bo'lishi, matn o'qilishi va foydalanuvchi kerakli narsani bir-ikki bosishda topishi muhim. iPhone va Android foydalanuvchilari ayrim harakatlarga (orqaga qaytish, menyu) har xil o'rganganini ham hisobga olish kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Native yoki cross-platform: oddiy tilda"
+    },
+    {
+     "k": "p",
+     "text": "Native ilova har platforma uchun alohida yoziladi: iPhone uchun bitta, Android uchun boshqasi. U telefon imkoniyatlaridan to'liq foydalanadi, lekin ish ancha ko'p, yangilanish ham ikki joyda bo'ladi. Cross-platform yondashuvda ikki telefon uchun asosiy kod bitta, shuning uchun ishlab chiqish va keyingi yangilash odatda tejamliroq."
+    },
+    {
+     "k": "p",
+     "text": "Oddiy va o'rtacha murakkablikdagi ilovalar uchun ko'pincha cross-platform yetarli bo'ladi. Native og'ir grafika, murakkab kamera ishi yoki qurilma bilan chuqur bog'lanish kerak bo'lganda ko'rib chiqiladi. Siz buni o'zingiz tanlashingiz shart emas, lekin dasturchidan nega aynan shu yo'l tanlangani va u keyingi rivojlanishga qanday ta'sir qilishini so'rashingiz kerak."
+    },
+    {
+     "k": "h2",
+     "text": "Sinov: xatolarni foydalanuvchidan oldin topish"
+    },
+    {
+     "k": "p",
+     "text": "Sinov dasturlash davomida o'tadi. Avval dasturchilar funksiyalarni tekshiradi, keyin ilova haqiqiy telefonlarda sinaladi: eski va yangi modellarda, kichik va katta ekranlarda, sust internetda, ulanish uzilganda. Oxirgi bosqichda siz va bir necha haqiqiy foydalanuvchi ilovani topshiriq bo'yicha ishlatib ko'rasiz. Keng nashrdan oldin ilovani xodimlar yoki ishonchli mijozlarga berish ham foydali: kutilmagan muammolar odatda aynan shu yerda chiqadi."
+    },
+    {
+     "k": "h2",
+     "text": "App Store va Google Play'da nashr: nimani kutish kerak"
+    },
+    {
+     "k": "p",
+     "text": "Ilova do'konga chiqishidan oldin do'kon uni ko'rib chiqadi. Tekshiruv natijasi va muddati oldindan aniq emas: ba'zan ilova birinchi urinishda o'tadi, ba'zan izoh bilan qaytariladi, siz tuzatib qayta yuborasiz. Shuning uchun nashr sanasini bir kunga qattiq bog'lamang, zaxira vaqt qoldiring."
+    },
+    {
+     "k": "p",
+     "text": "Nashr uchun odatda kompaniya nomidan ochilgan dasturchi hisobi, ilova tavsifi, ekran rasmlari, ikonka va maxfiylik siyosati kerak bo'ladi. Eng muhimi: hisob va ilova kodi sizning nomingizda turishi kerak, aks holda dasturchini almashtirish qiyinlashadi. Dizayn fayllari ham sizga topshirilishi lozim."
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "App Store va Google Play'ga chiqishda vaqtni ko'pincha kod emas, moderatsiya oladi: to'lovlar, maxfiylik siyosati va test akkauntlari bo'yicha talablar qat'iy. Shuning uchun biz nashr jarayonini loyiha muddatiga alohida bosqich qilib kiritamiz — mijoz 'ertaga chiqamiz' degan xato kutishda qolmaydi."
+     "label": "Maslahat",
+     "text": "Shartnomada ilovaning dastlabki kodi, dizayn fayllari va do'kon hisoblari sizga topshirilishi yozilganini tekshiring. Do'konlar talablari o'zgarib turadi, shuning uchun joriy qoidalarni nashr paytida jamoadan so'rang."
     },
     {
      "k": "h2",
-     "text": "Platforma: iOS, Android yoki ikkalasi?"
+     "text": "Nashrdan keyin: yangilanishlar va qo'llab-quvvatlash"
     },
     {
      "k": "p",
-     "text": "Auditoriyangizga qarab platforma tanlanadi. Cross-platform texnologiyalar (Flutter, React Native) bitta kod bazasidan iOS va Android uchun ilova chiqarish imkonini beradi — bu vaqt va byudjetni tejaydi. Murakkab, yuqori unumdorlik talab qiladigan ilovalar uchun native ishlanma to'g'riroq. To'g'ri tanlov loyihaning samaradorligini belgilaydi."
+     "text": "Nashr — tugash emas, ikkinchi bosqichning boshlanishi. Telefon tizimlari yangilanadi, do'konlar talablari o'zgaradi, foydalanuvchilar xato haqida xabar beradi va yangi istaklar bildiradi. Qo'llab-quvvatlanmagan ilova vaqt o'tishi bilan ayrim telefonlarda noto'g'ri ishlay boshlashi mumkin."
+    },
+    {
+     "k": "p",
+     "text": "Boshidanoq kelishib oling: xatolarni kim va qancha vaqt ichida tuzatadi, yangilanishlar qanday kelishiladi, oyiga qancha ish soati ajratiladi va hisobotlar qanday beriladi. Birinchi oylardagi statistika (yuklashlar, foydalanuvchi harakati, xatolar) nimani o'zgartirish kerakligini ko'rsatadi."
     },
     {
      "k": "h2",
-     "text": "Dizayn va prototip (UX/UI)"
+     "text": "Narx va muddat nimaga bog'liq"
     },
     {
      "k": "p",
-     "text": "Ilova dizayni qulay va sodda bo'lishi shart — foydalanuvchi maqsadiga 2-3 bosqichda yetishi kerak. Avval prototip (interaktiv maket) yaratiladi, u orqali ilova mantig'i kod yozishdan oldin sinab ko'riladi. Bu xatolarni erta bosqichda topib, keyingi qimmat o'zgartirishlardan qochishga yordam beradi."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Dizayn va prototip (UX/UI) — Mobil ilova qanday yaratiladi: g'oyadan App Store'gacha"
-    },
-    {
-     "k": "links",
-     "h": "G'oyani raqamlar bilan tekshirib beramiz",
-     "items": [
-      {
-       "label": "Narxni hisoblash",
-       "href": "/uz/aloqa"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Dasturlash va backend"
-    },
-    {
-     "k": "p",
-     "text": "Ilova ikki qismdan iborat: foydalanuvchi ko'radigan qism (frontend) va ma'lumotlarni saqlovchi, mantiqni boshqaruvchi server (backend). Backend foydalanuvchilar, buyurtmalar, to'lovlar va bildirishnomalarni boshqaradi. Yaxshi qurilgan backend ilovangizni kelajakda kengaytirishga va minglab foydalanuvchini ko'tarishga imkon beradi."
-    },
-    {
-     "k": "h2",
-     "text": "Test, do'konga joylash va yangilash"
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirishdan oldin ilova turli qurilmalarda sinovdan o'tkaziladi — xatolar tuzatiladi, tezlik va xavfsizlik tekshiriladi. So'ng App Store va Google Play'ga joylash uchun qoidalar bo'yicha tayyorlanadi. Joylashdan keyin ham ilova doimiy yangilanish, yangi funksiyalar va texnik xizmat talab qiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Ilova yoki sayt — qaysi biri kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Agar mijozlar xizmatingizdan tez-tez foydalansa (yetkazib berish, banking, sodiqlik dasturi), mobil ilova foyda beradi. Agar maqsad — tanitish va bir martalik xarid bo'lsa, mobilga moslashgan sayt ko'pincha yetarli va arzonroq. Innosoft Systems sizning vazifangizni tahlil qilib, eng samarali yechimni tavsiya qiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "Ilova o'zini oqlashi uchun u biznesning konkret ko'rsatkichini yaxshilashi kerak. Amaliyotda eng ko'p ishlaydiganlari:"
+     "text": "Mobil ilova narxi ochiq ro'yxatda berilmaydi, chunki tashqi ko'rinishi o'xshash ikki ilovaning narxi bir necha barobar farq qilishi mumkin. Narx va muddatga quyidagilar ta'sir qiladi."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Push-bildirishnoma — eng arzon qayta jalb qilish kanali",
-       "d": "SMS'dan farqli, har xabar uchun to'lov yo'q"
+       "t": "Ekranlar va funksiyalar soni",
+       "d": "Har bir funksiya dizayn, dasturlash va sinov talab qiladi."
       },
       {
-       "t": "Takroriy xaridlar o'sadi",
-       "d": "Ilova o'rnatgan mijozning qaytish ehtimoli saytdagidan ancha yuqori"
+       "t": "Platformalar",
+       "d": "Bitta yoki ikkala telefon, native yoki cross-platform."
       },
       {
-       "t": "Sodiqlik dasturi",
-       "d": "Ball, keshbek va shaxsiy takliflar ilovada tabiiy ishlaydi"
+       "t": "Server qismi va boshqaruv paneli",
+       "d": "Ma'lumotlar saqlanadigan va boshqariladigan joy."
       },
       {
-       "t": "Buyurtma tezligi",
-       "d": "Saqlangan manzil va karta bilan xarid 2-3 bosishga tushadi — savat tashlab ketish kamayadi"
+       "t": "Integratsiyalar",
+       "d": "To'lov tizimlari, xarita, 1C yoki CRM bilan ulanish."
       },
       {
-       "t": "Brend telefonda",
-       "d": "Ekrandagi ikonka har kuni ko'rinadi — bu bepul eslatma reklamasi"
+       "t": "Dizayn murakkabligi",
+       "d": "Individual animatsiyalar, bir necha til, noodatiy ekranlar."
+      },
+      {
+       "t": "Nashrdan keyingi qo'llab-quvvatlash",
+       "d": "Yangilanishlar va xatolarni tuzatish hajmi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Mobil ilova yaratish bosqichlari"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "G'oya, auditoriya va asosiy funksiyalarni aniqlang"
-      },
-      {
-       "t": "Platformani tanlang (iOS, Android yoki cross-platform)"
-      },
-      {
-       "t": "Prototip va UX/UI dizaynni tayyorlang"
-      },
-      {
-       "t": "Frontend va backend dasturlang"
-      },
-      {
-       "t": "Turli qurilmalarda sinovdan o'tkazing"
-      },
-      {
-       "t": "App Store/Google Play'ga joylang va yangilab boring"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
      "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. mobil ilova bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "Mobil loyihalarda ko'p yillik amaliyot bizni bitta xulosaga olib keldi: ikkala platformaga bitta kod bazasi — byudjetni ikki barobar tejaydi:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "React Native yoki Flutter — iOS va Android uchun bitta kod, bitta jamoa, bitta byudjet"
-      },
-      {
-       "t": "Push-bildirishnomalar",
-       "d": "Firebase Cloud Messaging — qayta jalb qilishning eng arzon kanali"
-      },
-      {
-       "t": "Crash-analitika",
-       "d": "Crashlytics — ilova qayerda yiqilayotganini foydalanuvchi shikoyatidan oldin ko'ramiz"
-      },
-      {
-       "t": "App Store + Google Play nashri",
-       "d": "Moderatsiya talablari (to'lov, maxfiylik) bosqich sifatida rejalashtiriladi"
-      },
-      {
-       "t": "Backend",
-       "d": "Mavjud saytingiz bilan yagona API — ma'lumotlar ikki joyda yuritilmaydi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "Innosoft Systems'da dizayn, dasturlash, SEO va marketing bitta jamoada. Bu mobil ilova loyihasida amaliy ahamiyatga ega: dizayner konversiyani, dasturchi tezlikni, SEO-mutaxassis esa qidiruv talablarini boshidan hisobga oladi — keyin qayta ishlashga vaqt va pul ketmaydi. Ish bosqichlari, muddat va narx shartnomada ochiq yoziladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Bepul dastlabki tahlil va qatorlab yozilgan aniq smeta"
-      },
-      {
-       "t": "Zamonaviy, hujjatlashtirilgan texnologiyalarda qurilgan yechim"
-      },
-      {
-       "t": "Payme, Click, CRM va boshqa kerakli integratsiyalar"
-      },
-      {
-       "t": "GA4 + Search Console sozlangan holda topshirish"
-      },
-      {
-       "t": "Shartnoma bo'yicha kafolat va doimiy aloqa"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "ilova yaratish"
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
+     "text": "Innosoft Systems'da hisob-kitob bepul maslahatdan boshlanadi, topshiriq ko'rilgach, bir kun ichida aniq taklif beriladi. Aniq muddat topshiriq va dizayn kelishilgandan keyin aytiladi; ishga yangi funksiya qo'shilsa, muddat ham o'zgaradi."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Ilova yaratish qancha vaqt oladi?",
-       "a": "Oddiy MVP — 1–2 oy, o'rta murakkablikdagi ilova — 3–5 oy. Aniq muddat funksiyalarga bog'liq."
+       "q": "Mobil ilova qancha vaqtda tayyor bo'ladi?",
+       "a": "Oldindan umumiy muddat aytib bo'lmaydi: u ekranlar soniga, funksiyalarga, server qismiga va platformalarga bog'liq. Oddiy ilova va murakkab tizimning muddati keskin farq qiladi. Aniq muddat topshiriq va dizayn kelishilgandan keyin bosqichlar bo'yicha beriladi. Do'kon tekshiruvi uchun alohida zaxira vaqt ham qoldiring."
       },
       {
-       "q": "Bitta kod bilan iOS va Android bo'ladimi?",
-       "a": "Ha, Flutter yoki React Native bilan bitta kod bazasidan ikkala platforma uchun ilova chiqarish mumkin."
+       "q": "Mobil ilova qancha turadi?",
+       "a": "Ochiq narx yo'q, narx kelishuv asosida topshiriqqa qarab belgilanadi. Unga ekranlar, platformalar, server qismi, integratsiyalar, dizayn va qo'llab-quvvatlash ta'sir qiladi. Innosoft Systems'da maslahat bepul. Taqqoslash uchun: landing 4 mln so'mdan, korporativ sayt 8 mln so'mdan boshlanadi."
       },
       {
-       "q": "Ilovani do'konga joylash kerakmi?",
-       "a": "Ha, foydalanuvchilar yuklab olishi uchun App Store va Google Play'ga joylanadi; biz bu jarayonni bajarib beramiz."
+       "q": "Bitta ilova ikkala telefon uchun ishlaydimi?",
+       "a": "Cross-platform yondashuvda asosiy kod ikkala platforma uchun bitta, native yondashuvda esa alohida yoziladi. Ikkala holatda ham ilova App Store va Google Play'ga alohida yuklanadi va har do'konning tekshiruvidan o'tadi. Qaysi yo'l mosligini dasturchi funksiyalarga qarab tushuntirib berishi kerak."
       },
       {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
+       "q": "Ilova kodi va do'kon hisobi kimning nomida bo'ladi?",
+       "a": "Ular sizning nomingizda bo'lishi kerak: dasturchi hisobi, ilova kodi, dizayn fayllari va serverga kirish ma'lumotlari. Buni shartnomada yozing va topshirish paytida tekshiring. Shunda dasturchini almashtirsangiz, ilova va foydalanuvchilar bilan bog'liq hamma narsa sizda qoladi."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda mobil ilova bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar mobil ilova bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: mobil ilova ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. mobil ilova ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. mobil ilova dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Mobil ilovalar xizmati",
+       "href": "/uz/xizmatlar/mobile-ilovlar"
+      },
+      {
+       "label": "Veb-ilovalar",
+       "href": "/uz/xizmatlar/veb-ilovalar"
+      },
+      {
+       "label": "Startap uchun sayt",
+       "href": "/uz/xizmatlar/startap-saytlar"
+      },
+      {
+       "label": "Narxlar jadvali",
+       "href": "/uz/narxlar"
+      }
+     ]
     }
    ],
    "keywords": [
     "mobil ilova qanday yaratiladi",
-    "ilova yaratish",
-    "mobil dastur",
-    "android ilova",
-    "ios ilova"
+    "mobil ilova yaratish bosqichlari",
+    "App Store va Google Play'ga ilova chiqarish",
+    "mobil ilova buyurtma qilish",
+    "native va cross-platform farqi"
    ]
   },
   "ru": {
-   "title": "Как создать мобильное приложение: от идеи до App Store",
-   "excerpt": "Как создать мобильное приложение? Все этапы от идеи и дизайна до разработки, тестирования и публикации, цена и выбор платформы.",
-   "metaTitle": "Как создать мобильное приложение: от идеи до App Store",
-   "metaDescription": "Как создать мобильное приложение? Все этапы от идеи и дизайна до разработки, тестирования и публикации, цена и выбор платформы.",
+   "title": "Как создать мобильное приложение: от идеи до App Store и Google Play",
+   "excerpt": "Идея, техническое задание, дизайн, разработка, тесты и публикация в магазинах: как создаётся мобильное приложение, когда оно не нужно и от чего зависит цена.",
+   "metaTitle": "Как создать мобильное приложение: от идеи до релиза",
+   "metaDescription": "Этапы создания мобильного приложения: идея, ТЗ, дизайн, разработка, тесты, публикация в App Store и Google Play. И когда приложение не нужно.",
    "category": "Мобильные приложения",
-   "coverAlt": "как создать мобильное приложение — Как создать мобильное приложение: от идеи до App Store",
-   "lead": "Мобильное приложение — самый сильный инструмент постоянной связи с клиентом: оно на экране телефона, отправляет уведомления и делает вашу услугу доступной в одно касание. В этом руководстве мы пошагово объясним, как создать мобильное приложение — от идеи до публикации в App Store и Google Play.",
+   "coverAlt": "Обложка статьи: Как создать мобильное приложение: от идеи до App Store и Google Play",
+   "lead": "Многие предприниматели представляют приложение как «сайт для телефона», а потом удивляются срокам и цене. На деле это отдельный продукт: у него свои этапы, правила магазинов и работа после публикации. Ниже разобран весь путь от начала до конца и то, что на каждом этапе решает заказчик.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «мобильное приложение», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Мобильное приложение создают поэтапно: определяют идею и аудиторию, пишут техническое задание, рисуют дизайн, разрабатывают, тестируют, публикуют в App Store и Google Play, а затем обновляют и поддерживают. Результат каждого этапа служит основой для следующего, поэтому начинать разработку без задания и дизайна обычно обходится дороже. Сроки и стоимость зависят от числа экранов, сложности функций, от того, нужны ли серверная часть и панель управления, и от того, делается ли приложение для одной платформы или для двух. Публичной цены нет: проект оценивается по заданию и согласуется индивидуально в рамках [услуги по мобильным приложениям](/ru/uslugi/mobilnye-prilojenie). Но сначала ответьте на другой вопрос: нужно ли вам приложение вообще? Часть задач дешевле и быстрее решает Telegram-бот, адаптивный сайт или веб-приложение."
     },
     {
      "k": "h2",
-     "text": "Определение идеи и требований"
+     "text": "Нужно ли приложение или хватит другого решения?"
     },
     {
      "k": "p",
-     "text": "Каждое успешное приложение решает конкретную проблему. Сначала определите, для кого приложение и какую проблему как оно решает. Затем составьте список основных функций и расставьте приоритеты. Этот этап — фундамент для всех дальнейших решений: дизайна, бюджета и сроков."
+     "text": "Приложение — это отдельная программа, которую ставят на телефон. Пользователь скачивает её из магазина и держит на экране, поэтому приложение оправдано, когда клиент возвращается часто или когда действительно нужны возможности телефона: камера, геолокация, уведомления, работа без интернета. Тому, кто обращается редко, скачивать приложение может быть лень. Сравните варианты."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Адаптивный сайт",
+       "d": "Открывается в браузере, скачивать ничего не нужно; для знакомства, цен и заявки его обычно достаточно."
+      },
+      {
+       "t": "Telegram-бот",
+       "d": "Клиент уже пользуется Telegram; подходит для приёма заказов, напоминаний и простых запросов."
+      },
+      {
+       "t": "Веб-приложение",
+       "d": "Система, которая работает в браузере, но больше похожа на программу, чем на сайт: личный кабинет, отчёты, панель сотрудников."
+      },
+      {
+       "t": "Мобильное приложение",
+       "d": "Оправдано, когда нужны уведомления, камера, геолокация, офлайн-режим и ежедневное использование."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Во многих проектах логично начать с более лёгкого варианта. Например, [Telegram-бот для заказов и напоминаний](/ru/uslugi/telegram-boty) запускается сравнительно быстро и до создания приложения покажет, насколько ваши клиенты пользуются этим каналом."
+    },
+    {
+     "k": "h2",
+     "text": "Идея и аудитория: кто скачает приложение и зачем"
+    },
+    {
+     "k": "p",
+     "text": "Начинайте не с экранов, а с одной фразы: кто, какую проблему и в какой ситуации решает с помощью приложения. Например: «курьер видит заказ по дороге и отмечает статус» или «клиент записывается на услугу и видит свои бонусы». Если фраза расплывчатая, расплывчатым получится и задание. Затем письменно ответьте на вопросы ниже."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Кто пользователь?",
+       "d": "Клиент, сотрудник или партнёр: у них разные телефоны и привычки."
+      },
+      {
+       "t": "Какая платформа нужна?",
+       "d": "Android, iPhone или обе; узнайте у клиентов, каким телефоном пользуется ваша аудитория."
+      },
+      {
+       "t": "Почему человек будет возвращаться?",
+       "d": "Уведомления, бонусы, история заказов: без причины приложение быстро удаляют."
+      },
+      {
+       "t": "От чего можно отказаться в первой версии?",
+       "d": "Хватит двух-трёх самых нужных функций, остальное добавите после запуска."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Чтобы проверить идею до больших затрат, достаточно [посадочной страницы](/ru/uslugi/lending-sayty): на ней вы описываете, что умеет приложение, и собираете заявки или список ожидания. Лендинг стоит от 4 млн сум и делается за 1–2 недели. Если заявок нет, вы сэкономите бюджет, который ушёл бы на приложение."
+    },
+    {
+     "k": "h2",
+     "text": "Техническое задание: что получает разработчик"
+    },
+    {
+     "k": "p",
+     "text": "Техническое задание — это документ, в котором описано, что должно делать приложение. Составить его дешевле, чем разработать приложение, а исправлять ошибки уже в ходе разработки дорого. Хорошее задание помогает убедиться, что заказчик и разработчик представляют себе одно и то же, и позволяет оценить стоимость. Обычно в нём есть следующее."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Роли пользователей",
+       "d": "Клиент, сотрудник, администратор: кто что видит и что может делать."
+      },
+      {
+       "t": "Экраны и переходы между ними",
+       "d": "Путь от регистрации до заказа шаг за шагом."
+      },
+      {
+       "t": "Серверная часть и панель управления",
+       "d": "Откуда берутся цены, товары, новости и кто их меняет; без панели за каждой правкой придётся идти к разработчику."
+      },
+      {
+       "t": "Интеграции",
+       "d": "Оплата через Payme, Click или Uzum, карты, уведомления, обмен данными с 1С или CRM."
+      },
+      {
+       "t": "Что пока не делаем",
+       "d": "Записанный список потом уменьшает число споров."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Если написать задание самостоятельно не получается, разработчик или аналитик поможет составить его, задавая вопросы. В Innosoft Systems работа тоже начинается с согласования задания и списка экранов."
+    },
+    {
+     "k": "h2",
+     "text": "Дизайн: экраны до написания кода"
+    },
+    {
+     "k": "p",
+     "text": "Дизайн — это то, как приложение выглядит и как работает. Сначала рисуют схему экранов (какая кнопка куда ведёт), потом готовый внешний вид. На этом этапе обычно делают макет, который можно нажимать на телефоне: изменить его до разработки намного проще. Важно, чтобы кнопки были достаточно крупными для пальца, текст читался, а нужное находилось за одно-два нажатия. Стоит учесть и то, что пользователи iPhone и Android по-разному привыкли к некоторым действиям, например к возврату назад и меню."
+    },
+    {
+     "k": "h2",
+     "text": "Нативное или кросс-платформенное: простыми словами"
+    },
+    {
+     "k": "p",
+     "text": "Нативное приложение пишут отдельно под каждую платформу: одно под iPhone, другое под Android. Оно полностью использует возможности телефона, но работы заметно больше, и обновлять приходится в двух местах. При кросс-платформенном подходе основной код для двух телефонов общий, поэтому разработка и последующие обновления обычно обходятся экономнее."
+    },
+    {
+     "k": "p",
+     "text": "Для простых и средних по сложности приложений кросс-платформенного подхода чаще всего достаточно. Нативную разработку рассматривают, когда нужна тяжёлая графика, сложная работа с камерой или глубокая связь с устройством. Выбирать самому не обязательно, но стоит спросить разработчика, почему выбран именно этот путь и как он повлияет на дальнейшее развитие."
+    },
+    {
+     "k": "h2",
+     "text": "Тестирование: найти ошибки раньше пользователей"
+    },
+    {
+     "k": "p",
+     "text": "Тестирование идёт на протяжении всей разработки. Сначала разработчики проверяют функции, затем приложение пробуют на настоящих телефонах: старых и новых моделях, малых и больших экранах, при медленном интернете и при обрыве связи. В конце вы и несколько реальных пользователей сами проходите сценарии из задания. Перед широким запуском полезно дать приложение сотрудникам или доверенным клиентам: неожиданные проблемы обычно находят именно здесь."
+    },
+    {
+     "k": "h2",
+     "text": "Публикация в App Store и Google Play: чего ожидать"
+    },
+    {
+     "k": "p",
+     "text": "Прежде чем приложение появится в магазине, магазин его проверяет. Итог и сроки проверки заранее неизвестны: иногда приложение проходит с первого раза, иногда возвращается с замечаниями, вы исправляете и отправляете снова. Поэтому не привязывайте дату релиза жёстко к одному дню и оставьте запас по времени."
+    },
+    {
+     "k": "p",
+     "text": "Для публикации обычно нужны аккаунт разработчика, оформленный на компанию, описание приложения, скриншоты, иконка и политика конфиденциальности. Главное: аккаунт и код приложения должны принадлежать вам, иначе сменить разработчика будет трудно. Файлы дизайна тоже должны быть переданы вам."
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "При выходе в App Store и Google Play время чаще съедает не код, а модерация: требования к платежам, политике конфиденциальности и тестовым аккаунтам строгие. Поэтому мы закладываем публикацию отдельным этапом в срок проекта — клиент не остаётся с ложным ожиданием «выйдем завтра»."
+     "label": "Совет",
+     "text": "Проверьте, что в договоре прописана передача вам исходного кода приложения, файлов дизайна и аккаунтов в магазинах. Требования магазинов меняются, поэтому актуальные правила уточняйте у команды в момент публикации."
     },
     {
      "k": "h2",
-     "text": "Платформа: iOS, Android или обе?"
+     "text": "После релиза: обновления и поддержка"
     },
     {
      "k": "p",
-     "text": "Платформа выбирается по вашей аудитории. Кросс-платформенные технологии (Flutter, React Native) позволяют выпускать приложение для iOS и Android из одной кодовой базы — это экономит время и бюджет. Для сложных, высокопроизводительных приложений лучше нативная разработка. Правильный выбор определяет эффективность проекта."
+     "text": "Публикация — не конец, а начало второго этапа. Операционные системы телефонов обновляются, требования магазинов меняются, пользователи сообщают об ошибках и просят новое. Приложение без поддержки со временем может начать некорректно работать на некоторых телефонах."
+    },
+    {
+     "k": "p",
+     "text": "Договоритесь сразу: кто исправляет ошибки и в какие сроки, как согласуются обновления, сколько часов работы в месяц выделяется и в каком виде приходят отчёты. Статистика первых месяцев (установки, действия пользователей, ошибки) покажет, что стоит изменить."
     },
     {
      "k": "h2",
-     "text": "Дизайн и прототип (UX/UI)"
+     "text": "От чего зависят цена и срок"
     },
     {
      "k": "p",
-     "text": "Дизайн приложения должен быть удобным и простым — пользователь должен достигать цели за 2-3 шага. Сначала создаётся прототип (интерактивный макет), на котором логику приложения проверяют до написания кода. Это помогает найти ошибки на раннем этапе и избежать дорогих переделок."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Дизайн и прототип (UX/UI) — Как создать мобильное приложение: от идеи до App Store"
-    },
-    {
-     "k": "links",
-     "h": "Проверим идею цифрами",
-     "items": [
-      {
-       "label": "Рассчитать стоимость",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Разработка и бэкенд"
-    },
-    {
-     "k": "p",
-     "text": "Приложение состоит из двух частей: видимой пользователю (фронтенд) и сервера, хранящего данные и управляющего логикой (бэкенд). Бэкенд управляет пользователями, заказами, оплатами и уведомлениями. Хорошо построенный бэкенд позволяет масштабировать приложение и выдерживать тысячи пользователей."
-    },
-    {
-     "k": "h2",
-     "text": "Тестирование, публикация и обновления"
-    },
-    {
-     "k": "p",
-     "text": "Перед запуском приложение тестируется на разных устройствах — исправляются ошибки, проверяются скорость и безопасность. Затем оно готовится к публикации в App Store и Google Play по их правилам. После публикации приложение требует регулярных обновлений, новых функций и техподдержки."
-    },
-    {
-     "k": "h2",
-     "text": "Приложение или сайт — что нужно?"
-    },
-    {
-     "k": "p",
-     "text": "Если клиенты пользуются услугой часто (доставка, банкинг, программа лояльности), мобильное приложение приносит пользу. Если цель — презентация и разовая покупка, часто достаточно адаптивного сайта, и это дешевле. Innosoft Systems проанализирует вашу задачу и порекомендует самое эффективное решение."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Чтобы приложение окупилось, оно должно улучшать конкретный показатель бизнеса. На практике чаще всего работают:"
+     "text": "Цена мобильного приложения не публикуется в виде прайс-листа: два внешне похожих приложения могут отличаться по стоимости в несколько раз. На цену и срок влияет следующее."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Push-уведомления — самый дешёвый канал возврата",
-       "d": "В отличие от SMS, за каждое сообщение платить не надо"
+       "t": "Число экранов и функций",
+       "d": "Каждая функция требует дизайна, разработки и тестирования."
       },
       {
-       "t": "Растут повторные покупки",
-       "d": "Клиент с установленным приложением возвращается заметно чаще, чем с сайта"
+       "t": "Платформы",
+       "d": "Одна или обе, нативная или кросс-платформенная разработка."
       },
       {
-       "t": "Программа лояльности",
-       "d": "Баллы, кешбэк и персональные предложения естественно работают в приложении"
+       "t": "Серверная часть и панель управления",
+       "d": "Место, где хранятся данные и откуда ими управляют."
       },
       {
-       "t": "Скорость заказа",
-       "d": "С сохранённым адресом и картой покупка занимает 2-3 нажатия — меньше брошенных корзин"
+       "t": "Интеграции",
+       "d": "Подключение платёжных систем, карт, 1С или CRM."
       },
       {
-       "t": "Бренд в телефоне",
-       "d": "Иконка на экране видна каждый день — это бесплатная напоминающая реклама"
+       "t": "Сложность дизайна",
+       "d": "Индивидуальные анимации, несколько языков, нестандартные экраны."
+      },
+      {
+       "t": "Поддержка после релиза",
+       "d": "Объём обновлений и исправления ошибок."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Этапы создания приложения"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Определите идею, аудиторию и основные функции"
-      },
-      {
-       "t": "Выберите платформу (iOS, Android или кросс-платформа)"
-      },
-      {
-       "t": "Подготовьте прототип и UX/UI дизайн"
-      },
-      {
-       "t": "Разработайте фронтенд и бэкенд"
-      },
-      {
-       "t": "Протестируйте на разных устройствах"
-      },
-      {
-       "t": "Опубликуйте в App Store/Google Play и обновляйте"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
-    },
-    {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «мобильное приложение» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
-    },
-    {
-     "k": "h2",
-     "text": "Решения, проверенные практикой"
-    },
-    {
-     "k": "p",
-     "text": "Многолетняя практика в мобильных проектах привела нас к одному выводу: одна кодовая база на обе платформы экономит бюджет вдвое:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "React Native или Flutter — один код для iOS и Android, одна команда, один бюджет"
-      },
-      {
-       "t": "Push-уведомления",
-       "d": "Firebase Cloud Messaging — самый дешёвый канал возврата пользователей"
-      },
-      {
-       "t": "Crash-аналитика",
-       "d": "Crashlytics — видим, где падает приложение, раньше жалоб пользователей"
-      },
-      {
-       "t": "Публикация в App Store и Google Play",
-       "d": "Требования модерации (платежи, приватность) планируются как этап"
-      },
-      {
-       "t": "Backend",
-       "d": "Единый API с вашим сайтом — данные не ведутся в двух местах"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "В Innosoft Systems дизайн, разработка, SEO и маркетинг — одна команда. Для проекта «мобильное приложение» это имеет практическое значение: дизайнер с самого начала учитывает конверсию, разработчик — скорость, SEO-специалист — требования поиска. Потом не приходится тратить время и деньги на переделку. Этапы, сроки и цена открыто прописываются в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Бесплатный первичный анализ и построчная смета"
-      },
-      {
-       "t": "Решение на современных, документированных технологиях"
-      },
-      {
-       "t": "Payme, Click, CRM и другие нужные интеграции"
-      },
-      {
-       "t": "Сдача проекта с настроенными GA4 и Search Console"
-      },
-      {
-       "t": "Гарантия по договору и постоянная связь"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "разработка приложения"
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "В Innosoft Systems расчёт начинается с бесплатной консультации, а после изучения задания в течение дня вы получаете конкретное предложение. Точный срок называют после согласования задания и дизайна; если в работу добавляется новая функция, срок тоже меняется."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Сколько времени занимает разработка приложения?",
-       "a": "Простой MVP — 1–2 месяца, приложение средней сложности — 3–5 месяцев. Точный срок зависит от функций."
+       "q": "За какое время делают мобильное приложение?",
+       "a": "Общий срок заранее назвать нельзя: он зависит от числа экранов, функций, серверной части и платформ. У простого приложения и у сложной системы сроки сильно различаются. Точный срок по этапам называют после согласования задания и дизайна. Отдельно оставьте запас времени на проверку в магазинах."
       },
       {
-       "q": "Можно одним кодом сделать iOS и Android?",
-       "a": "Да, с Flutter или React Native из одной кодовой базы можно выпустить приложение для обеих платформ."
+       "q": "Сколько стоит мобильное приложение?",
+       "a": "Публичной цены нет, стоимость определяется индивидуально по заданию. На неё влияют экраны, платформы, серверная часть, интеграции, дизайн и поддержка. Консультация в Innosoft Systems бесплатная. Для сравнения: лендинг стоит от 4 млн сум, корпоративный сайт — от 8 млн сум."
       },
       {
-       "q": "Нужно публиковать приложение в магазине?",
-       "a": "Да, чтобы пользователи могли скачать, оно публикуется в App Store и Google Play; мы выполняем этот процесс."
+       "q": "Одно приложение будет работать и на iPhone, и на Android?",
+       "a": "При кросс-платформенном подходе основной код общий для обеих платформ, при нативном он пишется отдельно. В обоих случаях приложение загружается в App Store и Google Play по отдельности и проходит проверку каждого магазина. Какой путь подходит, разработчик должен объяснить исходя из ваших функций."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
-      },
-      {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "На кого оформляются код приложения и аккаунт в магазинах?",
+       "a": "На вас: аккаунт разработчика, код приложения, файлы дизайна и доступ к серверу должны принадлежать вам. Пропишите это в договоре и проверьте при сдаче. Тогда при смене разработчика всё, что связано с приложением и пользователями, останется у вас."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Вместо заключения"
-    },
-    {
-     "k": "p",
-     "text": "По нашему опыту, лучших результатов в «мобильное приложение» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «мобильное приложение» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «мобильное приложение» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
-    },
-    {
-     "k": "p",
-     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «мобильное приложение» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
-    },
-    {
-     "k": "p",
-     "text": "Запуск — не финиш, а стартовая линия. После «мобильное приложение» должно продолжаться обновление контента, ответы на вопросы клиентов и замер показателей. Заброшенный цифровой продукт устаревает за 6-12 месяцев; ухоженный — приводит с каждым годом больше клиентов. Разница именно в этой привычке."
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Услуга по мобильным приложениям",
+       "href": "/ru/uslugi/mobilnye-prilojenie"
+      },
+      {
+       "label": "Веб-приложения",
+       "href": "/ru/uslugi/veb-prilojeniya"
+      },
+      {
+       "label": "Сайты для стартапов",
+       "href": "/ru/uslugi/sayty-dlya-startapov"
+      },
+      {
+       "label": "Таблица цен",
+       "href": "/ru/tseny"
+      }
+     ]
     }
    ],
    "keywords": [
     "как создать мобильное приложение",
-    "разработка приложения",
-    "мобильное приложение",
-    "android приложение",
-    "ios приложение"
+    "этапы разработки мобильного приложения",
+    "опубликовать приложение в App Store и Google Play",
+    "заказать мобильное приложение",
+    "нативное или кросс-платформенное приложение"
    ]
   },
   "en": {
-   "title": "How to create a mobile app: from idea to the App Store",
-   "excerpt": "How to create a mobile app? All steps from idea and design to development, testing and publishing, pricing and platform choice.",
-   "metaTitle": "How to create a mobile app: from idea to the App Store",
-   "metaDescription": "How to create a mobile app? All steps from idea and design to development, testing and publishing, pricing and platform choice.",
+   "title": "How to create a mobile app: from idea to the App Store and Google Play",
+   "excerpt": "Idea, technical brief, design, development, testing and publishing: how a mobile app is created, when you do not need one and what the price depends on.",
+   "metaTitle": "How to create a mobile app: from idea to launch",
+   "metaDescription": "The stages of building a mobile app: idea, brief, design, development, testing, publishing on the App Store and Google Play, and when you do not need one.",
    "category": "Mobile apps",
-   "coverAlt": "how to create a mobile app — How to create a mobile app: from idea to the App Store",
-   "lead": "A mobile app is the most powerful tool for staying constantly connected with the customer: it sits on the phone screen, sends notifications and puts your service one tap away. In this guide we explain step by step how to create a mobile app — from idea to publishing on the App Store and Google Play.",
+   "coverAlt": "Article cover: How to create a mobile app: from idea to the App Store and Google Play",
+   "lead": "Many business owners picture an app as a website for the phone, and are then surprised by the timeline and the price. In fact it is a separate product, with its own stages, store rules and work after launch. Below is the whole path from start to finish, and what the client decides at each step.",
    "blocks": [
     {
      "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about a mobile app is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "A mobile app is created in stages: defining the idea and the audience, writing a technical brief, designing, developing, testing, publishing on the App Store and Google Play, and then updating and supporting it. Each stage builds on the previous one, so starting development before the brief and design are ready usually costs more later. Timeline and price depend on the number of screens, how complex the features are, whether you need a server side and an admin panel, and whether the app is built for one platform or two. There is no public price: the project is estimated from the brief and agreed individually (see our [mobile app development service](/en/services/mobile-apps)). But first ask whether you need an app at all. Some tasks are solved more cheaply and quickly by a Telegram bot, a mobile-friendly website or a web application."
     },
     {
      "k": "h2",
-     "text": "Defining the idea and requirements"
+     "text": "Do you need an app, or is another solution enough?"
     },
     {
      "k": "p",
-     "text": "Every successful app solves a specific problem. First define who the app is for and which problem it solves and how. Then list the core features and prioritize them. This stage is the foundation for all later decisions — design, budget and timeline."
+     "text": "An app is a separate piece of software installed on the phone. It pays off when customers come back often or when you really need the phone's own abilities: camera, location, notifications, working offline. A customer who contacts you rarely may not bother to download anything. Compare the options."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Mobile-friendly website",
+       "d": "Opens in the browser with nothing to download; usually enough for introductions, prices and enquiries."
+      },
+      {
+       "t": "Telegram bot",
+       "d": "Your customer is already on Telegram; suited to orders, reminders and simple requests."
+      },
+      {
+       "t": "Web application",
+       "d": "Runs in the browser but behaves more like software than a site: a client account, reports, a staff panel."
+      },
+      {
+       "t": "Mobile app",
+       "d": "Makes sense when you need notifications, the camera, location, offline mode and daily use."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "In many projects it is sensible to start with the lighter option. For example, a [Telegram bot](/en/services/telegram-bots) for orders and reminders launches comparatively quickly and shows, before you build an app, how much your customers use that channel."
+    },
+    {
+     "k": "h2",
+     "text": "Idea and audience: who will download the app, and why?"
+    },
+    {
+     "k": "p",
+     "text": "Start not with screens but with one sentence: who uses the app, in which situation and to solve which problem. For example, 'a courier sees the order on the road and marks its status' or 'a customer books a service and sees their bonuses'. If the sentence is vague, the brief will be vague too. Then answer these questions in writing."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Who is the user?",
+       "d": "A customer, an employee or a partner: their phones and habits differ."
+      },
+      {
+       "t": "Which platform do you need?",
+       "d": "Android, iPhone or both; ask customers which phone they use."
+      },
+      {
+       "t": "Why will people come back?",
+       "d": "Notifications, bonuses, order history: without a reason an app is quickly deleted."
+      },
+      {
+       "t": "What can the first version do without?",
+       "d": "Two or three essential features are enough; add the rest after launch."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "To test the idea before spending heavily, a [landing page](/en/services/landing-websites) is enough: you describe what the app will do and collect enquiries or a waiting list. A landing page costs from 4 million UZS and takes 1–2 weeks. If no enquiries come, you save the budget the app would have taken."
+    },
+    {
+     "k": "h2",
+     "text": "Technical brief: what the developer receives"
+    },
+    {
+     "k": "p",
+     "text": "A technical brief is a document that describes what the app must do. Writing it costs less than development, while fixing mistakes during development is expensive. A good brief makes sure the client and the developer picture the same thing and lets the developer estimate the price. It usually contains the following."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "User roles",
+       "d": "Customer, employee, administrator: who sees and does what."
+      },
+      {
+       "t": "Screens and the paths between them",
+       "d": "The route from registration to an order, step by step."
+      },
+      {
+       "t": "Server side and admin panel",
+       "d": "Where prices, products and news come from and who changes them; without a panel you go to the developer for every edit."
+      },
+      {
+       "t": "Integrations",
+       "d": "Payment through Payme, Click or Uzum, maps, notifications, data exchange with 1C or a CRM."
+      },
+      {
+       "t": "What we are not doing yet",
+       "d": "A written list reduces arguments later."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "If you cannot write the brief yourself, a developer or an analyst can help you build it through questions. At Innosoft Systems the work also begins with agreeing the brief and the list of screens."
+    },
+    {
+     "k": "h2",
+     "text": "Design: the screens before any code"
+    },
+    {
+     "k": "p",
+     "text": "Design is how the app looks and how it works. First a map of the screens is drawn (which button leads where), then the finished look. You usually get a prototype you can tap through on a phone, which is much easier to change than finished code. Buttons should be large enough for a finger, text readable, and the user should find what they need in a tap or two. Remember that iPhone and Android users are used to different ways of doing some things, such as going back or opening the menu."
+    },
+    {
+     "k": "h2",
+     "text": "Native or cross-platform: in plain words"
+    },
+    {
+     "k": "p",
+     "text": "A native app is written separately for each platform: one for iPhone, another for Android. It makes full use of the phone's abilities, but the work is doubled and updates happen in two places. With a cross-platform approach the main code is shared by both phones, so development and later updates are usually more economical."
+    },
+    {
+     "k": "p",
+     "text": "For simple and medium-complexity apps cross-platform is often enough. Native is considered for heavy graphics, advanced camera work or close integration with the device. You do not have to choose yourself, but ask the developer why this path was chosen and how it affects future development."
+    },
+    {
+     "k": "h2",
+     "text": "Testing: finding mistakes before your users do"
+    },
+    {
+     "k": "p",
+     "text": "Testing runs throughout development. First the developers check the features, then the app is tried on real phones: older and newer models, small and large screens, a slow or dropped connection. At the end you and a few real users go through the scenarios from the brief yourselves. Before a wide launch it also helps to give the app to staff or trusted customers: unexpected problems usually appear there."
+    },
+    {
+     "k": "h2",
+     "text": "Publishing on the App Store and Google Play: what to expect"
+    },
+    {
+     "k": "p",
+     "text": "Before an app appears in a store, the store reviews it. The outcome and the time are not known in advance: sometimes the app passes at the first attempt, sometimes it is returned with comments and you fix it and resubmit. So do not tie the launch date to one day, and leave a buffer."
+    },
+    {
+     "k": "p",
+     "text": "Publishing usually requires a developer account registered in the company's name, a description, screenshots, an icon and a privacy policy. Most important: the account and the app's code must belong to you, otherwise changing the developer becomes hard. The design files should be handed over to you as well."
     },
     {
      "k": "note",
-     "label": "From our practice",
-     "text": "When publishing to the App Store and Google Play, it's usually moderation, not code, that eats the time: requirements around payments, privacy policy and test accounts are strict. So we plan the release as a separate project stage — the client isn't left with the false expectation of 'launching tomorrow'."
+     "label": "Tip",
+     "text": "Check that the contract says the app's source code, the design files and the store accounts are handed over to you. Store requirements change, so ask the team for the current rules at the time of publishing."
     },
     {
      "k": "h2",
-     "text": "Platform: iOS, Android or both?"
+     "text": "After launch: updates and support"
     },
     {
      "k": "p",
-     "text": "The platform is chosen by your audience. Cross-platform technologies (Flutter, React Native) let you ship an app for iOS and Android from one codebase — saving time and budget. For complex, high-performance apps, native development is better. The right choice determines the project's efficiency."
+     "text": "Publishing is not the end but the start of the second stage. Phone systems are updated, store requirements change, and users report bugs and ask for new things. Over time, an app without support may start to misbehave on some phones."
+    },
+    {
+     "k": "p",
+     "text": "Agree from the start who fixes bugs and how quickly, how updates are approved, how many working hours a month are set aside and what the reports look like. Statistics from the first months (installs, user actions, errors) show what is worth changing."
     },
     {
      "k": "h2",
-     "text": "Design and prototype (UX/UI)"
+     "text": "What the price and timeline depend on"
     },
     {
      "k": "p",
-     "text": "The app design must be convenient and simple — the user should reach their goal in 2-3 steps. First a prototype (interactive mockup) is created, on which the app's logic is tested before writing code. This helps catch errors early and avoid costly later changes."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/1440727/pexels-photo-1440727.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Design and prototype (UX/UI) — How to create a mobile app: from idea to the App Store"
-    },
-    {
-     "k": "links",
-     "h": "Let's validate the idea with numbers",
-     "items": [
-      {
-       "label": "Get a quote",
-       "href": "/en/contact"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Development and backend"
-    },
-    {
-     "k": "p",
-     "text": "An app has two parts: the user-facing side (frontend) and the server that stores data and manages logic (backend). The backend handles users, orders, payments and notifications. A well-built backend lets you scale the app and support thousands of users."
-    },
-    {
-     "k": "h2",
-     "text": "Testing, publishing and updates"
-    },
-    {
-     "k": "p",
-     "text": "Before launch, the app is tested on various devices — bugs are fixed, speed and security checked. Then it's prepared for App Store and Google Play publishing under their rules. After publishing, the app needs regular updates, new features and technical support."
-    },
-    {
-     "k": "h2",
-     "text": "An app or a website — which do you need?"
-    },
-    {
-     "k": "p",
-     "text": "If customers use your service often (delivery, banking, loyalty), a mobile app pays off. If the goal is presentation and a one-time purchase, a responsive website is often enough and cheaper. Innosoft Systems analyzes your task and recommends the most effective solution."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "For an app to pay off, it must improve a specific business metric. In practice, these work most often:"
+     "text": "The price of a mobile app is not published as a price list: two apps that look alike can differ in cost several times over. The following affect price and timeline."
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Push notifications — the cheapest re-engagement channel",
-       "d": "Unlike SMS, each message costs nothing"
+       "t": "Number of screens and features",
+       "d": "Each feature takes design, development and testing."
       },
       {
-       "t": "Repeat purchases grow",
-       "d": "A customer with your app installed returns noticeably more often than from the web"
+       "t": "Platforms",
+       "d": "One or both, native or cross-platform."
       },
       {
-       "t": "Loyalty programs",
-       "d": "Points, cashback and personal offers work naturally in an app"
+       "t": "Server side and admin panel",
+       "d": "Where data is stored and managed."
       },
       {
-       "t": "Order speed",
-       "d": "With a saved address and card, a purchase takes 2-3 taps — fewer abandoned carts"
+       "t": "Integrations",
+       "d": "Payment systems, maps, 1C or a CRM."
       },
       {
-       "t": "Your brand on the phone",
-       "d": "The icon is visible every day — free reminder advertising"
+       "t": "Design complexity",
+       "d": "Custom animations, several languages, non-standard screens."
+      },
+      {
+       "t": "Support after launch",
+       "d": "The volume of updates and bug fixes."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Mobile app creation steps"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Define the idea, audience and core features"
-      },
-      {
-       "t": "Choose the platform (iOS, Android or cross-platform)"
-      },
-      {
-       "t": "Prepare the prototype and UX/UI design"
-      },
-      {
-       "t": "Develop the frontend and backend"
-      },
-      {
-       "t": "Test on various devices"
-      },
-      {
-       "t": "Publish to the App Store/Google Play and keep updating"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
      "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for a mobile app asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "Years of mobile practice led us to one conclusion: a single codebase for both platforms cuts the budget in half:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "React Native or Flutter — one codebase for iOS and Android, one team, one budget"
-      },
-      {
-       "t": "Push notifications",
-       "d": "Firebase Cloud Messaging — the cheapest user re-engagement channel"
-      },
-      {
-       "t": "Crash analytics",
-       "d": "Crashlytics — we see where the app crashes before users complain"
-      },
-      {
-       "t": "App Store + Google Play release",
-       "d": "Moderation requirements (payments, privacy) planned as a stage"
-      },
-      {
-       "t": "Backend",
-       "d": "A single API shared with your website — data isn't maintained in two places"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "At Innosoft Systems, design, development, SEO and marketing are one team. For a a mobile app project this matters in practice: the designer accounts for conversion from the start, the developer for speed, the SEO specialist for search requirements — so no time or money is later spent on rework. Stages, timeline and price are spelled out openly in the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A free initial analysis and a line-by-line estimate"
-      },
-      {
-       "t": "A solution built on modern, well-documented technology"
-      },
-      {
-       "t": "Payme, Click, CRM and other needed integrations"
-      },
-      {
-       "t": "Delivery with GA4 and Search Console configured"
-      },
-      {
-       "t": "A contract guarantee and constant communication"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "app development"
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
+     "text": "At Innosoft Systems the estimate starts with a free consultation, and once we have seen the brief you get a concrete quote within one day. The exact timeline is given after the brief and design are agreed; if a feature is added, the timeline changes too."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "How long does app development take?",
-       "a": "A simple MVP takes 1–2 months, a medium-complexity app 3–5 months. The exact time depends on features."
+       "q": "How long does it take to build a mobile app?",
+       "a": "A general timeline cannot be named in advance: it depends on the number of screens, features, the server side and the platforms. A simple app and a complex system differ sharply. An exact timeline by stage is given once the brief and design are agreed. Leave a separate buffer for store review."
       },
       {
-       "q": "Can one codebase do both iOS and Android?",
-       "a": "Yes, with Flutter or React Native you can ship an app for both platforms from one codebase."
+       "q": "How much does a mobile app cost?",
+       "a": "There is no public price; the cost is set individually from the brief and depends on screens, platforms, the server side, integrations, design and support. The consultation at Innosoft Systems is free. For comparison: a landing page starts at 4 million UZS and a corporate website at 8 million UZS."
       },
       {
-       "q": "Do I need to publish the app to a store?",
-       "a": "Yes, so users can download it, it's published to the App Store and Google Play; we handle this process."
+       "q": "Will one app work on both kinds of phone?",
+       "a": "With a cross-platform approach the main code is shared by both platforms, while a native app is written separately for each. In both cases the app is uploaded to the App Store and Google Play separately and passes each store's review. The developer should explain which path suits your features."
       },
       {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
+       "q": "Who owns the app's code and the store account?",
+       "a": "You should: the developer account, the app's code, the design files and the server access must belong to you. Put this in the contract and check it at handover. Then, if you change developer, everything connected to the app and its users stays with you."
       }
      ]
     },
     {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with a mobile app go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for a mobile app — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Mobile app development service",
+       "href": "/en/services/mobile-apps"
+      },
+      {
+       "label": "Web applications",
+       "href": "/en/services/web-applications"
+      },
+      {
+       "label": "Websites for startups",
+       "href": "/en/services/startup-websites"
+      },
+      {
+       "label": "Price list",
+       "href": "/en/pricing"
+      }
+     ]
     }
    ],
    "keywords": [
     "how to create a mobile app",
-    "app development",
-    "mobile application",
-    "android app",
-    "ios app"
+    "mobile app development stages",
+    "publish an app on App Store and Google Play",
+    "order a mobile app in Uzbekistan",
+    "native vs cross-platform app"
    ]
   }
  }

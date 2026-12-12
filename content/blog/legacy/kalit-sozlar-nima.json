@@ -6,7 +6,8 @@
   "en": "what-are-keywords"
  },
  "date": "2026-07-01",
- "readingMinutes": 5,
+ "updated": "2026-12-12",
+ "readingMinutes": 8,
  "cover": "https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1200",
  "topic": "seo-marketing",
  "services": [
@@ -16,771 +17,684 @@
  ],
  "content": {
   "uz": {
-   "title": "Kalit so'zlar nima va ularni qanday to'plash kerak? SEO asoslari",
-   "excerpt": "Kalit so'zlar nima, ular qanday turlarga bo'linadi va O'zbekiston bozori uchun kalit so'zlarni to'plashning amaliy usullari — 3 til va 2 alifbo xususiyatlari bilan.",
-   "metaTitle": "Kalit so'zlar nima va ularni qanday to'plash kerak?",
-   "metaDescription": "Kalit so'zlar nima, ular qanday turlarga bo'linadi va O'zbekiston bozori uchun kalit so'zlarni to'plashning amaliy usullari — 3 til va 2 alifbo xususiyatlari…",
+   "title": "Kalit so'zlar nima va ularni qanday yig'ish kerak?",
+   "excerpt": "Kalit so'zlar nima, ular qanday turlarga bo'linadi, qayerdan yig'iladi va sahifalarga qanday taqsimlanadi. Toshkent kompaniyalari uchun amaliy qo'llanma.",
+   "metaTitle": "Kalit so'zlar nima va ularni qanday yig'ish kerak",
+   "metaDescription": "Kalit so'zlar turlari, ularni qayerdan yig'ish, sahifalarga taqsimlash va tipik xatolar: Google va Yandexda ko'rinmoqchi bo'lgan kompaniya uchun qo'llanma.",
    "category": "SEO va marketing",
-   "coverAlt": "kalit so'zlar — Kalit so'zlar nima va ularni qanday to'plash kerak? SEO asoslari",
-   "lead": "Kalit so'zlar — foydalanuvchilar Google va Yandex'ga yozadigan so'rovlar. Saytingiz aynan shu so'rovlar bo'yicha topilishi uchun ular kontentda to'g'ri ishlatilishi kerak. Bu SEO'ning poydevori: noto'g'ri kalit so'zlar bilan eng chiroyli sayt ham bo'sh zalga qo'yilgan do'konga o'xshaydi. Ushbu maqolada kalit so'zlar qanday turlarga bo'linishini, ularni qayerdan topishni va O'zbekistonning uch tilli bozorida qanday ishlashni amaliy misollar bilan ko'rsatamiz.",
+   "coverAlt": "Maqola muqovasi: Kalit so'zlar nima va ularni qanday yig'ish kerak",
+   "lead": "Mebel ustaxonasi saytida «oshxona mebeli» deb yozilgan, mijoz esa «oshxona mebeli narxi Toshkent» deb qidiradi. Sahifa va so'rov bir-biriga mos kelmasa, buyurtma raqobatchiga ketadi. Kalit so'zlar ro'yxati shu bo'shliqni ko'rsatadi: odamlar nima deb yozadi va sizning sahifalaringiz nima deydi.",
    "blocks": [
     {
      "k": "p",
-     "text": "Tajribamizda SEO bo'yicha kelgan mijozlarning eng katta muammosi texnologiya emas — noto'g'ri qo'yilgan masala: 'raqobatchida bor, bizda ham bo'lsin' bilan boshlangan loyiha ko'pincha o'lik yukka aylanadi. Shu maqolada masalani qanday to'g'ri qo'yish, nimaga pul to'lash kerak va nimaga shart emasligini ochiq yozamiz."
+     "text": "Kalit so'zlar — odamlar Google yoki Yandexda yozadigan so'z va iboralar, masalan, «oshxona mebeli narxi» yoki «plastik oyna o'rnatish Toshkent». Saytingiz qaysi so'rovlarda ko'rinishi ko'p jihatdan shularga bog'liq. Ularni yig'ish uchun avval mijozlaringiz xizmatingizni qanday atashini yozib oling, so'ng qidiruv takliflari, Google Search Console so'rovlari, raqobatchilar sahifalari va Yandex Wordstat orqali tekshiring. Keyin iboralarni maqsadiga qarab guruhlang va har bir sahifaga bitta asosiy ibora biriktiring. Ro'yxatning o'zi birinchi o'rinni kafolatlamaydi: natija sayt sifatiga, raqobatga va vaqtga bog'liq. Ishni mutaxassisga topshirmoqchi bo'lsangiz, [SEO xizmatlari](/uz/xizmatlar/seo-xizmatlar) individual narxda, oylik asosda hisoblanadi. Narx sahifalar soniga, sohadagi raqobatga va kerakli ishlar hajmiga bog'liq."
     },
     {
      "k": "h2",
-     "text": "Kalit so'zlarning turlari: tijoriy va axborotli"
+     "text": "So'rov, kalit so'z, ibora: farqi bormi?"
     },
     {
      "k": "p",
-     "text": "Tijoriy (tranzaksion) so'rovlar — sotib olishga tayyor mijoz yozadi: \"sayt yaratish narxi\", \"internet do'kon ochish xizmati\". Bunday so'zlar xizmat sahifalarida ishlatiladi va to'g'ridan-to'g'ri buyurtma olib keladi. Axborotli so'rovlar — o'rganayotgan foydalanuvchi yozadi: \"seo nima\", \"sayt qanday ochiladi\". Ular blog maqolalari uchun ideal: darhol mijoz bermaydi, lekin trafik, ishonch va brend tanilishini yaratadi. Kuchli SEO strategiya ikkalasini ham qamrab oladi."
+     "text": "So'rov — odam qidiruv satriga yozgan aniq matn. Kalit so'z — siz sahifa bilan bog'lashni xohlagan so'z yoki ibora. Amalda ikkalasi bir narsa: so'rovni odam yozadi, kalit so'zni siz tanlaysiz. Tanlovingiz mijoz so'ziga mos kelsa, sahifa kerakli odamga ko'rinadi. Tadbirkorlar ko'pincha ichki atama bilan yozadi, masalan, «kompleks mebel ishlab chiqarish», mijoz esa «oshxona mebeli buyurtma» deydi. Qidiruv tizimi ma'noni tushunishga harakat qiladi, lekin sahifada mijoz so'zi bo'lmasa, o'rtada bo'shliq qoladi. Shuning uchun ro'yxat stol yonida o'ylab topilmaydi, mijozning nutqidan olinadi. Ko'p so'rovlar bir so'zdan emas, ikki-to'rt so'zdan iborat, aniq iboralar esa ko'pincha sotib olishga tayyor odamni olib keladi."
+    },
+    {
+     "k": "h2",
+     "text": "Odam nima uchun yozadi: to'rt xil so'rov"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Axborot: «oshxona mebeli qanday tanlanadi»",
+       "d": "Odam hali sotib olmayapti, o'rganyapti. Unga maqola yoki yo'riqnoma javob beradi."
+      },
+      {
+       "t": "Tijorat: «oshxona mebeli narxi»",
+       "d": "Odam variantlarni solishtiryapti. Unga narx, ish namunalari va muddat yozilgan sahifa kerak."
+      },
+      {
+       "t": "Mahalliy: «oshxona mebeli Chilonzor»",
+       "d": "Odam yaqin joydan qidiryapti. Manzil, xarita va ish vaqti muhim; Google Maps, Yandex Xaritalar va 2GISdagi yozuvingiz ham shu yerda ishlaydi."
+      },
+      {
+       "t": "Brend: ustaxona nomi va «narxlar»",
+       "d": "Odam sizni allaqachon biladi. Unga telefon, manzil va narxlar tez topilishi kerak."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Bu to'rt turni bitta sahifaga sig'dirib bo'lmaydi. Axborot so'roviga maqola, tijorat so'roviga xizmat yoki katalog sahifasi to'g'ri keladi. Agar saytingizda xizmatlar, narxlar va aloqa alohida sahifalarda turmasa, ish tuzilmadan boshlanadi: [korporativ sayt bo'limlari](/uz/xizmatlar/korporativ-saytlar) aynan shu to'rt turga javob beradigan qilib tuziladi."
+    },
+    {
+     "k": "h2",
+     "text": "Ro'yxatni qayerdan yig'ish mumkin"
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Mijozlarning o'z so'zlari",
+       "d": "Qo'ng'iroqlar, Telegram va Instagramdagi yozishmalar, menejer daftari: mijoz nima deb so'rasa, aynan shuni yozib boring."
+      },
+      {
+       "t": "Qidiruv takliflari",
+       "d": "Google yoki Yandex satriga ibora boshini yozing va tizim taklif qilgan davomlarni hamda sahifa pastidagi o'xshash so'rovlarni ko'chirib oling."
+      },
+      {
+       "t": "Raqobatchilar sahifalari",
+       "d": "Sizning iboralaringiz bo'yicha chiqqan uch-beshta saytning menyusi va sarlavhalariga qarang. Maqsad ko'chirish emas, nimani o'tkazib yuborganingizni ko'rish."
+      },
+      {
+       "t": "Google Search Console",
+       "d": "Samaradorlik hisoboti saytingiz allaqachon ko'rinayotgan so'rovlarni ko'rsatadi. Ko'rsatuvlari ko'p, lekin bosishlari kam iboralar yaxshi nomzod."
+      },
+      {
+       "t": "Xarita va 2GIS rubrikalari",
+       "d": "Google Maps, Yandex Xaritalar va 2GISda faoliyatingiz qanday nomlangan bo'lsa, mahalliy so'rovlar uchun shu yaxshi boshlang'ich nuqta."
+      },
+      {
+       "t": "Yandex Wordstat va Google Keyword Planner",
+       "d": "Ibora qancha so'ralishini va yana qanday variantlari borligini ko'rsatadi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Wordstat va Keyword Planner raqamlarini aniq hisob sifatida emas, solishtirish vositasi sifatida oling: ular taxminiy, kam so'raladigan iboralar ko'pincha ko'rinmaydi. Wordstatda odatda hududni tanlash mumkin, uni Toshkent yoki O'zbekistonga sozlang. Boshlash uchun yuzlab emas, o'nlab ibora yetarli: avval asosiy xizmatlaringizni qamrab oling, keyin kengaytiring."
+    },
+    {
+     "k": "h2",
+     "text": "Iboralarni sahifalarga qanday taqsimlash"
+    },
+    {
+     "k": "p",
+     "text": "Yig'ilgan ro'yxatni uch qadamda tartiblang. Birinchidan, har bir iboraning turini belgilang: axborot, tijorat, mahalliy yoki brend. Ikkinchidan, maqsadi bir xil yaqin iboralarni bir guruhga qo'shing: «oshxona mebeli narxi» va «oshxona mebeli qancha turadi» bitta sahifaga javob beradi. Uchinchidan, har guruhdan bitta asosiy iborani tanlab, bitta sahifaga biriktiring. Shubha tug'ilsa, ikkala iborani qidiruvga yozing: bir xil turdagi sahifalar chiqsa, odatda ikkalasi bitta sahifaga tegishli. Mebel ustaxonasi misolida taqsimot shunday ko'rinishi mumkin."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Bosh sahifa",
+       "d": "asosiy ibora «oshxona mebeli buyurtma», ustaxona nomi ham shu yerda."
+      },
+      {
+       "t": "Narxlar sahifasi",
+       "d": "asosiy ibora «oshxona mebeli narxi»; narxga ta'sir qiluvchi omillar, ish namunalari va hisob-kitob so'rovi."
+      },
+      {
+       "t": "Aloqa sahifasi",
+       "d": "manzil, xarita va ish vaqti, shuningdek «oshxona mebeli Chilonzor» kabi mahalliy so'rovlar uchun."
+      },
+      {
+       "t": "Blog maqolasi",
+       "d": "asosiy ibora «oshxona mebeli qanday tanlanadi»; oxirida xizmat sahifasiga havola."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Amaliyotdan",
-     "text": "Tadbirkorlarga doim aytamiz: SEO'da eng xavfli va'da — 'bir oyda TOP-1'. Qidiruv pozitsiyalari 3-6 oyda jamg'ariladi, lekin buning evaziga to'xtaganda ham ishlashda davom etadi — reklamadan farqli o'laroq, o'chirgan kuningiz trafik nolga tushmaydi. Bu kanalning asl qiymati ana shunda."
+     "label": "Til",
+     "text": "Mijozlaringiz ruscha ham qidirsa, rus tilidagi sahifa uchun alohida ro'yxat tuzing. So'zma-so'z tarjima odamlar haqiqatda yozadigan iboraga mos tushmasligi mumkin, shuning uchun har bir iborani o'sha tildagi qidiruv takliflari bilan tekshiring."
     },
     {
      "k": "h2",
-     "text": "O'zbekiston bozori: 3 til, 2 alifbo"
+     "text": "Kalit so'zlar bilan qilinadigan tipik xatolar"
     },
     {
-     "k": "p",
-     "text": "O'zbekistonda foydalanuvchilar bir xil xizmatni uch xil ko'rinishda qidiradi: o'zbek lotin (\"sayt yaratish\"), o'zbek kirill (\"сайт яратиш\") va rus tilida (\"создание сайтов\"). Buning ustiga, ko'pchilik qisqa va xatoli yozadi: \"sayt ochish arzon\", \"саит очиш\". Faqat bitta segmentga yo'naltirilgan sayt auditoriyaning katta qismini yo'qotadi. Shuning uchun professional semantik yadro har uchala segmentni va keng tarqalgan yozilish variantlarini qamrab olishi shart."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "O'zbekiston bozori: 3 til, 2 alifbo — Kalit so'zlar nima va ularni qanday to'plash kerak? SEO asoslari"
+     "k": "list",
+     "items": [
+      {
+       "t": "Iborani matnga to'ldirib tashlash",
+       "d": "Bir xil ibora har jumlada takrorlansa, matn o'qishga og'ir bo'ladi va mijozni qaytaradi. Matnni odamga yozing, ibora tabiiy joylashsin."
+      },
+      {
+       "t": "Hamma narsa uchun bitta sahifa",
+       "d": "Barcha xizmat va iboralarni bosh sahifaga to'plasangiz, har bir so'rovga yuzaki javob chiqadi."
+      },
+      {
+       "t": "Bitta ibora uchun ikkita sahifa",
+       "d": "Sahifalar bir-biri bilan raqobatlashadi va qaysi biri ko'rsatilishi noaniq bo'lib qoladi. Ularni birlashtiring yoki har biriga o'z iborasini bering."
+      },
+      {
+       "t": "Faqat eng keng iboralarni olish",
+       "d": "Raqobati yuqori keng iboralar bilan o'rin olish qiyin; aniqroq va uzunroq iboralar ko'pincha tayyor xaridorga yaqin."
+      },
+      {
+       "t": "Mijoz tilini hisobga olmaslik",
+       "d": "Ichki atama yoki murakkab so'z bilan yozasiz, mijoz esa oddiy so'z bilan qidiradi."
+      }
+     ]
     },
     {
      "k": "h2",
-     "text": "Kalit so'zlarni to'plash usullari"
+     "text": "Tanlangan ibora sahifada qayerda turishi kerak"
     },
     {
      "k": "p",
-     "text": "Boshlash uchun bepul vositalar yetarli: Google'ning qidiruv taklifi (autocomplete), \"Odamlar yana so'raydi\" bloki, Google Keyword Planner va Yandex Wordstat. Raqobatchilarning sahifalarini o'rganish ham samarali: ular title va sarlavhalarida qaysi so'zlarni ishlatayotganini ko'ring. Yig'ilgan so'zlarni guruhlash muhim: har bir sahifa bitta so'rovlar guruhiga javob berishi kerak — bitta sahifada hammani qamrab olishga urinish hech qaysi so'rovda yutuqqa olib kelmaydi."
+     "text": "Asosiy ibora odatda sahifaning title'ida (qidiruv natijasida ko'rinadigan sarlavha), H1'da (sahifaning bosh sarlavhasi), birinchi paragrafda va manzilda (URL) uchrasa, yaxshi. Qo'shimcha iboralar kichik sarlavhalarda, rasm tavsiflarida va ichki havola matnlarida tabiiy chiqadi. Title'ni o'qigan odam bosadimi-yo'qmi, shu yerda hal bo'ladi, shuning uchun u iboradan tashqari odamga mazmun ham aytsin. Qidiruv tizimi ko'rsatadigan sarlavhani o'zi o'zgartirishi mumkinligini ham eslang. Iborani hech qayerga majburan qo'shmang: o'qishda tabiiy tuyulmasa, uni olib tashlagan ma'qul."
+    },
+    {
+     "k": "h2",
+     "text": "Ro'yxat ishlayotganini qanday tekshirish"
+    },
+    {
+     "k": "p",
+     "text": "Sahifalar chiqqach, Google Search Console va Yandex Webmasterda qaysi so'rovlar bo'yicha ko'rinayotganingizni va nechta bosish bo'layotganini kuzating. Ko'rsatuvlar bor-u bosishlar kam bo'lsa, odatda title va tavsifni o'zgartirish kerak. Ko'rsatuvlarning o'zi bo'lmasa, ibora sahifada yetarli ochilmagan yoki sahifa hali indekslanmagan bo'lishi mumkin. Tashrif va murojaatlarni Google Analytics yoki Yandex Metrikada ham ko'ring. Natija birdaniga chiqmaydi va uni va'da qilib bo'lmaydi: u qidiruv tizimiga, raqobatga va saytning holatiga bog'liq. Ro'yxatni vaqti-vaqti bilan, masalan, har ikki-uch oyda yangilang: yangi so'rovlar paydo bo'ladi, eskilari o'zgaradi."
+    },
+    {
+     "k": "p",
+     "text": "Bu ishga vaqtingiz bo'lmasa, Innosoft Systems jamoasi so'rovlarni yig'adi, sahifalarga taqsimlaydi va natijani kuzatadi. Sayt turlarining boshlang'ich narxlari [narxlar jadvalida](/uz/narxlar) berilgan, SEO esa individual hisoblanadi."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Nechta kalit so'z kerak?",
+       "a": "Aniq son yo'q, u sahifalar soniga bog'liq. Kichik kompaniya uchun odatda har bir muhim sahifaga bitta asosiy va bir necha yaqin ibora yetadi, ya'ni jami o'nlab ibora. Sahifalarga bo'linmagan yuzlab iborali ro'yxat foyda bermaydi. Asosiy xizmatlaringizdan boshlang, keyin kengaytiring."
+      },
+      {
+       "q": "Wordstat va Keyword Planner raqamlariga ishonsa bo'ladimi?",
+       "a": "Ularni aniq hisob emas, taxminiy ko'rsatkich deb oling. Kam so'raladigan iboralar ko'pincha ko'rinmaydi, lekin ular ham mijoz keltirishi mumkin. Ikki iboradan qaysi biri ko'proq so'ralishini solishtirish uchun raqamlar yaxshi, buyurtmalar sonini oldindan aytish uchun yaramaydi."
+      },
+      {
+       "q": "Bir sahifaga bir nechta ibora qo'ysa bo'ladimi?",
+       "a": "Ma'nosi yaqin iboralarni qo'yish mumkin: ular bir xil maqsadga javob beradi va matnda tabiiy uchraydi. Maqsadi boshqa iboralarni, masalan, narx va maqola iboralarini, alohida sahifalarga bo'ling. Asosiy ibora bitta bo'lsin, qolganlari uni to'ldirsin."
+      },
+      {
+       "q": "O'zbekcha va ruscha iboralarni alohida yig'ish kerakmi?",
+       "a": "Ko'pincha ha. Odamlar ikki tilda ham qidiradi, o'zbekchani esa ba'zan lotin, ba'zan kirill yozuvida yozadi. Tarjima iborani odamlar yozadigan shaklda bermasligi mumkin, shuning uchun har til uchun alohida ro'yxat tuzing va qidiruv takliflari bilan tekshiring."
+      },
+      {
+       "q": "Buni o'zim qila olamanmi yoki SEO mutaxassisi kerakmi?",
+       "a": "Asosiy ro'yxatni o'zingiz yig'ishingiz mumkin: mijoz so'zlari, qidiruv takliflari va Search Console yetarli boshlang'ich. Mutaxassis katta ro'yxat, raqobat tahlili va sahifalar tuzilmasi kerak bo'lganda foydali. Innosoft Systems'da maslahat bepul, SEO esa individual narxda hisoblanadi."
+      }
+     ]
     },
     {
      "k": "links",
-     "h": "Loyihangizni bugun boshlaymizmi?",
+     "h": "Foydali sahifalar",
      "items": [
       {
-       "label": "Bepul konsultatsiya olish",
+       "label": "SEO xizmatlari",
+       "href": "/uz/xizmatlar/seo-xizmatlar"
+      },
+      {
+       "label": "Korporativ saytlar",
+       "href": "/uz/xizmatlar/korporativ-saytlar"
+      },
+      {
+       "label": "Narxlar",
+       "href": "/uz/narxlar"
+      },
+      {
+       "label": "Bepul maslahat olish",
        "href": "/uz/aloqa"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Kalit so'zlarni sahifalarga taqsimlash"
-    },
-    {
-     "k": "p",
-     "text": "Oddiy model: bosh sahifa — umumiy brend so'zlar (\"IT kompaniya\", \"veb studiya Toshkent\"); xizmat sahifalari — tijoriy so'zlar (\"landing sayt yaratish narxi\"); blog — axborotli so'zlar (\"seo nima\"). So'zlarni matnga tabiiy joylashtiring: Google allaqachon sinonimlar va mavzuni tushunadi, sun'iy takrorlash (keyword stuffing) esa jarimaga olib keladi. Sarlavha (H1), title, description va birinchi abzatsda asosiy so'rov bo'lishi eng muhimi."
-    },
-    {
-     "k": "h2",
-     "text": "Investitsiya nimaga qaytadi"
-    },
-    {
-     "k": "p",
-     "text": "SEO'ning biznes-mantig'i oddiy: reklama — ijaraga olingan trafik, organika — o'z mulkingiz. Amaliy foyda quyidagicha:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Lead narxi vaqt o'tishi bilan pasayadi",
-       "d": "Pozitsiya mustahkamlangach, har yangi mijoz reklama to'lovisiz keladi"
-      },
-      {
-       "t": "Trafik jamg'ariladi",
-       "d": "To'g'ri yozilgan maqola yillar davomida mijoz olib keladi"
-      },
-      {
-       "t": "Sotuvga tayyor auditoriya",
-       "d": "Qidiruvdan kelgan odam allaqachon ehtiyojini biladi — konversiya sovuq reklamadan yuqori"
-      },
-      {
-       "t": "Ishonch",
-       "d": "Google'ning birinchi sahifasida turish o'zi brend uchun ishonch signali"
-      },
-      {
-       "t": "Reklamaga qaramlik kamayadi",
-       "d": "Byudjet qisqarganda ham sotuv kanali ishlashda davom etadi"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Semantik yadro tuzish: 5 qadam"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Xizmatlaringiz ro'yxatini yozing va har biriga asosiy so'rovni aniqlang"
-      },
-      {
-       "t": "Google autocomplete va Keyword Planner'dan qo'shimcha variantlarni yig'ing"
-      },
-      {
-       "t": "Uch til segmentini qamrab oling",
-       "d": "Lotin, kirill, rus"
-      },
-      {
-       "t": "So'zlarni sahifalar bo'yicha guruhlang",
-       "d": "Bosh sahifa, xizmatlar, blog"
-      },
-      {
-       "t": "Natijani o'lchang",
-       "d": "Google Search Console'da pozitsiya va bosishlarni kuzating"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Narx va muddatga nima ta'sir qiladi?"
-    },
-    {
-     "k": "p",
-     "text": "Narxlarni taqqoslashda eng arzonini emas, eng aniq hisob-kitob berganini tanlang. SEO bo'yicha jiddiy pudratchi narx aytishdan oldin so'raydi: maqsad nima, auditoriya kim, qanday integratsiyalar kerak, muddat qancha. Savolsiz aytilgan raqam — taxmin, va amaliyotda u ish davomida o'sib boradi. Aniq savollar bergan jamoaning smetasi esa oxirigacha o'zgarmaydi."
-    },
-    {
-     "k": "h2",
-     "text": "Amaliyotda o'zini oqlagan yechimlar"
-    },
-    {
-     "k": "p",
-     "text": "SEO'da sehrli vositalar yo'q — bor-yo'g'i to'g'ri o'lchash va tartibli ish. Bizning ish stolimiz:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — qaysi so'rovlar allaqachon pozitsiyaga ega ekanini ko'rsatadi (ishni shundan boshlaymiz)"
-      },
-      {
-       "t": "Google Analytics 4 — trafik emas, konversiya o'lchanadi",
-       "d": "Qo'ng'iroq, ariza, buyurtma"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — texnik SEO'ning poydevori"
-      },
-      {
-       "t": "Semantik yadro va kontent-reja — har maqola bitta aniq so'rovlar guruhiga yoziladi"
-      },
-      {
-       "t": "Schema.org strukturalangan ma'lumotlar — qidiruv natijasida boy ko'rinish (yulduz, FAQ, breadcrumb)"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Nega Innosoft Systems bilan ishlash kerak?"
-    },
-    {
-     "k": "p",
-     "text": "SEO bo'yicha hamkorni tanlashda portfolio va jarayonga qarang. Innosoft Systems — IT Park rezidenti; jamoamiz 5 yildan beri ishlaydi va loyihalarimizdan 700 mingdan ortiq foydalanuvchi foydalanadi. Biz uchun asosiy o'lchov — texnologiya emas, mijozning biznes-ko'rsatkichi: buyurtmalar soni, lead narxi, daromad o'sishi. Shartnomada ham aynan shular kelishiladi."
-    },
-    {
-     "k": "h2",
-     "text": "Hamkorlikdan nimalarni kutish mumkin"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Biznesingizga moslab tahlil qilingan aniq texnik topshiriq"
-      },
-      {
-       "t": "Tez yuklanadigan, xavfsiz va mobilga moslashgan yechim"
-      },
-      {
-       "t": "Google'da yuqori chiqish uchun SEO-optimallashtirilgan struktura"
-      },
-      {
-       "t": "Ko'p tilli (uz/ru/en) qo'llab-quvvatlash va shaffof narx"
-      },
-      {
-       "t": "Ishga tushgandan keyin texnik xizmat va rivojlantirish"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "kalit so'zlar to'plash"
-    },
-    {
-     "k": "h2",
-     "text": "Savol-javob"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "Nechta kalit so'z bilan boshlash kerak?",
-       "a": "Kichik biznes uchun 30-50 ta so'zdan iborat yadro yetarli: har bir xizmatga 3-5 tijoriy so'z va blog uchun 10-15 axborotli mavzu."
-      },
-      {
-       "q": "Kalit so'zni sahifada necha marta ishlatish kerak?",
-       "a": "Aniq raqam yo'q — tabiiylik muhim. Asosiy so'rov H1, title va birinchi abzatsda bo'lsin, qolgan joyda sinonimlar bilan tabiiy yozing."
-      },
-      {
-       "q": "Kalit so'zlar tahlilini o'zim qila olamanmi?",
-       "a": "Asoslarini ha — bepul vositalar yetarli. Lekin raqobat yuqori sohalarda professional tahlil vaqt va byudjetni tejaydi: Innosoft Systems buni SEO xizmati doirasida bajaradi."
-      },
-      {
-       "q": "Innosoft Systems bilan qanday bog'lansam bo'ladi?",
-       "a": "Telefon (+998 91 055 55 11), Telegram yoki sayt orqali ariza qoldiring — 24 soat ichida bog'lanamiz va bepul konsultatsiya beramiz."
-      },
-      {
-       "q": "To'lov qanday amalga oshiriladi?",
-       "a": "Bosqichma-bosqich: shartnomadan keyin oldindan to'lov, qolgani ish bosqichlari topshirilgach. Har bosqich nima o'z ichiga olishi shartnomada qatorlab yoziladi."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Xulosa o'rnida"
-    },
-    {
-     "k": "p",
-     "text": "Tajribamizda SEO bo'yicha eng yaxshi natijaga 'katta portlash'ni emas, bosqichli yo'lni tanlaganlar erishadi: avval eng og'riqli jarayonni yopадigan ishchi versiya, keyin real mijozlar fikri asosida kengaytirish. Bu yo'l xavfni kamaytiradi, byudjetni nazoratda saqlaydi va eng muhimi — birinchi natijani haftalar ichida ko'rsatadi."
-    },
-    {
-     "k": "p",
-     "text": "Yuqoridagi bosqichlar SEO bo'yicha real ish tartibini ko'rsatadi — bularni biz har loyihada shu ketma-ketlikda bajaramiz. Bozor kutmaydi: qidiruv pozitsiyalari, mijozlar bazasi va ishonch vaqt bilan jamg'ariladi, shuning uchun boshlagan kompaniya har oy oldinlab boradi. Savol 'kerakmi' emas, 'qachon va qanday to'g'ri boshlash' — bunga esa bepul konsultatsiyada aniq javob beramiz."
-    },
-    {
-     "k": "p",
-     "text": "Xavfsizlik haqida ikki og'iz: SEO ishga tushgach SSL sertifikati, muntazam zaxira nusxa (backup) va yangilanishlar shart. Bu ko'rinmas ish, lekin bitta buzilish yoki ma'lumot yo'qolishi yillik texnik xizmatdan qimmatroqqa tushadi. Pudratchi bilan shartnomada texnik xizmat kim zimmasida ekanini oldindan aniqlashtiring."
-    },
-    {
-     "k": "p",
-     "text": "Analitikasiz loyiha — mildan mahrum kema. SEO ishga tushgan kundan Google Analytics 4 va (sayt bo'lsa) Search Console ulanishi kerak: qaysi kanal mijoz keltiryapti, qaysi sahifada odamlar to'xtab qolyapti — bularni bilmasangiz, marketing byudjeti taxminга sarflanadi. Sozlash bir kunlik ish, foydasi esa har oy ko'rinadi."
-    },
-    {
-     "k": "p",
-     "text": "Ishga tushirish — marra emas, start chizig'i. SEO dan keyin kontentni yangilash, mijoz savollariga javob berish va ko'rsatkichlarni o'lchash davom etishi kerak. Tashlab qo'yilgan raqamli mahsulot 6-12 oyda eskiradi; muntazam parvarish qilingani esa har yil ko'proq mijoz keltiradi — farq aynan shu odatda."
     }
    ],
    "keywords": [
-    "kalit so'zlar",
-    "kalit so'zlar to'plash",
-    "kalit so'z nima",
-    "semantik yadro",
-    "seo kalit so'zlar"
+    "kalit so'zlar nima",
+    "kalit so'zlarni qanday tanlash",
+    "SEO uchun kalit so'zlar",
+    "Yandex Wordstat qanday ishlatiladi",
+    "kalit so'zlar tahlili"
    ]
   },
   "ru": {
-   "title": "Что такое ключевые слова и как их подобрать? Основы SEO",
-   "excerpt": "Что такое ключевые слова, какие бывают типы и практические методы подбора ключевых слов для рынка Узбекистана — с учётом 3 языков и 2 алфавитов.",
-   "metaTitle": "Что такое ключевые слова и как их подобрать? Основы SEO",
-   "metaDescription": "Что такое ключевые слова, какие бывают типы и практические методы подбора ключевых слов для рынка Узбекистана — с учётом 3 языков и 2 алфавитов.",
+   "title": "Что такое ключевые слова и как их подобрать?",
+   "excerpt": "Что такое ключевые слова, какие они бывают, где их собирать и как распределять по страницам сайта. Практическое руководство для компаний Ташкента.",
+   "metaTitle": "Что такое ключевые слова и как их подобрать",
+   "metaDescription": "Типы ключевых слов, где их собирать, как распределить по страницам и каких ошибок избегать: руководство для компании, которая хочет быть видна в Google.",
    "category": "SEO и маркетинг",
-   "coverAlt": "ключевые слова — Что такое ключевые слова и как их подобрать? Основы SEO",
-   "lead": "Ключевые слова — это запросы, которые пользователи вводят в Google и Яндекс. Чтобы ваш сайт находили именно по этим запросам, они должны правильно использоваться в контенте. Это фундамент SEO: с неправильными ключевыми словами даже самый красивый сайт похож на магазин в пустом переулке. В этой статье на практических примерах показываем, какие бывают типы ключевых слов, где их искать и как работать на трёхъязычном рынке Узбекистана.",
+   "coverAlt": "Обложка статьи: Что такое ключевые слова и как их подобрать",
+   "lead": "На сайте мастерской написано «мебель для кухни», а клиент ищет «кухня на заказ цена Ташкент». Если страница и запрос не совпадают, заказ уходит к конкуренту. Список ключевых слов показывает этот разрыв: что люди вводят в поиск и что говорят ваши страницы.",
    "blocks": [
     {
      "k": "p",
-     "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «SEO», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+     "text": "Ключевые слова — это слова и фразы, которые люди вводят в Google или Яндексе, например «кухня на заказ цена» или «установка пластиковых окон Ташкент». В значительной мере от них зависит, по каким запросам ваш сайт может появиться в выдаче. Чтобы их собрать, сначала запишите, как клиенты называют вашу услугу, затем проверьте список по подсказкам поиска, запросам в Google Search Console, страницам конкурентов и Яндекс Вордстату. После этого разделите фразы по цели запроса и закрепите за каждой страницей одну главную фразу. Сам по себе список не гарантирует первого места: результат зависит от качества сайта, конкуренции и времени. Если вы хотите передать эту работу специалистам, [услуги по SEO](/ru/uslugi/seo-uslugi) считаются индивидуально и помесячно. Цена зависит от числа страниц, конкуренции в вашей нише и объёма работ."
     },
     {
      "k": "h2",
-     "text": "Типы ключевых слов: коммерческие и информационные"
+     "text": "Запрос, ключевое слово, фраза: есть ли разница?"
     },
     {
      "k": "p",
-     "text": "Коммерческие (транзакционные) запросы вводит клиент, готовый купить: «создание сайта цена», «заказать интернет-магазин». Такие слова используются на страницах услуг и приводят прямые заказы. Информационные запросы вводит изучающий пользователь: «что такое seo», «как открыть сайт». Они идеальны для статей блога: не дают клиента сразу, но создают трафик, доверие и узнаваемость бренда. Сильная SEO-стратегия охватывает оба типа."
+     "text": "Запрос — это точный текст, который человек ввёл в строку поиска. Ключевое слово — слово или фраза, которую вы хотите связать со страницей. На практике это одно и то же: запрос пишет человек, ключевое слово выбираете вы. Если ваш выбор совпадает с языком клиента, страница попадается нужному человеку. Владельцы часто пишут внутренними терминами, например «комплексное мебельное производство», а клиент говорит «кухня на заказ». Поисковая система старается понять смысл, но если на странице нет слов клиента, разрыв остаётся. Поэтому список не придумывают за столом, а берут из речи клиентов. Большинство запросов состоит не из одного слова, а из двух-четырёх, и точные фразы нередко приводят человека, который уже готов купить."
+    },
+    {
+     "k": "h2",
+     "text": "Зачем человек ищет: четыре типа запросов"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Информационные: «как выбрать кухню на заказ»",
+       "d": "Человек пока не покупает, а разбирается. Ему подойдёт статья или инструкция."
+      },
+      {
+       "t": "Коммерческие: «кухня на заказ цена»",
+       "d": "Человек сравнивает варианты. Ему нужна страница с ценами, примерами работ и сроками."
+      },
+      {
+       "t": "Локальные: «кухни на заказ Чиланзар»",
+       "d": "Человек ищет рядом с собой. Важны адрес, карта и часы работы; здесь же работают ваши карточки в Google Maps, Яндекс Картах и 2GIS."
+      },
+      {
+       "t": "Брендовые: название мастерской и «цены»",
+       "d": "Человек уже знает вас. Ему нужно быстро найти телефон, адрес и цены."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Все четыре типа на одной странице не уместить. Информационный запрос лучше обслужит статья, коммерческий — страница услуги или каталога. Если на вашем сайте услуги, цены и контакты не разнесены по разным страницам, начинать нужно со структуры: [разделы корпоративного сайта](/ru/uslugi/korporativnye-sayty) стоит строить так, чтобы они отвечали именно на эти четыре типа."
+    },
+    {
+     "k": "h2",
+     "text": "Где собрать список"
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Слова самих клиентов",
+       "d": "Звонки, переписка в Telegram и Instagram, блокнот менеджера: записывайте, как клиент называет то, что ему нужно."
+      },
+      {
+       "t": "Подсказки поиска",
+       "d": "Введите начало фразы в строку Google или Яндекса и скопируйте предложенные продолжения и похожие запросы внизу страницы."
+      },
+      {
+       "t": "Страницы конкурентов",
+       "d": "Посмотрите меню и заголовки трёх-пяти сайтов, которые выходят по вашим фразам. Цель — не копировать, а увидеть, что вы пропустили."
+      },
+      {
+       "t": "Google Search Console",
+       "d": "Отчёт об эффективности показывает запросы, по которым сайт уже виден. Фразы с показами, но малым числом кликов — хорошие кандидаты."
+      },
+      {
+       "t": "Рубрики карт и 2GIS",
+       "d": "Как ваша деятельность названа в Google Maps, Яндекс Картах и 2GIS — хорошая отправная точка для локальных запросов."
+      },
+      {
+       "t": "Яндекс Вордстат и Планировщик ключевых слов Google",
+       "d": "Показывают, как часто ищут фразу и какие у неё есть варианты."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Цифры Вордстата и Планировщика ключевых слов воспринимайте не как точный подсчёт, а как средство сравнения: они приблизительные, редкие фразы часто не видны. В Вордстате обычно можно выбрать регион, и его стоит настроить на Ташкент или Узбекистан. Для начала достаточно десятков фраз, а не сотен: сначала закройте основные услуги, потом расширяйте список."
+    },
+    {
+     "k": "h2",
+     "text": "Как распределить фразы по страницам"
+    },
+    {
+     "k": "p",
+     "text": "Упорядочите собранный список в три шага. Первый: определите тип каждой фразы — информационная, коммерческая, локальная или брендовая. Второй: объедините близкие фразы с одной целью, например «кухня на заказ цена» и «сколько стоит кухня на заказ» отвечают на один вопрос. Третий: выберите из каждой группы одну главную фразу и закрепите её за одной страницей. Если сомневаетесь, введите обе фразы в поиск: когда в выдаче по ним выходят похожие страницы, обе фразы обычно можно отнести к одной странице. На примере мебельной мастерской распределение может выглядеть так."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Главная страница",
+       "d": "главная фраза «кухня на заказ», здесь же название мастерской."
+      },
+      {
+       "t": "Страница цен",
+       "d": "главная фраза «кухня на заказ цена»; факторы стоимости, примеры работ и форма расчёта."
+      },
+      {
+       "t": "Страница контактов",
+       "d": "адрес, карта и часы работы, а также локальные запросы вроде «кухни на заказ Чиланзар»."
+      },
+      {
+       "t": "Статья в блоге",
+       "d": "главная фраза «как выбрать кухню на заказ»; в конце ссылка на страницу услуги."
+      }
+     ]
     },
     {
      "k": "note",
-     "label": "Из практики",
-     "text": "Предпринимателям мы всегда говорим: самое опасное обещание в SEO — «ТОП-1 за месяц». Позиции в поиске накапливаются за 3-6 месяцев, зато продолжают работать и после остановки работ — в отличие от рекламы, где трафик обнуляется в день отключения. В этом настоящая ценность канала."
+     "label": "Язык",
+     "text": "Если ваши клиенты ищут и по-русски, и по-узбекски, составьте отдельный список для каждой языковой версии. Дословный перевод может не совпасть с тем, как люди пишут на самом деле, поэтому проверяйте каждую фразу по подсказкам поиска на нужном языке."
     },
     {
      "k": "h2",
-     "text": "Рынок Узбекистана: 3 языка, 2 алфавита"
-    },
-    {
-     "k": "p",
-     "text": "В Узбекистане пользователи ищут одну и ту же услугу в трёх вариантах: узбекская латиница («sayt yaratish»), узбекская кириллица («сайт яратиш») и русский язык («создание сайтов»). К тому же многие пишут коротко и с ошибками: «sayt ochish arzon», «саит очиш». Сайт, нацеленный только на один сегмент, теряет большую часть аудитории. Поэтому профессиональное семантическое ядро обязано охватывать все три сегмента и распространённые варианты написания."
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "Рынок Узбекистана: 3 языка, 2 алфавита — Что такое ключевые слова и как их подобрать? Основы SEO"
-    },
-    {
-     "k": "h2",
-     "text": "Методы подбора ключевых слов"
-    },
-    {
-     "k": "p",
-     "text": "Для старта достаточно бесплатных инструментов: поисковые подсказки Google (autocomplete), блок «Люди также спрашивают», Google Keyword Planner и Яндекс Wordstat. Эффективно и изучение конкурентов: посмотрите, какие слова они используют в title и заголовках. Важно группировать собранные слова: каждая страница должна отвечать на одну группу запросов — попытка охватить всё одной страницей не даёт победы ни по одному запросу."
-    },
-    {
-     "k": "links",
-     "h": "Начнём ваш проект сегодня?",
-     "items": [
-      {
-       "label": "Получить бесплатную консультацию",
-       "href": "/ru/kontakty"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Распределение ключевых слов по страницам"
-    },
-    {
-     "k": "p",
-     "text": "Простая модель: главная страница — общие брендовые слова («IT компания», «веб-студия Ташкент»); страницы услуг — коммерческие слова («создание лендинга цена»); блог — информационные («что такое seo»). Размещайте слова в тексте естественно: Google давно понимает синонимы и тематику, а искусственное повторение (keyword stuffing) ведёт к санкциям. Важнее всего наличие основного запроса в заголовке (H1), title, description и первом абзаце."
-    },
-    {
-     "k": "h2",
-     "text": "На чём окупается инвестиция"
-    },
-    {
-     "k": "p",
-     "text": "Бизнес-логика SEO проста: реклама — арендованный трафик, органика — ваша собственность. Практическая польза такова:"
+     "text": "Типичные ошибки при работе с ключевыми словами"
     },
     {
      "k": "list",
      "items": [
       {
-       "t": "Цена лида со временем падает",
-       "d": "Когда позиции закреплены, каждый новый клиент приходит без платы за рекламу"
+       "t": "Набить текст одной фразой",
+       "d": "Когда одна и та же фраза повторяется в каждом предложении, текст тяжело читать, и клиент уходит. Пишите для человека: фраза должна встать естественно."
       },
       {
-       "t": "Трафик накапливается",
-       "d": "Правильно написанная статья приводит клиентов годами"
+       "t": "Одна страница для всего",
+       "d": "Если собрать все услуги и фразы на главной, на каждый запрос получится поверхностный ответ."
       },
       {
-       "t": "Готовая к покупке аудитория",
-       "d": "Человек из поиска уже знает свою потребность — конверсия выше, чем с холодной рекламы"
+       "t": "Две страницы под одну фразу",
+       "d": "Страницы конкурируют между собой, и непонятно, какая будет показана. Объедините их или дайте каждой свою фразу."
       },
       {
-       "t": "Доверие",
-       "d": "Само присутствие на первой странице Google — сигнал доверия к бренду"
+       "t": "Брать только самые широкие фразы",
+       "d": "Занять место по широкой фразе с высокой конкуренцией трудно; более точные и длинные фразы нередко ближе к готовому покупателю."
       },
       {
-       "t": "Снижается зависимость от рекламы",
-       "d": "Канал продаж продолжает работать даже при урезанном бюджете"
+       "t": "Не учитывать язык клиента",
+       "d": "Вы пишете внутренним термином или сложным словом, а клиент ищет простыми словами."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Составление семантического ядра: 5 шагов"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Выпишите список услуг и определите основной запрос для каждой"
-      },
-      {
-       "t": "Соберите дополнительные варианты из Google autocomplete и Keyword Planner"
-      },
-      {
-       "t": "Охватите три языковых сегмента",
-       "d": "Латиница, кириллица, русский"
-      },
-      {
-       "t": "Сгруппируйте слова по страницам",
-       "d": "Главная, услуги, блог"
-      },
-      {
-       "t": "Измеряйте результат",
-       "d": "Следите за позициями и кликами в Google Search Console"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "Что влияет на цену и сроки?"
+     "text": "Где на странице должна стоять главная фраза"
     },
     {
      "k": "p",
-     "text": "Сравнивая цены, выбирайте не самое дешёвое, а самый точный расчёт. Серьёзный подрядчик по «SEO» перед названием цены спрашивает: какая цель, кто аудитория, какие интеграции, какие сроки. Цифра, названная без вопросов, — догадка, и на практике она растёт по ходу работы. Смета команды, задавшей точные вопросы, не меняется до конца."
+     "text": "Хорошо, когда главная фраза встречается в заголовке страницы (title — заголовок, который виден в результатах поиска), в заголовке H1 (главный заголовок самой страницы), в первом абзаце и в адресе страницы (URL). Дополнительные фразы естественно ложатся в подзаголовки, описания картинок и тексты внутренних ссылок. Прочитав title, человек решает, нажимать ли на результат, поэтому он должен не только содержать фразу, но и говорить что-то по существу. Помните, что поисковая система может сама изменить показываемый заголовок. Не вставляйте фразу насильно: если она звучит неестественно, лучше её убрать."
     },
     {
      "k": "h2",
-     "text": "Решения, проверенные практикой"
+     "text": "Как проверить, что список работает"
     },
     {
      "k": "p",
-     "text": "В SEO нет волшебных инструментов — есть только правильные замеры и системная работа. Наш рабочий стол:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — показывает, какие запросы уже имеют позиции (с этого начинаем работу)"
-      },
-      {
-       "t": "Google Analytics 4 — измеряется не трафик, а конверсия",
-       "d": "Звонок, заявка, заказ"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — фундамент технического SEO"
-      },
-      {
-       "t": "Семантическое ядро и контент-план — каждая статья пишется под одну чёткую группу запросов"
-      },
-      {
-       "t": "Структурированные данные Schema.org — расширенный вид в выдаче (звёзды, FAQ, хлебные крошки)"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Почему стоит работать с Innosoft Systems?"
+     "text": "Когда страницы вышли, наблюдайте в Google Search Console и Яндекс Вебмастере, по каким запросам вас показывают и сколько кликов вы получаете. Если показы есть, а кликов мало, обычно стоит изменить title и описание. Если нет самих показов, возможно, фраза недостаточно раскрыта на странице или страница ещё не проиндексирована. Посещения и обращения смотрите также в Google Analytics или Яндекс Метрике. Результат не появляется сразу, и обещать его нельзя: он зависит от поисковой системы, конкуренции и состояния сайта. Обновляйте список время от времени, например раз в два-три месяца: появляются новые запросы, старые меняются."
     },
     {
      "k": "p",
-     "text": "Выбирая партнёра по теме «SEO», смотрите на портфолио и процесс. Innosoft Systems — резидент IT Park; команда работает более 5 лет, а нашими проектами пользуются свыше 700 000 человек. Наша главная мера — не технология, а бизнес-показатель клиента: число заказов, цена лида, рост дохода. Именно это фиксируется в договоре."
-    },
-    {
-     "k": "h2",
-     "text": "Чего ждать от сотрудничества"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Чёткое ТЗ, адаптированное под ваш бизнес"
-      },
-      {
-       "t": "Быстрое, безопасное и адаптивное под мобильные решение"
-      },
-      {
-       "t": "SEO-оптимизированная структура для высоких позиций в Google"
-      },
-      {
-       "t": "Многоязычная (uz/ru/en) поддержка и прозрачная цена"
-      },
-      {
-       "t": "Техническое обслуживание и развитие после запуска"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "подбор ключевых слов"
-    },
-    {
-     "k": "h2",
-     "text": "Вопросы и ответы"
+     "text": "Если на это нет времени, команда Innosoft Systems соберёт запросы, распределит их по страницам и будет следить за результатом. Стартовые цены на разные типы сайтов указаны в [таблице цен](/ru/tseny), а SEO считается индивидуально."
     },
     {
      "k": "faq",
      "items": [
       {
-       "q": "Со скольких ключевых слов начинать?",
-       "a": "Для малого бизнеса достаточно ядра из 30-50 слов: 3-5 коммерческих на каждую услугу и 10-15 информационных тем для блога."
+       "q": "Сколько нужно ключевых слов?",
+       "a": "Точного числа нет, оно зависит от количества страниц. Небольшой компании обычно хватает одной главной и нескольких близких фраз на каждую важную страницу, то есть всего нескольких десятков фраз. Список из сотен фраз, не разнесённых по страницам, пользы не даёт. Начните с основных услуг, затем расширяйте."
       },
       {
-       "q": "Сколько раз использовать ключевое слово на странице?",
-       "a": "Точной цифры нет — важна естественность. Основной запрос должен быть в H1, title и первом абзаце, дальше пишите естественно с синонимами."
+       "q": "Можно ли доверять цифрам Вордстата и Планировщика ключевых слов?",
+       "a": "Считайте их приблизительным ориентиром, а не точным подсчётом. Редкие фразы часто не видны, но и они могут приводить клиентов. Цифры хороши, чтобы сравнить, какую из двух фраз ищут чаще, но не подходят, чтобы заранее назвать число заказов."
       },
       {
-       "q": "Могу ли я сам провести анализ ключевых слов?",
-       "a": "Основы — да, бесплатных инструментов достаточно. Но в конкурентных нишах профессиональный анализ экономит время и бюджет: Innosoft Systems делает это в рамках услуги SEO."
+       "q": "Можно ли использовать несколько фраз на одной странице?",
+       "a": "Близкие по смыслу можно: они отвечают на одну и ту же цель и естественно встречаются в тексте. Фразы с другой целью, например цену и статью, разнесите по разным страницам. Главная фраза должна быть одна, остальные её дополняют."
       },
       {
-       "q": "Как связаться с Innosoft Systems?",
-       "a": "Оставьте заявку по телефону (+998 91 055 55 11), в Telegram или через сайт — свяжемся в течение 24 часов и проведём бесплатную консультацию."
+       "q": "Нужно ли собирать узбекские и русские фразы отдельно?",
+       "a": "Чаще всего да. Люди ищут на обоих языках, а по-узбекски пишут то латиницей, то кириллицей. Перевод может не дать фразу в том виде, в котором её вводят, поэтому составьте отдельный список для каждого языка и проверьте его по подсказкам поиска."
       },
       {
-       "q": "Как происходит оплата?",
-       "a": "Поэтапно: предоплата после договора, остальное — по мере сдачи этапов. Что входит в каждый этап, построчно прописывается в договоре."
+       "q": "Могу ли я сделать это сам или нужен SEO-специалист?",
+       "a": "Основной список можно собрать самостоятельно: слов клиентов, подсказок поиска и Search Console для начала достаточно. Специалист полезен, когда нужен большой список, анализ конкурентов и структура страниц. В Innosoft Systems консультация бесплатна, а SEO считается индивидуально."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "SEO-услуги",
+       "href": "/ru/uslugi/seo-uslugi"
+      },
+      {
+       "label": "Корпоративные сайты",
+       "href": "/ru/uslugi/korporativnye-sayty"
+      },
+      {
+       "label": "Цены",
+       "href": "/ru/tseny"
+      },
+      {
+       "label": "Бесплатная консультация",
+       "href": "/ru/kontakty"
+      }
+     ]
+    }
+   ],
+   "keywords": [
+    "ключевые слова что это",
+    "как подобрать ключевые слова",
+    "ключевые слова для сайта",
+    "Яндекс Вордстат как пользоваться",
+    "сбор семантического ядра"
+   ]
+  },
+  "en": {
+   "title": "What are keywords and how do you research them?",
+   "excerpt": "What keywords are, which types there are, where to collect them and how to assign them to pages. A practical guide for companies in Tashkent.",
+   "metaTitle": "What are keywords and how to research them",
+   "metaDescription": "Types of keywords, where to collect them, how to assign them to pages and which mistakes to avoid: a guide for a company that wants to be found on Google.",
+   "category": "SEO & marketing",
+   "coverAlt": "Article cover: What are keywords and how do you research them",
+   "lead": "A furniture workshop's site says 'kitchen furniture', while customers search for 'oshxona mebeli narxi Toshkent' (kitchen furniture price, Tashkent). When the page and the query do not match, the order goes to a competitor. A keyword list shows that gap: what people type and what your pages say.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "Keywords are the words and phrases people type into Google or Yandex, for example 'custom kitchen price' or 'plastic window installation Tashkent'. To a large extent they decide which searches your site can appear for. To collect them, first write down how your customers name your service, then check the list against search suggestions, the queries in Google Search Console, competitors' pages and Yandex Wordstat. Next, group the phrases by what the searcher wants and give each page one main phrase. A list alone does not guarantee first place: the result depends on the quality of the site, the competition and time. If you would rather hand this work to specialists, [SEO services](/en/services/seo-services) are priced individually and paid monthly. The price depends on the number of pages, the competition in your niche and the amount of work."
+    },
+    {
+     "k": "h2",
+     "text": "Query, keyword, phrase: is there a difference?"
+    },
+    {
+     "k": "p",
+     "text": "A query is the exact text a person typed into the search box. A keyword is the word or phrase you want to connect to a page. In practice they are the same thing: the searcher writes the query, you choose the keyword. When your choice matches the customer's language, the page reaches the right person. Owners often write in internal terms, such as 'integrated furniture production', while the customer says 'kitchen made to order'. A search engine tries to understand meaning, but if the customer's words are missing from the page, the gap remains. That is why the list is not invented at a desk but taken from customers' own speech. Many queries are not one word but two to four, and precise phrases often bring someone who is already ready to buy."
+    },
+    {
+     "k": "h2",
+     "text": "Why people search: four types of query"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Informational: 'oshxona mebeli qanday tanlanadi' (how to choose kitchen furniture)",
+       "d": "The person is not buying yet, only learning. An article or a guide answers them."
+      },
+      {
+       "t": "Commercial: 'kukhnya na zakaz tsena' (Russian: custom kitchen, price)",
+       "d": "The person is comparing options. They need a page with prices, examples of work and timings."
+      },
+      {
+       "t": "Local: 'oshxona mebeli Chilonzor' (kitchen furniture, Chilanzar district)",
+       "d": "The person searches near where they are. The address, the map and the opening hours matter, and your listings on Google Maps, Yandex Maps and 2GIS work here too."
+      },
+      {
+       "t": "Brand: the workshop's name plus 'narxlar' (prices)",
+       "d": "The person already knows you. They need to find the phone number, the address and the prices quickly."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "These four types cannot be squeezed onto one page. An informational query suits an article, a commercial one suits a service or catalogue page. If your site does not keep services, prices and contact details on separate pages, start with the structure: the [corporate website sections](/en/services/corporate-websites) should be built to answer exactly these four types."
+    },
+    {
+     "k": "h2",
+     "text": "Where to collect the list"
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Customers' own words",
+       "d": "Phone calls, messages on Telegram and Instagram, the manager's notebook: write down how customers name what they need."
+      },
+      {
+       "t": "Search suggestions",
+       "d": "Type the start of a phrase into Google or Yandex and copy the suggested endings and the related searches at the bottom of the results page."
+      },
+      {
+       "t": "Competitors' pages",
+       "d": "Look at the menus and headings of three to five sites that appear for your phrases. The aim is not to copy but to see what you have missed."
+      },
+      {
+       "t": "Google Search Console",
+       "d": "The performance report shows the queries your site already appears for. Phrases with impressions but few clicks are good candidates for improvement."
+      },
+      {
+       "t": "Map and 2GIS categories",
+       "d": "How your line of business is named on Google Maps, Yandex Maps and 2GIS is a good starting point for local queries."
+      },
+      {
+       "t": "Yandex Wordstat and Google Keyword Planner",
+       "d": "They show how often a phrase is searched and which variants it has."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Treat the figures in Wordstat and Keyword Planner as a way to compare, not as an exact count: they are approximate, and rare phrases are often not visible. In Wordstat you can usually choose a region, so set it to Tashkent or Uzbekistan. To begin, dozens of phrases are enough, not hundreds: cover your main services first, then widen the list."
+    },
+    {
+     "k": "h2",
+     "text": "How to assign phrases to pages"
+    },
+    {
+     "k": "p",
+     "text": "Put the collected list in order in three steps. First, mark the type of each phrase: informational, commercial, local or brand. Second, merge close phrases with the same aim, for example 'kitchen made to order price' and 'how much does a custom kitchen cost' answer one question. Third, pick one main phrase from each group and give it to one page. If in doubt, type both phrases into a search: when pages of the same type come up, both phrases usually belong to one page. For a furniture workshop, the split might look like this."
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Home page",
+       "d": "the main phrase is 'oshxona mebeli buyurtma' (kitchen furniture to order), and the workshop's name sits here too."
+      },
+      {
+       "t": "Prices page",
+       "d": "the main phrase is 'oshxona mebeli narxi' (kitchen furniture price); the factors behind the cost, examples of work and an enquiry form for a quote."
+      },
+      {
+       "t": "Contact page",
+       "d": "the address, the map and the opening hours, plus local queries such as 'oshxona mebeli Chilonzor'."
+      },
+      {
+       "t": "Blog article",
+       "d": "the main phrase is 'oshxona mebeli qanday tanlanadi' (how to choose kitchen furniture); a link to the service page at the end."
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Language",
+     "text": "If your customers search in both Uzbek and Russian, make a separate list for each language version. A word-for-word translation may not match what people really type, so check every phrase against search suggestions in that language."
+    },
+    {
+     "k": "h2",
+     "text": "Common mistakes with keywords"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Stuffing the text with one phrase",
+       "d": "When the same phrase is repeated in every sentence, the text is hard to read and the customer leaves. Write for the person and let the phrase fit naturally."
+      },
+      {
+       "t": "One page for everything",
+       "d": "If you pile every service and phrase onto the home page, each query gets only a shallow answer."
+      },
+      {
+       "t": "Two pages for one phrase",
+       "d": "The pages compete with each other and it is unclear which will be shown. Merge them or give each its own phrase."
+      },
+      {
+       "t": "Choosing only the broadest phrases",
+       "d": "It is hard to win a place for a broad, highly competitive phrase; more precise and longer phrases are often closer to a ready buyer."
+      },
+      {
+       "t": "Ignoring the customer's language",
+       "d": "You write in an internal term or a complicated word, while the customer searches in plain words."
       }
      ]
     },
     {
      "k": "h2",
-     "text": "Вместо заключения"
+     "text": "Where the main phrase belongs on the page"
     },
     {
      "k": "p",
-     "text": "По нашему опыту, лучших результатов в «SEO» достигают те, кто выбирает не «большой взрыв», а поэтапный путь: сначала рабочая версия, закрывающая самый болезненный процесс, потом расширение на основе отзывов реальных клиентов. Этот путь снижает риски, держит бюджет под контролем и, главное, показывает первый результат за недели."
-    },
-    {
-     "k": "p",
-     "text": "Шаги выше показывают реальный порядок работы по теме «SEO» — именно в такой последовательности мы выполняем каждый проект. Рынок не ждёт: позиции в поиске, база клиентов и доверие накапливаются со временем, поэтому начавшая компания каждый месяц уходит вперёд. Вопрос не «нужно ли», а «когда и как правильно начать» — на него мы даём точный ответ на бесплатной консультации."
-    },
-    {
-     "k": "p",
-     "text": "Два слова о безопасности: после запуска «SEO» обязательны SSL-сертификат, регулярные резервные копии и обновления. Это невидимая работа, но один взлом или потеря данных обходится дороже годовой поддержки. Заранее зафиксируйте в договоре, на чьей стороне техническое обслуживание."
-    },
-    {
-     "k": "p",
-     "text": "Проект без аналитики — корабль без штурвала. С первого дня работы «SEO» должны быть подключены Google Analytics 4 и (для сайта) Search Console: какой канал приводит клиентов, на какой странице люди останавливаются — не зная этого, вы тратите маркетинговый бюджет наугад. Настройка занимает день, а польза видна каждый месяц."
-    }
-   ],
-   "keywords": [
-    "ключевые слова",
-    "подбор ключевых слов",
-    "семантическое ядро",
-    "ключевые слова для сайта"
-   ]
-  },
-  "en": {
-   "title": "What are keywords and how to research them? SEO basics",
-   "excerpt": "What keywords are, their types, and practical keyword research methods for the Uzbek market — accounting for 3 languages and 2 scripts.",
-   "metaTitle": "What are keywords and how to research them? SEO basics",
-   "metaDescription": "What keywords are, their types, and practical keyword research methods for the Uzbek market — accounting for 3 languages and 2 scripts.",
-   "category": "SEO & marketing",
-   "coverAlt": "keywords — What are keywords and how to research them? SEO basics",
-   "lead": "Keywords are the queries users type into Google and Yandex. For your site to be found for those queries, they must be used correctly in your content. This is the foundation of SEO: with the wrong keywords, even the most beautiful site is like a store in an empty alley. In this article we show, with practical examples, the types of keywords, where to find them, and how to work in Uzbekistan's trilingual market.",
-   "blocks": [
-    {
-     "k": "p",
-     "text": "In our experience, the biggest problem of clients who come to us about SEO is not technology but a wrongly framed task: a project started with 'the competitor has one, so should we' often becomes dead weight. In this article we write openly about how to frame the task properly, what's worth paying for — and what isn't."
+     "text": "It helps when the main phrase appears in the page title (the headline shown in search results), in the H1 (the main heading of the page itself), in the first paragraph and in the page address (URL). Additional phrases fit naturally into subheadings, image descriptions and the text of internal links. After reading the title, a person decides whether to click, so it should contain the phrase and also say something of substance. Remember that a search engine may change the headline it shows. Do not force a phrase in anywhere: if it sounds unnatural, it is better to remove it."
     },
     {
      "k": "h2",
-     "text": "Keyword types: commercial and informational"
+     "text": "How to check that the list works"
     },
     {
      "k": "p",
-     "text": "Commercial (transactional) queries come from customers ready to buy: \"website development price\", \"order an online store\". These belong on service pages and bring direct orders. Informational queries come from users still learning: \"what is seo\", \"how to create a website\". They're ideal for blog articles: no instant customer, but they build traffic, trust and brand awareness. A strong SEO strategy covers both."
-    },
-    {
-     "k": "note",
-     "label": "From our practice",
-     "text": "We always tell business owners: the most dangerous promise in SEO is 'TOP-1 in a month'. Search positions build up over 3-6 months — but in return they keep working even when you pause, unlike ads where traffic drops to zero the day you switch off. That's the real value of the channel."
-    },
-    {
-     "k": "h2",
-     "text": "The Uzbek market: 3 languages, 2 scripts"
+     "text": "Once the pages are live, watch Google Search Console and Yandex Webmaster to see which queries you appear for and how many clicks you get. If there are impressions but few clicks, it can help to change the title and the description. If there are no impressions at all, the phrase may not be developed enough on the page, or the page may not be indexed yet. Also follow visits and enquiries in Google Analytics or Yandex Metrica. Results do not appear at once and cannot be promised: they depend on the search engine, the competition and the state of the site. Update the list from time to time, for example every two or three months: new queries appear and old ones change."
     },
     {
      "k": "p",
-     "text": "In Uzbekistan users search for the same service in three forms: Uzbek Latin (\"sayt yaratish\"), Uzbek Cyrillic (\"сайт яратиш\") and Russian (\"создание сайтов\"). On top of that, many type short queries with typos: \"sayt ochish arzon\". A site targeting only one segment loses a large share of the audience. That's why a professional semantic core must cover all three segments and common spelling variants."
+     "text": "If you have no time for this, the Innosoft Systems team will collect the queries, assign them to pages and follow the result. Starting prices for the different types of site are in the [price table](/en/pricing), while SEO is priced individually."
     },
     {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/106344/pexels-photo-106344.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "The Uzbek market: 3 languages, 2 scripts — What are keywords and how to research them? SEO basics"
-    },
-    {
-     "k": "h2",
-     "text": "Keyword research methods"
-    },
-    {
-     "k": "p",
-     "text": "Free tools are enough to start: Google autocomplete, the \"People also ask\" block, Google Keyword Planner and Yandex Wordstat. Studying competitors is effective too: see which words they use in titles and headings. Grouping matters: each page should answer one query group — trying to cover everything with one page wins for no query at all."
+     "k": "faq",
+     "items": [
+      {
+       "q": "How many keywords do I need?",
+       "a": "There is no exact number; it depends on how many pages you have. A small company usually needs one main phrase and a few close ones for each important page, so a few dozen phrases in total. A list of hundreds that is not assigned to pages brings no benefit. Start with your main services, then widen it."
+      },
+      {
+       "q": "Can I trust the figures in Wordstat and Keyword Planner?",
+       "a": "Treat them as a rough guide, not an exact count. Rare phrases are often not visible, yet they can bring customers too. The figures are good for comparing which of two phrases is searched more often, but they are not suitable for predicting a number of orders in advance."
+      },
+      {
+       "q": "Can I use several phrases on one page?",
+       "a": "Close ones, yes: they answer the same aim and appear naturally in the text. Phrases with a different aim, such as a price and an article, belong on separate pages. There should be one main phrase, and the others support it."
+      },
+      {
+       "q": "Do I need to collect Uzbek and Russian phrases separately?",
+       "a": "Most of the time, yes. People search in both languages, and Uzbek is typed sometimes in Latin and sometimes in Cyrillic script. A translation may not give the phrase in the form people type, so make a separate list for each language and check it against search suggestions."
+      },
+      {
+       "q": "Can I do this myself, or do I need an SEO specialist?",
+       "a": "You can build the basic list yourself: customers' words, search suggestions and Search Console are enough to start. A specialist helps when you need a large list, competitor analysis and a page structure. At Innosoft Systems the consultation is free, and SEO is priced individually."
+      }
+     ]
     },
     {
      "k": "links",
-     "h": "Shall we start your project today?",
+     "h": "Useful pages",
      "items": [
+      {
+       "label": "SEO services",
+       "href": "/en/services/seo-services"
+      },
+      {
+       "label": "Corporate websites",
+       "href": "/en/services/corporate-websites"
+      },
+      {
+       "label": "Pricing",
+       "href": "/en/pricing"
+      },
       {
        "label": "Get a free consultation",
        "href": "/en/contact"
       }
      ]
-    },
-    {
-     "k": "h2",
-     "text": "Distributing keywords across pages"
-    },
-    {
-     "k": "p",
-     "text": "A simple model: homepage — general brand words (\"IT company\", \"web studio Tashkent\"); service pages — commercial words (\"landing page development price\"); blog — informational (\"what is seo\"). Place words naturally: Google has long understood synonyms and topics, while keyword stuffing brings penalties. What matters most is having the main query in the H1, title, description and first paragraph."
-    },
-    {
-     "k": "h2",
-     "text": "Where the investment pays back"
-    },
-    {
-     "k": "p",
-     "text": "The business logic of SEO is simple: ads are rented traffic, organic is property you own. The practical payoff:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Cost per lead falls over time",
-       "d": "Once positions are established, each new customer arrives without an ad fee"
-      },
-      {
-       "t": "Traffic compounds",
-       "d": "A well-written article keeps bringing customers for years"
-      },
-      {
-       "t": "A purchase-ready audience",
-       "d": "Someone from search already knows their need — conversion is higher than from cold ads"
-      },
-      {
-       "t": "Trust",
-       "d": "Simply being on Google's first page is a trust signal for the brand"
-      },
-      {
-       "t": "Less dependence on ads",
-       "d": "The sales channel keeps working even when the budget is cut"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Building a semantic core: 5 steps"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "List your services and define the main query for each"
-      },
-      {
-       "t": "Collect more variants from Google autocomplete and Keyword Planner"
-      },
-      {
-       "t": "Cover the three language segments",
-       "d": "Latin, Cyrillic, Russian"
-      },
-      {
-       "t": "Group words by pages",
-       "d": "Homepage, services, blog"
-      },
-      {
-       "t": "Measure results",
-       "d": "Track positions and clicks in Google Search Console"
-      }
-     ],
-     "ordered": true
-    },
-    {
-     "k": "h2",
-     "text": "What affects the price and timeline?"
-    },
-    {
-     "k": "p",
-     "text": "When comparing prices, choose not the cheapest but the most precise estimate. A serious contractor for SEO asks before quoting: what's the goal, who's the audience, which integrations, what timeline. A number named without questions is a guess — and in practice it grows along the way. An estimate from a team that asked precise questions doesn't change to the end."
-    },
-    {
-     "k": "h2",
-     "text": "Solutions proven in practice"
-    },
-    {
-     "k": "p",
-     "text": "There are no magic tools in SEO — only correct measurement and systematic work. Our desk:"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "Google Search Console — shows which queries already have positions (we start work from there)"
-      },
-      {
-       "t": "Google Analytics 4 — we measure conversion, not traffic",
-       "d": "Calls, requests, orders"
-      },
-      {
-       "t": "PageSpeed Insights / Core Web Vitals — the foundation of technical SEO"
-      },
-      {
-       "t": "A keyword core and content plan — each article targets one clear query group"
-      },
-      {
-       "t": "Schema.org structured data — rich appearance in results (stars, FAQ, breadcrumbs)"
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Why work with Innosoft Systems?"
-    },
-    {
-     "k": "p",
-     "text": "When choosing a partner for SEO, look at the portfolio and the process. Innosoft Systems is an IT Park resident; the team has worked for 5+ years and our projects serve more than 700,000 users. Our main measure isn't technology but the client's business metric: number of orders, cost per lead, revenue growth. That's what goes into the contract."
-    },
-    {
-     "k": "h2",
-     "text": "What to expect from the partnership"
-    },
-    {
-     "k": "list",
-     "items": [
-      {
-       "t": "A clear specification tailored to your business"
-      },
-      {
-       "t": "A fast, secure and mobile-friendly solution"
-      },
-      {
-       "t": "An SEO-optimized structure for high Google rankings"
-      },
-      {
-       "t": "Multilingual (uz/ru/en) support and transparent pricing"
-      },
-      {
-       "t": "Maintenance and growth after launch"
-      }
-     ]
-    },
-    {
-     "k": "img",
-     "src": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
-     "alt": "keyword research"
-    },
-    {
-     "k": "h2",
-     "text": "Questions & answers"
-    },
-    {
-     "k": "faq",
-     "items": [
-      {
-       "q": "How many keywords should I start with?",
-       "a": "For a small business a core of 30-50 words is enough: 3-5 commercial words per service and 10-15 informational topics for the blog."
-      },
-      {
-       "q": "How many times should a keyword appear on a page?",
-       "a": "There's no exact number — naturalness matters. Keep the main query in the H1, title and first paragraph, then write naturally with synonyms."
-      },
-      {
-       "q": "Can I do keyword research myself?",
-       "a": "The basics — yes, free tools are enough. But in competitive niches professional research saves time and budget: Innosoft Systems does this as part of its SEO service."
-      },
-      {
-       "q": "How can I contact Innosoft Systems?",
-       "a": "Leave a request by phone (+998 91 055 55 11), on Telegram or via the website — we'll respond within 24 hours and offer a free consultation."
-      },
-      {
-       "q": "How does payment work?",
-       "a": "In stages: a prepayment after the contract, the rest as stages are delivered. What each stage includes is spelled out line by line in the contract."
-      }
-     ]
-    },
-    {
-     "k": "h2",
-     "text": "Wrapping up"
-    },
-    {
-     "k": "p",
-     "text": "In our experience, the best results with SEO go to those who choose a staged path over a 'big bang': first a working version that closes the most painful process, then expansion based on real customer feedback. This path lowers risk, keeps the budget under control and — most importantly — shows the first result within weeks."
-    },
-    {
-     "k": "p",
-     "text": "The steps above show the real working order for SEO — this is the exact sequence we follow on every project. The market doesn't wait: search positions, a customer base and trust accumulate over time, so the company that starts pulls ahead every month. The question isn't 'whether' but 'when and how to start properly' — and we answer that precisely in a free consultation."
     }
    ],
    "keywords": [
-    "keywords",
-    "keyword research",
-    "semantic core",
-    "seo keywords"
+    "what are keywords in SEO",
+    "how to find keywords for a website",
+    "keyword research for a small business",
+    "Yandex Wordstat how to use",
+    "types of search intent"
    ]
   }
  }
