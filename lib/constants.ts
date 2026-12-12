@@ -46,15 +46,15 @@ export const FOUNDER = {
   bio: {
     uz: [
       "Innosoft Systems rahbari. Jamoa bilan so'nggi 3 yilda 200 dan ortiq loyihani yakunlagan, dasturlash sohasida 6 yildan beri ishlaydi.",
-      "Toshkent moliya institutining inkubatsiya va akseleratsiya bo'limida dasturchi va team lead sifatida ishlagan. Jamoasi energetika, farmatsevtika, sanoat, tibbiyot va xalqaro kompaniyalar bilan ishlagan.",
+      "Toshkent moliya institutining inkubatsiya va akseleratsiya bo'limida dasturchi va team lead sifatida ishlagan, Dizipro STS kompaniyasida internet-do'kon qurish bo'yicha team lead bo'lgan. Jamoasi energetika, farmatsevtika, sanoat, tibbiyot va xalqaro kompaniyalar bilan ishlagan.",
     ],
     ru: [
       "Руководитель Innosoft Systems. За последние 3 года вместе с командой завершил более 200 проектов, в разработке — 6 лет.",
-      "Работал разработчиком и тимлидом в отделе инкубации и акселерации Ташкентского финансового института. Его команда работала с компаниями из сфер энергетики, фармацевтики, промышленности, медицины, а также с международными компаниями.",
+      "Работал разработчиком и тимлидом в отделе инкубации и акселерации Ташкентского финансового института, а в Dizipro STS был тимлидом по созданию интернет-магазина. Его команда работала с компаниями из сфер энергетики, фармацевтики, промышленности, медицины, а также с международными компаниями.",
     ],
     en: [
       "Head of Innosoft Systems. Over the last 3 years he has delivered more than 200 projects with his team, and he has worked in software development for 6 years.",
-      "He worked as a developer and team lead in the incubation and acceleration department of the Tashkent Financial Institute. His team has worked with companies in energy, pharmaceuticals, industry and healthcare, as well as international companies.",
+      "He worked as a developer and team lead in the incubation and acceleration department of the Tashkent Financial Institute, and was team lead for building an online store at Dizipro STS. His team has worked with companies in energy, pharmaceuticals, industry and healthcare, as well as international companies.",
     ],
   },
   stats: {
@@ -83,8 +83,8 @@ export const FOUNDER = {
 export const CONTACT = {
   phoneDisplay: "+998 91 055 55 11",
   phoneHref: "tel:+998910555511",
-  email: "azimjon.nodir@gmail.com",
-  emailHref: "mailto:azimjon.nodir@gmail.com",
+  email: "info@innosoft-systems.uz",
+  emailHref: "mailto:info@innosoft-systems.uz",
   telegram: "https://t.me/azimjon_bekmurodov",
   instagram: "https://instagram.com/innosoft_systems",
   linkedin: "https://linkedin.com/company/innosoft-systems",

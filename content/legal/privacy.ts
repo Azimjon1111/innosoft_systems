@@ -160,7 +160,7 @@ export const PRIVACY: Record<Locale, LegalDoc> = {
           { t: "Shikoyat qilish", d: "Shaxsiy ma'lumotlarni himoya qilish bo'yicha vakolatli davlat organiga murojaat qilish." },
         ],
         after: [
-          "Har qanday so'rov azimjon.nodir@gmail.com manziliga yuboriladi va 30 kun ichida ko'rib chiqiladi. Shaxsingizni tasdiqlash uchun qo'shimcha ma'lumot so'rashimiz mumkin.",
+          "Har qanday so'rov info@innosoft-systems.uz manziliga yuboriladi va 30 kun ichida ko'rib chiqiladi. Shaxsingizni tasdiqlash uchun qo'shimcha ma'lumot so'rashimiz mumkin.",
         ],
       },
       {
@@ -357,7 +357,7 @@ export const PRIVACY: Record<Locale, LegalDoc> = {
           { t: "Жалоба", d: "Обратиться в уполномоченный государственный орган по защите персональных данных." },
         ],
         after: [
-          "Любой запрос направляйте на azimjon.nodir@gmail.com — мы рассмотрим его в течение 30 дней. Для подтверждения личности можем запросить дополнительные сведения.",
+          "Любой запрос направляйте на info@innosoft-systems.uz — мы рассмотрим его в течение 30 дней. Для подтверждения личности можем запросить дополнительные сведения.",
         ],
       },
       {
@@ -554,7 +554,7 @@ export const PRIVACY: Record<Locale, LegalDoc> = {
           { t: "Complaint", d: "Lodge a complaint with the competent state authority for personal data protection." },
         ],
         after: [
-          "Send any request to azimjon.nodir@gmail.com and we will review it within 30 days. We may ask for additional information to verify your identity.",
+          "Send any request to info@innosoft-systems.uz and we will review it within 30 days. We may ask for additional information to verify your identity.",
         ],
       },
       {
