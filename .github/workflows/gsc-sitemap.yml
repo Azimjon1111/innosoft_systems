@@ -1,0 +1,29 @@
+name: Sitemap'ni Google Search Console'ga yuborish
+
+# Vercel production deploy muvaffaqiyatli tugagach ishga tushadi: Google yangi
+# sitemap'ni (lastmod bilan) allaqachon jonli sayt orqali oladi.
+# Qo'lda ham ishga tushirish mumkin (Actions → Run workflow).
+on:
+  deployment_status:
+  workflow_dispatch:
+
+jobs:
+  submit:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sitemap'larni yuborish
+        run: node scripts/gsc-submit-sitemap.mjs
+        env:
+          # Repo → Settings → Secrets and variables → Actions → New repository secret
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          # Ixtiyoriy: repo variable. Berilmasa domen mulki ishlatiladi.
+          GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
