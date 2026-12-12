@@ -8,6 +8,9 @@ import { QURILISH_POST } from "./qurilish";
 import { INTERNET_MAGAZIN_POST } from "./internet-magazin";
 import { VEB_SAYT_POST } from "./veb-sayt";
 import { LEGACY_POSTS } from "./legacy";
+import aiKursJson from "./ai-kurs.json";
+
+const AI_KURS_POST = aiKursJson as unknown as BlogPost;
 
 /**
  * Statik blog — API'siz. Yangi maqola qo'shish uchun content/blog/ ichida
@@ -23,6 +26,7 @@ export const BLOG_POSTS: BlogPost[] = [
   QURILISH_POST,
   INTERNET_MAGAZIN_POST,
   VEB_SAYT_POST,
+  AI_KURS_POST,
   ...LEGACY_POSTS,
 ]
   .map((post, i) => ({ post, i }))

@@ -16,6 +16,7 @@ export function founderSchema(locale: Locale) {
     givenName: FOUNDER.givenName,
     familyName: FOUNDER.familyName,
     jobTitle: FOUNDER.jobTitle[locale],
+    description: FOUNDER.bio[locale][0],
     image: `${SITE_URL}${FOUNDER.image}`,
     url: `${SITE_URL}${aboutPath(locale)}#founder`,
     worksFor: { "@id": `${SITE_URL}/#organization` },

@@ -6,7 +6,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { BlogPostPage } from "@/components/pages/blog-post-page";
 import { BLOG_POSTS, getPost, postSlug } from "@/content/blog";
 import { blogPostPath } from "@/lib/routes";
-import { SITE_URL, OG_LOCALE, absUrl } from "@/lib/constants";
+import { SITE_URL, OG_LOCALE } from "@/lib/constants";
 import { pageTitle } from "@/lib/seo";
 
 /** Maqola sahifasi — /{locale}/blog/{slug}; slug tilga xos bo'lishi mumkin (post.slugs) */
@@ -32,7 +32,6 @@ export async function generateMetadata({
   const c = post.content[locale as Locale];
   const href = (l: Locale) => `${SITE_URL}${blogPostPath(l, postSlug(post, l))}`;
   const url = href(locale as Locale);
-  const localCover = post.cover.startsWith("/");
   return {
     title: pageTitle(c.metaTitle),
     description: c.metaDescription,
@@ -54,11 +53,7 @@ export async function generateMetadata({
       locale: OG_LOCALE[locale as Locale],
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
-      images: [
-        localCover
-          ? { url: absUrl(post.cover), width: 1400, height: 875, alt: c.coverAlt }
-          : { url: absUrl(post.cover), alt: c.coverAlt },
-      ],
+      // og:image — shu segmentdagi opengraph-image.tsx (brendli rasm) beradi
     },
   };
 }

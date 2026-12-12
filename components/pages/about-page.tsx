@@ -16,10 +16,10 @@ import { CONTACT, FOUNDER, SITE_URL } from "@/lib/constants";
 import { founderSchema } from "@/components/seo/schemas";
 import type { Locale } from "@/i18n/routing";
 
-const FOUNDER_UI: Record<Locale, { eyebrow: string; line: string; cta: string }> = {
-  uz: { eyebrow: "Asoschi", line: "Innosoft Systems asoschisi va rahbari.", cta: "Telegram'da yozish" },
-  ru: { eyebrow: "Основатель", line: "Основатель и руководитель Innosoft Systems.", cta: "Написать в Telegram" },
-  en: { eyebrow: "Founder", line: "Founder and head of Innosoft Systems.", cta: "Message on Telegram" },
+const FOUNDER_UI: Record<Locale, { eyebrow: string; cta: string }> = {
+  uz: { eyebrow: "Asoschi", cta: "Telegramda yozish" },
+  ru: { eyebrow: "Основатель", cta: "Написать в Telegram" },
+  en: { eyebrow: "Founder", cta: "Message on Telegram" },
 };
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
@@ -151,9 +151,19 @@ export function AboutPage({ locale }: { locale: Locale }) {
                     {FOUNDER.name}
                   </h2>
                   <p className="mt-2 text-lg text-secondary">{FOUNDER.jobTitle[locale]}</p>
-                  <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-secondary">
-                    {FOUNDER_UI[locale].line}
-                  </p>
+                  <div className="mt-5 max-w-2xl space-y-3 text-[17px] leading-relaxed text-secondary">
+                    {FOUNDER.bio[locale].map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
+                  <ul className="mt-7 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
+                    {FOUNDER.stats[locale].map((stat) => (
+                      <li key={stat.l} className="border border-line bg-surface px-4 py-3">
+                        <p className="text-2xl font-semibold tracking-[-0.02em] text-foreground">{stat.v}</p>
+                        <p className="mt-1 text-[13px] leading-snug text-tertiary">{stat.l}</p>
+                      </li>
+                    ))}
+                  </ul>
                   <div className="mt-6">
                     <Button href={CONTACT.telegram} variant="secondary" external>
                       {FOUNDER_UI[locale].cta}

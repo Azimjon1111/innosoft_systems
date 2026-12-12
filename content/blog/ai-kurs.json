@@ -1,0 +1,912 @@
+{
+ "slug": "ai-bilan-it-mahsulot-yaratish-kursi",
+ "slugs": {
+  "uz": "ai-bilan-it-mahsulot-yaratish-kursi",
+  "ru": "kurs-it-produkt-s-pomoshchyu-ai",
+  "en": "ai-course-build-your-own-it-product"
+ },
+ "date": "2026-12-12",
+ "readingMinutes": 7,
+ "cover": "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1200",
+ "topic": "business",
+ "services": [
+  "dasturiy-taminot",
+  "it-konsalting"
+ ],
+ "content": {
+  "uz": {
+   "title": "AI bilan o'z IT mahsulotingizni yarating: rahbarlar uchun 1 oylik amaliy kurs",
+   "excerpt": "Biznes egalari va top-menejerlar uchun 15 darslik amaliy kurs: sun'iy intellekt yordamida sayt, Telegram bot, ichki tizim yoki avtomat jarayonni kod yozmasdan o'zingiz quring.",
+   "metaTitle": "AI kursi rahbarlar uchun: IT mahsulotni 1 oyda yarating",
+   "metaDescription": "Biznes egalari uchun 1 oylik amaliy AI kursi: 15 dars, 5 modul. Sayt, Telegram bot va CRM tizimini kod yozmasdan yarating. Toshkentda, guruhda 10 kishi.",
+   "category": "AI va ta'lim",
+   "coverAlt": "Maqola muqovasi: AI bilan o'z IT mahsulotingizni yarating",
+   "lead": "Ko'p rahbarlar uchun holat tanish: yangi IT g'oya paydo bo'ladi, lekin dasturchi topish, topshiriq yozish va navbat kutish haftalab cho'ziladi. Sun'iy intellekt bu holatni o'zgartirdi. Quyida Innosoft Systems rahbari olib boradigan amaliy kurs dasturi, formati va shartlari bilan tanishasiz.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "«AI bilan o'z IT mahsulotingizni yarating» — biznes egalari va top-menejerlar uchun 1 oylik amaliy kurs: 15 ta dars, 5 ta modul va bitta tayyor loyiha. Siz vazifani oddiy tilda tushuntirasiz, sun'iy intellekt yordamida esa sayt, Telegram bot, ichki tizim yoki avtomatlashtirilgan jarayonni o'zingiz qurasiz. Kod yozish bilimi shart emas: kompyuter va internetdan foydalana olsangiz, yetarli. Dars vaqtining 75 foizi amaliyotga ajratiladi, har bir ishtirokchi o'z korxonasi uchun real loyiha ustida ishlaydi. Kurs Toshkentdagi U-ENTER innovatsion markazida o'tadi, guruhda 10 kishi bo'ladi, narxi — 1 000 dollar."
+    },
+    {
+     "k": "h2",
+     "text": "Nega rahbarlarga aynan shunday kurs kerak"
+    },
+    {
+     "k": "p",
+     "text": "Tanish holat: IT vazifa paydo bo'ladi, lekin uni tez hal qilib bo'lmaydi. Bu holat to'rtta muammoga bo'linadi:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Uzoq kutish",
+       "d": "Oddiy sayt yoki bot uchun ham haftalab kelishuv, navbat va muddat cho'zilishi."
+      },
+      {
+       "t": "Yuqori xarajat",
+       "d": "Har bir o'zgarish va qo'shimcha funksiya uchun yangi to'lov va yangi muddat."
+      },
+      {
+       "t": "Tushunmovchilik",
+       "d": "Nima kerakligini texnik topshiriq qilib yozib berish qiyin, natija esa kutilgandek chiqmaydi."
+      },
+      {
+       "t": "Qaramlik",
+       "d": "Dasturchi ketsa, tizim to'xtaydi: kod ham, bilim ham u bilan birga ketadi."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Sun'iy intellekt bu holatni o'zgartirdi: siz vazifani oddiy tilda tushuntirasiz, sayt, ilova yoki botni esa AI quradi. Kurs aynan shu ko'nikmani beradi, katta va murakkab tizimlar uchun esa professional jamoani to'g'ri tanlash va nazorat qilishni ham o'rgatadi."
+    },
+    {
+     "k": "h2",
+     "text": "Kim uchun mo'ljallangan"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Biznes egalari",
+       "d": "G'oyalarini tez sinab ko'rmoqchi va IT xarajatlarini kamaytirmoqchi bo'lganlar."
+      },
+      {
+       "t": "Top-menejerlar",
+       "d": "Jarayonlarni raqamlashtirish va avtomatlashtirish uchun mas'ul rahbarlar."
+      },
+      {
+       "t": "Startap asoschilari",
+       "d": "Investor yoki mijozga ishlaydigan prototip ko'rsatmoqchi bo'lganlar."
+      },
+      {
+       "t": "IT loyiha rahbarlari",
+       "d": "Dasturchilar va pudratchilar ishini tushunish va nazorat qilishni istaganlar."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Kursga noutbuk va korxonangizdagi bitta muammo yoki g'oya bilan kelasiz, qolganini 15 dars davomida birga quramiz."
+    },
+    {
+     "k": "h2",
+     "text": "Kurs dasturi: 5 modul, 15 dars"
+    },
+    {
+     "k": "p",
+     "text": "Darslar kun ora o'tadi, har biri 2–2,5 soat: 30 daqiqa nazariya va 90 daqiqa amaliyot. Har bir modul oxirida qo'lingizda tayyor natija bo'ladi."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "1-modul (1–3-darslar): asoslar va fikrlash",
+       "d": "AI bilan ishlash, prompt yozish, g'oyadan texnik topshiriq. Natija: loyihangizning texnik topshirig'i."
+      },
+      {
+       "t": "2-modul (4–6-darslar): sayt yaratish",
+       "d": "Landing, kontent va dizayn, domen va hosting. Natija: ishlayotgan sayt."
+      },
+      {
+       "t": "3-modul (7–10-darslar): ichki tizimlar va avtomatlashtirish",
+       "d": "Baza, CRM, Telegram bot, n8n va Make. Natija: CRM, bot va avtomat jarayon."
+      },
+      {
+       "t": "4-modul (11–13-darslar): mobil ilova va integratsiyalar",
+       "d": "Ilova, to'lovlar, 1C, AI-yordamchi. Natija: ilova va AI-yordamchi."
+      },
+      {
+       "t": "5-modul (14–15-darslar): boshqaruv va himoya",
+       "d": "Xavfsizlik, xarajat, Demo Day. Natija: loyiha himoyasi va sertifikat."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Kurs davomida nimalar yaratiladi"
+    },
+    {
+     "k": "p",
+     "text": "Dastur quyidagi aniq natijalarga qaratilgan:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Internetda ishlaydigan kompaniya sayti"
+      },
+      {
+       "t": "Mijozlar bilan ishlaydigan Telegram bot"
+      },
+      {
+       "t": "Ichki tizim: CRM, ombor yoki buyurtmalar"
+      },
+      {
+       "t": "Kamida bitta to'liq avtomat jarayon"
+      },
+      {
+       "t": "Ichki tizimning mobil versiyasi"
+      },
+      {
+       "t": "To'lov yoki SMS integratsiyasi, shuningdek Click, Payme, 1C va Google Sheets integratsiyalari"
+      },
+      {
+       "t": "Biznesingiz uchun AI-yordamchi"
+      },
+      {
+       "t": "Texnik topshiriq yozish va IT jamoani nazorat qilish ko'nikmasi"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "AI bilan o'zingiz qilish yoki dasturchiga buyurtma berish"
+    },
+    {
+     "k": "p",
+     "text": "Oddiy va o'rta murakkablikdagi vazifalar uchun ikki yo'lni quyidagicha solishtirish mumkin:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Ishga tushirish",
+       "d": "Dasturchi bilan: kelishuv, texnik topshiriq, navbat — haftalar. AI bilan: g'oyadan prototipgacha kunlar."
+      },
+      {
+       "t": "Xarajat",
+       "d": "Dasturchi bilan: har bir ish va o'zgarish uchun to'lov. AI bilan: asosan AI vositalari obunasi."
+      },
+      {
+       "t": "O'zgartirish kiritish",
+       "d": "Dasturchi bilan: har safar yangi so'rov va kutish. AI bilan: o'zingiz, istalgan paytda."
+      },
+      {
+       "t": "Natijani tushunish",
+       "d": "Dasturchi bilan: tayyor ishni qabul qilasiz. AI bilan: har bir qismini o'zingiz bilasiz."
+      },
+      {
+       "t": "Pudratchiga qaramlik",
+       "d": "Dasturchi bilan: yuqori. AI bilan: past, bilim sizda qoladi."
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Qachon jamoa kerak",
+     "text": "Katta va murakkab tizimlar uchun professional jamoa baribir kerak. Kurs jamoani almashtirishni emas, uni to'g'ri tanlashni va ishini nazorat qilishni o'rgatadi."
+    },
+    {
+     "k": "p",
+     "text": "Katta va murakkab tizimlar, masalan ko'p foydalanuvchili platforma yoki shaxsiy ma'lumotlar va to'lovlar bilan ishlaydigan yechim uchun odatda [maxsus dasturiy ta'minot ishlab chiqish](/uz/xizmatlar/dasturiy-taminot) talab etiladi. Loyihani avval baholab olmoqchi bo'lsangiz, [IT konsalting](/uz/xizmatlar/it-konsalting) mos keladi."
+    },
+    {
+     "k": "h2",
+     "text": "Format va shartlar"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Davomiyligi",
+       "d": "1 oy, 15 dars; kun ora, har bir dars 2–2,5 soat."
+      },
+      {
+       "t": "O'tkazilish joyi",
+       "d": "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, Toshkent."
+      },
+      {
+       "t": "Guruh hajmi",
+       "d": "10 kishi: har bir ishtirokchining loyihasiga shaxsiy e'tibor."
+      },
+      {
+       "t": "Yakunida",
+       "d": "Demo Day va sertifikat: loyihangizni taqdim etasiz va fikr-mulohaza olasiz."
+      },
+      {
+       "t": "Qo'llab-quvvatlash",
+       "d": "Darslar orasida va kursdan keyin ham Telegram guruh."
+      },
+      {
+       "t": "Narxi",
+       "d": "1 000 dollar."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Kurs muallifi"
+    },
+    {
+     "k": "p",
+     "text": "Kursni Innosoft Systems rahbari Azimjon Bekmuratov olib boradi. U jamoa bilan 200 dan ortiq loyiha topshirgan amaliyotchi: darslarda real holatlar va odatiy xatolar ko'rsatiladi. Muallif haqida [Biz haqimizda](/uz/biz-haqimizda) sahifasida ham o'qishingiz mumkin."
+    },
+    {
+     "k": "h2",
+     "text": "Ro'yxatdan o'tish"
+    },
+    {
+     "k": "p",
+     "text": "Joylar soni cheklangan: guruhda 10 kishi. Ro'yxatdan o'tish, kurs boshlanadigan sana va dastur bo'yicha savollar uchun +998 91 055 55 11 raqamiga qo'ng'iroq qiling yoki Telegramda yozing. Kurs dasturini korxonangiz vazifalari asosida birga ko'rib chiqamiz. Boshqa aloqa usullari [aloqa sahifasida](/uz/aloqa) berilgan."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Kursga qatnashish uchun kod yozishni bilish kerakmi?",
+       "a": "Yo'q. Texnik bilim talab qilinmaydi: kompyuter va internetdan foydalana olsangiz, yetarli. Kursga noutbuk va korxonangizdagi bitta muammo yoki g'oya bilan kelasiz."
+      },
+      {
+       "q": "Kurs kimlar uchun mo'ljallangan?",
+       "a": "Biznes egalari, top-menejerlar, startap asoschilari va IT loyiha rahbarlari uchun: g'oyani tez sinab ko'rmoqchi, jarayonlarni avtomatlashtirmoqchi yoki dasturchilar va pudratchilar ishini nazorat qilmoqchi bo'lganlar."
+      },
+      {
+       "q": "Darslar qanday o'tadi?",
+       "a": "Kun ora, har biri 2–2,5 soat, Toshkentda U-ENTER innovatsion markazida. Dars vaqtining 75 foizi amaliyotga ajratiladi, darslar orasida Telegram guruhda yordam beriladi."
+      },
+      {
+       "q": "Kurs narxi qancha?",
+       "a": "Kurs narxi 1 000 dollar. Guruhda 10 kishi, joylar soni cheklangan."
+      },
+      {
+       "q": "Kurs oxirida nima bo'ladi?",
+       "a": "Kurs Demo Day va sertifikat bilan yakunlanadi: loyihangizni taqdim etasiz va fikr-mulohaza olasiz. Telegram guruhda yordam kursdan keyin ham davom etadi."
+      },
+      {
+       "q": "Kursga qanday yozilaman?",
+       "a": "+998 91 055 55 11 raqamiga qo'ng'iroq qiling yoki Telegramda yozing. Kurs boshlanadigan sanani shu yerda aniqlab olasiz."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Foydali sahifalar",
+     "items": [
+      {
+       "label": "Maxsus dasturiy ta'minot ishlab chiqish",
+       "href": "/uz/xizmatlar/dasturiy-taminot"
+      },
+      {
+       "label": "IT konsalting",
+       "href": "/uz/xizmatlar/it-konsalting"
+      },
+      {
+       "label": "Biz haqimizda",
+       "href": "/uz/biz-haqimizda"
+      },
+      {
+       "label": "Aloqa",
+       "href": "/uz/aloqa"
+      }
+     ]
+    }
+   ],
+   "keywords": [
+    "AI kursi Toshkent",
+    "sun'iy intellekt kursi rahbarlar uchun",
+    "AI bilan sayt yaratish",
+    "AI bilan Telegram bot yaratish",
+    "IT mahsulot yaratish kursi",
+    "kod yozmasdan ilova yaratish"
+   ]
+  },
+  "ru": {
+   "title": "Создайте свой IT-продукт с помощью AI: курс для руководителей",
+   "excerpt": "Практический курс из 15 занятий для владельцев бизнеса и топ-менеджеров: с помощью AI создайте сайт, Telegram-бот, внутреннюю систему или автоматизацию без знания программирования.",
+   "metaTitle": "Курс AI для руководителей: IT-продукт за 1 месяц",
+   "metaDescription": "Практический курс на 1 месяц для владельцев бизнеса: 15 занятий, 5 модулей. Сайт, Telegram-бот и CRM с помощью AI без кода. Ташкент, группа 10 человек.",
+   "category": "AI и обучение",
+   "coverAlt": "Обложка статьи: Создайте свой IT-продукт с помощью AI",
+   "lead": "Многим руководителям знакома ситуация: появляется идея IT-проекта, но поиск разработчика, составление технического задания и ожидание очереди занимают слишком много времени. Искусственный интеллект меняет этот порядок. Ниже — программа, формат и условия практического курса, который ведёт руководитель Innosoft Systems.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "«Создайте свой IT-продукт с помощью AI» — практический курс на 1 месяц для владельцев бизнеса и топ-менеджеров: 15 занятий, 5 модулей и один готовый проект. Вы объясняете задачу простым языком, а сайт, Telegram-бот, внутреннюю систему или автоматизированный процесс строите сами с помощью искусственного интеллекта. Знание программирования не нужно: достаточно уметь пользоваться компьютером и интернетом. 75% времени занятий отводится практике, каждый участник работает над реальным проектом для своей компании. Курс проходит в ташкентском инновационном центре U-ENTER, в группе 10 человек, стоимость — 1 000 долларов."
+    },
+    {
+     "k": "h2",
+     "text": "Зачем руководителям такой курс"
+    },
+    {
+     "k": "p",
+     "text": "Знакомая ситуация: возникает IT-задача, но быстро решить её не получается. В программе курса эта ситуация разбита на четыре проблемы:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Долгое ожидание",
+       "d": "Даже для простого сайта или бота — недели согласований, очередь и затянутые сроки."
+      },
+      {
+       "t": "Высокие затраты",
+       "d": "За каждое изменение и дополнительную функцию — новая оплата и новый срок."
+      },
+      {
+       "t": "Непонимание",
+       "d": "Трудно описать в виде технического задания, что именно нужно, и результат выходит не таким, как ожидалось."
+      },
+      {
+       "t": "Зависимость",
+       "d": "Если разработчик уходит, система останавливается: код и знания уходят вместе с ним."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Искусственный интеллект изменил эту ситуацию: вы объясняете задачу простым языком, а сайт, приложение или бота строит AI. Курс даёт именно этот навык, а также учит правильно передавать сложные задачи профессиональной команде и контролировать их выполнение."
+    },
+    {
+     "k": "h2",
+     "text": "Для кого этот курс"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Владельцы бизнеса",
+       "d": "Те, кто хочет быстро проверять идеи и сокращать IT-расходы."
+      },
+      {
+       "t": "Топ-менеджеры",
+       "d": "Руководители, отвечающие за цифровизацию и автоматизацию процессов."
+      },
+      {
+       "t": "Основатели стартапов",
+       "d": "Те, кто хочет показать инвестору или клиенту работающий прототип."
+      },
+      {
+       "t": "Руководители IT-проектов",
+       "d": "Те, кто хочет понимать работу разработчиков и подрядчиков и контролировать её."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "На курс вы приходите с ноутбуком и одной проблемой или идеей из вашей компании, а остальное мы строим вместе в течение 15 занятий."
+    },
+    {
+     "k": "h2",
+     "text": "Программа курса: 5 модулей, 15 занятий"
+    },
+    {
+     "k": "p",
+     "text": "Занятия проходят через день и длятся 2–2,5 часа: примерно 30 минут теории и 90 минут практики. В конце каждого модуля у вас на руках готовый результат."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Модуль 1 (занятия 1–3): основы и мышление",
+       "d": "Работа с AI, написание промптов, от идеи к техническому заданию. Результат: ТЗ вашего проекта."
+      },
+      {
+       "t": "Модуль 2 (занятия 4–6): создание сайта",
+       "d": "Лендинг, контент и дизайн, домен и хостинг. Результат: работающий сайт."
+      },
+      {
+       "t": "Модуль 3 (занятия 7–10): внутренние системы и автоматизация",
+       "d": "База данных, CRM, Telegram-бот, n8n и Make. Результат: CRM, бот и автоматический процесс."
+      },
+      {
+       "t": "Модуль 4 (занятия 11–13): мобильное приложение и интеграции",
+       "d": "Приложение, платежи, 1С, AI-помощник. Результат: приложение и AI-помощник."
+      },
+      {
+       "t": "Модуль 5 (занятия 14–15): управление и защита",
+       "d": "Безопасность, затраты, Demo Day. Результат: защита проекта и сертификат."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Что вы создадите за время курса"
+    },
+    {
+     "k": "p",
+     "text": "Программа нацелена на следующие результаты, работающие в вашей компании:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Работающий в интернете сайт компании"
+      },
+      {
+       "t": "Telegram-бот для работы с клиентами"
+      },
+      {
+       "t": "Внутренняя система: CRM, склад или учёт заказов"
+      },
+      {
+       "t": "Минимум один полностью автоматизированный процесс"
+      },
+      {
+       "t": "Мобильная версия внутренней системы"
+      },
+      {
+       "t": "Интеграция платежей или SMS: Click, Payme, SMS, 1С, Google Sheets"
+      },
+      {
+       "t": "AI-помощник для вашего бизнеса"
+      },
+      {
+       "t": "Навык написания технического задания и контроля IT-команды"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Сделать самому с помощью AI или заказать у разработчика"
+    },
+    {
+     "k": "p",
+     "text": "Для простых и среднесложных задач два пути можно сравнить так:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Запуск",
+       "d": "С разработчиком: недели из-за согласований, технического задания и очереди. С AI: от идеи до прототипа — дни."
+      },
+      {
+       "t": "Затраты",
+       "d": "С разработчиком: оплата за каждую работу и каждое изменение. С AI: в основном подписка на AI-инструменты."
+      },
+      {
+       "t": "Внесение изменений",
+       "d": "С разработчиком: каждый раз новый запрос и ожидание. С AI: вы сами и в любой момент."
+      },
+      {
+       "t": "Понимание результата",
+       "d": "С разработчиком: вы принимаете готовую работу. С AI: вы знаете каждую её часть."
+      },
+      {
+       "t": "Зависимость от подрядчика",
+       "d": "С разработчиком: высокая. С AI: низкая, знания остаются у вас."
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "Когда нужна команда",
+     "text": "Для крупных и сложных систем профессиональная команда всё равно нужна. Курс не заменяет команду, а учит принимать верные решения и контролировать работу."
+    },
+    {
+     "k": "p",
+     "text": "Для ответственных систем — многопользовательской платформы или решения, работающего с персональными данными и платежами, — понадобится [разработка индивидуального программного обеспечения](/ru/uslugi/razrabotka-po). Если сначала нужно оценить проект, подойдёт [IT-консалтинг](/ru/uslugi/it-konsalting)."
+    },
+    {
+     "k": "h2",
+     "text": "Формат и условия"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Длительность",
+       "d": "1 месяц, 15 занятий; через день, каждое занятие 2–2,5 часа."
+      },
+      {
+       "t": "Место проведения",
+       "d": "Инновационный центр U-ENTER, улица Шахрисабз, Ташкент."
+      },
+      {
+       "t": "Размер группы",
+       "d": "10 человек: личное внимание к проекту каждого участника."
+      },
+      {
+       "t": "Финал",
+       "d": "Demo Day и сертификат: вы представляете свой проект и получаете обратную связь."
+      },
+      {
+       "t": "Поддержка",
+       "d": "Telegram-группа между занятиями и после курса."
+      },
+      {
+       "t": "Стоимость",
+       "d": "1 000 долларов."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Автор курса"
+    },
+    {
+     "k": "p",
+     "text": "Курс ведёт руководитель Innosoft Systems Азимжон Бекмуратов. Это практик, который вместе с командой сдал более 200 проектов: на занятиях разбираются реальные случаи и типичные ошибки. Подробнее об авторе — на странице [О компании](/ru/o-kompanii)."
+    },
+    {
+     "k": "h2",
+     "text": "Запись на курс"
+    },
+    {
+     "k": "p",
+     "text": "Количество мест ограничено: в группе 10 человек. Для записи, уточнения даты начала следующей группы и вопросов по программе позвоните по номеру +998 91 055 55 11 или напишите в Telegram. Программу курса мы рассмотрим вместе, исходя из задач вашей компании. Другие способы связи — на [странице контактов](/ru/kontakty)."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Нужно ли уметь программировать, чтобы пойти на курс?",
+       "a": "Нет. Технические знания не требуются: достаточно уметь пользоваться компьютером и интернетом. На курс вы приходите с ноутбуком и одной проблемой или идеей из вашей компании."
+      },
+      {
+       "q": "Для кого предназначен курс?",
+       "a": "Для владельцев бизнеса, топ-менеджеров, основателей стартапов и руководителей IT-проектов: тех, кто хочет быстро проверять идеи, автоматизировать процессы или контролировать работу разработчиков и подрядчиков."
+      },
+      {
+       "q": "Как проходят занятия?",
+       "a": "Через день, по 2–2,5 часа, в Ташкенте в инновационном центре U-ENTER. Примерно 75% времени занятий отводится практике, между занятиями помощь оказывается в Telegram-группе."
+      },
+      {
+       "q": "Сколько стоит курс?",
+       "a": "Стоимость курса — 1 000 долларов. В группе 10 человек, количество мест ограничено."
+      },
+      {
+       "q": "Что будет в конце курса?",
+       "a": "Проходит Demo Day: вы представляете свой проект и получаете обратную связь, затем вручается сертификат. Telegram-группа работает и после курса."
+      },
+      {
+       "q": "Как записаться на курс?",
+       "a": "Позвоните по номеру +998 91 055 55 11 или напишите в Telegram. Дату начала следующей группы вы уточните там же."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Полезные страницы",
+     "items": [
+      {
+       "label": "Разработка индивидуального программного обеспечения",
+       "href": "/ru/uslugi/razrabotka-po"
+      },
+      {
+       "label": "IT-консалтинг",
+       "href": "/ru/uslugi/it-konsalting"
+      },
+      {
+       "label": "О компании",
+       "href": "/ru/o-kompanii"
+      },
+      {
+       "label": "Контакты",
+       "href": "/ru/kontakty"
+      }
+     ]
+    }
+   ],
+   "keywords": [
+    "курс AI в Ташкенте",
+    "курс по искусственному интеллекту для руководителей",
+    "создание сайта с помощью AI",
+    "создание Telegram-бота с помощью AI",
+    "курс по созданию IT-продукта",
+    "создание приложения без кода"
+   ]
+  },
+  "en": {
+   "title": "Build your own IT product with AI: a one-month practical course for business leaders",
+   "excerpt": "A practical 15-lesson course for business owners and senior managers: use artificial intelligence to build a website, Telegram bot, internal system or automated process without writing code.",
+   "metaTitle": "AI course for business leaders: build an IT product",
+   "metaDescription": "A one-month practical AI course for business owners: 15 lessons, 5 modules. Build a website, Telegram bot and CRM without code. Tashkent, group of 10.",
+   "category": "AI and training",
+   "coverAlt": "Article cover: Build your own IT product with AI",
+   "lead": "Many business leaders know the situation: a new IT idea appears, but finding a developer, writing a brief and waiting in a queue can take weeks. Artificial intelligence has changed this situation. Below you will find the programme, format and terms of a practical course led by the head of Innosoft Systems.",
+   "blocks": [
+    {
+     "k": "p",
+     "text": "\"Build your own IT product with AI\" is a one-month practical course for business owners and senior managers: 15 lessons, 5 modules and one finished project. You explain the task in plain language, and you build a website, Telegram bot, internal system or automated process yourself with the help of artificial intelligence. No coding knowledge is needed: if you can use a computer and the internet, that is enough. 75% of lesson time goes to hands-on practice, and every participant works on a real project for their own company. The course takes place at the U-ENTER innovation centre in Tashkent, the group has 10 people, and the price is $1,000."
+    },
+    {
+     "k": "h2",
+     "text": "Why business leaders need a course like this"
+    },
+    {
+     "k": "p",
+     "text": "The situation is familiar: an IT task appears, but it cannot be solved quickly. The course programme breaks this situation into four problems:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Long waits",
+       "d": "Even for a simple website or bot, weeks of negotiation, a queue and slipping deadlines."
+      },
+      {
+       "t": "High cost",
+       "d": "Every change and every extra feature means a new payment and a new deadline."
+      },
+      {
+       "t": "Misunderstanding",
+       "d": "It is hard to write down exactly what you need as a technical brief, and the result does not turn out as expected."
+      },
+      {
+       "t": "Dependence",
+       "d": "If the developer leaves, the system stops: the code and the knowledge leave with them."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Artificial intelligence has changed this: you explain the task in plain language, and AI builds the website, app or bot. The course teaches exactly this skill, and also how to hand complex work over to a professional team and keep it under control."
+    },
+    {
+     "k": "h2",
+     "text": "Who the course is for"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Business owners",
+       "d": "People who want to test ideas quickly and cut their IT costs."
+      },
+      {
+       "t": "Senior managers",
+       "d": "Leaders responsible for digitalising and automating processes."
+      },
+      {
+       "t": "Startup founders",
+       "d": "People who want to show an investor or a client a working prototype."
+      },
+      {
+       "t": "IT project managers",
+       "d": "People who want to understand the work of developers and contractors and keep control of it."
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "You come to the course with a laptop and one problem or idea from your company, and we build the rest together over 15 lessons."
+    },
+    {
+     "k": "h2",
+     "text": "Course programme: 5 modules, 15 lessons"
+    },
+    {
+     "k": "p",
+     "text": "Lessons take place every other day and last 2–2.5 hours: about 30 minutes of theory and 90 minutes of practice. At the end of each module you have a finished result."
+    },
+    {
+     "k": "list",
+     "ordered": true,
+     "items": [
+      {
+       "t": "Module 1 (lessons 1–3): basics and thinking",
+       "d": "Working with AI, writing prompts, turning an idea into a technical brief. Result: the brief for your project."
+      },
+      {
+       "t": "Module 2 (lessons 4–6): building a website",
+       "d": "Landing page, content and design, domain and hosting. Result: a working website."
+      },
+      {
+       "t": "Module 3 (lessons 7–10): internal systems and automation",
+       "d": "Database, CRM, Telegram bot, n8n and Make. Result: a CRM, a bot and an automated process."
+      },
+      {
+       "t": "Module 4 (lessons 11–13): mobile app and integrations",
+       "d": "App, payments, 1C, AI assistant. Result: an app and an AI assistant."
+      },
+      {
+       "t": "Module 5 (lessons 14–15): management and defence",
+       "d": "Security, costs, Demo Day. Result: project defence and a certificate."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "What you build during the course"
+    },
+    {
+     "k": "p",
+     "text": "The programme aims for the following results, most of which are tailored to your own company's tasks:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "A working company website on the internet"
+      },
+      {
+       "t": "A Telegram bot for working with customers"
+      },
+      {
+       "t": "An internal system: CRM, warehouse or order tracking"
+      },
+      {
+       "t": "At least one fully automated process"
+      },
+      {
+       "t": "A mobile version of the internal system"
+      },
+      {
+       "t": "A payment or SMS integration: Click, Payme, SMS, 1C, Google Sheets"
+      },
+      {
+       "t": "An AI assistant for your business"
+      },
+      {
+       "t": "The skill of writing a technical brief and supervising an IT team"
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "Doing it yourself with AI or commissioning a developer"
+    },
+    {
+     "k": "p",
+     "text": "For simple and medium-complexity tasks, the two routes can be compared like this:"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Getting started",
+       "d": "With a developer: weeks because of negotiation, the brief and the queue. With AI: days from idea to prototype."
+      },
+      {
+       "t": "Cost",
+       "d": "With a developer: payment for every job and every change. With AI: mainly a subscription to AI tools."
+      },
+      {
+       "t": "Making changes",
+       "d": "With a developer: a new request and a wait each time. With AI: you do it yourself, at any time."
+      },
+      {
+       "t": "Understanding the result",
+       "d": "With a developer: you accept finished work. With AI: you know every part of it."
+      },
+      {
+       "t": "Dependence on a contractor",
+       "d": "With a developer: high. With AI: low; the knowledge stays with you."
+      }
+     ]
+    },
+    {
+     "k": "note",
+     "label": "When you need a team",
+     "text": "For large and complex systems a professional team is still needed. The course is not about replacing the team: it teaches you to make the right decisions and keep control of the work."
+    },
+    {
+     "k": "p",
+     "text": "For high-stakes systems, such as a multi-user platform or a solution that handles personal data and payments, you will probably need [custom software development](/en/services/software-development). If you want the project assessed first, [IT consulting](/en/services/it-consulting) is a good fit."
+    },
+    {
+     "k": "h2",
+     "text": "Format and terms"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Duration",
+       "d": "One month, 15 lessons; every other day, each lesson 2–2.5 hours."
+      },
+      {
+       "t": "Venue",
+       "d": "U-ENTER innovation centre, Shakhrisabz Street, Tashkent."
+      },
+      {
+       "t": "Group size",
+       "d": "10 people: personal attention to each participant's project."
+      },
+      {
+       "t": "At the end",
+       "d": "Demo Day and a certificate: you present your project and get feedback."
+      },
+      {
+       "t": "Support",
+       "d": "A Telegram group between lessons and after the course."
+      },
+      {
+       "t": "Price",
+       "d": "$1,000."
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "text": "About the course author"
+    },
+    {
+     "k": "p",
+     "text": "The course is led by Azimjon Bekmuratov, head of Innosoft Systems. He is a practitioner who has delivered more than 200 projects with his team: the lessons show real cases and typical mistakes. You can read more about the author on the [About us](/en/about) page."
+    },
+    {
+     "k": "h2",
+     "text": "How to enrol"
+    },
+    {
+     "k": "p",
+     "text": "Places are limited: a group has 10 people. To enrol, to find out when the next group starts or to ask about the programme, call +998 91 055 55 11 or message us on Telegram. We will go through the programme together, based on your company's tasks. Other ways to get in touch are on the [contact page](/en/contact)."
+    },
+    {
+     "k": "faq",
+     "items": [
+      {
+       "q": "Do I need to know how to code to take the course?",
+       "a": "No. Technical knowledge is not required: if you can use a computer and the internet, that is enough. You come to the course with a laptop and one problem or idea from your company."
+      },
+      {
+       "q": "Who is the course for?",
+       "a": "For business owners, senior managers, startup founders and IT project managers: people who want to test ideas quickly, automate processes or keep control of the work of developers and contractors."
+      },
+      {
+       "q": "How do the lessons work?",
+       "a": "Every other day, 2–2.5 hours each, at the U-ENTER innovation centre in Tashkent. About 75% of lesson time goes to practice, and help is available in a Telegram group between lessons."
+      },
+      {
+       "q": "How much does the course cost?",
+       "a": "The course costs $1,000. There are 10 people in a group and places are limited."
+      },
+      {
+       "q": "What happens at the end of the course?",
+       "a": "There is a Demo Day: you present your project and get feedback, then you receive a certificate. The Telegram group remains available after the course."
+      },
+      {
+       "q": "How do I sign up?",
+       "a": "Call +998 91 055 55 11 or message us on Telegram. You can confirm the start date of the next group there."
+      }
+     ]
+    },
+    {
+     "k": "links",
+     "h": "Useful pages",
+     "items": [
+      {
+       "label": "Custom software development",
+       "href": "/en/services/software-development"
+      },
+      {
+       "label": "IT consulting",
+       "href": "/en/services/it-consulting"
+      },
+      {
+       "label": "About us",
+       "href": "/en/about"
+      },
+      {
+       "label": "Contact",
+       "href": "/en/contact"
+      }
+     ]
+    }
+   ],
+   "keywords": [
+    "AI course Tashkent",
+    "artificial intelligence course for business leaders",
+    "build a website with AI",
+    "build a Telegram bot with AI",
+    "IT product creation course",
+    "build an app without coding"
+   ]
+  }
+ }
+}
