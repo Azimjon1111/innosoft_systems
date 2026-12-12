@@ -23,6 +23,7 @@ function LinkedinIcon({ className }: { className?: string }) {
   );
 }
 import { Container } from "@/components/ui/container";
+import { MapListings } from "@/components/sections/map-listings";
 import { CONTACT } from "@/lib/constants";
 import { servicePath, projectsPath, pricingPath, aboutPath, contactPath } from "@/lib/routes";
 import type { Locale } from "@/i18n/routing";
@@ -183,8 +184,10 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
           </nav>
         </div>
 
+        <MapListings locale={locale} />
+
         {/* Legal */}
-        <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-line pt-8 sm:flex-row">
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-line pt-8 sm:flex-row">
           <p className="text-sm text-tertiary">
             © {new Date().getFullYear()} INNOSOFT SYSTEMS. {t("rights")}
           </p>

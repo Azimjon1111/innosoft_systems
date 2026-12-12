@@ -79,6 +79,20 @@ export const FOUNDER = {
   },
 } as const;
 
+/**
+ * Xarita kartochkalari — footer'dagi bejlar va schema.sameAs shu yerdan olinadi.
+ * Reyting va sharh soni qo'lda yoziladi (2026-12-12 holati): vaqti-vaqti bilan
+ * yangilab turing. 2GIS'da hali reyting yo'q — rating berilmasa badge faqat havola ko'rsatadi.
+ */
+export const MAP_LISTINGS = {
+  google: { href: "https://maps.app.goo.gl/ChX199cr3tXeJJcQ8", rating: 5.0, count: 9 },
+  yandex: { href: "https://yandex.uz/maps/org/innosoft_systems/151018063668/", rating: 4.5, count: 6 },
+  twogis: { href: "https://2gis.uz/tashkent/firm/70000001110398765" },
+} as const;
+
+/** Google'da sharh qoldirish uchun qisqa havola (Business Profile → «Запросить отзывы») */
+export const GOOGLE_REVIEW_URL = "https://g.page/r/Cf-LMYjqiIu0EBM/review";
+
 /** NAP — butun sayt va schema bo'ylab bir xil bo'lishi shart */
 export const CONTACT = {
   phoneDisplay: "+998 91 055 55 11",

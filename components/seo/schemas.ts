@@ -1,4 +1,4 @@
-import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER, MAP_LISTINGS } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 import type { PricingContent } from "@/content/pricing";
 import { servicePath, aboutPath } from "@/lib/routes";
@@ -71,7 +71,7 @@ export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[]
         closes: "21:00",
       },
     ],
-    sameAs: [CONTACT.instagram, CONTACT.linkedin],
+    sameAs: [CONTACT.instagram, CONTACT.linkedin, MAP_LISTINGS.google.href, MAP_LISTINGS.yandex.href, MAP_LISTINGS.twogis.href],
     contactPoint: {
       "@type": "ContactPoint",
       telephone: CONTACT.phoneDisplay.replace(/\s/g, ""),
