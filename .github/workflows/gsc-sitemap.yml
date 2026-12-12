@@ -12,6 +12,13 @@ on:
   deployment_status:
   workflow_dispatch:
 
+# Vercel muhit nomini "Production – <loyiha>" deb yozadi (repoga ikkita Vercel loyihasi
+# ulangan), shuning uchun nomning boshi tekshiriladi. Takroriy ishga tushishlar bir
+# vaqtda emas, ketma-ket bajariladi.
+concurrency:
+  group: gsc-sitemap
+  cancel-in-progress: false
+
 permissions:
   contents: read
   id-token: write
@@ -21,7 +28,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.deployment_status.state == 'success' &&
-       github.event.deployment.environment == 'Production')
+       startsWith(github.event.deployment.environment, 'Production'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
