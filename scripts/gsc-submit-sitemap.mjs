@@ -7,9 +7,13 @@
  *   GSC_SERVICE_ACCOUNT='{"client_email":"…","private_key":"…"}' node scripts/gsc-submit-sitemap.mjs
  *   node scripts/gsc-submit-sitemap.mjs --dry-run     # hech narsa yubormaydi
  *
- * Muhit o'zgaruvchilari:
- *   GSC_SERVICE_ACCOUNT — xizmat akkaunt JSON kaliti (to'liq matn). Yo'q bo'lsa
- *                         skript xato bermasdan o'tkazib yuboradi (deploy buzilmasin).
+ * Autentifikatsiya (biri yetarli):
+ *   GSC_ACCESS_TOKEN    — tayyor OAuth token. GitHub Actions'da google-github-actions/auth
+ *                         (Workload Identity Federation) beradi — hech qanday kalit saqlanmaydi.
+ *   GSC_SERVICE_ACCOUNT — xizmat akkaunt JSON kaliti (to'liq matn); lokal sinov uchun.
+ *   Ikkalasi ham yo'q bo'lsa skript xato bermasdan o'tkazib yuboradi (deploy buzilmasin).
+ *
+ * Boshqa muhit o'zgaruvchisi:
  *   GSC_SITE_URL        — Search Console'dagi mulk nomi aynan shunday:
  *                         "sc-domain:innosoft-systems.uz" (domen mulki, standart) yoki
  *                         "https://innosoft-systems.uz/" (URL-prefix mulki).
@@ -30,6 +34,7 @@ const API = "https://www.googleapis.com/webmasters/v3/sites";
 const dryRun = process.argv.includes("--dry-run");
 const property = process.env.GSC_SITE_URL || "sc-domain:innosoft-systems.uz";
 const raw = process.env.GSC_SERVICE_ACCOUNT;
+const presetToken = process.env.GSC_ACCESS_TOKEN;
 
 const b64url = (input) => Buffer.from(input).toString("base64url");
 
@@ -62,29 +67,31 @@ async function accessToken(account) {
 const feedUrl = (sitemap) => `${API}/${encodeURIComponent(property)}/sitemaps/${encodeURIComponent(sitemap)}`;
 
 async function main() {
-  if (!raw) {
-    console.log("GSC_SERVICE_ACCOUNT berilmagan — sitemap yuborish o'tkazib yuborildi.");
+  if (!raw && !presetToken) {
+    console.log("GSC_ACCESS_TOKEN ham, GSC_SERVICE_ACCOUNT ham berilmagan — sitemap yuborish o'tkazib yuborildi.");
     return;
   }
-  let account;
-  try {
-    account = JSON.parse(raw);
-  } catch {
-    throw new Error("GSC_SERVICE_ACCOUNT to'g'ri JSON emas (kalit faylining butun matni kerak).");
-  }
-  if (!account.client_email || !account.private_key) {
-    throw new Error("JSON ichida client_email yoki private_key yo'q — xizmat akkaunt kaliti emas.");
+  let account = null;
+  if (!presetToken) {
+    try {
+      account = JSON.parse(raw);
+    } catch {
+      throw new Error("GSC_SERVICE_ACCOUNT to'g'ri JSON emas (kalit faylining butun matni kerak).");
+    }
+    if (!account.client_email || !account.private_key) {
+      throw new Error("JSON ichida client_email yoki private_key yo'q — xizmat akkaunt kaliti emas.");
+    }
   }
 
   console.log(`Mulk:    ${property}`);
-  console.log(`Akkaunt: ${account.client_email}`);
+  console.log(`Kirish:  ${presetToken ? "tayyor token (Workload Identity)" : account.client_email}`);
   for (const s of SITEMAPS) console.log(`Sitemap: ${s}`);
   if (dryRun) {
     console.log("\nQuruq sinov — token olinmadi, hech narsa yuborilmadi.");
     return;
   }
 
-  const token = await accessToken(account);
+  const token = presetToken || (await accessToken(account));
   const headers = { Authorization: `Bearer ${token}` };
   let failed = 0;
 
@@ -92,6 +99,13 @@ async function main() {
     const put = await fetch(feedUrl(sitemap), { method: "PUT", headers });
     if (put.status === 200 || put.status === 204) {
       console.log(`\n✓ Yuborildi: ${sitemap}`);
+    } else if (put.status === 403 && process.env.GITHUB_ACTIONS) {
+      // Xizmat akkaunt Search Console'da hali qo'shilmagan: deploy'ni qizil qilmaymiz,
+      // lekin Actions sahifasida ogohlantirish ko'rinadi.
+      console.warn(
+        `::warning title=Search Console::${sitemap} → 403. Xizmat akkaunt (Full huquq) mulkka qo'shilganini va GSC_SITE_URL to'g'riligini tekshiring.`
+      );
+      continue;
     } else {
       failed++;
       const hint =

@@ -2,10 +2,19 @@ name: Sitemap'ni Google Search Console'ga yuborish
 
 # Vercel production deploy muvaffaqiyatli tugagach ishga tushadi: Google yangi
 # sitemap'ni (lastmod bilan) allaqachon jonli sayt orqali oladi.
-# Qo'lda ham ishga tushirish mumkin (Actions → Run workflow).
+# Qo'lda ham ishga tushirish mumkin (Actions -> Run workflow).
+#
+# Kirish kalitsiz: GitHub OIDC -> Google Workload Identity Federation ->
+# gsc-sitemap xizmat akkaunti (Search Console'da Full foydalanuvchi). Hech qanday
+# maxfiy ma'lumot saqlanmaydi; quyidagi identifikatorlar maxfiy emas, va ruxsat
+# faqat shu repo (Azimjon1111/innosoft_systems) uchun berilgan.
 on:
   deployment_status:
   workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
 
 jobs:
   submit:
@@ -17,13 +26,19 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          workload_identity_provider: projects/134926333059/locations/global/workloadIdentityPools/github/providers/github-actions
+          service_account: gsc-sitemap@innosoft-seo-automation.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Sitemap'larni yuborish
         run: node scripts/gsc-submit-sitemap.mjs
         env:
-          # Repo → Settings → Secrets and variables → Actions → New repository secret
-          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GSC_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           # Ixtiyoriy: repo variable. Berilmasa domen mulki ishlatiladi.
           GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
