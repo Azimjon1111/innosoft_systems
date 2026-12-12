@@ -42,7 +42,7 @@ export async function generateMetadata({
   const noindex = page > 1 || Boolean(q?.trim());
   return {
     title,
-    description: t("subhead"),
+    description: t("metaDescription"),
     ...(noindex ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: url,
@@ -53,7 +53,7 @@ export async function generateMetadata({
         "x-default": href("uz"),
       },
     },
-    openGraph: { title, description: t("subhead"), url, type: "website", siteName: "Innosoft Systems", locale: OG_LOCALE[locale as Locale], images: [OG_IMAGE] },
+    openGraph: { title, description: t("metaDescription"), url, type: "website", siteName: "Innosoft Systems", locale: OG_LOCALE[locale as Locale], images: [OG_IMAGE] },
   };
 }
 

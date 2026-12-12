@@ -26,7 +26,7 @@ export async function generateMetadata({
   const url = `${SITE_URL}${projectsPath(PAGE_LOCALE)}`;
   return {
     title: t("title"),
-    description: t("subhead"),
+    description: t("metaDescription"),
     alternates: {
       canonical: url,
       languages: {
@@ -36,7 +36,7 @@ export async function generateMetadata({
         "x-default": `${SITE_URL}${projectsPath("uz")}`,
       },
     },
-    openGraph: { title: t("title"), description: t("subhead"), url, type: "website", siteName: "Innosoft Systems", locale: OG_LOCALE[PAGE_LOCALE], images: [OG_IMAGE] },
+    openGraph: { title: t("title"), description: t("metaDescription"), url, type: "website", siteName: "Innosoft Systems", locale: OG_LOCALE[PAGE_LOCALE], images: [OG_IMAGE] },
   };
 }
 

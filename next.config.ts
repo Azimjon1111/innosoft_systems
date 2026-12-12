@@ -7,6 +7,20 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Eski (innobek) saytda indekslangan URL'lar uchun 301 xaritasi —
   // GSC'dagi signal yangi sahifalarga o'tsin, 404 to'planmasin
+  // Xavfsizlik headerlari (CSP ataylab yo'q: tashqi rasm, shrift va analitika manbalari bor)
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
   async redirects() {
     return [
       // www → asosiy domen (www'siz). Canonical, sitemap va hreflang hammasi

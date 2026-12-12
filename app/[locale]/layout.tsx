@@ -84,6 +84,8 @@ export async function generateMetadata({
       apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
     },
     manifest: "/manifest.webmanifest",
+    // Bing Webmaster Tools tasdiqlash (Copilot va ChatGPT qidiruvi Bing indeksidan oladi)
+    verification: { other: { "msvalidate.01": "13BF7728ABA41F07BF947E711471625B" } },
   };
 }
 
