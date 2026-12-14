@@ -1,4 +1,4 @@
-import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER, MAP_LISTINGS } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER, MAP_LISTINGS, OFFICES } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 import type { PricingContent } from "@/content/pricing";
 import { servicePath, aboutPath } from "@/lib/routes";
@@ -24,6 +24,36 @@ export function founderSchema(locale: Locale) {
   };
 }
 
+/** Ish vaqti — footerdagi yozuv bilan bir xil bo'lishi shart (hamma ofis uchun) */
+const OPENING_HOURS = [
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:00",
+    closes: "21:00",
+  },
+];
+
+/** Uchala ofis — Organization.location (Place). Geo faqat koordinatasi aniq ofisda bor. */
+function officeLocations(locale: Locale) {
+  return OFFICES.map((o) => ({
+    "@type": "Place",
+    "@id": `${SITE_URL}/#office-${o.id}`,
+    name: o.name[locale],
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: o.streetAddress,
+      addressLocality: "Tashkent",
+      ...(o.postalCode ? { postalCode: o.postalCode } : {}),
+      addressCountry: "UZ",
+    },
+    ...(o.geo ? { geo: { "@type": "GeoCoordinates", latitude: o.geo.latitude, longitude: o.geo.longitude } } : {}),
+    hasMap: o.mapHref,
+    telephone: CONTACT.phoneDisplay.replace(/\s/g, ""),
+    openingHoursSpecification: OPENING_HOURS,
+  }));
+}
+
 /**
  * @param knowsAbout — kompaniya ixtisosligi: xizmatlar ro'yxatidagi nomlar
  *   (sahifa tilida). Layout ularni nav.svc tarjimalaridan yig'ib beradi.
@@ -41,7 +71,7 @@ export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[]
     telephone: CONTACT.phoneDisplay.replace(/\s/g, ""),
     address: {
       "@type": "PostalAddress",
-      streetAddress: "U-ENTER Innovation Center, Shakhrisabz Street",
+      streetAddress: OFFICES[0].streetAddress,
       addressLocality: "Tashkent",
       postalCode: "700093",
       addressCountry: "UZ",
@@ -63,14 +93,9 @@ export function organizationSchema(locale: Locale, opts: { knowsAbout?: string[]
       longitude: 69.2813832,
     },
     // Ish vaqti — footerdagi yozuv bilan bir xil bo'lishi shart
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        opens: "09:00",
-        closes: "21:00",
-      },
-    ],
+    openingHoursSpecification: OPENING_HOURS,
+    // Uchta ofis (asosiy manzil yuqoridagi `address`)
+    location: officeLocations(locale),
     sameAs: [CONTACT.instagram, CONTACT.linkedin, MAP_LISTINGS.google.href, MAP_LISTINGS.yandex.href, MAP_LISTINGS.twogis.href],
     contactPoint: {
       "@type": "ContactPoint",

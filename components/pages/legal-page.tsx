@@ -6,7 +6,7 @@ import { Section } from "@/components/ui/section";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { JsonLd } from "@/components/seo/json-ld";
-import { CONTACT, SITE_URL } from "@/lib/constants";
+import { CONTACT, OFFICES, SITE_URL } from "@/lib/constants";
 import { legalPath, LEGAL_KEYS, type LegalKey } from "@/lib/routes";
 import type { Locale } from "@/i18n/routing";
 import type { LegalDoc } from "@/content/legal/types";
@@ -254,7 +254,11 @@ export function LegalPage({
                       <MapPin className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden />
                       <div>
                         <dt className="text-tertiary">{c.contact.addressLabel}</dt>
-                        <dd className="mt-0.5">{CONTACT.address[locale]}</dd>
+                        <dd className="mt-0.5 space-y-1">
+                          {OFFICES.map((o) => (
+                            <p key={o.id}>{o.address[locale]}</p>
+                          ))}
+                        </dd>
                       </div>
                     </div>
                     <div className="flex items-start gap-3">

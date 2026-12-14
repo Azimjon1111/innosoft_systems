@@ -17,6 +17,7 @@ export interface ContactContent {
   hero: { eyebrow: string; h1: string; lead: string };
   cards: { phoneL: string; phoneD: string; tgL: string; tgD: string; mailL: string; mailD: string; addrL: string; hoursL: string; hours: string };
   map: { h: string; sub: string; open: string };
+  offices: { h: string; sub: string; open: string };
   form: { h: string; sub: string };
 }
 
@@ -216,7 +217,7 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
     meta: {
       title: "Aloqa — telefon, manzil va xarita",
       description:
-        "Innosoft Systems bilan bog'laning: +998 91 055 55 11, U-ENTER innovatsion markazi, Toshkent. Du–Sha 09:00–21:00. Ariza qoldiring — 30 daqiqada javob beramiz.",
+        "Innosoft Systems bilan bog'laning: +998 91 055 55 11, Toshkentdagi 3 ta ofis manzili. Du–Sha 09:00–21:00. Ariza qoldiring — 30 daqiqada javob beramiz.",
     },
     hero: {
       eyebrow: "Aloqa",
@@ -234,14 +235,15 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hoursL: "Ish vaqti",
       hours: "Dushanba–Shanba: 09:00–21:00",
     },
-    map: { h: "Ofisimiz xaritada", sub: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, Toshkent", open: "Google Maps'da ochish" },
+    map: { h: "Asosiy ofisimiz xaritada", sub: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, 25, Toshkent", open: "Google Maps'da ochish" },
+    offices: { h: "Bizning 3 ta ofisimiz", sub: "Toshkentdagi uchala ofisda telefon va ish vaqti bir xil — o'zingizga yaqinini tanlang.", open: "Xaritada ochish" },
     form: { h: "Ariza qoldiring", sub: "Ism va raqamingizni yozing — o'zimiz bog'lanamiz." },
   },
   ru: {
     meta: {
       title: "Контакты — телефон, адрес и карта",
       description:
-        "Свяжитесь с Innosoft Systems: +998 91 055 55 11, инновационный центр U-ENTER, Ташкент. Пн–Сб 09:00–21:00. Оставьте заявку — ответим за 30 минут.",
+        "Свяжитесь с Innosoft Systems: +998 91 055 55 11, адреса 3 офисов в Ташкенте. Пн–Сб 09:00–21:00. Оставьте заявку — ответим за 30 минут.",
     },
     hero: {
       eyebrow: "Контакты",
@@ -259,14 +261,15 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hoursL: "Часы работы",
       hours: "Понедельник–Суббота: 09:00–21:00",
     },
-    map: { h: "Наш офис на карте", sub: "Инновационный центр U-ENTER, улица Шахрисабз, Ташкент", open: "Открыть в Google Maps" },
+    map: { h: "Главный офис на карте", sub: "Инновационный центр U-ENTER, улица Шахрисабз, 25, Ташкент", open: "Открыть в Google Maps" },
+    offices: { h: "Наши 3 офиса", sub: "Во всех трёх офисах Ташкента одинаковые телефон и часы работы — выберите ближайший.", open: "Открыть на карте" },
     form: { h: "Оставьте заявку", sub: "Напишите имя и номер — мы свяжемся сами." },
   },
   en: {
     meta: {
       title: "Contact — Phone, Address and Map",
       description:
-        "Contact Innosoft Systems: +998 91 055 55 11, U-ENTER Innovation Center, Tashkent. Mon–Sat 09:00–21:00. Leave a request — we reply within 30 minutes.",
+        "Contact Innosoft Systems: +998 91 055 55 11, addresses of our 3 offices in Tashkent. Mon–Sat 09:00–21:00. Leave a request — we reply within 30 minutes.",
     },
     hero: {
       eyebrow: "Contact",
@@ -284,7 +287,8 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hoursL: "Working hours",
       hours: "Monday–Saturday: 09:00–21:00",
     },
-    map: { h: "Our office on the map", sub: "U-ENTER Innovation Center, Shakhrisabz Street, Tashkent", open: "Open in Google Maps" },
+    map: { h: "Our main office on the map", sub: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Tashkent", open: "Open in Google Maps" },
+    offices: { h: "Our 3 offices", sub: "All three Tashkent offices share the same phone and working hours — pick the one closest to you.", open: "Open on map" },
     form: { h: "Leave a request", sub: "Write your name and number — we'll call you back." },
   },
 };

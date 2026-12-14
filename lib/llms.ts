@@ -1,4 +1,4 @@
-import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER } from "@/lib/constants";
+import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER, OFFICES } from "@/lib/constants";
 import { routing, type Locale } from "@/i18n/routing";
 import {
   BUILT_SERVICES,
@@ -127,7 +127,7 @@ export function buildLlmsTxt(): string {
   out.push("## Key facts", "");
   out.push("- Brand name: Innosoft Systems");
   out.push(`- Founder: ${FOUNDER.name}, ${FOUNDER.jobTitle[L]}`);
-  out.push(`- Office: ${CONTACT.address[L]}, Uzbekistan`);
+  out.push(`- Offices (${OFFICES.length}, Tashkent): ${OFFICES.map((o) => `${o.name[L]} — ${o.address[L]}`).join("; ")}`);
   out.push(`- In business since ${FOUNDING_YEAR}: ${about.timeline.items.map((i) => `${i.y} — ${i.t}`).join("; ")}`);
   out.push(`- In numbers: ${about.stats.map(stat).join("; ")}`);
   out.push(
@@ -193,7 +193,7 @@ export function buildLlmsTxt(): string {
   out.push(
     `- Contact page and request form: ${abs(contactPath(L))} ${alternates(contactPath, L)}`
   );
-  out.push(`- ${contact.cards.addrL}: ${CONTACT.address[L]}, Uzbekistan`);
+  for (const o of OFFICES) out.push(`- ${contact.cards.addrL} — ${o.name[L]}: ${o.address[L]}, Uzbekistan`);
   out.push(`- ${contact.cards.hoursL}: ${contact.cards.hours}`, "");
 
   out.push("## Optional", "");
@@ -325,7 +325,7 @@ function fullSection(locale: Locale): string[] {
   out.push(`### ${contact.hero.eyebrow}`, "");
   out.push(`URL: ${abs(contactPath(locale))}`, "");
   out.push(`- ${contact.cards.phoneL}: ${CONTACT.phoneDisplay}`);
-  out.push(`- ${contact.cards.addrL}: ${CONTACT.address[locale]}`);
+  for (const o of OFFICES) out.push(`- ${contact.cards.addrL} — ${o.name[locale]}: ${o.address[locale]}`);
   out.push(`- ${contact.cards.hoursL}: ${contact.cards.hours}`, "");
 
   return out;

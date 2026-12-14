@@ -93,6 +93,78 @@ export const MAP_LISTINGS = {
 /** Google'da sharh qoldirish uchun qisqa havola (Business Profile → «Запросить отзывы») */
 export const GOOGLE_REVIEW_URL = "https://g.page/r/Cf-LMYjqiIu0EBM/review";
 
+type L3 = { uz: string; ru: string; en: string };
+
+export interface Office {
+  id: string;
+  name: L3;
+  /** Sahifada ko'rinadigan to'liq manzil (shahar bilan) */
+  address: L3;
+  /** schema.org PostalAddress.streetAddress — ingliz tilida, shahar/mamlakatsiz */
+  streetAddress: string;
+  postalCode?: string;
+  /** Faqat aniq koordinatasi tasdiqlangan ofis uchun */
+  geo?: { latitude: number; longitude: number };
+  /** Google Maps havolasi («Xaritada ochish») */
+  mapHref: string;
+}
+
+/**
+ * Kompaniya ofislari — yagona manba (kontakt sahifa, footer, schema, llms.txt, huquqiy sahifalar).
+ * Telefon, ish vaqti va email hamma ofis uchun bir xil (CONTACT). Birinchi ofis — asosiy (CONTACT.address).
+ */
+export const OFFICES: readonly Office[] = [
+  {
+    id: "u-enter",
+    name: {
+      uz: "U-ENTER innovatsion markazi",
+      ru: "Инновационный центр U-ENTER",
+      en: "U-ENTER Innovation Center",
+    },
+    address: {
+      uz: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, 25, Mirobod tumani, Toshkent",
+      ru: "Инновационный центр U-ENTER, улица Шахрисабз, 25, Мирабадский район, Ташкент",
+      en: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Mirabad District, Tashkent",
+    },
+    streetAddress: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Mirabad District",
+    postalCode: "700093",
+    mapHref: MAP_LISTINGS.google.href,
+  },
+  {
+    id: "chilonzor",
+    name: {
+      uz: "Chilonzor ofisi",
+      ru: "Офис в Чиланзаре",
+      en: "Chilanzar Office",
+    },
+    address: {
+      uz: "Uchtepa tumani, Chilonzor massivi, 23-kvartal, 39, Toshkent",
+      ru: "Учтепинский район, массив Чиланзар, 23-й квартал, 39, Ташкент",
+      en: "Uchtepa District, Chilanzar Residential Area, Block 23, 39, Tashkent",
+    },
+    streetAddress: "39, Block 23, Chilanzar Residential Area, Uchtepa District",
+    mapHref:
+      "https://www.google.com/maps/search/?api=1&query=" +
+      encodeURIComponent("Chilanzar Residential Area, Block 23, 39, Uchtepa District, Tashkent"),
+  },
+  {
+    id: "qashqar",
+    name: {
+      uz: "Yunusobod ofisi",
+      ru: "Офис в Юнусабаде",
+      en: "Yunusabad Office",
+    },
+    address: {
+      uz: "Qashqar massivi, 5A, Yunusobod tumani, Toshkent",
+      ru: "Массив Кашгар, 5А, Юнусабадский район, Ташкент",
+      en: "Kashgar Residential Area, 5A, Yunusabad District, Tashkent",
+    },
+    streetAddress: "5A, Kashgar Residential Area, Yunusabad District",
+    geo: { latitude: 41.319319, longitude: 69.279934 },
+    mapHref: "https://www.google.com/maps/search/?api=1&query=41.319319,69.279934",
+  },
+];
+
 /** NAP — butun sayt va schema bo'ylab bir xil bo'lishi shart */
 export const CONTACT = {
   phoneDisplay: "+998 91 055 55 11",
@@ -102,9 +174,10 @@ export const CONTACT = {
   telegram: "https://t.me/azimjon_bekmurodov",
   instagram: "https://instagram.com/innosoft_systems",
   linkedin: "https://linkedin.com/company/innosoft-systems",
+  /** Asosiy ofis (OFFICES[0]) — orqaga moslik uchun; barcha ofislar uchun OFFICES'dan foydalaning */
   address: {
-    uz: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, Toshkent 700093",
-    ru: "Инновационный центр U-ENTER, улица Шахрисабз, Ташкент 700093",
-    en: "U-ENTER Innovation Center, Shakhrisabz Street, Tashkent 700093",
+    uz: `${OFFICES[0].address.uz} ${OFFICES[0].postalCode}`,
+    ru: `${OFFICES[0].address.ru} ${OFFICES[0].postalCode}`,
+    en: `${OFFICES[0].address.en} ${OFFICES[0].postalCode}`,
   },
 } as const;

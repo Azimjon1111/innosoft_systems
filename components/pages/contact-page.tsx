@@ -9,7 +9,7 @@ import { LeadForm } from "@/components/sections/lead-form";
 import { JsonLd } from "@/components/seo/json-ld";
 import { CONTACT_PAGE } from "@/content/company";
 import { contactPath } from "@/lib/routes";
-import { CONTACT, SITE_URL } from "@/lib/constants";
+import { CONTACT, OFFICES, SITE_URL } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
@@ -118,6 +118,42 @@ export function ContactPage({ locale }: { locale: Locale }) {
                 </div>
               </Reveal>
             </div>
+
+            {/* Uchta ofis */}
+            <Reveal className="mt-14 max-w-3xl">
+              <h2 id="offices-title" className="text-2xl font-semibold tracking-[-0.02em] md:text-[28px]">
+                {c.offices.h}
+              </h2>
+              <p className="mt-2 text-[15px] leading-relaxed text-secondary">{c.offices.sub}</p>
+            </Reveal>
+            <ul aria-labelledby="offices-title" className="mt-6 grid gap-4 md:grid-cols-3">
+              {OFFICES.map((o, i) => (
+                <Reveal as="li" key={o.id} index={i}>
+                  <div className="flex h-full flex-col border border-line bg-surface p-6 transition-colors hover:border-line-brand">
+                    <h3 className="flex items-start gap-3 text-[17px] font-semibold leading-snug">
+                      <MapPin className="mt-1 size-5 shrink-0 text-accent" aria-hidden />
+                      {o.name[locale]}
+                    </h3>
+                    <address className="mt-3 text-[15px] not-italic leading-relaxed text-secondary">
+                      {o.address[locale]}
+                    </address>
+                    <p className="mt-3 flex items-center gap-2 text-[14px] text-tertiary">
+                      <Clock className="size-4 shrink-0 text-accent" aria-hidden />
+                      {c.cards.hours}
+                    </p>
+                    <a
+                      href={o.mapHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-2 pt-1 text-[15px] font-semibold text-accent transition-colors hover:text-foreground"
+                    >
+                      {c.offices.open}
+                      <ExternalLink className="size-4" aria-hidden />
+                    </a>
+                  </div>
+                </Reveal>
+              ))}
+            </ul>
           </Container>
         </Section>
 
