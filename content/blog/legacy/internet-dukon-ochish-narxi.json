@@ -30,6 +30,31 @@
     },
     {
      "k": "h2",
+     "text": "Narxlar 2026: qisqacha jadval"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Internet-do'kon — 15 mln so'mdan",
+       "d": "3–4 hafta; katalog, savat, Payme/Click/Uzum"
+      },
+      {
+       "t": "Kengaytirilgan do'kon — 30 mln so'mdan",
+       "d": "ko'proq integratsiya va imkoniyatlar"
+      },
+      {
+       "t": "Korporativ sayt — 8 mln so'mdan",
+       "d": "agar hozircha faqat katalog-vitrina kerak bo'lsa"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Bu — [boshlang'ich narxlar](/uz/narxlar): aniq summa sahifalar soni, integratsiyalar va tillarga qarab texnik topshiriqdan keyin shartnomada belgilanadi va keyin o'zgarmaydi. Batafsil: [internet-do'kon yaratish](/uz/xizmatlar/internet-dukonlar)."
+    },
+    {
+     "k": "h2",
      "text": "Ushbu maqolada nimalarni bilib olasiz"
     },
     {
@@ -432,6 +457,31 @@
     {
      "k": "p",
      "text": "По нашему опыту, главная проблема клиентов, приходящих по теме «интернет-магазин», — не технология, а неверно поставленная задача: проект, начатый с «у конкурента есть, пусть и у нас будет», часто превращается в мёртвый груз. В этой статье открыто пишем, как правильно поставить задачу, за что стоит платить, а за что — нет."
+    },
+    {
+     "k": "h2",
+     "text": "Цены 2026: краткая таблица"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Интернет-магазин — от 15 млн сум",
+       "d": "3–4 недели; каталог, корзина, Payme/Click/Uzum"
+      },
+      {
+       "t": "Расширенный магазин — от 30 млн сум",
+       "d": "больше интеграций и возможностей"
+      },
+      {
+       "t": "Корпоративный сайт — от 8 млн сум",
+       "d": "если пока нужна только витрина-каталог"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Это [стартовые цены](/ru/tseny): точная сумма зависит от числа страниц, интеграций и языков, фиксируется в договоре после технического задания и дальше не меняется. Подробнее: [создание интернет-магазина](/ru/uslugi/internet-magazini)."
     },
     {
      "k": "h2",
@@ -840,6 +890,31 @@
     },
     {
      "k": "h2",
+     "text": "2026 prices at a glance"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Online store — from 15M UZS",
+       "d": "3–4 weeks; catalogue, cart, Payme/Click/Uzum"
+      },
+      {
+       "t": "Extended store — from 30M UZS",
+       "d": "more integrations and features"
+      },
+      {
+       "t": "Corporate website — from 8M UZS",
+       "d": "if you only need a catalogue showcase for now"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "These are [starting prices](/en/pricing): the exact figure depends on pages, integrations and languages, is fixed in the contract after the specification and does not change afterwards. Details: [online store development](/en/services/e-commerce)."
+    },
+    {
+     "k": "h2",
      "text": "What you'll learn in this article"
     },
     {
@@ -1230,5 +1305,6 @@
     "ecommerce"
    ]
   }
- }
+ },
+ "updated": "2026-12-15"
 }

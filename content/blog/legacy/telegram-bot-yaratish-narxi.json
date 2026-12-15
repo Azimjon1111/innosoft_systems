@@ -29,6 +29,27 @@
     },
     {
      "k": "h2",
+     "text": "Narxlar 2026: qisqacha jadval"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Telegram bot — 10 mln so'mdan",
+       "d": "2–6 hafta; buyurtma qabul qilish, katalog, to'lov, bildirishnomalar"
+      },
+      {
+       "t": "To'liq versiya — 25 mln so'mgacha",
+       "d": "CRM integratsiyasi va admin panel bilan"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Bu — [boshlang'ich narxlar](/uz/narxlar): aniq summa sahifalar soni, integratsiyalar va tillarga qarab texnik topshiriqdan keyin shartnomada belgilanadi va keyin o'zgarmaydi. Batafsil: [Telegram bot yaratish](/uz/xizmatlar/telegram-botlar)."
+    },
+    {
+     "k": "h2",
      "text": "Qisqacha: maqola nimalarni qamrab oladi"
     },
     {
@@ -326,6 +347,27 @@
     {
      "k": "p",
      "text": "Путь клиента на рынке Узбекистана изменился: сначала он ищет в Google или Telegram, сравнивает и только потом обращается. Бизнес без цифрового присутствия в теме «Telegram-бот» в этом сравнении не участвует — клиент его просто не видит. Ниже разберём вопрос с точки зрения предпринимателя: практические шаги и реальная логика затрат."
+    },
+    {
+     "k": "h2",
+     "text": "Цены 2026: краткая таблица"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Telegram-бот — от 10 млн сум",
+       "d": "2–6 недель; приём заказов, каталог, оплата, уведомления"
+      },
+      {
+       "t": "Полная версия — до 25 млн сум",
+       "d": "с интеграцией CRM и админ-панелью"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "Это [стартовые цены](/ru/tseny): точная сумма зависит от числа страниц, интеграций и языков, фиксируется в договоре после технического задания и дальше не меняется. Подробнее: [создание Telegram-бота](/ru/uslugi/telegram-boty)."
     },
     {
      "k": "h2",
@@ -633,6 +675,27 @@
     },
     {
      "k": "h2",
+     "text": "2026 prices at a glance"
+    },
+    {
+     "k": "list",
+     "items": [
+      {
+       "t": "Telegram bot — from 10M UZS",
+       "d": "2–6 weeks; orders, catalogue, payment, notifications"
+      },
+      {
+       "t": "Full version — up to 25M UZS",
+       "d": "with CRM integration and an admin panel"
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "text": "These are [starting prices](/en/pricing): the exact figure depends on pages, integrations and languages, is fixed in the contract after the specification and does not change afterwards. Details: [Telegram bot development](/en/services/telegram-bots)."
+    },
+    {
+     "k": "h2",
      "text": "In short: what we'll cover"
     },
     {
@@ -918,5 +981,6 @@
     "order telegram bot"
    ]
   }
- }
+ },
+ "updated": "2026-12-15"
 }
