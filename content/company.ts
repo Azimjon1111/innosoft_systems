@@ -233,7 +233,7 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       mailD: "Hujjat va takliflar uchun",
       addrL: "Manzil",
       hoursL: "Ish vaqti",
-      hours: "Dushanba–Shanba: 09:00–21:00",
+      hours: "Dushanba–Shanba: 09:00–21:00 (yakshanba — dam olish)",
     },
     map: { h: "Asosiy ofisimiz xaritada", sub: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, 25, Toshkent", open: "Google Maps'da ochish" },
     offices: { h: "Bizning 3 ta ofisimiz", sub: "Toshkentdagi uchala ofisda telefon va ish vaqti bir xil — o'zingizga yaqinini tanlang.", open: "Xaritada ochish" },
@@ -259,7 +259,7 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       mailD: "Для документов и предложений",
       addrL: "Адрес",
       hoursL: "Часы работы",
-      hours: "Понедельник–Суббота: 09:00–21:00",
+      hours: "Понедельник–Суббота: 09:00–21:00 (воскресенье — выходной)",
     },
     map: { h: "Главный офис на карте", sub: "Инновационный центр U-ENTER, улица Шахрисабз, 25, Ташкент", open: "Открыть в Google Maps" },
     offices: { h: "Наши 3 офиса", sub: "Во всех трёх офисах Ташкента одинаковые телефон и часы работы — выберите ближайший.", open: "Открыть на карте" },
@@ -285,10 +285,103 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       mailD: "For documents and proposals",
       addrL: "Address",
       hoursL: "Working hours",
-      hours: "Monday–Saturday: 09:00–21:00",
+      hours: "Monday–Saturday: 09:00–21:00 (Sunday — closed)",
     },
     map: { h: "Our main office on the map", sub: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Tashkent", open: "Open in Google Maps" },
     offices: { h: "Our 3 offices", sub: "All three Tashkent offices share the same phone and working hours — pick the one closest to you.", open: "Open on map" },
     form: { h: "Leave a request", sub: "Write your name and number — we'll call you back." },
+  },
+};
+
+/** Alohida ofis sahifasi (/aloqa/{ofis}) — har bir haqiqiy ofis uchun lokal sahifa */
+export interface OfficePageContent {
+  crumbContact: string;
+  titleSuffix: string;
+  descTpl: string;
+  leadTpl: string;
+  addressL: string;
+  phoneL: string;
+  hoursL: string;
+  hours: string;
+  mapH: string;
+  showMap: string;
+  mapNote: string;
+  route: string;
+  othersH: string;
+  othersSub: string;
+  seeOffice: string;
+  servicesH: string;
+  servicesP: string;
+  formH: string;
+  formSub: string;
+  allContacts: string;
+}
+
+export const OFFICE_PAGE: Record<Locale, OfficePageContent> = {
+  uz: {
+    crumbContact: "Aloqa",
+    titleSuffix: "manzil, telefon va xarita",
+    descTpl: "{name}: {address}. Tel. +998 91 055 55 11, Du–Sha 09:00–21:00 (yakshanba — dam). Innosoft Systems ofisiga keling yoki ariza qoldiring.",
+    leadTpl: "{address}. Shu ofisda loyihangizni yuzma-yuz muhokama qilib, aniq narx va muddatni belgilaymiz. Oldindan qo'ng'iroq qiling yoki ariza qoldiring — vaqtni kelishib olamiz.",
+    addressL: "Manzil",
+    phoneL: "Telefon",
+    hoursL: "Ish vaqti",
+    hours: "Dushanba–Shanba: 09:00–21:00. Yakshanba — dam olish kuni.",
+    mapH: "Xaritada",
+    showMap: "Xaritani ko'rsatish",
+    mapNote: "Xarita Google Maps'dan yuklanadi",
+    route: "Yo'nalishni ochish",
+    othersH: "Boshqa ofislarimiz",
+    othersSub: "Uchala ofisda ham telefon va ish vaqti bir xil.",
+    seeOffice: "Ofis sahifasi",
+    servicesH: "Bu ofisda nimalarni muhokama qilamiz",
+    servicesP: "Veb-saytlar, CRM va ERP tizimlar, mobil ilovalar, Telegram botlar va AI yechimlar — to'liq ro'yxat va narxlar:",
+    formH: "Ariza qoldiring",
+    formSub: "Ism va raqamingizni yozing — qaysi ofisga kelish qulayligini birga kelishamiz.",
+    allContacts: "Barcha aloqa ma'lumotlari",
+  },
+  ru: {
+    crumbContact: "Контакты",
+    titleSuffix: "адрес, телефон и карта",
+    descTpl: "{name}: {address}. Тел. +998 91 055 55 11, Пн–Сб 09:00–21:00 (воскресенье — выходной). Приезжайте в офис Innosoft Systems или оставьте заявку.",
+    leadTpl: "{address}. В этом офисе мы обсудим проект лично и зафиксируем точную цену и сроки. Позвоните заранее или оставьте заявку — договоримся о времени.",
+    addressL: "Адрес",
+    phoneL: "Телефон",
+    hoursL: "Часы работы",
+    hours: "Понедельник–Суббота: 09:00–21:00. Воскресенье — выходной.",
+    mapH: "На карте",
+    showMap: "Показать карту",
+    mapNote: "Карта загружается из Google Maps",
+    route: "Открыть маршрут",
+    othersH: "Другие офисы",
+    othersSub: "Во всех офисах одинаковые телефон и часы работы.",
+    seeOffice: "Страница офиса",
+    servicesH: "Что мы обсуждаем в этом офисе",
+    servicesP: "Сайты, CRM и ERP-системы, мобильные приложения, Telegram-боты и AI-решения — полный список и цены:",
+    formH: "Оставьте заявку",
+    formSub: "Напишите имя и номер — вместе выберем удобный офис и время.",
+    allContacts: "Все контакты",
+  },
+  en: {
+    crumbContact: "Contact",
+    titleSuffix: "address, phone and map",
+    descTpl: "{name}: {address}. Phone +998 91 055 55 11, Mon–Sat 09:00–21:00 (Sunday closed). Visit the Innosoft Systems office or leave a request.",
+    leadTpl: "{address}. At this office we discuss your project in person and fix an exact price and timeline. Call ahead or leave a request and we'll agree on a time.",
+    addressL: "Address",
+    phoneL: "Phone",
+    hoursL: "Working hours",
+    hours: "Monday–Saturday: 09:00–21:00. Closed on Sunday.",
+    mapH: "On the map",
+    showMap: "Show map",
+    mapNote: "The map loads from Google Maps",
+    route: "Open directions",
+    othersH: "Our other offices",
+    othersSub: "All three offices share the same phone and working hours.",
+    seeOffice: "Office page",
+    servicesH: "What we discuss at this office",
+    servicesP: "Websites, CRM and ERP systems, mobile apps, Telegram bots and AI solutions — the full list and prices:",
+    formH: "Leave a request",
+    formSub: "Write your name and number — we'll pick the most convenient office and time together.",
+    allContacts: "All contact details",
   },
 };

@@ -25,7 +25,7 @@ function LinkedinIcon({ className }: { className?: string }) {
 import { Container } from "@/components/ui/container";
 import { MapListings } from "@/components/sections/map-listings";
 import { CONTACT, OFFICES } from "@/lib/constants";
-import { servicePath, projectsPath, pricingPath, aboutPath, contactPath } from "@/lib/routes";
+import { servicePath, projectsPath, pricingPath, aboutPath, contactPath, officePath } from "@/lib/routes";
 import type { Locale } from "@/i18n/routing";
 
 const FOOTER_SERVICES = [
@@ -174,14 +174,9 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                 {OFFICES.map((o) => (
                   <li key={o.id} className="flex items-start gap-3">
                     <MapPin className="mt-1 size-4 shrink-0 text-accent" aria-hidden />
-                    <a
-                      href={o.mapHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="transition-colors hover:text-foreground"
-                    >
+                    <Link href={officePath(locale, o.slug)} className="transition-colors hover:text-foreground">
                       {o.address[locale]}
-                    </a>
+                    </Link>
                   </li>
                 ))}
                 <li className="flex items-center gap-3">

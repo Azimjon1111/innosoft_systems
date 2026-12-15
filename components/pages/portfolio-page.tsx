@@ -7,15 +7,46 @@ import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 import { PortfolioGrid } from "@/components/sections/portfolio-grid";
 import { PROJECTS } from "@/content/projects";
-import { CONTACT } from "@/lib/constants";
+import { JsonLd } from "@/components/seo/json-ld";
+import { CONTACT, SITE_URL, absUrl } from "@/lib/constants";
+import { projectsPath } from "@/lib/routes";
 import type { Locale } from "@/i18n/routing";
 
 /** Portfolio ro'yxati sahifasi — uch tilda bir xil UI, statik ma'lumot */
 export async function PortfolioPage({ locale }: { locale: Locale }) {
   const t = await getTranslations("portfolio");
+  const url = `${SITE_URL}${projectsPath(locale)}`;
+  const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": `${url}#webpage`,
+      name: t("title"),
+      description: t("subhead"),
+      url,
+      inLanguage: locale,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organization` },
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: PROJECTS.length,
+        itemListElement: PROJECTS.map((p, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "CreativeWork",
+            name: p.title[locale],
+            image: absUrl(p.image),
+            creator: { "@id": `${SITE_URL}/#organization` },
+          },
+        })),
+      },
+    },
+  ];
 
   return (
     <>
+      <JsonLd data={schema} />
       <SiteHeader locale={locale} />
       <main id="main">
         {/* Sahifa sarlavhasi — pastki bo'shliq kichik: filtr va loyihalar darhol ko'rinsin */}

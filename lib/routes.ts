@@ -139,6 +139,10 @@ export const contactRoutes: Record<Locale, string> = {
   ru: "kontakty",
   en: "contact",
 };
+/** Ofis sahifasi — /{locale}/{aloqa|kontakty|contact}/{ofis-slug} (slug hamma tilda bir xil) */
+export function officePath(locale: Locale, slug: string): string {
+  return `/${locale}/${contactRoutes[locale]}/${slug}`;
+}
 export function aboutPath(locale: Locale): string {
   return `/${locale}/${aboutRoutes[locale]}`;
 }

@@ -97,7 +97,11 @@ type L3 = { uz: string; ru: string; en: string };
 
 export interface Office {
   id: string;
+  /** Ofis sahifasi manzili: /{locale}/{aloqa|kontakty|contact}/{slug} — hamma tilda bir xil */
+  slug: string;
   name: L3;
+  /** Google Maps embed uchun so'rov (koordinata yoki manzil) */
+  embedQuery: string;
   /** Sahifada ko'rinadigan to'liq manzil (shahar bilan) */
   address: L3;
   /** schema.org PostalAddress.streetAddress — ingliz tilida, shahar/mamlakatsiz */
@@ -116,6 +120,8 @@ export interface Office {
 export const OFFICES: readonly Office[] = [
   {
     id: "u-enter",
+    slug: "u-enter",
+    embedQuery: "41.3057459,69.2813832",
     name: {
       uz: "U-ENTER innovatsion markazi",
       ru: "Инновационный центр U-ENTER",
@@ -128,10 +134,14 @@ export const OFFICES: readonly Office[] = [
     },
     streetAddress: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Mirabad District",
     postalCode: "700093",
+    // Asosiy ofis koordinatasi (Organization.geo va Google Maps embed bilan bir xil)
+    geo: { latitude: 41.3057459, longitude: 69.2813832 },
     mapHref: MAP_LISTINGS.google.href,
   },
   {
     id: "chilonzor",
+    slug: "chilonzor",
+    embedQuery: "Chilanzar Residential Area, Block 23, 39, Uchtepa District, Tashkent",
     name: {
       uz: "Chilonzor ofisi",
       ru: "Офис в Чиланзаре",
@@ -149,6 +159,8 @@ export const OFFICES: readonly Office[] = [
   },
   {
     id: "qashqar",
+    slug: "yunusobod",
+    embedQuery: "41.319319,69.279934",
     name: {
       uz: "Yunusobod ofisi",
       ru: "Офис в Юнусабаде",

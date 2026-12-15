@@ -5,16 +5,16 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { Section } from "@/components/ui/section";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
+import { MapEmbed } from "@/components/ui/map-embed";
 import { LeadForm } from "@/components/sections/lead-form";
 import { JsonLd } from "@/components/seo/json-ld";
-import { CONTACT_PAGE } from "@/content/company";
-import { contactPath } from "@/lib/routes";
+import { CONTACT_PAGE, OFFICE_PAGE } from "@/content/company";
+import { contactPath, officePath } from "@/lib/routes";
 import { CONTACT, OFFICES, SITE_URL } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 
 const CRUMB_HOME: Record<Locale, string> = { uz: "Bosh sahifa", ru: "Главная", en: "Home" };
 const MAPS_LINK = "https://maps.app.goo.gl/ChX199cr3tXeJJcQ8";
-const MAPS_EMBED = "https://www.google.com/maps?q=41.3057459,69.2813832&z=16&output=embed";
 
 /** «Aloqa» — NAP, xarita va lead-forma (lokal SEO poydevori) */
 export function ContactPage({ locale }: { locale: Locale }) {
@@ -150,6 +150,12 @@ export function ContactPage({ locale }: { locale: Locale }) {
                       {c.offices.open}
                       <ExternalLink className="size-4" aria-hidden />
                     </a>
+                    <Link
+                      href={officePath(locale, o.slug)}
+                      className="mt-2 inline-flex items-center gap-2 text-[15px] font-semibold text-accent transition-colors hover:text-foreground"
+                    >
+                      {OFFICE_PAGE[locale].seeOffice}
+                    </Link>
                   </div>
                 </Reveal>
               ))}
@@ -168,15 +174,11 @@ export function ContactPage({ locale }: { locale: Locale }) {
                   {CONTACT.address[locale]}
                 </p>
                 <div className="mt-5 overflow-hidden border border-line">
-                  <iframe
-                    src={MAPS_EMBED}
+                  <MapEmbed
+                    query={OFFICES[0].embedQuery}
                     title={c.map.h}
-                    width="100%"
-                    height="380"
-                    style={{ border: 0, display: "block", filter: "grayscale(0.15)" }}
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                    allowFullScreen
+                    showLabel={OFFICE_PAGE[locale].showMap}
+                    note={OFFICE_PAGE[locale].mapNote}
                   />
                 </div>
                 <a

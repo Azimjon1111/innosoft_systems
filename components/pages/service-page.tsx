@@ -86,7 +86,6 @@ export function ServicePage({
             priceCurrency: "UZS",
           }
         : {}),
-      availability: "https://schema.org/InStock",
       url,
     })) } : {}),
   };

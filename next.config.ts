@@ -11,6 +11,11 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
+        // Statik rasm/video/shriftlar: 31 kun (Vercel default max-age=0 har safar qayta tekshiradi)
+        source: "/assets/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=2678400, stale-while-revalidate=86400" }],
+      },
+      {
         source: "/:path*",
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },

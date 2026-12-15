@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, OFFICES } from "@/lib/constants";
 import { routing } from "@/i18n/routing";
 import {
   projectsPath,
   pricingPath,
   aboutPath,
   contactPath,
+  officePath,
   servicePath,
   legalPath,
   blogPath,
@@ -19,7 +20,7 @@ import { BLOG_POSTS, postSlug } from "@/content/blog";
 
 // Kontent oxirgi marta jiddiy yangilangan sana — har deploy'da emas,
 // haqiqiy yangilanishda qo'lda ko'tariladi
-const CONTENT_UPDATED = new Date("2026-08-24");
+const CONTENT_UPDATED = new Date("2026-12-15");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const home = routing.locales.map((locale) => ({
@@ -68,6 +69,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       alternates: {
         languages: Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}${fn(l)}`])),
+      },
+    }))
+  );
+
+  // Ofis sahifalari (/aloqa/{ofis}) — har bir haqiqiy ofis uchun lokal sahifa
+  const offices = OFFICES.flatMap((o) =>
+    routing.locales.map((locale) => ({
+      url: `${SITE_URL}${officePath(locale, o.slug)}`,
+      lastModified: CONTENT_UPDATED,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: {
+        languages: Object.fromEntries(
+          routing.locales.map((l) => [l, `${SITE_URL}${officePath(l, o.slug)}`])
+        ),
       },
     }))
   );
@@ -127,5 +143,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
-  return [...home, ...portfolio, ...services, ...companyPages, ...industries, ...blogIndex, ...blogPosts, ...legal];
+  return [...home, ...portfolio, ...services, ...companyPages, ...offices, ...industries, ...blogIndex, ...blogPosts, ...legal];
 }

@@ -10,6 +10,7 @@ import {
   pricingPath,
   aboutPath,
   contactPath,
+  officePath,
   blogPath,
   blogPostPath,
   legalPath,
@@ -193,7 +194,9 @@ export function buildLlmsTxt(): string {
   out.push(
     `- Contact page and request form: ${abs(contactPath(L))} ${alternates(contactPath, L)}`
   );
-  for (const o of OFFICES) out.push(`- ${contact.cards.addrL} — ${o.name[L]}: ${o.address[L]}, Uzbekistan`);
+  for (const o of OFFICES) {
+    out.push(`- ${contact.cards.addrL} — ${o.name[L]}: ${o.address[L]}, Uzbekistan — ${abs(officePath(L, o.slug))}`);
+  }
   out.push(`- ${contact.cards.hoursL}: ${contact.cards.hours}`, "");
 
   out.push("## Optional", "");
@@ -325,7 +328,9 @@ function fullSection(locale: Locale): string[] {
   out.push(`### ${contact.hero.eyebrow}`, "");
   out.push(`URL: ${abs(contactPath(locale))}`, "");
   out.push(`- ${contact.cards.phoneL}: ${CONTACT.phoneDisplay}`);
-  for (const o of OFFICES) out.push(`- ${contact.cards.addrL} — ${o.name[locale]}: ${o.address[locale]}`);
+  for (const o of OFFICES) {
+    out.push(`- ${contact.cards.addrL} — ${o.name[locale]}: ${o.address[locale]} (${SITE_URL}${officePath(locale, o.slug)})`);
+  }
   out.push(`- ${contact.cards.hoursL}: ${contact.cards.hours}`, "");
 
   return out;

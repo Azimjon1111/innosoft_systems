@@ -1,7 +1,7 @@
 import { SITE_URL, CONTACT, FOUNDING_YEAR, FOUNDER, MAP_LISTINGS, OFFICES } from "@/lib/constants";
 import type { Locale } from "@/i18n/routing";
 import type { PricingContent } from "@/content/pricing";
-import { servicePath, aboutPath } from "@/lib/routes";
+import { servicePath, aboutPath, officePath } from "@/lib/routes";
 import { parsePrice } from "@/lib/pricing";
 
 /**
@@ -40,6 +40,7 @@ function officeLocations(locale: Locale) {
     "@type": "Place",
     "@id": `${SITE_URL}/#office-${o.id}`,
     name: o.name[locale],
+    url: `${SITE_URL}${officePath(locale, o.slug)}`,
     address: {
       "@type": "PostalAddress",
       streetAddress: o.streetAddress,
@@ -113,16 +114,8 @@ export function webSiteSchema(locale: Locale) {
     "@id": `${SITE_URL}/#website`,
     url: SITE_URL,
     name: "Innosoft Systems",
-    inLanguage: locale,
+    inLanguage: ["uz", "ru", "en"],
     publisher: { "@id": `${SITE_URL}/#organization` },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${SITE_URL}/${locale}/blog?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -188,19 +181,16 @@ export function pricingCatalogSchema(locale: Locale, c: PricingContent, pageUrl:
       description: o.description,
       url: o.url,
       ...(p
-        ? {
-            price: p.amount,
-            priceCurrency: p.currency,
-            ...(o.startingPrice
-              ? {
-                  priceSpecification: {
-                    "@type": "PriceSpecification",
-                    minPrice: p.amount,
-                    priceCurrency: p.currency,
-                  },
-                }
-              : {}),
-          }
+        ? o.startingPrice
+          ? {
+              // «dan» narx: qat'iy price emas, faqat minimal narx
+              priceSpecification: {
+                "@type": "PriceSpecification",
+                minPrice: p.amount,
+                priceCurrency: p.currency,
+              },
+            }
+          : { price: p.amount, priceCurrency: p.currency }
         : {}),
       offeredBy: org,
       areaServed: area,
