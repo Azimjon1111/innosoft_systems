@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { usePathname } from "next/navigation";
 import { ChevronDown, ArrowRight, Sun, Moon } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { servicePath, projectsPath, industryPath, pricingPath, localizePath } from "@/lib/routes";
+import { servicePath, projectsPath, industryPath, pricingPath, localizePath, contactPath } from "@/lib/routes";
 import { serviceGroups } from "@/lib/nav";
 import type { Locale } from "@/i18n/routing";
 
@@ -172,6 +172,24 @@ export function SiteHeader({
     setOpen(null);
     setLangOpen(false);
   }, []);
+
+  /**
+   * «Bepul konsultatsiya»: sahifada ariza formasi (#contact) bo'lsa — shu yerga siljiydi,
+   * bo'lmasa aloqa sahifasiga o'tadi. Avval href="#contact" edi va forma yo'q sahifalarda
+   * (xizmat, soha, blog…) tugma hech narsa qilmasdi.
+   */
+  const onConsult = useCallback(
+    (e: React.MouseEvent<HTMLAnchorElement>) => {
+      closeAll();
+      setMenuOpen(false);
+      const el = document.getElementById("contact");
+      if (el) {
+        e.preventDefault();
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    },
+    [closeAll]
+  );
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -371,16 +389,13 @@ export function SiteHeader({
           </div>
 
           {/* CTA — EPAM uslubidagi outlined uppercase tugma */}
-          <a
-            href="#contact"
-            onClick={() => {
-              closeAll();
-              setMenuOpen(false);
-            }}
+          <Link
+            href={contactPath(locale)}
+            onClick={onConsult}
             className="outline-cta hidden h-11 items-center border border-white/40 px-6 text-[13px] font-semibold uppercase tracking-[0.1em] text-foreground transition-colors duration-200 hover:border-white hover:bg-white hover:text-[#050816] sm:inline-flex"
           >
             {t("cta")}
-          </a>
+          </Link>
         </div>
       </div>
 
@@ -592,15 +607,15 @@ export function SiteHeader({
                   <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
                 </Link>
 
-                <a
-                  href="#contact"
-                  onClick={() => setMenuOpen(false)}
+                <Link
+                  href={contactPath(locale)}
+                  onClick={onConsult}
                   style={{ "--d": "240ms" } as React.CSSProperties}
                   className="menu-item flex items-center justify-between border-b border-line py-5 text-xl font-semibold tracking-[-0.02em] transition-colors hover:text-accent lg:text-3xl"
                 >
                   {t("contact")}
                   <ArrowRight className="size-5 text-tertiary lg:size-6" aria-hidden />
-                </a>
+                </Link>
               </div>
 
               {/* Yon panel: til + CTA (desktop) */}
@@ -631,13 +646,13 @@ export function SiteHeader({
                   ))}
                 </ul>
 
-                <a
-                  href="#contact"
-                  onClick={() => setMenuOpen(false)}
+                <Link
+                  href={contactPath(locale)}
+                  onClick={onConsult}
                   className="outline-cta mt-10 hidden h-12 items-center justify-center border border-white/40 px-8 text-[13px] font-semibold uppercase tracking-[0.1em] text-foreground transition-colors duration-200 hover:border-white hover:bg-white hover:text-[#050816] lg:inline-flex"
                 >
                   {t("cta")}
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -645,13 +660,13 @@ export function SiteHeader({
 
         {/* Pastki yopishgan CTA — faqat kichik ekranlar */}
         <div className="menu-bar absolute inset-x-0 bottom-0 border-t border-line bg-bg p-4 lg:hidden">
-          <a
-            href="#contact"
-            onClick={() => setMenuOpen(false)}
+          <Link
+            href={contactPath(locale)}
+            onClick={onConsult}
             className="outline-cta flex h-[52px] w-full items-center justify-center border border-white/40 text-[13px] font-semibold uppercase tracking-[0.1em] text-foreground"
           >
             {t("cta")}
-          </a>
+          </Link>
         </div>
       </nav>
     </header>

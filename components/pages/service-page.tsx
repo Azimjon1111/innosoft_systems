@@ -19,6 +19,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
+import { LeadForm } from "@/components/sections/lead-form";
 import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { ServiceArticles } from "@/components/sections/service-articles";
@@ -491,7 +492,7 @@ export function ServicePage({
         </Section>
 
         {/* ── Yakuniy CTA ── */}
-        <Section density="mid" labelledBy="op-cta">
+        <Section id="contact" density="mid" labelledBy="op-cta">
           <Container>
             <Reveal className="proc-active relative overflow-hidden px-6 py-12 text-center md:px-16 md:py-16">
               <h2
@@ -503,7 +504,10 @@ export function ServicePage({
               <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-secondary">
                 {c.cta.p}
               </p>
-              <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+              <div className="mx-auto mt-8 max-w-2xl text-left">
+                <LeadForm />
+              </div>
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                 <Button href={CONTACT.telegram} external>
                   <Send className="size-4" aria-hidden />
                   {c.cta.secondary}

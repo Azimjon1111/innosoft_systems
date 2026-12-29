@@ -29,7 +29,7 @@ const uz: ServiceContent = {
     proof: [
       "200+ topshirilgan loyiha",
       "IT Park Uzbekistan rezidenti",
-      "10+ kishilik jamoa, Toshkentda 3 ta ofis",
+      "10+ kishilik jamoa, Toshkentda",
       "Ish vaqtida 30 daqiqada javob",
     ],
   },
@@ -328,7 +328,7 @@ const ru: ServiceContent = {
     proof: [
       "200+ сданных проектов",
       "Резидент IT Park Uzbekistan",
-      "Команда 10+ человек, 3 офиса в Ташкенте",
+      "Команда 10+ человек, Ташкент",
       "Ответ за 30 минут в рабочее время",
     ],
   },
@@ -627,7 +627,7 @@ const en: ServiceContent = {
     proof: [
       "200+ projects delivered",
       "IT Park Uzbekistan resident",
-      "Team of 10+, 3 offices in Tashkent",
+      "Team of 10+, based in Tashkent",
       "Reply within 30 minutes during working hours",
     ],
   },

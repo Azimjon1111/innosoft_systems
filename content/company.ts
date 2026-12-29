@@ -217,7 +217,7 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
     meta: {
       title: "Aloqa — telefon, manzil va xarita",
       description:
-        "Innosoft Systems bilan bog'laning: +998 91 055 55 11, Toshkentdagi 3 ta ofis manzili. Du–Sha 09:00–21:00. Ariza qoldiring — 30 daqiqada javob beramiz.",
+        "Innosoft Systems bilan bog'laning: +998 91 055 55 11, ofis manzillari va xarita. Du–Sha 09:00–21:00. Ariza qoldiring — 30 daqiqada javob beramiz.",
     },
     hero: {
       eyebrow: "Aloqa",
@@ -236,14 +236,14 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hours: "Dushanba–Shanba: 09:00–21:00 (yakshanba — dam olish)",
     },
     map: { h: "Asosiy ofisimiz xaritada", sub: "U-ENTER innovatsion markazi, Shahrisabz ko'chasi, 25, Toshkent", open: "Google Maps'da ochish" },
-    offices: { h: "Bizning 3 ta ofisimiz", sub: "Toshkentdagi uchala ofisda telefon va ish vaqti bir xil — o'zingizga yaqinini tanlang.", open: "Xaritada ochish" },
+    offices: { h: "Ofislarimiz", sub: "Barcha ofislarda telefon va ish vaqti bir xil — o'zingizga yaqinini tanlang.", open: "Xaritada ochish" },
     form: { h: "Ariza qoldiring", sub: "Ism va raqamingizni yozing — o'zimiz bog'lanamiz." },
   },
   ru: {
     meta: {
       title: "Контакты — телефон, адрес и карта",
       description:
-        "Свяжитесь с Innosoft Systems: +998 91 055 55 11, адреса 3 офисов в Ташкенте. Пн–Сб 09:00–21:00. Оставьте заявку — ответим за 30 минут.",
+        "Свяжитесь с Innosoft Systems: +998 91 055 55 11, адреса офисов и карта. Пн–Сб 09:00–21:00. Оставьте заявку — ответим за 30 минут.",
     },
     hero: {
       eyebrow: "Контакты",
@@ -262,14 +262,14 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hours: "Понедельник–Суббота: 09:00–21:00 (воскресенье — выходной)",
     },
     map: { h: "Главный офис на карте", sub: "Инновационный центр U-ENTER, улица Шахрисабз, 25, Ташкент", open: "Открыть в Google Maps" },
-    offices: { h: "Наши 3 офиса", sub: "Во всех трёх офисах Ташкента одинаковые телефон и часы работы — выберите ближайший.", open: "Открыть на карте" },
+    offices: { h: "Наши офисы", sub: "Во всех офисах одинаковые телефон и часы работы — выберите ближайший.", open: "Открыть на карте" },
     form: { h: "Оставьте заявку", sub: "Напишите имя и номер — мы свяжемся сами." },
   },
   en: {
     meta: {
       title: "Contact — Phone, Address and Map",
       description:
-        "Contact Innosoft Systems: +998 91 055 55 11, addresses of our 3 offices in Tashkent. Mon–Sat 09:00–21:00. Leave a request — we reply within 30 minutes.",
+        "Contact Innosoft Systems: +998 91 055 55 11, office addresses and map. Mon–Sat 09:00–21:00. Leave a request — we reply within 30 minutes.",
     },
     hero: {
       eyebrow: "Contact",
@@ -288,7 +288,7 @@ export const CONTACT_PAGE: Record<Locale, ContactContent> = {
       hours: "Monday–Saturday: 09:00–21:00 (Sunday — closed)",
     },
     map: { h: "Our main office on the map", sub: "U-ENTER Innovation Center, 25 Shakhrisabz Street, Tashkent", open: "Open in Google Maps" },
-    offices: { h: "Our 3 offices", sub: "All three Tashkent offices share the same phone and working hours — pick the one closest to you.", open: "Open on map" },
+    offices: { h: "Our offices", sub: "All offices share the same phone and working hours — pick the one closest to you.", open: "Open on map" },
     form: { h: "Leave a request", sub: "Write your name and number — we'll call you back." },
   },
 };
@@ -332,7 +332,7 @@ export const OFFICE_PAGE: Record<Locale, OfficePageContent> = {
     mapNote: "Xarita Google Maps'dan yuklanadi",
     route: "Yo'nalishni ochish",
     othersH: "Boshqa ofislarimiz",
-    othersSub: "Uchala ofisda ham telefon va ish vaqti bir xil.",
+    othersSub: "Barcha ofislarda telefon va ish vaqti bir xil.",
     seeOffice: "Ofis sahifasi",
     servicesH: "Bu ofisda nimalarni muhokama qilamiz",
     servicesP: "Veb-saytlar, CRM va ERP tizimlar, mobil ilovalar, Telegram botlar va AI yechimlar — to'liq ro'yxat va narxlar:",
@@ -376,7 +376,7 @@ export const OFFICE_PAGE: Record<Locale, OfficePageContent> = {
     mapNote: "The map loads from Google Maps",
     route: "Open directions",
     othersH: "Our other offices",
-    othersSub: "All three offices share the same phone and working hours.",
+    othersSub: "All offices share the same phone and working hours.",
     seeOffice: "Office page",
     servicesH: "What we discuss at this office",
     servicesP: "Websites, CRM and ERP systems, mobile apps, Telegram bots and AI solutions — the full list and prices:",

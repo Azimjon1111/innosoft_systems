@@ -9,6 +9,7 @@ import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
+import { LeadForm } from "@/components/sections/lead-form";
 import { FaqAccordion } from "@/components/sections/faq-accordion";
 import { JsonLd } from "@/components/seo/json-ld";
 import { faqSchema } from "@/components/seo/schemas";
@@ -330,7 +331,7 @@ export async function IndustryPage({
         )}
 
         {/* ── CTA ── */}
-        <Section density="mid" labelledBy="rest-cta">
+        <Section id="contact" density="mid" labelledBy="rest-cta">
           <Container size="narrow">
             <Reveal className="border border-line bg-surface p-8 text-center md:p-14">
               <h2 id="rest-cta" className="text-3xl font-semibold tracking-[-0.02em] md:text-4xl">
@@ -339,7 +340,10 @@ export async function IndustryPage({
               <p className="mx-auto mt-5 max-w-xl text-[17px] leading-relaxed text-secondary">
                 {c.cta.p}
               </p>
-              <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
+              <div className="mx-auto mt-8 max-w-2xl text-left">
+                <LeadForm />
+              </div>
+              <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                 <Button href={CONTACT.phoneHref}>
                   <Phone className="size-4" aria-hidden />
                   {c.cta.call}: {CONTACT.phoneDisplay}

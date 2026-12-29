@@ -164,7 +164,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
         </Section>
 
         {/* ── Xarita + forma ── */}
-        <Section density="mid" surface="elevated" ariaLabel={c.map.h}>
+        <Section id="contact" density="mid" surface="elevated" ariaLabel={c.map.h}>
           <Container>
             <div className="grid gap-8 lg:grid-cols-2">
               <Reveal>

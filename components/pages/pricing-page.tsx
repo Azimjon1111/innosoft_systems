@@ -169,7 +169,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
         </Section>
 
         {/* ── CTA + forma ── */}
-        <Section density="mid" surface="elevated" labelledBy="pr-cta">
+        <Section id="contact" density="mid" surface="elevated" labelledBy="pr-cta">
           <Container size="narrow">
             <Reveal className="text-center">
               <h2 id="pr-cta" className="text-3xl font-semibold tracking-[-0.02em] md:text-4xl">

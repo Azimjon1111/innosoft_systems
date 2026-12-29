@@ -179,7 +179,7 @@ export function OrderPage({ locale }: { locale: Locale }) {
         </Section>
 
         {/* ── CTA ── */}
-        <Section density="mid" surface="elevated" labelledBy="order-cta">
+        <Section id="contact" density="mid" surface="elevated" labelledBy="order-cta">
           <Container size="narrow">
             <Reveal className="border border-line bg-surface p-8 text-center md:p-14">
               <h2 id="order-cta" className="text-3xl font-semibold tracking-[-0.02em] md:text-4xl">

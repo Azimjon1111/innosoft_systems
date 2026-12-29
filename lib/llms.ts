@@ -128,7 +128,7 @@ export function buildLlmsTxt(): string {
   out.push("## Key facts", "");
   out.push("- Brand name: Innosoft Systems");
   out.push(`- Founder: ${FOUNDER.name}, ${FOUNDER.jobTitle[L]}`);
-  out.push(`- Offices (${OFFICES.length}, Tashkent): ${OFFICES.map((o) => `${o.name[L]} — ${o.address[L]}`).join("; ")}`);
+  out.push(`- Offices (Tashkent): ${OFFICES.map((o) => `${o.name[L]} — ${o.address[L]}`).join("; ")}`);
   out.push(`- In business since ${FOUNDING_YEAR}: ${about.timeline.items.map((i) => `${i.y} — ${i.t}`).join("; ")}`);
   out.push(`- In numbers: ${about.stats.map(stat).join("; ")}`);
   out.push(

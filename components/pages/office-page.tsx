@@ -191,7 +191,7 @@ export function OfficePage({ locale, office }: { locale: Locale; office: Office 
           </Container>
         </Section>
 
-        <Section density="mid" surface="elevated" ariaLabel={c.mapH}>
+        <Section id="contact" density="mid" surface="elevated" ariaLabel={c.mapH}>
           <Container>
             <div className="grid gap-8 lg:grid-cols-2">
               <Reveal>
