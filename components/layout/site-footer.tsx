@@ -29,6 +29,7 @@ import { servicePath, projectsPath, pricingPath, aboutPath, contactPath, officeP
 import type { Locale } from "@/i18n/routing";
 
 const FOOTER_SERVICES = [
+  "sayt-yaratish",
   "korporativ-saytlar",
   "internet-dukonlar",
   "crm-tizimlar",

@@ -23,6 +23,7 @@ export const serviceRoutes: Record<string, Record<Locale, string>> = {
   "sayt-texnik-xizmat": { uz: "sayt-texnik-xizmat", ru: "podderjka-saytov", en: "website-maintenance" },
   "kontekst-reklama": { uz: "kontekst-reklama", ru: "kontekstnaya-reklama", en: "google-ads" },
   "it-autsorsing": { uz: "it-autsorsing", ru: "it-autsorsing", en: "it-outsourcing" },
+  "sayt-yaratish": { uz: "sayt-yaratish", ru: "sozdanie-saytov", en: "web-development" },
   "sayt-buyurtma": { uz: "sayt-buyurtma", ru: "zakazat-sayt", en: "order-website" },
   "dasturiy-taminot": { uz: "dasturiy-taminot", ru: "razrabotka-po", en: "software-development" },
   "biznes-avtomatlashtirish": { uz: "biznes-avtomatlashtirish", ru: "avtomatizaciya-biznesa", en: "business-automation" },
@@ -34,6 +35,7 @@ export const serviceRoutes: Record<string, Record<Locale, string>> = {
  * Yangi xizmat sahifasi qo'shilganda kalitini shu ro'yxatga (va lib/catalog.ts'ga) qo'shing.
  */
 export const BUILT_SERVICES = [
+  "sayt-yaratish",
   "lending-saytlar",
   "vizitka-saytlar",
   "korporativ-saytlar",

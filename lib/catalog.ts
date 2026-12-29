@@ -4,6 +4,7 @@ import type { ServiceContent } from "@/content/services/types";
 import type { IndustryContent } from "@/content/industries/types";
 import { ONE_PAGE_SITE } from "@/content/services/one-page-site";
 import { BUSINESS_CARD_SITE } from "@/content/services/business-card-site";
+import { WEBSITE_CREATION } from "@/content/services/website-creation";
 import { CORPORATE_SITE } from "@/content/services/corporate-site";
 import { ONLINE_STORE } from "@/content/services/online-store";
 import { STARTUP_SITE } from "@/content/services/startup-site";
@@ -41,6 +42,7 @@ import { REALESTATE } from "@/content/industries/realestate";
 export type ServicePageKey = Exclude<BuiltServiceKey, "sayt-buyurtma">;
 
 export const SERVICE_CONTENT: Record<ServicePageKey, Record<Locale, ServiceContent>> = {
+  "sayt-yaratish": WEBSITE_CREATION,
   "lending-saytlar": ONE_PAGE_SITE,
   "vizitka-saytlar": BUSINESS_CARD_SITE,
   "korporativ-saytlar": CORPORATE_SITE,

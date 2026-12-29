@@ -1,6 +1,7 @@
 /** Mega menu guruhlari — kalitlar lib/routes.ts serviceRoutes bilan mos */
 export const serviceGroups = {
   groupWeb: [
+    "sayt-yaratish",
     "korporativ-saytlar",
     "internet-dukonlar",
     "lending-saytlar",
